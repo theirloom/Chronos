@@ -1,0 +1,77 @@
+[
+  {
+    "transcription_verbatim": "Sunday March 21st: 1779. X Recd: a Note from Mr: Willm: Mc: Donald.\nServd: my Negroes. 45: bills.\n\nWrote to Mr: Mc: Donald, by Thongs.\nMr: Willson Come ovn & Sat the Evening With me.\n\nMonday 22d: X Cutjin, & Pompy, Watshmen. Lincola Fisshing.\nDined at home Digging to make a bed under the Use Groofs, in which to\nPlant Tulips, Lilys, Anemonies, Mononcolus's &c.\n\n14 hands, at Maylantsmith.\nFor Bread 2: bills. X Recd: for 16: Eggs 2: bills, & Recd: my beans 10: = 91: bills.\n\nMr: Hayward returned Bord: Mston a Washer, & Sent me a Dozen White Minuets.\nA.M. Set fire to ye: Floggs along my Standard Side, in ye: Groofs,\nfrom Monday Come over, to quite over Marsh Duck Pond.\n\nP.M. Set Joe to the Bay, to fetch a Box, Landed from the Cal\noff Effingham, Containing Seed, roots &c. (and hops Cutting, or Setts, as Dry as\nTinder, Quited Praised, the Lilys, Tulips, Georgys, Mononcolus's, &c. Wee Dony Saw\nSort. The Umonculus's, Anemonies, & Crocus, rotten, & Dryd to powder.\nthe other Pretty Well, Considering they have been on board Ships 5: Months.\nAt\n\nThursday 25th March 1779. I Dined at home, All day indoors.\n+ D.M. Started Lilys, Peonys, Crown Imperials, Hyacinths &c &c &c\nin Bed under the House, on Mr. H.W. Side.\n\nFriday 26th. I Dined: For Mutton, 2 bottle.\nRecd. for 8 Eggs, a bill \u2013 92 bottle.\n\nStarted out in Home Garden, young Plants of the changeable Stock.\nthe Started Sprouts Broom, Son Start & Soft, Amphitheatre Died in both\nGardens.\n\nD.M. Mr. Brown Come to See White:\n\nSaturday 27th. I Dined at home, doing indoors.\n\n+ D.M. Mr. Valentine Come over, & staid a while.\n\n+ In the Evening Mr. & Mrs. More Come, Supp'd and staid all Night. Discovered\nJupiter Satellites, all set to the East, below him.\n\nSunday 28th. I Recd. a Note from Mr. Allon, Mr. Donald, by Thorp.\n(Regency Place Hanover)\n+ This Morning Mr. & Mrs. More and one, Viewed More, Aston & Ninus.\nMore than justly Magnified, but Saw Nothing in him \u2013 Saw three Satans.\n47",
+    "transcription_normalized": "Sunday, March 21st, 1779. Received a note from Mr. William McDonald. Served my Negroes. 45 bills.\n\nWrote to Mr. McDonald, by Thongs. Mr. Willson came over and sat the evening with me.\n\nMonday, 22nd. Cutjin and Pompy, watchmen. Lincola fishing. Dined at home, digging to make a bed under the house grooves, in which to plant tulips, lilies, anemones, ranunculuses, etc.\n\n14 hands at Maylantsmith. For bread, 2 bills. Received for 16 eggs, 2 bills, and received my beans, 10 units, for 91 bills.\n\nMr. Hayward returned, boarded Mston, a washer, and sent me a dozen white minuets.\nA.M. Set fire to the flags along my Standard Side, in the grooves, from Monday Come Over, to quite over Marsh Duck Pond.\n\nP.M. Set Joe to the Bay, to fetch a box, landed from the vessel off Effingham, containing seed, roots, etc. (and hop cuttings, or setts, as dry as tinder). Quite praised the lilies, tulips, georgias, ranunculuses, etc. We only saw one sort. The ranunculuses, anemones, and crocus were rotten and dried to powder. The others were pretty well, considering they have been on board ships for 5 months.\n\nThursday, March 25th, 1779. I dined at home, all day indoors.\nD.M. Started lilies, peonies, crown imperials, hyacinths, etc., in a bed under the house, on Mr. H.W.'s side.\n\nFriday, 26th. I dined. For mutton, 2 bottles. Received for 8 eggs, a bill \u2013 92 bottles.\n\nStarted out in the Home Garden, young plants of the changeable stock. The started sprouts broom, soon started soft, amphitheater died in both gardens.\n\nD.M. Mr. Brown came to see White.\n\nSaturday, 27th. I dined at home, doing indoors.\n\nD.M. Mr. Valentine came over and stayed a while.\n\nIn the evening, Mr. and Mrs. More came, supped and stayed all night. Discovered Jupiter's satellites, all set to the east, below him.\n\nSunday, 28th. I received a note from Mr. Allon, Mr. Donald, by Thorp.\n(Regency Place Hanover)\nThis morning Mr. and Mrs. More and one person, viewed More, Aston, and Ninus. More than justly magnified, but saw nothing in him \u2013 saw three Satans.",
+    "people": {
+      "enslaved": [
+        "Thongs",
+        "Cutjin",
+        "Pompy",
+        "Lincola",
+        "Joe",
+        "Thorp"
+      ],
+      "white_overseers_owners": [
+        "Mr. William McDonald",
+        "Mr. Willson",
+        "Mston",
+        "Mr. Hayward",
+        "Mr. H.W.",
+        "Mr. Brown",
+        "White",
+        "Mr. Valentine",
+        "Mr. More",
+        "Mrs. More",
+        "Mr. Allon",
+        "Mr. Donald",
+        "Aston",
+        "Ninus"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Maylantsmith",
+      "Standard Side",
+      "Marsh Duck Pond",
+      "The Bay",
+      "Effingham",
+      "Home Garden",
+      "Regency Place Hanover",
+      "Monday Come Over"
+    ],
+    "economy": {
+      "transactions": [
+        "Bread: 2 bills",
+        "16 Eggs: 2 bills",
+        "Beans: 10 units for 91 bills",
+        "Mutton: 2 bottles",
+        "8 Eggs: 1 bill"
+      ],
+      "prices": {
+        "Bread": "2 bills",
+        "Eggs": "2 bills for 16, 1 bill for 8",
+        "Beans": "91 bills for 10 units",
+        "Mutton": "2 bottles"
+      },
+      "debts": null,
+      "wagers": null
+    },
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Serving Negroes (providing for enslaved people)",
+      "Thongs (enslaved messenger)",
+      "Cutjin and Pompy (enslaved watchmen)",
+      "Lincola (enslaved person fishing)",
+      "14 hands (enslaved laborers) at Maylantsmith",
+      "Joe (enslaved person performing a task)",
+      "Mston (a washer, likely an enslaved or free black laborer)",
+      "Thorp (enslaved messenger)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11875001.pdf_15"
+  }
+]

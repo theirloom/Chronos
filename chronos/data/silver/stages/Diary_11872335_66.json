@@ -1,0 +1,62 @@
+[
+  {
+    "transcription_verbatim": "Sunday 19th. X. Lincoln D: X. Color and Cobalt, Hite ill.\ngave Thaber a Glaze, She having took 2 Morning Pills.\nFor Found a bill. X. Rec: a Note from Jn: Cope Esqr:\nRec: for le Grange, 2 bills. 2 Marsh & Son, 2 bills. Won, a bill. Indian\nHite & Cohoe, 3 bills, & Eggs, 3 bills. 973 bills.\n* for my Dog Captain, left here fast is in a terrible Condition.\nThis afternoon had it Cat of or the only Boy to Save his life.\nThe Mr. Car is also Hite bad.\n\nWednesday 20th. X. Wrote to Mr. & Son, Mr. & Sledge Wharffingers at\nSavanna la Mar, by Lincoln & Thorp, who went in Lincoln Canoe\nhad brought me 2 White Pine Plank containing 122 feet, for which\nPaid 157\u00bd. Vide Rec:\n+ A.M. I had a White filliged Duck, in March Such Pond.\n\nXX A.M. Con Thabe mea Sugar, viz: in New Garden, Cotton Dolls, best Hogshead.\ngave D: 2 bills.\nVisited A. Mower, and the middle Square among the Corn, in ye: New Garden\nBill (as usual) encicol.\nWheeler, Corbett & Co:",
+    "transcription_normalized": "Sunday 19th. Lincoln D. Color and Cobalt, Hite ill. Gave Thaber a glaze, she having taken 2 morning pills. Found a bill. Received a note from John Cope Esquire. Received for Le Grange, 2 bills. To Marsh & Son, 2 bills. Won a bill. Indian Hite and Cohoe, 3 bills, and Eggs, 3 bills. (Total) 973 bills. My dog Captain, left here fast, is in a terrible condition. This afternoon had it castrated by the only boy to save its life. Mr. Car is also Hite bad.\n\nWednesday 20th. Wrote to Mr. & Son, and Mr. & Sledge, wharffingers at Savanna la Mar, by Lincoln and Thorp, who went in Lincoln's canoe. They had brought me 2 white pine planks containing 122 feet, for which I paid 157\u00bd. See Receipt. In the morning, I had a white filleted duck in March Such Pond.\n\nIn the morning, I gave Thabe sugar, specifically: in New Garden, Cotton Dolls, best hogshead. Gave D. 2 bills. Visited A. Mower, and the middle square among the corn, in the New Garden. Bill (as usual) enclosed. Wheeler, Corbett & Co.",
+    "people": {
+      "enslaved_people": [
+        "Thaber",
+        "the only Boy",
+        "D"
+      ],
+      "white_overseers_owners": [
+        "Jn: Cope Esqr:",
+        "Marsh & Son",
+        "Indian Hite",
+        "Cohoe",
+        "Mr. Car",
+        "Mr. & Son",
+        "Mr. & Sledge",
+        "Lincoln",
+        "Thorp",
+        "A. Mower",
+        "Wheeler, Corbett & Co:"
+      ],
+      "family": []
+    },
+    "geography": [
+      "Savanna la Mar",
+      "New Garden",
+      "March Such Pond",
+      "Cotton Dolls (in New Garden)",
+      "middle Square (in New Garden)"
+    ],
+    "economy": [
+      "Found a bill",
+      "Received a Note from Jn: Cope Esqr:",
+      "Received for le Grange, 2 bills",
+      "Received for Marsh & Son, 2 bills",
+      "Won, a bill",
+      "Received from Indian Hite & Cohoe, 3 bills",
+      "Received for Eggs, 3 bills",
+      "Total 973 bills",
+      "Wrote to Mr. & Son, Mr. & Sledge Wharffingers",
+      "Paid 157\u00bd for 2 White Pine Plank (122 feet)",
+      "Gave D: 2 bills",
+      "Bill (as usual) encicol"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Thaber given medicine (2 Morning Pills)",
+      "Thaber given a Glaze (treatment)",
+      "An enslaved boy ('the only Boy') performed a procedure (castration) on a dog",
+      "D: (likely an enslaved person) given 2 bills",
+      "Thabe (likely an enslaved person) given sugar"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11872335.pdf_66"
+  }
+]

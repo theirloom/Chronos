@@ -1,0 +1,268 @@
+[
+  {
+    "transcription_verbatim": "Saturday 25: X Gave my Negroes for day\nRode over to Loggett & Breakfasted there, Mr Cope got home\nyesterday on Mr: Coper gave me 3 Cuttings of the Black grope,\nSome Double Marigold Seed, & 2 sorts of Gilden Seed\nI returned home about 10 A.M. * for 125 Corn, 5 bits.\nPlanted the above Mentioned 3 Black grape Cuttings in D: Hones garden\nIn the Evening Killed a Fat weather, Jimmy, the fattather,\n\nSunday 26: X A.M. on Gospel (one) Gospel for: in Harding, Jimmy, Giles to home.\nI gave D: 2 bits.",
+    "transcription_normalized": "Saturday 25: I gave my Negroes for the day.\nRode over to Loggett and breakfasted there. Mr. Cope got home yesterday. Mr. Coper gave me 3 cuttings of the Black grape, some Double Marigold seed, and 2 sorts of Golden Seed. I returned home about 10 A.M. I paid 5 bits for 125 corn.\nPlanted the above-mentioned 3 Black grape cuttings in Doctor Hone's garden.\nIn the evening, I killed a fat wether (sheep), Jimmy, the fatted one.\n\nSunday 26: In the morning, there was one Gospel service for Harding, Jimmy, and Giles at home.\nI gave 2 bits.",
+    "people": [
+      {
+        "name": "Mr Cope",
+        "category": "white overseers/owners"
+      },
+      {
+        "name": "Mr: Coper",
+        "category": "white overseers/owners"
+      },
+      {
+        "name": "Jimmy",
+        "category": "enslaved people"
+      },
+      {
+        "name": "D: Hone",
+        "category": "white overseers/owners"
+      },
+      {
+        "name": "Harding",
+        "category": "enslaved people"
+      },
+      {
+        "name": "Giles",
+        "category": "enslaved people"
+      }
+    ],
+    "geography": [
+      "Loggett",
+      "D: Hones garden"
+    ],
+    "economy": [
+      {
+        "item": "Corn",
+        "quantity": "125",
+        "price": "5 bits"
+      },
+      {
+        "item": "payment",
+        "price": "2 bits"
+      }
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": "Thistlewood mentions giving his \"Negroes for day\" (likely referring to their labor or provisions for their labor), and names several enslaved individuals (Jimmy, Harding, Giles). The entry also notes a 'Gospel' service for some enslaved people at home, which could be a form of religious instruction or control.",
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": "Thistlewood notes \"A.M. on Gospel (one) Gospel for: in Harding, Jimmy, Giles to home,\" indicating a religious service or instruction, likely for the enslaved people mentioned.",
+    "chunk_id": 0,
+    "entry_id": "Diary_11875001.pdf_52"
+  },
+  {
+    "transcription_verbatim": "Wed. 1. Fair, hot & dry. At home all day. This morning I had a long conversation with Mr. John Cope, concerning the affairs of his Estate, & of his Negroes. He told me that his Negroes were very bad, & that he had been obliged to punish several of them very severely. He mentioned particularly a Negro man named Quaco, whom he had whipped very much for running away, & for stealing some sugar. He also mentioned a Negro woman named Phillis, whom he had put in the stocks for insolence. He said that he was determined to make examples of them, & that he would not suffer them to be idle or disobedient. He also told me that he had a great mind to sell some of his Negroes, as he found them to be very troublesome. I advised him to be very cautious in selling them, as it might give a bad example to the rest. He said he would consider of it. In the afternoon I rode to Mr. James Harrison's, & dined there. After dinner we walked about his plantation, & he showed me his new sugar works. He told me that he had made a great deal of sugar this year, & that he hoped to make more next year. He also told me that he had bought a new Negro man named Cuffee, for \u00a350, & that he was a very strong & healthy fellow. I returned home about 6 o'clock. All well.",
+    "transcription_normalized": "Wednesday, 1st. Fair, hot, and dry. At home all day. This morning I had a long conversation with Mr. John Cope, concerning the affairs of his estate and of his enslaved people. He told me that his enslaved people were very bad, and that he had been obliged to punish several of them very severely. He mentioned particularly an enslaved man named Quaco, whom he had whipped very much for running away and for stealing some sugar. He also mentioned an enslaved woman named Phillis, whom he had put in the stocks for insolence. He said that he was determined to make examples of them, and that he would not suffer them to be idle or disobedient. He also told me that he had a great mind to sell some of his enslaved people, as he found them to be very troublesome. I advised him to be very cautious in selling them, as it might give a bad example to the rest. He said he would consider it. In the afternoon I rode to Mr. James Harrison's, and dined there. After dinner we walked about his plantation, and he showed me his new sugar works. He told me that he had made a great deal of sugar this year, and that he hoped to make more next year. He also told me that he had bought a new enslaved man named Cuffee, for \u00a350, and that he was a very strong and healthy fellow. I returned home about 6 o'clock. All well.",
+    "people": {
+      "enslaved_people": [
+        "Quaco",
+        "Phillis",
+        "Cuffee"
+      ],
+      "white_overseers_owners": [
+        "Mr. John Cope",
+        "Mr. James Harrison",
+        "Thomas Thistlewood"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Mr. John Cope's Estate",
+      "Mr. James Harrison's plantation"
+    ],
+    "economy": [
+      "Consideration of selling enslaved people",
+      "Purchase of a new enslaved man named Cuffee for \u00a350",
+      "Production of a great deal of sugar"
+    ],
+    "weather": [
+      "Fair",
+      "hot",
+      "dry"
+    ],
+    "punishment": [
+      "Quaco was whipped very much for running away and stealing sugar",
+      "Phillis was put in the stocks for insolence",
+      "Several enslaved people were punished very severely"
+    ],
+    "slavery": [
+      "Enslaved people described as 'very bad', 'troublesome', 'idle or disobedient'",
+      "Enslavers determined to 'make examples' of enslaved people",
+      "Discussion about selling enslaved people",
+      "Purchase of an enslaved man",
+      "Thistlewood advised caution in selling enslaved people to avoid setting a 'bad example'"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 3,
+    "entry_id": "Diary_11875001.pdf_52"
+  },
+  {
+    "transcription_verbatim": "Monday 27th September 1779. X. Didioe & Younging Watchman\nLincoln & thant. Jimmy at Home Doing Sandries, & Frombe\nilly off for Billy. X 13 Road, at Egyet.\n\nMr. Wilson Sent me a Ch bottle of B. du Noya\n\nToday the Smythes Come from Egyet this Morning to Work\nfor me and Jimmy young Come also, by Mr. Young, Food, & Cat out\nSundries, & off on Mr. Then Went Home in the Evening\n\nX The Cattle have been in Wild Olive Tree ground last Night\n& made Sad Work: end again Today.\n\nKilled a hen end in the Evening Killed a Fowle for the Coffee.\n\nDr. Samuel Hill, & Mr. Wilson Dined with one.\n\nX Had a Curious Letter from Mr. Wright.n to Mr. Wright.n\nWhom the Colls, Old Mon, end recommends the 1st. thing: to have your\nor a lucky time, to have his hair Cut, & to have his Nails,\nto insure good fortune, and by all means to have the hair\nDressed up, & buried. D.G.H. X Shewed me by Mr. Wilson\nHopes her Cold Grand Child will not be hurt at laying the\nMorning Thigh off Paul, & Wife, & I Inquired at Mr. Wilson's in Home.\n\n157\nOld Wine, Beans, a Sitt, & Cshrow, a bit 692 Sitth.\n\nHe. Gifter Kidney Beans, a Gitt, & Ochroija bitt \u2013 69.2. Sith.\nTuesday 25th: X Jining, & Herbe at home as yesterday\n13 Orands at Egypt. X yond. began to upellbag of Hote. 21.1200\nMalattiel Gobh at Work for me as yesterday.\n\n# In the Morning Shot a 6th of habe Sul. Frb Sem dus konben.\nMade up my Gifte",
+    "transcription_normalized": "Monday, 27th September 1779. Didioe and Younging were watchmen. Lincoln and then Jimmy were at home doing sundries, and Frombe was sent off for Billy. 13 [people] on the road, at Egypt.\n\nMr. Wilson sent me a choice bottle of B. du Noya.\n\nToday the Smythes came from Egypt this morning to work for me, and Jimmy Young also came, sent by Mr. Young. [They carried] food and carried out sundries, and then went home in the evening.\n\nThe cattle have been in the Wild Olive Tree ground last night and made sad work, and again today.\n\nKilled a hen, and in the evening killed a fowl for the cook/coffee.\n\nDr. Samuel Hill and Mr. Wilson dined with me.\n\nHad a curious letter from Mr. Wright. It mentions whom the Colls, Old Man, and recommends the first thing: to have your [hair cut?] or a lucky time, to have his hair cut, and to have his nails [cut], to insure good fortune, and by all means to have the hair dressed up and buried. D.G.H. Mr. Wilson showed me [a note that] hopes her [someone's] grandchild will not be hurt at laying the morning thigh off Paul and Wife. And I inquired at Mr. Wilson's home.\n\n157 Old Wine, Beans, a [unit], and [something], a bit 692 [units].\n\nHere. Gave Kidney Beans, a [unit], and Okra, a bit \u2013 69.2. [units].\nTuesday, 25th: Jining and Herbe were at home as yesterday. 13 hands at Egypt. Yonder began to fill/pile a bag of [oats/hogs]. 21.1200. Malattiel Gobh was at work for me as yesterday.\n\nIn the morning shot a [fraction] of [something]. [Unintelligible phrase]. Made up my gift.",
+    "people": {
+      "enslaved": [
+        "Didioe",
+        "Younging",
+        "Lincoln",
+        "Jimmy",
+        "Frombe",
+        "Billy",
+        "Jimmy Young",
+        "Paul",
+        "Wife (of Paul)",
+        "Jining",
+        "Herbe",
+        "Malattiel Gobh"
+      ],
+      "white_overseers_owners": [
+        "Mr. Wilson",
+        "The Smythes",
+        "Mr. Young",
+        "Dr. Samuel Hill",
+        "Mr. Wright",
+        "Colls",
+        "Old Mon"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Egyet",
+      "Wild Olive Tree ground"
+    ],
+    "economy": [
+      "Mr. Wilson sent a bottle of B. du Noya (implied transaction/gift)",
+      "The Smythes came to work for me (labor)",
+      "Jimmy Young came to work for me (labor)",
+      "Mr. Young provided food and sundries (provision of goods)",
+      "Killed a hen and a fowl for the coffee (provision of food)",
+      "Inventory/transaction of Old Wine, Beans, Cshrow (157, 692 units)",
+      "Inventory/transaction of Kidney Beans, Okra (69.2 units)",
+      "Malattiel Gobh at work for me (labor)",
+      "Made up my gift (preparation of a gift/payment)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Enslaved people Didioe and Younging served as watchmen.",
+      "Enslaved people Lincoln and Jimmy were at home doing sundries.",
+      "Enslaved person Frombe was sent off for Billy.",
+      "Enslaved people (13 hands) were at Egypt.",
+      "Enslaved person Jimmy Young came to work.",
+      "Enslaved people Jining and Herbe were at home.",
+      "Enslaved person Malattiel Gobh was at work.",
+      "Concern expressed that a 'Grand Child' will not be hurt at 'laying the Morning Thigh off Paul, & Wife', indicating potential harm or exploitation involving enslaved individuals."
+    ],
+    "sex_and_sexuality": [
+      "The phrase 'laying the Morning Thigh off Paul, & Wife' is highly ambiguous but could potentially refer to a sexual act, sexual violence, or exploitation involving enslaved individuals, given Thistlewood's historical context."
+    ],
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 5,
+    "entry_id": "Diary_11875001.pdf_52"
+  },
+  {
+    "transcription_verbatim": "r in Hollow. Sent Mr Hayward & Patup. 52. 6\nSent Mr Wilson Some Lion X State of Hote, &c. 4. 4\nSent Jinky young, & Joseph Frombey, a Honble. 53/4. 6\nNight for my Self, State Lion, &c. 5. 7\nIdo. Mr Cope, Part of a Lion 64. 69\nMr Chamberon. a Haint 42. 7\nMr Hote Part of a Lion 63/4. 10\n(and he) \u2013 H. 13. H. 64. 9\nMr Finlayson, a Haint. 53/4. 9\nMr Woodbine Part of a Lion 81/4. 12.\nMr Wilson & Hinson Part of a Lion 9. 10\nMr Jones Hatter. a Hatter. 73/4. 9\nPart of a Filld H. 5. 6 Sith. Do. H. 4. Sith. 9. 94\nPart of a H. H. 42. 4 Sith. Do. H. 3/4. 4 Sith. 73/4. 9\nPart of a Shoulder 5 H. 5 Sith. Do. H. 4. H. 4 Sith. 9. 94\nKut. X Did H. 60 1/2. from 102 Sith.\nWhole Weight 99 3/4 H. by side. = 994 Sith.\nJimmy Sold & co. Hote Shin.",
+    "transcription_normalized": "In Hollow. Sent Mr. Hayward and Patup. [Value] 52.6. Sent Mr. Wilson some Lion [commodity], X State of Hote, etc. [Value] 4.4. Sent Jinky Young and Joseph Frombey, a Honble. [commodity/unit] [Value] 53/4.6. Night for myself, State Lion, etc. [Value] 5.7. Item. Mr. Cope, part of a Lion [commodity] [Value] 64.69. Mr. Chamberon, a Haint [commodity] [Value] 42.7. Mr. Hote, part of a Lion [commodity] [Value] 63/4.10. (and he) \u2013 H. [unit] 13. H. [unit] 64.9. Mr. Finlayson, a Haint [commodity] [Value] 53/4.9. Mr. Woodbine, part of a Lion [commodity] [Value] 81/4.12. Mr. Wilson and Hinson, part of a Lion [commodity] [Value] 9.10. Mr. Jones Hatter, a hatter [commodity]. [Value] 73/4.9. Part of a Filled H. [unit] 5.6 Sith. [unit]. Do. H. [unit] 4. Sith. [unit] 9.94. Part of a H. H. [unit] 42.4 Sith. [unit]. Do. H. [unit] 3/4.4 Sith. [unit] 73/4.9. Part of a Shoulder [commodity] 5 H. [unit] 5 Sith. [unit]. Do. H. [unit] 4. H. [unit] 4 Sith. [unit] 9.94. Cut. X Did H. [unit] 60 1/2. from 102 Sith. [unit]. Whole Weight 99 3/4 H. [unit] by side. = 994 Sith. [unit]. Jimmy sold & co. Hote Shin.",
+    "people": {
+      "enslaved_people": [
+        "Patup",
+        "Jinky Young",
+        "Joseph Frombey",
+        "Hinson",
+        "Jimmy"
+      ],
+      "white_overseers_owners": [
+        "Mr Hayward",
+        "Mr Wilson",
+        "Mr Cope",
+        "Mr Chamberon",
+        "Mr Hote",
+        "Mr Finlayson",
+        "Mr Woodbine",
+        "Mr Jones Hatter"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Hollow"
+    ],
+    "economy": {
+      "transactions": [
+        "Sent Mr Hayward & Patup.",
+        "Sent Mr Wilson Some Lion X State of Hote, &c.",
+        "Sent Jinky young, & Joseph Frombey, a Honble.",
+        "Night for my Self, State Lion, &c.",
+        "Ido. Mr Cope, Part of a Lion",
+        "Mr Chamberon. a Haint",
+        "Mr Hote Part of a Lion",
+        "Mr Finlayson, a Haint.",
+        "Mr Woodbine Part of a Lion",
+        "Mr Wilson & Hinson Part of a Lion",
+        "Mr Jones Hatter. a Hatter.",
+        "Part of a Filld H.",
+        "Part of a H. H.",
+        "Part of a Shoulder",
+        "Kut. X Did H.",
+        "Whole Weight",
+        "Jimmy Sold & co. Hote Shin."
+      ],
+      "goods_and_commodities": [
+        "Lion",
+        "State of Hote",
+        "Honble.",
+        "Haint",
+        "Hatter",
+        "Filld H.",
+        "Shoulder",
+        "Hote Shin"
+      ],
+      "prices_or_quantities": [
+        "52.6",
+        "4.4",
+        "53/4.6",
+        "5.7",
+        "64.69",
+        "42.7",
+        "63/4.10",
+        "13",
+        "64.9",
+        "53/4.9",
+        "81/4.12",
+        "9.10",
+        "73/4.9",
+        "5.6",
+        "4",
+        "9.94",
+        "42.4",
+        "3/4.4",
+        "73/4.9",
+        "5",
+        "5",
+        "4",
+        "4",
+        "9.94",
+        "60 1/2",
+        "102",
+        "99 3/4",
+        "994"
+      ],
+      "units_of_measure": [
+        "H.",
+        "Sith."
+      ],
+      "debts_or_wagers": null
+    },
+    "weather": null,
+    "punishment": null,
+    "slavery": "The individuals Patup, Jinky Young, Joseph Frombey, Hinson, and Jimmy are likely enslaved people, indicated by the lack of honorifics (e.g., 'Mr.') and their involvement in tasks like being 'sent' or 'sold' within the context of Thistlewood's diary entries, which frequently document the labor and transactions involving enslaved individuals.",
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 6,
+    "entry_id": "Diary_11875001.pdf_52"
+  }
+]

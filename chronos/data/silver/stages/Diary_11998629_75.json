@@ -1,0 +1,57 @@
+[
+  {
+    "transcription_verbatim": "Do. 20th: Auguste 1794. J. F. fitted himself a C:\nNew Shoes from Mr. Charles Colvil: Cattle London.\n\n* To the Negroes (that Strongly intreat off the Negroe ground)\nthat harry to assiste White to\nin harryi room, no Fort Royall in\n2 Loads of Wood that home, equall 1/4 Load, which added to 30\nLady left them Crope over, equall 1/4 Load, and\nexpended the last Crope.\n\nMonday, 30th: Employed (Planting or Coffee), gave them 11/2 dozen.\nWhite men, as before: it Mon of a\nLinsale has a Suit in his C, made the Coopers look his Cattle for.\nJetwil & gmg finished Building the Old Negroe ground, gave &\nalso Cattle Some one in\ngave with Queck:\nCattle &c.\nDago. Will and Neptune laying out.\nMr. Dorwards Negroe selling about 15 or 16, gave them some\nOld Negroes as usual.\n\n225\nRecd. a Letter from Mr. West to grant of \u00a325. Extent Cattle.",
+    "transcription_normalized": "Ditto, 20th August 1794. J. F. fitted himself a coat. New shoes from Mr. Charles Colvil, Cattle London (a brand or type of goods).\n\nTo the Negroes (that strongly entreat to leave the Negro ground), that Harry is to assist White in Harry's room, near Fort Royal. Two loads of wood that came home, equal to a quarter load, which added to 30. Lady left them crop over, equal to a quarter load, and expended the last crop.\n\nMonday, 30th: Employed (planting or coffee), gave them one and a half dozen. White men, as before. A man named Linsell has a suit in his coat, made the coopers look for his cattle. Jetwil and gang finished building the Old Negro ground. (They) gave (provisions/items) and also cattle. Someone, in company with Queck, also gave (provisions/items). Cattle etc. Dago, Will, and Neptune laying out (ground).\nMr. Dorward's Negro selling about 15 or 16 (units/items). Gave them some Old Negroes as usual (provisions for elderly enslaved people).\n\nReceived a letter from Mr. West to grant of \u00a325, for cattle.",
+    "people": {
+      "enslaved_people": [
+        "Harry",
+        "Jetwil",
+        "Queck",
+        "Dago",
+        "Will",
+        "Neptune",
+        "Mr. Dorward's Negroe"
+      ],
+      "white_overseers_owners": [
+        "J. F.",
+        "Mr. Charles Colvil",
+        "White",
+        "Lady",
+        "Linsell",
+        "Mr. West"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Fort Royall",
+      "Negroe ground",
+      "Old Negroe ground"
+    ],
+    "economy": [
+      "New Shoes from Mr. Charles Colvil",
+      "2 Loads of Wood",
+      "11/2 dozen (given as payment/ration)",
+      "Suit (clothing)",
+      "Cattle (asset, subject of search, and part of a grant)",
+      "Mr. Dorwards Negroe selling about 15 or 16 (items/units)",
+      "Grant of \u00a325"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Enslaved people (Negroes) expressing a desire to leave a work area ('intreat off the Negroe ground')",
+      "Enslaved person (Harry) assisting a white person (White)",
+      "Enslaved people working on crops ('Crope over', 'expended the last Crope')",
+      "Enslaved people employed in planting or coffee cultivation, receiving rations ('gave them 11/2 dozen')",
+      "Enslaved people (Jetwil & gmg) engaged in building on the 'Old Negroe ground'",
+      "Enslaved people (Dago, Will, Neptune) engaged in 'laying out' (likely ground for planting)",
+      "An enslaved person ('Mr. Dorwards Negroe') engaged in selling goods/produce",
+      "Provisioning of elderly enslaved people ('gave them some Old Negroes as usual')"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11998629.pdf_75"
+  }
+]

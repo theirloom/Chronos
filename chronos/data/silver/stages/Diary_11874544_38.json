@@ -1,0 +1,64 @@
+[
+  {
+    "transcription_verbatim": "-Droughts in short\nin Cosby, Leister, Northampt, Springe,\nBeiner, Eichen, ahlen, Jeregeer, &c. &c. &c.\n+\nMrs Willimis (Jno Willimis's Wife) Did & Rept a good\n+\na. M. Cosby, Fibbs, Jerege Ruts:\n+\na Letter from Mr. Jothinson,\nSimm regin & Cath. m. Empson gave me, & Did to.\n23 Lister to bury Jening & Jening",
+    "transcription_normalized": "Droughts in short in Cosby, Leicester, Northampton, Spring, Beiner, Eichen, Ahlen, Jeregeer, etc. Mrs. Williams (John Williams's wife) did and kept a good [unspecified]. A.M. Cosby, Fibbs, Jerege Ruts. A letter from Mr. Johnson. Simm Regin and Catherine Empson gave me, and did too. 23 Lister to bury Jennings and Jennings.",
+    "people": {
+      "enslaved_people": [
+        "Jennings",
+        "Jennings"
+      ],
+      "white_overseers_owners": [
+        "Mrs. Williams",
+        "John Williams",
+        "Mr. Johnson"
+      ],
+      "family": null,
+      "ambiguous_status": [
+        "Cosby",
+        "Fibbs",
+        "Jerege Ruts",
+        "Simm Regin",
+        "Catherine Empson",
+        "Lister"
+      ]
+    },
+    "geography": [
+      "Cosby",
+      "Leicester",
+      "Northampton",
+      "Spring",
+      "Beiner",
+      "Eichen",
+      "Ahlen",
+      "Jeregeer"
+    ],
+    "economy": null,
+    "weather": [
+      "Droughts in short"
+    ],
+    "punishment": null,
+    "slavery": [
+      "Burial of enslaved individuals (Jennings)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11874544.pdf_38"
+  },
+  {
+    "transcription_verbatim": "",
+    "transcription_normalized": "",
+    "people": null,
+    "geography": null,
+    "economy": null,
+    "weather": null,
+    "punishment": null,
+    "slavery": null,
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 1,
+    "entry_id": "Diary_11874544.pdf_38"
+  }
+]

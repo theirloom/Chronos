@@ -1,0 +1,96 @@
+[
+  {
+    "transcription_verbatim": "Monday 5th: September 1768. X Come And Mortifying\n+ goove the 17. Negroes, intended to be innoculated.\nMorning + rest of Negroes, going in ye. gooden.\nHite: Cattle & hoggs, have bun in ye. new ground tat Night.\nWrote to Mr. Hayward by Cooboh and sent him Some quen\nDin, and Coffisher, die: on business. Fimby brought to Cabinta\nalso Wrote to Mr: Joseph Underwood, and re: half a bushel\nof Salt for Brick, & paid 5. bills. + for Grind a bill.\nShibbok gave me 2. Cobbs, 20. bills. + brought him, is brought to\n+ by falloy today at 12 oclock.\nMr. Austinde sent me Hytone, and I sent him on Mashy hope\nwith a Pad, and bag: along with John Hattons Bill, over to Watt\nSide, Richmond State & old Jess's in honour for a bag of Luacoo\nor Soger things. Sent my Johnie to Work in bryant Field\nMr. Hytone paid till he returns. 152 + tat Night Can Guillin.\n\nTuesday 6th: X Cumberlard doing Sundry about Coohroon &c.\nMr. Watt Hanted there of his ground over to the Corn &c.\n\nRichmond State (Q old Jess)\nSent my Johne to work in Bezel Field\nin Hytines. + fat Right (m. Shibb)\nSunday 6th: Cumberlast doing Sondry about Cookroom, &c.\n+ W.M. Honted over the new ground, over with Corn.\n# this Morning, I satte to Water him, in the Morch, Such Pond, ond\nafterwards I did prooted Oats.\nI did water my Cabash, and sent him bang State, doing at\nYardsick, for Water, humns, Some green, for Madfishes, ond a large\nPond Little, Shibb. Foot in a Jayment from Egypt, Hignos, for\nWork dont by Shibbals.\nTwo Gitting or Maiden Bloom, now in full Bloom on y: Hill Cost\nfrom my house, and 12 or 14 in the St. Hignos ground.\nMr. Copel Sent me by oobah, a leg of Fash Work, a Black Pudding,\na Duce of Cocoa Hull toke ond an exultent Pine Apples.\nIn coming, Hylone returnd from North Side, brought a few yams, &\nRoger Pingin, not so much as expected: at Night my Johne one home from\nDoctor Groham took away a Chule from Magzine today, dead: a boy\nSaid to be a Mutatto. + Drummond.\n153",
+    "transcription_normalized": "Monday 5th: September 1768. I came and, mortifying,\ngave the 17 Negroes, intended to be inoculated.\nMorning: The rest of the Negroes are going into the garden.\nLast night, cattle and hogs have been in the new ground.\nWrote to Mr. Hayward by Coobah and sent him some Guinea corn and coffee, etc., on business. Fimby brought to Cabinda.\nAlso wrote to Mr. Joseph Underwood, and received half a bushel\nof salt for Brick, and paid 5 bits, and for grinding a mill.\nShibbah gave me 2 cobs, 20 bits, and brought him. Is brought to\nby fallow today at 12 o'clock.\nMr. Austen sent me Hytone, and I sent him on Mashy Hope\nwith a pad and bag, along with John Hatton's bill, over to Watt's\nSide, Richmond Estate, and old Jess's, in honor for a bag of larkoo\nor sugar things. Sent my Johnie to work in Bryant Field.\nMr. Hytone paid till he returns. (Page 152). That night, Can Guillin.\n\nTuesday 6th: Cumberlard doing sundry tasks about the cookroom, etc.\nMr. Watt hunted there, of his ground, over to the corn, etc.\n\nRichmond Estate (query old Jess).\nSent my Johnie to work in Bezel Field\nin Hytone's. That night, Mr. Shibbah.\nSunday 6th: Cumberlast doing sundry tasks about the cookroom, etc.\nMr. Watt hunted over the new ground, over with corn.\nThis morning, I sat to water him in the marsh, such pond, and\nafterwards I did uproot oats.\nI did water my calabash, and sent him to Bang Estate, doing at\nYardsick, for water, humans, some green, for Madfishes, and a large\npond. Little Shibbah. Foot in a payment from Egypt, Hignos, for\nwork done by Shibbah's.\nTwo Gitting or Maiden Bloom, now in full bloom on the hill, close\nfrom my house, and 12 or 14 in the Saint Hignos ground.\nMr. Copel sent me by Oobah, a leg of fresh pork, a black pudding,\na dish of cocoa hull, took, and an excellent pineapple.\nIn coming, Hytone returned from North Side, brought a few yams and\nRoger Pigeons, not so much as expected. At night, my Johnie went home from\nDoctor Graham. Doctor Graham took away a child from Magazine today, dead: a boy\nsaid to be a mulatto. And Drummond. (Page 153).",
+    "people": {
+      "enslaved_people": [
+        "Cooboh",
+        "Fimby",
+        "Johnie",
+        "Shibbok",
+        "Hytone",
+        "Cumberlard",
+        "Cumberlast",
+        "Oobah",
+        "Roger Pingin",
+        "Magzine",
+        "Drummond"
+      ],
+      "white_overseers_owners": [
+        "Mr. Hayward",
+        "Mr. Joseph Underwood",
+        "Mr. Austinde",
+        "John Hatton",
+        "Mr. Watt",
+        "Mr. Copel",
+        "Doctor Groham"
+      ],
+      "family": null
+    },
+    "geography": {
+      "estates": [
+        "Richmond State",
+        "Watt Side",
+        "Bang State"
+      ],
+      "towns": null,
+      "specific_fields": [
+        "new ground",
+        "bryant Field",
+        "Bezel Field",
+        "Morch Such Pond",
+        "Hignos ground"
+      ],
+      "other_locations": [
+        "Cabinta",
+        "Coohroon",
+        "Yardsick",
+        "Egypt",
+        "North Side"
+      ]
+    },
+    "economy": {
+      "economic_transactions": [
+        "Sent Guinea corn and coffee to Mr. Hayward",
+        "Received half a bushel of salt for Brick from Mr. Joseph Underwood",
+        "Paid 5 bills (bits)",
+        "Paid for grinding a bill (mill)",
+        "Shibbok gave 2 Cobbs (corn cobs) and 20 bills (bits)",
+        "Sent a bag of Luacoo (larkoo) or Soger things (sugar things) to Richmond State & old Jess's",
+        "Mr. Hytone paid till he returns",
+        "Received a leg of Fash Work (fresh pork), a Black Pudding, a Duce of Cocoa Hull, and an exultent Pine Apples from Mr. Copel",
+        "Hylone brought a few yams and Roger Pingin (pigeons) from North Side",
+        "Payment from Egypt, Hignos, for work done by Shibbals"
+      ],
+      "prices_of_goods": null,
+      "debts": null,
+      "wagers": null
+    },
+    "weather": null,
+    "punishment": null,
+    "slavery": {
+      "general_notes": [
+        "17 Negroes intended to be innoculated (inoculated)",
+        "Negroes working in the garden",
+        "Cattle & hoggs in the new ground",
+        "Cooboh used as a messenger",
+        "Fimby brought to Cabinta",
+        "Johnie sent to work in bryant Field",
+        "Cumberlard doing sundry tasks about the cookroom",
+        "Johnie sent to work in Bezel Field",
+        "Shibbals (Shibbah's) work mentioned",
+        "Oobah used as a messenger",
+        "Roger Pingin (pigeons) brought by Hylone (enslaved person)",
+        "Johnie went home from Doctor Groham",
+        "A child from Magzine, said to be a Mutatto (mulatto), died"
+      ],
+      "slave_resistance": null,
+      "purchases": null
+    },
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_17390945.pdf_51"
+  }
+]

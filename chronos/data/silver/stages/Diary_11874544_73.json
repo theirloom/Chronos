@@ -1,0 +1,62 @@
+[
+  {
+    "transcription_verbatim": "Monday December 1: 1760: Sale points Employ'd making a Limber\nin yl: Hatch Toad Guine: The Hitton Did. 18 Futs long, and Said So that\nthey are 17 Futs eat from yl: Mille yl: well: and yl: 2 great Stile, att:\n16 Futs 5 Inches D:\n\nHoming Hung over New grindstone, yl: to grind Small of Suning\nFor: John Caringham, Sind him.\n\nDowie about Sawing of: Coming rough Shingles, Dover attending him.\n\nWillis got out (meson Lashe, Jib, Tombe, Janny & 2: Lyde, Paid yl:\n+ Homing & Information (Continues: at Night last & Mary Gill.\n\nto Inquire, if other Sale, Shop in Johns house, Dounth, &c.\n\nTuesday Dowie at myling in yesterday about yl: Lime\nto see & Women on yesterday with the Cattle, handling Stile.\n\nto open'd of: 2: 1/2: half Hordle, & Stile, &c. to have been Buf, but prov'd Pickled\nHams.\n\nDowie & Dowie about Sawing of: Coming rough Shingles: (or) (or) Cave\nHanson and Dove, getting Fiding, Coming to yl: about to make a Confession?\n\nThis Morning found a Brighted Knife, with a Stile in it, by yl: Cominge\n=house Door, (Believe it be one yl: Soldier, Who Went to fetch forage.\n\n+ Homing enquire, if Information (Continues: at Night last Mary Gill.\n\n219",
+    "transcription_normalized": "Monday, December 1, 1760: [Several] points. Employed making a limber [wagon shaft]\nin the Hatch Toad Guine. The Hitton [?] did [it]. 18 feet long, and [it was] said so that\nthey are 17 feet east from the mill, the well, and the two great stiles, at\n16 feet 5 inches deep.\n\nHoming hung over the new grindstone, which was to grind small [items] for Suning.\nFor John Caringham, [I] sent him.\n\nDowie about sawing [or cutting] rough shingles, Dover attending him.\n\nWillis got out [enslaved people]: Lashe, Jib, Tombe, Janny, and two Lyde. Paid the [unspecified amount/item]\n[plus] Homing, and information (which continues from last night) from Mary Gill.\n\nTo inquire if other sale [or] shop in John's house, Dounth, etc.\n\nTuesday: Dowie at milling [or piling] yesterday about the lime.\nTo see the women yesterday with the cattle, handling the stile.\n\nOpened two and a half hogsheads [or barrels] and a stile, etc., which were supposed to have been beef, but proved pickled\nhams.\n\nDowie and Dowie [or Dowie and another] about sawing [or cutting] rough shingles. [Or] [or] Cave\nHanson and Dove, getting felling [or fitting], coming to the [?] about to make a confession?\n\nThis morning found a bright knife, with a stile in it, by the common\nhouse door. (Believe it to be one of the soldiers who went to fetch forage.)\n\n[Plus] Homing inquired if information (which continues from last night) from Mary Gill.",
+    "people": {
+      "enslaved_people": [
+        "Dowie",
+        "Dover",
+        "Lashe",
+        "Jib",
+        "Tombe",
+        "Janny",
+        "Lyde",
+        "Hanson",
+        "Dove"
+      ],
+      "white_overseers_owners": [
+        "Homing",
+        "John Caringham",
+        "Willis",
+        "Mary Gill",
+        "John",
+        "The Hitton (unclear)",
+        "Suning (unclear)"
+      ],
+      "family": [],
+      "other": [
+        "Soldier"
+      ]
+    },
+    "geography": [
+      "Hatch Toad Guine",
+      "mill",
+      "Johns house",
+      "Dounth",
+      "Cominge=house Door (common house door)"
+    ],
+    "economy": [
+      "making a Limber (wagon shaft)",
+      "grindstone",
+      "sawing rough Shingles",
+      "Paid yl: + Homing (payment/transaction)",
+      "Sale, Shop (commercial activity)",
+      "Lime",
+      "Cattle",
+      "2 1/2 half Hordle (hogsheads/barrels)",
+      "Pickled Hams",
+      "forage"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Enslaved people (Lashe, Jib, Tombe, Janny, 2 Lyde, Dowie, Dover, Hanson, Dove) performing labor: making a limber, sawing shingles, milling lime, handling cattle, felling/fitting.",
+      "\"Coming to yl: about to make a Confession?\" (possibly related to an incident involving an enslaved person requiring a confession)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11874544.pdf_73"
+  }
+]

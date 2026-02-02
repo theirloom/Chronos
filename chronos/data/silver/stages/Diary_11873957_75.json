@@ -1,0 +1,33 @@
+[
+  {
+    "transcription_verbatim": "1774 January 7th. had 16 Horte of Beer.\nTook Sworn. January 8. 1. 16th: 1. 21st: 1. 22: 2. February 7th: 1.\nMarch 7th: 1. 20th: (Resifton in Mr. Hayward) April 30th: 2.\nMay 5th: 1. 10th: 1. 13th: 1. 14th: 1. 17th: 1. June 20th: 1. July 15th: 1. 22th: 1. 24th: 1.\nequals 20 in all including the two from Mr. Hayward.\n\nTook up Stock. January 16th: 1. Found 2 Departed. 27: 2. 28: 1. & 1 Departed.\nFeby 2d: 1. 10th: 2. 12th: 1. 17th: 1. 24th: 1. March 24th: found & Departed.\nMay 25th: 1. June 19th: 1. Found & Departed. July 2d: found 1 Departed.\nOctobr 9th: 1. 23d: found & Departed. So to Octobr ys 13. & 19 Departed = 26.\n\n16 had at begining of the year.\n20 Sworn\n\n36\n26 Took up & found Departed. The Moller, Maggots, & Sworn Departed\n10 Com:\n\n225.\n\n225\n55\n\n20/+10=\u0968\u096e\u0966\n\nF\n\n226\n\n1774 Made of Ardier.\nRild Such, Fire &c.\n315\n315 bith.\nMatton\n15\n15\nFothings\n40\nMonrovia Duche\n21\nDumphil Horos\n7\n299+2=301.\nGrafe\n216\nLogg\n7+2\nHoney\n126\n126\nVigor Veor\n2\nFornyes\n104\nIndian hole\n40\nBchoor\n50\nKidney Beons\n37\n501+19=520.\nLima Beons\n4\nCabbage\n19\nKoolrooger\n209\nof\n33\nCorsa Moths\n15\nEndesten\n6\nEndester Mach.\n1\nFiche Tieke.\n5\n5\n1352 With A2.5.0\n\n227",
+    "transcription_normalized": "1774 January 7th. Had 16 hogsheads of beer.\nTook [inventory of] Sworn [people]. January 8th: 1. 16th: 1. 21st: 1. 22nd: 2. February 7th: 1.\nMarch 7th: 1. 20th: (Received from Mr. Hayward) April 30th: 2.\nMay 5th: 1. 10th: 1. 13th: 1. 14th: 1. 17th: 1. June 20th: 1. July 15th: 1. 22nd: 1. 24th: 1.\nEquals 20 in all, including the two from Mr. Hayward.\n\nTook up Stock [inventory]. January 16th: 1. Found 2 Departed. 27th: 2. 28th: 1. & 1 Departed.\nFebruary 2nd: 1. 10th: 2. 12th: 1. 17th: 1. 24th: 1. March 24th: found & Departed.\nMay 25th: 1. June 19th: 1. Found & Departed. July 2nd: found 1 Departed.\nOctober 9th: 1. 23rd: found & Departed. So to October, this makes 13 [taken up] & 19 Departed = 26.\n\n16 had at beginning of the year.\n20 Sworn [people]\n\nTotal: 36\n26 Took up & found Departed. The Moller, Maggots, & Sworn Departed.\n10 Common [remaining].\n\n225.\n\n225\n55\n\n20 + 10 = 280\n\nF\n\n226\n\n1774 Made of Ardeer.\nRiled Such, Fire etc.\n315\n315 bushels.\nMatton\n15\n15\nFothings\n40\nMonrovia Dutch\n21\nDumphil Horos\n7\n299 + 2 = 301.\nGrass\n216\nLogs\n7 + 2\nHoney\n126\n126\nVigor Veor\n2\nFornies\n104\nIndian hole\n40\nBchoor\n50\nKidney Beans\n37\n501 + 19 = 520.\nLima Beans\n4\nCabbage\n19\nKohlrabi\n209\nOf\n33\nCoarse Cloths\n15\nEndives\n6\nEndive Machine\n1\nFitch Ticks\n5\n5\n1352 With \u00a32.5.0\n\n227",
+    "people": [
+      "Mr. Hayward",
+      "Sworn",
+      "The Moller",
+      "Maggots"
+    ],
+    "geography": null,
+    "economy": [
+      "16 hogsheads of beer",
+      "Transfer of 2 people from Mr. Hayward",
+      "Inventory of 'Ardier' (Ardeer) produce: Riled Such (315), Matton (15), Fothings (40), Monrovia Duche (21), Dumphil Horos (7), Grass (216), Logs (7+2), Honey (126), Vigor Veor (2), Fornyes (104), Indian hole (40), Bchoor (50), Kidney Beans (37), Lima Beans (4), Cabbage (19), Koolrooger (209), Of (33), Corsa Moths (15), Endesten (6), Endester Mach. (1), Fiche Tieke (5)",
+      "Total quantity 1352 with a value of \u00a32.5.0"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Inventory and tracking of 'Sworn' enslaved people",
+      "Acquisition/transfer of 2 enslaved people from Mr. Hayward",
+      "Inventory of 'Stock' (enslaved people)",
+      "Recording of 'Departed' enslaved people (deaths or runaways)",
+      "Specific enslaved individuals/groups mentioned as 'Departed': The Moller, Maggots, & Sworn"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11873957.pdf_75"
+  }
+]

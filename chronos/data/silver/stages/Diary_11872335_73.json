@@ -1,0 +1,111 @@
+[
+  {
+    "transcription_verbatim": "X I dilwered him Jam: ond Kachlossther portrets\n&c. &c. &c. &c.\ngave m. Smith & Figer. 6 Forbidden Fruit. Some Tomata Seed &c.\nSaturday 20th & Lincoln Dr. & Sehey: I gave Lincoln Jr. afternoon\nCalled & I tuckney for Dinner, to sit by Ohjoragor, &c.\nAbout \u00bd past Noon Mr. Edward Minister, ond Mr. James White\nCome to my house, ond Fined with me. \u2013 Afterward,\nDined Mr. Sayre, shortly after I rode with them to Town:\nto Mr. Glass. ond in returning in our return Called at Mr. Murrays,\nI have found Mr. C. Smith ond we Paid on Mr. James White,\nMr. Sayre, Vin Cone & Hooper, &c. at \u00a325. H.H. Payment\nto be made May 1st: 1775 of \u00a3500. ond \u00a3225 a twelvemonth\nafter: Mr. D. White is to be his Security.\nX About 10 O\u2019Clock this Night, got up, ond Went to my\nNegroe houses, Where found Mr. North, George Blagrove, upon\nthe Plantation to imiden. I thought it all in Pieces with my\nCattle, & I recommended them.",
+    "transcription_normalized": "I delivered him Jam: and Kachlossther portraits, etc.\nGave Mr. Smith and Figer 6 Forbidden Fruit, some Tomato Seed, etc.\nSaturday 20th. And Lincoln Dr. and Sehey: I gave Lincoln Jr. afternoon.\nCalled and I took [someone] for dinner, to sit by Ohjoragor, etc.\nAbout half past noon, Mr. Edward Minister and Mr. James White came to my house and dined with me. Afterward,\nMr. Sayre dined. Shortly after, I rode with them to town, to Mr. Glass. And in returning, in our return, called at Mr. Murray's.\nI have found Mr. C. Smith and we paid on Mr. James White, Mr. Sayre, Vin Cone, and Hooper, etc., at \u00a325 H.H. Payment to be made May 1st, 1775, of \u00a3500, and \u00a3225 a twelvemonth after. Mr. D. White is to be his security.\nAbout 10 o'clock this night, I got up and went to my Negro houses, where I found Mr. North and George Blagrove upon the plantation to attend to them. I thought it all in pieces with my cattle, and I reprimanded them.",
+    "people": [
+      {
+        "name": "Jam",
+        "status": "likely an enslaved person or person of color, subject of a portrait"
+      },
+      {
+        "name": "Kachlossther",
+        "status": "likely an enslaved person or person of color, subject of a portrait"
+      },
+      {
+        "name": "Mr. Smith",
+        "status": "white associate"
+      },
+      {
+        "name": "Figer",
+        "status": "white associate"
+      },
+      {
+        "name": "Lincoln Dr.",
+        "status": "white associate"
+      },
+      {
+        "name": "Sehey",
+        "status": "white associate"
+      },
+      {
+        "name": "Lincoln Jr.",
+        "status": "white associate"
+      },
+      {
+        "name": "Ohjoragor",
+        "status": "likely an enslaved person, dined near Thistlewood"
+      },
+      {
+        "name": "Mr. Edward Minister",
+        "status": "white associate"
+      },
+      {
+        "name": "Mr. James White",
+        "status": "white associate"
+      },
+      {
+        "name": "Mr. Sayre",
+        "status": "white associate"
+      },
+      {
+        "name": "Mr. Glass",
+        "status": "white associate"
+      },
+      {
+        "name": "Mr. Murray",
+        "status": "white associate"
+      },
+      {
+        "name": "Mr. C. Smith",
+        "status": "white associate"
+      },
+      {
+        "name": "Vin Cone",
+        "status": "white associate"
+      },
+      {
+        "name": "Hooper",
+        "status": "white associate"
+      },
+      {
+        "name": "Mr. D. White",
+        "status": "white associate, security for payment"
+      },
+      {
+        "name": "Mr. North",
+        "status": "white overseer/associate, found at Negro houses"
+      },
+      {
+        "name": "George Blagrove",
+        "status": "white overseer/associate, found at Negro houses"
+      }
+    ],
+    "geography": [
+      "Town (unspecified, likely local town)",
+      "Mr. Murray's (house/estate)",
+      "Plantation (Thistlewood's or one he manages)",
+      "Negroe houses (specific location on the plantation)"
+    ],
+    "economy": [
+      "Exchange of goods (6 Forbidden Fruit, Tomato Seed) with Mr. Smith & Figer",
+      "Payment of \u00a325 H.H. made on behalf of Mr. James White, Mr. Sayre, Vin Cone & Hooper",
+      "Future payment due May 1st, 1775, of \u00a3500",
+      "Further payment of \u00a3225 due a twelvemonth after",
+      "Mr. D. White acting as security for the payment"
+    ],
+    "weather": null,
+    "punishment": [
+      "Verbal reprimand given to Mr. North and George Blagrove regarding the cattle"
+    ],
+    "slavery": [
+      "Mention of 'Negroe houses' as housing for enslaved people",
+      "Presence of Mr. North and George Blagrove at the 'Negroe houses' late at night, possibly for oversight or management of enslaved people or plantation issues",
+      "Mention of 'Ohjoragor' who is likely an enslaved person, given the context of Thistlewood's social interactions and diary entries"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11872335.pdf_73"
+  }
+]

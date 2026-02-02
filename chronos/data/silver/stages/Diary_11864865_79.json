@@ -1,0 +1,87 @@
+[
+  {
+    "transcription_verbatim": "Thursday October 8th: 1769. Employed as before. Cumberland &\nLincoln & Maria Jo: # a.m. Shot 3 Cuba Teal, in y: Marsh duct Hond.\n\nA.M. Billed Some Logwood, he to walk about, and Come the bitter\nat y: Marsh duct Hond.\n\nFind the Spring off my Workst Telescope Eye glasses is damaged.\nMy Cubbah Come home from Egypt.\n\nIn y: Loming White: Come. ++ at Night on Mla.\n\nFriday Octobr 9th: 1769. Employed as before. Cumberland, Lincoln & Maria Jo:\n+\nGot me a Small Hote & Nail Pins, back of Mr. Cockroome\nfor my Use.\n\n+ In y: Morning Shot 6 Cuba Teal, in the Marsh duct Hond.\n\nSent m: Yonnitt a 1/2 # of Cuba Teal, by Franke.\n\n* Wrote to Mr. Cope, ond Sent by Jemmy for Mackey 1/3\nCuba Teal, ond Some Procoli. rec: an Answer from Mr. Cope.\n\nOld Lushee brought me Some Lime Suckers; I gave him Some Coopy Nails.\n239",
+    "transcription_normalized": "Thursday, October 8th, 1769. Employed as before. Cumberland, Lincoln, and Maria Jo worked in the morning. Shot 3 Cuba Teal in the Marsh duct, Honduras [local place name].\n\nIn the morning, billed some logwood; he was to walk about and come to the bitter at the Marsh duct, Honduras [local place name].\n\nFound the spring off my work's telescope eyeglasses is damaged.\nMy Cubbah came home from Egypt.\n\nIn the evening, White came. Had sexual intercourse at night with Mla.\n\nFriday, October 9th, 1769. Employed as before. Cumberland, Lincoln, and Maria Jo worked.\n\nGot me a small hoe and nail pins, from the back of Mr. Cockroome's place, for my use.\n\nIn the morning, shot 6 Cuba Teal in the Marsh duct, Honduras [local place name].\n\nSent Mr. Yonnitt a half pound of Cuba Teal, by Franke.\n\nWrote to Mr. Cope, and sent by Jemmy for Mackey one-third of Cuba Teal, and some Procoli. Received an answer from Mr. Cope.\n\nOld Lushee brought me some lime suckers; I gave him some cooper's nails.",
+    "people": [
+      {
+        "name": "Cumberland",
+        "type": "enslaved_person"
+      },
+      {
+        "name": "Lincoln",
+        "type": "enslaved_person"
+      },
+      {
+        "name": "Maria Jo",
+        "type": "enslaved_person"
+      },
+      {
+        "name": "Cubbah",
+        "type": "enslaved_person"
+      },
+      {
+        "name": "White",
+        "type": "unspecified"
+      },
+      {
+        "name": "Mla",
+        "type": "enslaved_person"
+      },
+      {
+        "name": "Mr. Cockroome",
+        "type": "white_overseer_or_owner"
+      },
+      {
+        "name": "Yonnitt",
+        "type": "unspecified"
+      },
+      {
+        "name": "Franke",
+        "type": "enslaved_person"
+      },
+      {
+        "name": "Jemmy",
+        "type": "enslaved_person"
+      },
+      {
+        "name": "Mackey",
+        "type": "unspecified"
+      },
+      {
+        "name": "Mr. Cope",
+        "type": "white_overseer_or_owner"
+      },
+      {
+        "name": "Old Lushee",
+        "type": "enslaved_person"
+      }
+    ],
+    "geography": [
+      "Marsh duct, Honduras [local place name]",
+      "Egypt [local place name]"
+    ],
+    "economy": [
+      "Shot 3 Cuba Teal (hunting)",
+      "Billed Some Logwood (labor/resource extraction)",
+      "Shot 6 Cuba Teal (hunting)",
+      "Sent Mr. Yonnitt a 1/2 # of Cuba Teal (transaction/gift)",
+      "Sent by Jemmy for Mackey 1/3 Cuba Teal, and Some Procoli (transaction/gift)",
+      "Old Lushee brought Some Lime Suckers; I gave him Some Coopy Nails (barter/exchange)",
+      "Acquisition of a Small Hote & Nail Pins (tools)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Enslaved people (Cumberland, Lincoln, Maria Jo, Cubbah, Franke, Jemmy, Old Lushee) are engaged in daily labor and services.",
+      "Enslaved individuals (Franke, Jemmy) are used for delivering goods.",
+      "An enslaved person (Old Lushee) engages in a small exchange of goods."
+    ],
+    "sex_and_sexuality": [
+      "Sexual intercourse with Mla (an enslaved woman) is indicated by '++ at Night on Mla.'"
+    ],
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11864865.pdf_79"
+  }
+]

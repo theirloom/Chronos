@@ -1,0 +1,79 @@
+[
+  {
+    "transcription_verbatim": "10 days or a fortnight ago, to a young man, who server retent.\n\nMonday 6th: Rec: a Note from Mr E. Macdonald, by Dich.\nI word Iild H.grows, 36 bitts. Joe Phil. 8 to 10 d: = 46 bitts\ngave Jimmy a New hoe. & Throws in a braso, then this old hoe wito Impossessiment.\nFat Mr Wilson a Parcel of Shallots to Mont, & 2 bitts of Cocoa.\nMr Helson Fat one a J. of Comb on I went & dined with him\n& he Fat of having bitts one.\nMonday 8th: Rec: in bitts Nigras & Provision g: x Fat. right one bitts;\nVarying at home of his big Leg, but doing Sundry in ye Gardens.\nMaria, Solon & Giggy at home Came.\n\n12 I went at Illingfield. x For 40 Com, 2 bitts.\nFor tend a bitt. Buscher & Cocoa bitts, a bitt. & Osperger, 5 d. = 509 bitts.\nRec: a Note from Mr Haywood, with a bitt of Chese he Sent one.\nHe also Sent one, Golfred & Juetta, or the Nord of Nature a Tale in 3 Cantos.\nby Mr. Iote Ths: Haywood, Esqr. Cond: 1792 the Shield.\n\nA Endrite Sasegrerella get, Morning & Evening, & take the Sheatway, also bitts\nel twice a day with Vegetamineral Water.\nThe Glass on my Cheel twice a day with Vegetamineral Water.\nFrammed my Vines at both garden. My Whistling Jacks went away.\n56",
+    "transcription_normalized": "10 days or a fortnight ago, to a young man, who served a tenant.\n\nMonday 6th: Received a note from Mr. E. Macdonald, by Dick.\nI worked [with] H.grows, [for] 36 bitts. Joe [and] Philip [received] 8 to 10 bitts: total 46 bitts.\ngave Jimmy a new hoe. And [he] throws in a brass hoe, then this old hoe into his possession.\nMet Mr. Wilson [and gave him] a parcel of shallots to Mont, and 2 bitts of cocoa.\nMr. Helson met J. Comb, and I went and dined with him, and he spoke of having received one bitt.\nMonday 8th: Received in bitts [from] Negroes and provision [for] general [use/sale]. Also received one bitt.\nLying at home because of his big leg, but doing sundry tasks in the gardens.\nMaria, Solon, and Giggy came home.\n\n12 [o'clock]: I went to Illingfield. [Purchased] 40 [units of] corn, 2 bitts.\nFor [something for] a bitt. Buscher and cocoa bitts, a bitt. And Osperger, 5 pence. [Total for other transactions:] 509 bitts.\nReceived a note from Mr. Haywood, with a bitt of cheese he sent.\nHe also sent one, 'Golfred & Juetta, or the Lord of Nature, a Tale in 3 Cantos,' by Mr. J. Thomas Haywood, Esq. Condition: 1792, the Shield.\n\nTake Sarsaparilla, morning and evening, and take the [unclear 'Sheatway'], also [unclear 'bitts el'] twice a day with Vegetamineral Water.\nApply the glass on my cheek twice a day with Vegetamineral Water.\nFramed my vines at both gardens. My Whistling Jacks went away.",
+    "people": {
+      "enslaved_people": [
+        "Dich",
+        "H.grows",
+        "Joe",
+        "Phil.",
+        "Jimmy",
+        "Maria",
+        "Solon",
+        "Giggy"
+      ],
+      "white_overseers_owners": [
+        "Mr E. Macdonald",
+        "Mr Wilson",
+        "Mont",
+        "Mr Helson",
+        "J. of Comb",
+        "Buscher",
+        "Osperger",
+        "Mr Haywood",
+        "Mr. Iote Ths: Haywood"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Illingfield",
+      "Gardens"
+    ],
+    "economy": {
+      "transactions": [
+        "I worked [with] H.grows, [for] 36 bitts.",
+        "Joe [and] Philip [received] 8 to 10 bitts: total 46 bitts.",
+        "gave Jimmy a new hoe. And [he] throws in a brass hoe, then this old hoe into his possession.",
+        "Met Mr. Wilson [and gave him] a parcel of shallots to Mont, and 2 bitts of cocoa.",
+        "Mr. Helson met J. Comb, and I went and dined with him, and he spoke of having received one bitt.",
+        "Received in bitts [from] Negroes and provision [for] general [use/sale]. Also received one bitt.",
+        "Purchased 40 [units of] corn, 2 bitts.",
+        "For [something for] a bitt.",
+        "Buscher and cocoa bitts, a bitt.",
+        "Osperger, 5 pence.",
+        "Total for other transactions: 509 bitts.",
+        "Received a note from Mr. Haywood, with a bitt of cheese he sent.",
+        "He also sent one, 'Golfred & Juetta, or the Lord of Nature, a Tale in 3 Cantos,' by Mr. J. Thomas Haywood, Esq. Condition: 1792, the Shield."
+      ],
+      "goods": [
+        "hoe",
+        "brass hoe",
+        "shallots",
+        "cocoa",
+        "provision",
+        "corn",
+        "cheese",
+        "book (Golfred & Juetta)"
+      ],
+      "currency": [
+        "bitts",
+        "pence (d)"
+      ]
+    },
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Mention of 'Nigras' (Negroes) in an economic context ('Rec: in bitts Nigras & Provision').",
+      "Named enslaved individuals: Joe, Phil., Jimmy, Maria, Solon, Giggy.",
+      "Provision of tools to an enslaved person: 'gave Jimmy a New hoe.'",
+      "Description of an enslaved person's health and work: 'Varying at home of his big Leg, but doing Sundry in ye Gardens.'",
+      "Movement of enslaved people: 'Maria, Solon & Giggy at home Came.'"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11872855.pdf_19"
+  }
+]

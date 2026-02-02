@@ -1,0 +1,133 @@
+[
+  {
+    "transcription_verbatim": "169\nFern Washed in Cold Water, & oplewords boiled will: The\nSkin or Gill de Sage, Gorgen Nistelly\nThe Father refuse the young Dogwood much.\nxx\na Hott Angs & 10 or more, gelben\ntin cock.\nG: Thoes from England in 1774. 9:5.\nAnd 6 Pair White Tmas Stockings from 9:1. a 6.\nMonday 15: Finished Weeding, Foxhill, well. xx\nthe Hott Angs.\nFinished\nHonden at work.\nTues: The 12. Hott for Goodwife from Ino: Williams. 8/6.\nWork to him by his\nby Gorn. Slate. 1/6.\nIno: John Young dined here.\nIn gl: Hothorpe. Ino: Young. Ino: Doll. Driver Johnie.\nMaria I suppose has gone out to day. Caefor. Griffith. Fronbe. 8/6.\nE. Minster. Almida. Sege.\nWork to Ino: Day, by Chloe, Dogo & Melia, out: bn Answer\nand 3 Hills for the first\nlost Sunday in gl: Corn by Humbolds.\n\n170",
+    "transcription_normalized": "Fern washed in cold water, and appleworts boiled well: The skin or Gill de Sage, Gorgen Nistelly. The father refused the young dogwood much. A hot August and 10 or more, yellow tin cock. Goods from England in 1774, 9 shillings, 5 pence. And 6 pair white Christmas stockings from 9 shillings, 1 pence to 6 pence. Monday 15: Finished weeding Foxhill well. The hot August. Finished. Honden at work. Tuesday: The 12 hot items for Goodwife from John Williams. 8 shillings, 6 pence. Work to him by Gorn Slate. 1 shilling, 6 pence. John Young dined here. In general: Hothorpe. John Young. John Doll. Driver Johnie. Maria I suppose has gone out today. Caesar. Griffith. Fronbe. 8 shillings, 6 pence. E. Minster. Almida. Sege. Work to John Day, by Chloe, Dogo, and Melia, out: by an answer and 3 hills for the first lost Sunday in general corn by Humbolds.",
+    "people": [
+      {
+        "name": "Gill de Sage",
+        "type": "white_acquaintance"
+      },
+      {
+        "name": "Gorgen Nistelly",
+        "type": "white_acquaintance"
+      },
+      {
+        "name": "Ino: Williams",
+        "normalized_name": "John Williams",
+        "type": "white_tradesman"
+      },
+      {
+        "name": "Gorn. Slate",
+        "normalized_name": "Gorn Slate",
+        "type": "white_worker"
+      },
+      {
+        "name": "Ino: John Young",
+        "normalized_name": "John Young",
+        "type": "white_visitor"
+      },
+      {
+        "name": "Ino: Young",
+        "normalized_name": "John Young",
+        "type": "white_visitor"
+      },
+      {
+        "name": "Ino: Doll",
+        "normalized_name": "John Doll",
+        "type": "white_acquaintance"
+      },
+      {
+        "name": "Driver Johnie",
+        "type": "enslaved_person"
+      },
+      {
+        "name": "Maria",
+        "type": "enslaved_person"
+      },
+      {
+        "name": "Caefor",
+        "normalized_name": "Caesar",
+        "type": "enslaved_person"
+      },
+      {
+        "name": "Griffith",
+        "type": "enslaved_person"
+      },
+      {
+        "name": "Fronbe",
+        "type": "enslaved_person"
+      },
+      {
+        "name": "E. Minster",
+        "type": "uncertain"
+      },
+      {
+        "name": "Almida",
+        "type": "enslaved_person"
+      },
+      {
+        "name": "Sege",
+        "type": "enslaved_person"
+      },
+      {
+        "name": "Ino: Day",
+        "normalized_name": "John Day",
+        "type": "white_employer"
+      },
+      {
+        "name": "Chloe",
+        "type": "enslaved_person"
+      },
+      {
+        "name": "Dogo",
+        "type": "enslaved_person"
+      },
+      {
+        "name": "Melia",
+        "type": "enslaved_person"
+      },
+      {
+        "name": "Humbolds",
+        "type": "uncertain"
+      },
+      {
+        "name": "Honden",
+        "type": "enslaved_person"
+      },
+      {
+        "name": "Goodwife",
+        "type": "white_acquaintance"
+      }
+    ],
+    "geography": [
+      "England",
+      "Foxhill",
+      "Hothorpe",
+      "Corn"
+    ],
+    "economy": [
+      "Goods from England in 1774, cost 9 shillings, 5 pence.",
+      "6 Pair White Christmas Stockings, priced from 9 shillings, 1 pence to 6 pence.",
+      "Transaction for 12 hot items for Goodwife from John Williams, cost 8 shillings, 6 pence.",
+      "Payment for work to Gorn Slate, 1 shilling, 6 pence.",
+      "Work performed by enslaved people (Chloe, Dogo, Melia) for John Day, with an accounting of 'lost Sunday' and '3 Hills' in general corn by Humbolds, implying a complex labor or debt calculation."
+    ],
+    "weather": [
+      "a Hott Angs (a Hot August)",
+      "the Hott Angs (the Hot August)"
+    ],
+    "punishment": null,
+    "slavery": [
+      "Mention of 'Driver Johnie', indicating the role of an enslaved person.",
+      "Enslaved people (Honden) at work.",
+      "Enslaved people (Maria, Caefor, Griffith, Fronbe, Almida, Sege, Chloe, Dogo, Melia) mentioned by name, indicating their presence and labor.",
+      "Work performed by enslaved people, such as 'Finished Weeding, Foxhill' and 'Work to Ino: Day, by Chloe, Dogo & Melia'.",
+      "Reference to 'lost Sunday in gl: Corn by Humbolds', which may relate to accounting for enslaved labor or lost production time."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_12013702.pdf_57"
+  }
+]

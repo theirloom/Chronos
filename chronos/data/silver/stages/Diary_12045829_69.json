@@ -1,0 +1,48 @@
+[
+  {
+    "transcription_verbatim": "Saturday 25th December 1794 \u2013 Continued\nto A.M. Lincoln Shot 2 Teal & a soot\n\nMr. Wilson, Mr. Wither the Cooper & Mr. Smith, Joe.\nHaied tile & Swany. Miss Solley, also.\nhad Boiled Beef & Broth. a leg of Boiled Mutton &\nOyster Sauce. a Shoulter of Good Mutton & Boiled Savoys.\nD. of Roast Teal. Hams. Beef. Kiched Rice Pudding.\nPaddock. Wine, Cyder. Punch, Porter, Brandy.\n&c.\n\nSunday 26th. X Fat 24. John Jones, 2 bits.\nto Coher A bits. X gave Mr. B. Tilly 4 bits for Christmass?\nMary Minney sent Rabbits. Sundries Catletts.\nSent her, a Shedock. Stout Turnips, & Some Mushrooms.\nSent Mr. Wilson a Shedock. Some Sidney Beans, & Savoys.\nDined at Mr. Wilson's, & did also Joe. Alle and\nMr. Wm. V. Tilly's!",
+    "transcription_normalized": "Saturday 25th December 1794 \u2013 Continued\nto A.M. Lincoln shot 2 teal and a coot.\n\nMr. Wilson, Mr. Wither the Cooper, and Mr. Smith, Joe.\nHailed tile and Swany. Miss Solley, also.\nHad boiled beef and broth, a leg of boiled mutton and\noyster sauce, a shoulder of good mutton and boiled savoys.\nDined on roast teal, hams, beef, kiched rice pudding.\nPaddock. Wine, cider, punch, porter, brandy.\nEt cetera.\n\nSunday 26th. Received 24 fat [animals/birds]. John Jones, 2 bits.\nTo Coher, a bits. Received/Gave Mr. B. Tilly 4 bits for Christmas?\nMary Minney sent rabbits. Sundries, Catletts.\nSent her a shaddock, stout turnips, and some mushrooms.\nSent Mr. Wilson a shaddock, some Sidney beans, and savoys.\nDined at Mr. Wilson's, and did also Joe, Alle, and\nMr. William V. Tilly's!",
+    "people": {
+      "enslaved_people": [
+        "Joe",
+        "tile",
+        "Swany",
+        "John Jones",
+        "Coher",
+        "Alle"
+      ],
+      "white_overseers_owners": [
+        "A.M. Lincoln",
+        "Mr. Wilson",
+        "Mr. Wither",
+        "Mr. Smith",
+        "Miss Solley",
+        "Mr. B. Tilly",
+        "Mary Minney",
+        "Mr. Wm. V. Tilly"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Paddock",
+      "Mr. Wilson's",
+      "Mr. Wm. V. Tilly's"
+    ],
+    "economy": [
+      "John Jones, 2 bits",
+      "to Coher A bits",
+      "gave Mr. B. Tilly 4 bits for Christmass?",
+      "X Fat 24"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": "Mentions of enslaved people (Joe, tile, Swany, John Jones, Coher, Alle) participating in daily activities and transactions (receiving 'bits').",
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": [
+      "Christmass"
+    ],
+    "chunk_id": 0,
+    "entry_id": "Diary_12045829.pdf_69"
+  }
+]

@@ -1,0 +1,115 @@
+[
+  {
+    "transcription_verbatim": "Endeavourd to inform the first Junior gave me yesterday.\nHeard Duty for letting Con: & London for letting Con:\n280\nSaturday 14th: Johnie and going During the Break to Price.\nSupply'd the upper Coffee ground with Price, and Pd\nLockett groff Price for it.\n\nMr. Lockett and Honders about the Old Costs.\nMr. Bernard Junior, done in He was greatly Considd in\nDenbaugh, and Call'd the handsome American. Mr: Dorward & Dr:\nMr: Dorward, and Mr: John Wedderburn Call'd to Mr.\nMr: Wedderburn.\nComing from Nigroes as before. P.M. all Went home.\n\nWent with John Lockett a Make, in the Evening to ride home to\nMardines place at Salt River, &c.\n2\nWent to Mr: John Cunningham Dr: Drummonds Lime, Betton Acts:\nor I Promised him for Mr: Moreland.\n2\nSunday 15th: gave out Tickets. P.M. Mason Zuchie Ave.\n\nA.M. Dr: James Wedderburn Call'd to Collect for 14 and 16 Call'd to Collect\nMy hope very Some, on His Her Wind Post, About the heel.\n\nIn following Com: Egypt Schooner, Sup: Capt Ed: M:2.T.I. in my hope\n281",
+    "transcription_normalized": "Endeavored to inform the first Junior who gave me [something] yesterday.\nHeard Duty for letting Con and London for letting Con.\nSaturday 14th: Johnie and going during the break to Price.\nSupplied the upper coffee ground with Price, and paid Lockett a gross price for it.\n\nMr. Lockett and Honders about the old costs.\nMr. Bernard Junior, done in. He was greatly considered in Denbigh, and called the handsome American. Mr. Dorward and Dr. [Drummond].\nMr. Dorward, and Mr. John Wedderburn called to Mr. Wedderburn.\nComing from Negroes as before. P.M. all went home.\n\nWent with John Lockett to make [something], in the evening to ride home to Mardine's place at Salt River, etc.\nWent to Mr. John Cunningham, Dr. Drummond's Lime, Betton's Accounts:\nor I promised him for Mr. Moreland.\nSunday 15th: gave out tickets. P.M. Mason Zuchie Avenue.\n\nA.M. Dr. James Wedderburn called to collect for 14 and 16. Called to collect.\nMy hope [is] very some, on his/her wind post, about the heel.\n\nIn following Company: Egypt Schooner, Supercargo/Supplied: Captain Ed: M:2.T.I. in my hope.",
+    "people": [
+      {
+        "name": "Junior",
+        "status": "unspecified, possibly an enslaved person or employee"
+      },
+      {
+        "name": "Duty",
+        "status": "unspecified, possibly an enslaved person or employee"
+      },
+      {
+        "name": "Con",
+        "status": "enslaved person"
+      },
+      {
+        "name": "London",
+        "status": "enslaved person"
+      },
+      {
+        "name": "Johnie",
+        "status": "unspecified, possibly an enslaved person or employee"
+      },
+      {
+        "name": "Price",
+        "status": "unspecified, possibly an enslaved person or supplier"
+      },
+      {
+        "name": "Mr. Lockett",
+        "status": "white associate/owner"
+      },
+      {
+        "name": "Honders",
+        "status": "white associate"
+      },
+      {
+        "name": "Mr. Bernard Junior",
+        "status": "white associate"
+      },
+      {
+        "name": "Mr. Dorward",
+        "status": "white associate"
+      },
+      {
+        "name": "Dr. Drummond",
+        "status": "white associate"
+      },
+      {
+        "name": "Mr. John Wedderburn",
+        "status": "white associate"
+      },
+      {
+        "name": "Mr. Wedderburn",
+        "status": "white associate"
+      },
+      {
+        "name": "John Lockett",
+        "status": "white associate/owner"
+      },
+      {
+        "name": "Mardine",
+        "status": "unspecified, owner of a place"
+      },
+      {
+        "name": "Mr. John Cunningham",
+        "status": "white associate"
+      },
+      {
+        "name": "Mr. Moreland",
+        "status": "white associate"
+      },
+      {
+        "name": "Mason Zuchie",
+        "status": "unspecified, possibly a person or place"
+      },
+      {
+        "name": "Dr. James Wedderburn",
+        "status": "white associate"
+      },
+      {
+        "name": "Capt Ed: M:2.T.I.",
+        "status": "white captain"
+      }
+    ],
+    "geography": [
+      "upper Coffee ground",
+      "Denbaugh",
+      "Salt River",
+      "Mardines place",
+      "Egypt (Schooner name, possibly indicating origin or destination)"
+    ],
+    "economy": [
+      "Paid Lockett a gross price for it (transaction)",
+      "Old Costs (debts/expenses)",
+      "Collect for 14 and 16 (collection of money)",
+      "Tickets (implying transactions or distribution for goods/services)"
+    ],
+    "weather": null,
+    "punishment": [
+      "Heard Duty for letting Con: & London for letting Con: (Implies disciplinary action or accountability for actions of enslaved people, Con and London)"
+    ],
+    "slavery": [
+      "Con and London (likely enslaved people, mentioned in context of accountability)",
+      "Coming from Nigroes as before (direct reference to enslaved people)",
+      "The general context of Thistlewood's diary implies the presence and labor of enslaved people on the estate."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11874553.pdf_94"
+  }
+]

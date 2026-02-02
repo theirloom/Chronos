@@ -1,0 +1,75 @@
+[
+  {
+    "transcription_verbatim": "begumitted Mr. Cope, if it's bing Mr. Town tomorrow she\ngo Home about 9. O.M.\n113\nI paid Mr. Tho: Tomlinson for Mr. Town for 1797. \u00a39.0.4\nDid Mr. T. Lend me He Said me He would 50 Order off of they\nI had upon what Done upon the Good last year.\nSol: for Walked at ye. City Sale, according to his Intention.\nWednesday 9: x. I did & Come di: & Mignon employed in the\nMud Garden.\nFor Ground a bite, & Salt Fish 2 bite. Sent Mr. Hayward by Mignon.\nWe for Asperagus 3 bite, & Kidney Beans 6 d: = 675 bite.\nPlanted Some Mignonette Plants in both gardens. Juniper Plant\nPlanted Some & in old garden Border bed. & Sweet William, & 2 other\nPlants in Mr. Cope's of Earth. I can have yet a Comb.\n\nThursday 10 ix. I did & Come di: & Mignon employed Cleaning & Garden\nMr. W. Com. Iakey Gray, & Juniper Finch, and in this garden. gave d: 2 bite.\nTo day Eat of first ripe Mulberry from ye: Tree in my old Garden\nfrom that near the Bourbon Jommines.\n\nThe Double Tethea in your garden is now in Flower.\n114",
+    "transcription_normalized": "Began with Mr. Cope, if it's being Mr. Town tomorrow, she goes home about 9:00 AM.\nI paid Mr. Thomas Tomlinson for Mr. Town for 1797, \u00a39.0.4.\nDid Mr. Tomlinson lend me? He said he would. 50 orders off of what I had done upon the goods last year.\nSolomon walked at the City Sale, according to his intention.\nWednesday, September 9th. I did and came, and Mignon was employed in the Mud Garden.\nFor ground provisions, one bit, and salt fish, two bits. Sent Mr. Hayward by Mignon.\nWe [bought] asparagus [for] three bits, and kidney beans [for] six pence; 675 [units/plants/etc.].\nPlanted some Mignonette plants in both gardens. Juniper plants\nplanted some in the old garden border bed. And Sweet William, and two other\nplants in Mr. Cope's plot of earth. I can have yet a comb.\n\nThursday, September 10th. I did and came, and Mignon was employed cleaning the garden.\nMr. W. Com. Iakey Gray, and Juniper Finch, and in this garden. [I] gave [them] two bits.\nToday ate the first ripe mulberry from the tree in my old garden,\nfrom that near the Bourbon Jasmines.\n\nThe Double Tethea in your garden is now in flower.",
+    "people": [
+      {
+        "name": "Mr. Cope",
+        "role": "white associate"
+      },
+      {
+        "name": "Mr. Town",
+        "role": "white associate"
+      },
+      {
+        "name": "Mr. Tho: Tomlinson",
+        "role": "white associate"
+      },
+      {
+        "name": "Sol:",
+        "role": "enslaved person (Solomon)"
+      },
+      {
+        "name": "Mignon",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Mr. Hayward",
+        "role": "white associate"
+      },
+      {
+        "name": "Mr. W. Com.",
+        "role": "white associate"
+      },
+      {
+        "name": "Iakey Gray",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Juniper Finch",
+        "role": "enslaved person"
+      }
+    ],
+    "geography": [
+      "Mud Garden",
+      "City Sale",
+      "old garden",
+      "old garden Border bed",
+      "Mr. Cope's of Earth",
+      "Bourbon Jommines"
+    ],
+    "economy": [
+      "Paid Mr. Tho: Tomlinson for Mr. Town for 1797. \u00a39.0.4",
+      "Mr. T. Lend me He Said me He would 50 Order off of they I had upon what Done upon the Good last year.",
+      "Sol: for Walked at ye. City Sale, according to his Intention.",
+      "For Ground a bite",
+      "Salt Fish 2 bite",
+      "Asperagus 3 bite",
+      "Kidney Beans 6 d:",
+      "gave d: 2 bite"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Mignon employed in the Mud Garden",
+      "Sent Mr. Hayward by Mignon",
+      "Mignon employed Cleaning & Garden",
+      "Iakey Gray, & Juniper Finch, and in this garden. gave d: 2 bite"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11872855.pdf_38"
+  }
+]

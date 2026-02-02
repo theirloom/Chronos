@@ -1,0 +1,77 @@
+[
+  {
+    "transcription_verbatim": "Sunday 29. x To m: Washer for \u00a36. of Hay. 6 bills.\nFor 200 Com, 6 bills. To Leondra 2 bills. Sally 2 bills & Tabitha 2 bills.\nDavid 12 Negroes, Ift. bill. and gave them a Note to m: In: Rutledge\nwith Orders to be at Bed: Also Served all my ligion\n6. Jompson, or Howe: herrings, each x/6. whom I Washer at: 700 gus. Flint.\n+ gave Dominy a New Hill. of my young Dinah, & Angelina, our maid today.\nm: Washer dined with one, & Start bill the Evening.\nMonday 20th x Tabitha standing of: goats x Sally said up of: goats: your.\nSolon Bading in the garden. Franke assisting about yl. Goop.\nBonfil got get Come out, & Leondra attending her.\nLincoln. Dick. Casius. Cesar. Cuk. Hompson. Sohy. Viggy. Thabe. Martilla, Maria\n& Tommy at Work at of: M: Smith's.\nxx Ift. this Morning from Abba imo: Seys: Cut: don: gave Do: 2 bills.\nx R: for R: parago, 4 bills. 1105 bills.\nm: Washer returnd Gordon's Geography, and I sent him the Life of Alexander\nthe great.\n\n1794",
+    "transcription_normalized": "Sunday 29th. To Mr. Washer for six pounds of hay. Six bills.\nFor 200 common goods, six bills. To Leondra, two bills. Sally, two bills, and Tabitha, two bills.\nDavid, with twelve Negroes, received the first bill. And I gave them a note to Mr. John Rutledge with orders to be at Bedward's. Also, I served all my legion (or rations) of six herrings to Jompson or Howe, each at one shilling and sixpence. Whom I saw at Mr. Washer's at 700 gallons of Flint.\nI gave Dominy a new hill (or task/position) concerning my young Dinah and Angelina, our maid today.\nMr. Washer dined with me and started a bill in the evening.\nMonday 20th. Tabitha was standing off goats. Sally shut up goats.\nSolon was bathing in the garden. Franke was assisting about the Goop.\nBonfil was brought out, and Leondra was attending her.\nLincoln, Dick, Casius, Cesar, Cuk, Hompson, Sohy, Viggy, Thabe, Martilla, Maria, and Tommy were at work at Mr. Smith's.\nI fetched this morning from Abba, I.M.O., Seys, Cut, Don. Gave Don two bills.\nReceived for R. Parago, four bills. 1105 bills.\nMr. Washer returned Gordon's Geography, and I sent him the Life of Alexander the Great.\n\n1794",
+    "people": {
+      "enslaved_people": [
+        "Leondra",
+        "Sally",
+        "Tabitha",
+        "David",
+        "Dominy",
+        "Dinah",
+        "Angelina",
+        "Solon",
+        "Franke",
+        "Bonfil",
+        "Lincoln",
+        "Dick",
+        "Casius",
+        "Cesar",
+        "Cuk",
+        "Hompson",
+        "Sohy",
+        "Viggy",
+        "Thabe",
+        "Martilla",
+        "Maria",
+        "Tommy",
+        "Abba",
+        "Seys",
+        "Cut",
+        "Don",
+        "Jompson",
+        "Howe",
+        "R. Parago"
+      ],
+      "white_individuals": [
+        "Mr. Washer",
+        "Mr. Jn: Rutledge",
+        "Mr. Smith",
+        "Gordon",
+        "Alexander the Great"
+      ],
+      "family_members": null
+    },
+    "geography": [
+      "Bedward's",
+      "garden",
+      "Mr. Smith's"
+    ],
+    "economy": [
+      "\u00a36. of Hay",
+      "6 bills",
+      "200 Com",
+      "x/6",
+      "700 gus. Flint",
+      "Note to m: In: Rutledge",
+      "4 bills",
+      "1105 bills",
+      "Gordon's Geography",
+      "Life of Alexander the great"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Management of enslaved labor: David with 12 Negroes, orders given to Mr. Rutledge for them to be at Bedward's.",
+      "Provision of rations: Herrings served to Jompson or Howe.",
+      "Assignment of tasks/duties: Dominy given a 'New Hill' concerning Dinah and Angelina; Tabitha and Sally tending goats; Solon bathing; Franke assisting with 'Goop'; Bonfil brought out with Leondra attending; Lincoln, Dick, Casius, Cesar, Cuk, Hompson, Sohy, Viggy, Thabe, Martilla, Maria, and Tommy working at Mr. Smith's.",
+      "Transactions involving enslaved people: Thistlewood 'fetched' from Abba, I.M.O., Seys, Cut, Don, and gave Don two bills; received for R. Parago, four bills."
+    ],
+    "sex_and_sexuality": "The phrase 'gave Dominy a New Hill. of my young Dinah, & Angelina, our maid today' is ambiguous. Given Thistlewood's known practices of sexual exploitation of enslaved women, 'New Hill' could be a euphemism for granting sexual access or establishing a new sexual arrangement involving the enslaved women Dinah and Angelina, who is also referred to as 'our maid today'.",
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11864881.pdf_58"
+  }
+]

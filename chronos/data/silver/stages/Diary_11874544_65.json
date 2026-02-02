@@ -1,0 +1,47 @@
+[
+  {
+    "transcription_verbatim": "Sunday 31. Octobr. 1762.\n*Call Come in file\nat fronting in glister\nCoffee & Gothly, Jodkin,\nJodkin, Jod. & M. in company Come\nMr. Lane & our J. Hodge.\nSilna & 2.yds. of gordan.\nDial. g. of Pilla. 2. yds. Ribbon &\n& M. Auntings Tap. Will\nlong read out: yds. 35. the bulk\nof being the Call. Seal. in\nthat a Call. Seal. in\nClara & g. in some part Call. himself.\nCall from Mr. Inglishman.\n\nSaturday 1. Novembr. 1762.\nChagd. 3.3. sens.\ngave one Mr. Hayson to\n+ gave John Graves a\na White Ridge dich and a diver,\ndier, then I divers, in\nThe great\n195",
+    "transcription_normalized": "Sunday 31st October 1762.\nCall came in file\nat fronting in glister\nCoffee and Gothly, Jodkin,\nJodkin, Jodkin, and M. in company came.\nMr. Lane and our J. Hodge.\nSilna and 2 yards of gordan.\nDial. G. of Pilla. 2 yards Ribbon and\nand M. Auntings Tap. Will\nlong read out: yards 35. the bulk\nof being the Call. Seal. in\nthat a Call. Seal. in.\nClara and G. in some part Call himself.\nCall from Mr. Inglishman.\n\nSaturday 1st November 1762.\nCharged 3.3. (unclear unit, possibly 'senses' or 'pence').\ngave one Mr. Hayson to [unspecified item/action]\nand gave John Graves a [unspecified item/action].\nA White Ridge ditch and a diver,\ndier, then I divers, in [unspecified context].\nThe great [unspecified].",
+    "people": [
+      "Call",
+      "Coffee",
+      "Gothly",
+      "Jodkin",
+      "M.",
+      "Mr. Lane",
+      "J. Hodge",
+      "Silna",
+      "Dial.",
+      "G.",
+      "Pilla",
+      "Will",
+      "Clara",
+      "Mr. Inglishman",
+      "Mr. Hayson",
+      "John Graves"
+    ],
+    "geography": [
+      "White Ridge dich"
+    ],
+    "economy": [
+      "2 yards of gordan",
+      "2 yards Ribbon",
+      "35 yards, the bulk",
+      "Charged 3.3. sens.",
+      "gave one Mr. Hayson",
+      "gave John Graves"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": "The numerous individuals mentioned by first name only (Call, Coffee, Gothly, Jodkin, M., Silna, Dial., G., Pilla, Will, Clara) are likely enslaved people, reflecting common naming conventions in Thistlewood's diaries for those under his control or management.",
+    "sex_and_sexuality": null,
+    "family_matters": [
+      "Our J. Hodge"
+    ],
+    "religion": [
+      "Sunday 31. Octobr. 1762."
+    ],
+    "chunk_id": 0,
+    "entry_id": "Diary_11874544.pdf_65"
+  }
+]

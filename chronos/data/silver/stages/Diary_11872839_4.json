@@ -1,0 +1,128 @@
+[
+  {
+    "transcription_verbatim": "R.M. Rode to Expet, Drank Tea then. Settled with m. Cope as follows. I owe m. for 2 from year old Wheat, Did him last year & 20:0:0 Jowe him for 252. tt",
+    "transcription_normalized": "R.M. Rode to Expet, Drank Tea then. Settled with Mr. Cope as follows. I owe Mr. Cope for 2 from year old Wheat, I did him last year and \u00a320.0.0. I owe him for 252 pounds.",
+    "people": {
+      "enslaved_people": null,
+      "white_overseers_owners": [
+        "Mr. Cope"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Expet"
+    ],
+    "economy": {
+      "transactions": [
+        "Settled with Mr. Cope",
+        "Owe for 2 from year old Wheat",
+        "Owe \u00a320.0.0",
+        "Owe for 252 pounds"
+      ],
+      "prices_of_goods": null,
+      "debts": [
+        "Owe for 2 from year old Wheat",
+        "Owe \u00a320.0.0",
+        "Owe for 252 pounds"
+      ],
+      "wagers": null
+    },
+    "weather": null,
+    "punishment": null,
+    "slavery": null,
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 4,
+    "entry_id": "Diary_11872839.pdf_4"
+  },
+  {
+    "transcription_verbatim": ". Muscovada Sugar at 28. for 60 gold: of Rum at 2/6 & 10/ of Cash.",
+    "transcription_normalized": "Muscovado Sugar at 28 [units of currency, likely shillings or pounds, possibly per hundredweight]. For 60 gold [coins or units of value]: of Rum at 2 shillings and 6 pence, and 10 shillings of cash.",
+    "people": null,
+    "geography": null,
+    "economy": [
+      "Muscovado Sugar at 28 [currency unit]",
+      "60 gold [coins/units]",
+      "Rum at 2 shillings and 6 pence",
+      "10 shillings of Cash"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": null,
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 5,
+    "entry_id": "Diary_11872839.pdf_4"
+  },
+  {
+    "transcription_verbatim": "Sunday January 9: 1776. X hear Jimmy Tomlinson her\ntotally Despatched a Sugar Work in Hanover. In Midleton.\nRec:d a Note from Mr John Rutledge. X Hat Night Com:d White:\n\n* Quarter Sessions at Savanna In Mor: and about 11. A.M.\nI was Sworn in as Judged a Magistrate for the Parish affsd:\nby Harry Wardlaw Esqr: in the Court House.\n\nThe honble John Gee Esqr: Col:on George Murray & Harry: Hake\nEsqr:?? on the Bench gave Harry Wardlaw Esqr: Note of the Fines &c\n+10\n2 Quarters, or his Tithe of ye Burgess \u00a33.0.0.\n\nWednesday 10: X Lincoln brought most excellent Fish Today.\n\nDempsey & Cudjoe Hitting Firewell, Cutting grass &c.\n\nFor Sund: 3. Bills. X Tod: Francis Allwood for 6 Bottles of Wine.\nMr Cope Says it is Vidonia Wine for inferior to Madeira. \u00a322/6 paid.\n\nWrote to Mr Cope, and Further a Fore qr: of Mutton (Wt: 13 lb:/: \nMr Cope Sent me a Table 12 Plates, & 1 other, & 5 Washhand Basons, which\nreturned again in the Evening.\n\nMr Cope Se",
+    "transcription_normalized": "Sunday, January 9, 1776. I hear Jimmy Tomlinson has totally dispatched a sugar work in Hanover, in Midleton. Received a note from Mr. John Rutledge. That night, Commander White.\n\nQuarter Sessions at Savanna in the morning, and about 11 A.M. I was sworn in as a Judge and Magistrate for the parish aforesaid by Harry Wardlaw Esquire in the Courthouse.\n\nThe Honorable John Gee Esquire, Colonel George Murray, and Harry Hake Esquire, on the bench, gave Harry Wardlaw Esquire a note of the fines, etc.\nPlus 10.\n2 Quarters, or his tithe of the Burgess, \u00a33.0.0.\n\nWednesday, 10. Lincoln brought most excellent fish today.\n\nDempsey and Cudjoe hitting a firewell, cutting grass, etc.\n\nFor sundry 3 bills. Today, Francis Allwood for 6 bottles of wine. Mr. Cope says it is Vidonia wine, inferior to Madeira. \u00a322/6 paid.\n\nWrote to Mr. Cope, and further, a forequarter of mutton (weight: 13 pounds). Mr. Cope sent me a table, 12 plates, and 1 other, and 5 washhand basins, which I returned again in the evening.\n\nMr. Cope sent.",
+    "people": {
+      "enslaved_people": [
+        "Jimmy Tomlinson",
+        "Lincoln",
+        "Dempsey",
+        "Cudjoe"
+      ],
+      "white_overseers_owners": [
+        "Thomas Thistlewood",
+        "Mr John Rutledge",
+        "Commander White",
+        "Harry Wardlaw Esqr",
+        "The honble John Gee Esqr",
+        "Col:on George Murray",
+        "Harry Hake Esqr",
+        "Francis Allwood",
+        "Mr Cope"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Hanover",
+      "Midleton",
+      "Savanna",
+      "Parish affsd",
+      "Court House"
+    ],
+    "economy": [
+      "Fines &c +10",
+      "Tithe of ye Burgess \u00a33.0.0",
+      "6 Bottles of Wine",
+      "\u00a322/6 paid (for wine)",
+      "Fore qr: of Mutton (Wt: 13 lb:/",
+      "Table",
+      "12 Plates",
+      "1 other (plate/item)",
+      "5 Washhand Basons"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Jimmy Tomlinson her totally Despatched a Sugar Work in Hanover.",
+      "Lincoln brought most excellent Fish Today.",
+      "Dempsey & Cudjoe Hitting Firewell, Cutting grass &c."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 6,
+    "entry_id": "Diary_11872839.pdf_4"
+  },
+  {
+    "transcription_verbatim": "nt me Some Mince Gyer, a gooseberry Tart, had a\n\n11\n15. Small Jars Collard &c. &c.",
+    "transcription_normalized": "sent me some mince pie, a gooseberry tart, and I had some small jars of collared [food], etc. etc.",
+    "people": null,
+    "geography": null,
+    "economy": null,
+    "weather": null,
+    "punishment": null,
+    "slavery": null,
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 7,
+    "entry_id": "Diary_11872839.pdf_4"
+  }
+]

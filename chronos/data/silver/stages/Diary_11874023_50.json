@@ -1,0 +1,33 @@
+[
+  {
+    "transcription_verbatim": "It is a Matter who Had, it if\nbef make them 25 D? Cat of fith and aquaint Matter ashoft, when\nthe Living is fit to be Sent forward to be Shipped, According to which\nthe Copper are proportioned.\n\nFor more exact Instructions, Ride letter and ye Journal for 1758.\nMr. I. and I. Day, Day, 135 Barbados Coming, equals 1000 Astley.\n\n3200:0:0\n9000:0:0\n1000:0:0\n1500:0:0\n900:0:0\n\n151.\n1200\n9000\n\n151.\n\n1:11:3\n:10:0\n\n152",
+    "transcription_normalized": "It is a matter who had it, if before, make them 25 dozen/ditto casks of fish and acquaint Master ashore, when the livestock/goods are fit to be sent forward to be shipped, according to which the copper [vessels] are proportioned.\n\nFor more exact instructions, read letter and the Journal for 1758.\nMr. I. and I. Day, Day, 135 [units from] Barbados coming, equals 1000 Astley.\n\n[Financial entries, likely Pounds:Shillings:Pence]:\n\u00a33200:0:0\n\u00a39000:0:0\n\u00a31000:0:0\n\u00a31500:0:0\n\u00a3900:0:0\n\n[Entry numbers or other figures]:\n151.\n1200\n9000\n\n151.\n\n\u00a31:11:3\n\u00a30:10:0\n\n152",
+    "people": [
+      "Mr. I. and I. Day"
+    ],
+    "geography": [
+      "Barbados"
+    ],
+    "economy": [
+      "25 D? Cat of fith (25 dozen/ditto casks of fish)",
+      "Living is fit to be Sent forward to be Shipped (preparation of goods for shipment)",
+      "Copper are proportioned (related to production or processing)",
+      "135 Barbados Coming, equals 1000 Astley (trade conversion or value)",
+      "3200:0:0 (financial entry)",
+      "9000:0:0 (financial entry)",
+      "1000:0:0 (financial entry)",
+      "1500:0:0 (financial entry)",
+      "900:0:0 (financial entry)",
+      "1:11:3 (financial entry)",
+      ":10:0 (financial entry)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": null,
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11874023.pdf_50"
+  }
+]

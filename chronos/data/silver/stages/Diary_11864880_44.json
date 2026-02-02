@@ -1,0 +1,122 @@
+[
+  {
+    "transcription_verbatim": "Cond not fall a sleeps, Part Night, Bid awake all Night.\n129\nMr. Froner Scott, filled, and Sind with wine. P.M. Went away.\nFortified a little, & live a little. & Use for Indian hole & behind 2 bills = 213.\nSent on, Hayward, Some Asparagus.\n\nIn the Evening finished Sending the Cock hole & rood in ground.\nThursday 25. x Dominy Six, Dick & Chub, Solon and after drawing\nImproves soond the Garden & Best of the Pigeon appearing.\nThe Causeway over the great Pond.\n\nRoad to Sovonna la Mr. Bond, & Put a letter into Coft: hoves bag.\nfor Mr. Henry Heath with Jon: of yesterdays date with a bill of Loding.\nincluded one copy of Mr. John Grohone Will: Ride over the Croft.\nMr. Robert Walker Sold Choahills, Doam, &c. for 30, and Franklinon\nElectricity & for 5/ Shicket. Paid him 1/9 Commission free. &c. &c. &c.\n\nMr. Hayward sent me not his own letters Written by Jon: Dimock, Jr.\nTo Ji: East of Corke, Lord Southwell, Jones, Ifswell, Esqr: &c. &c. &c.\nLord of Yomfort, Mr. George Faulkner, Jr. in 1760. Not. &c.\nCod: 1769. 12m0.\nin 2. Vol: &c. This 1: Vol: Contains only 139 Pages, and is bound in Thoys, only\nget Said to Cost 8/ &c. Vol: &c. It is true, they are sayay\nInflexible and Clever. a Copy & State of him at the beginning. X &c. &c. &c.\nI dined at Mr. Hayward, and in the Evening rode home.\n130",
+    "transcription_normalized": "Could not fall asleep, part of the night, lay awake all night.\nMr. Froner Scott, filled and dined with wine. Post Meridian, went away.\nFortified a little, and lived a little. And used for Indian hole and behind 2 bills = 213.\nSent on, Hayward, some asparagus.\n\nIn the evening finished sending the Cock hole and rode in ground.\nThursday 25. Dominy Six, Dick and Chub, Solon and after drawing\nImproves around the Garden and Best of the Pigeon appearing.\nThe Causeway over the great Pond.\n\nRode to Savanna-la-Mar to Mr. Bond, and put a letter into Captain Howe's bag.\nfor Mr. Henry Heath with Jonathan of yesterday's date with a bill of Lading.\nIncluded one copy of Mr. John Grohone's Will. Rode over the Croft.\nMr. Robert Walker sold Choahills, Dam, etc. for 30, and Franklin on\nElectricity and for 5 shillings a ticket. Paid him 1 shilling 9 pence commission free. etc.\n\nMr. Hayward sent me not his own letters written by Jonathan Dimock, Junior.\nTo J. East of Cork, Lord Southwell, Jones, Ifswell, Esquire, etc.\nLord of Yomfort, Mr. George Faulkner, Junior, in 1760. Note, etc.\nCode: 1769. 12mo.\nin 2 Volumes, etc. This 1st Volume contains only 139 pages, and is bound in boards, only\nsaid to cost 8 shillings, etc. Volume, etc. It is true, they are very\nInflexible and Clever. A copy and state of him at the beginning.\nI dined at Mr. Hayward, and in the evening rode home.",
+    "people": [
+      {
+        "name": "Mr. Froner Scott",
+        "role": "white overseer/owner"
+      },
+      {
+        "name": "Hayward",
+        "role": "white overseer/owner"
+      },
+      {
+        "name": "Dominy Six",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Dick",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Chub",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Solon",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Mr. Bond",
+        "role": "white owner/merchant"
+      },
+      {
+        "name": "Coft: Howe (Captain Howe)",
+        "role": "white captain"
+      },
+      {
+        "name": "Mr. Henry Heath",
+        "role": "white individual"
+      },
+      {
+        "name": "Jon: (Jonathan)",
+        "role": "white clerk/messenger"
+      },
+      {
+        "name": "Mr. John Grohone",
+        "role": "white individual (deceased)"
+      },
+      {
+        "name": "Mr. Robert Walker",
+        "role": "white merchant/trader"
+      },
+      {
+        "name": "Jon: Dimock, Jr. (Jonathan Dimock, Junior)",
+        "role": "white writer"
+      },
+      {
+        "name": "Ji: East of Corke (J. East of Cork)",
+        "role": "white individual"
+      },
+      {
+        "name": "Lord Southwell",
+        "role": "white noble"
+      },
+      {
+        "name": "Jones",
+        "role": "white individual"
+      },
+      {
+        "name": "Ifswell, Esqr: (Ifswell, Esquire)",
+        "role": "white individual"
+      },
+      {
+        "name": "Lord of Yomfort",
+        "role": "white noble"
+      },
+      {
+        "name": "Mr. George Faulkner, Jr.",
+        "role": "white individual (publisher/bookseller)"
+      }
+    ],
+    "geography": [
+      "Indian hole",
+      "Cock hole",
+      "the Garden",
+      "the great Pond",
+      "Sovonna la (Savanna-la-Mar)",
+      "the Croft",
+      "Corke (Cork, Ireland)",
+      "Yomfort"
+    ],
+    "economy": [
+      "wine (consumed)",
+      "asparagus (sent)",
+      "bill of Loding (bill of lading)",
+      "Mr. John Grohone Will (will document)",
+      "Choahills (sold for 30 units of currency)",
+      "Doam (Dam, sold for 30 units of currency)",
+      "Franklinon Electricity (book/pamphlet, purchased for 5 shillings a ticket)",
+      "1/9 Commission free (payment of commission, 1 shilling 9 pence)",
+      "book (cost 8 shillings)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Dominy Six",
+      "Dick",
+      "Chub",
+      "Solon",
+      "enslaved people involved in garden work and drawing"
+    ],
+    "sex_and_sexuality": [
+      "\"Use for Indian hole & behind 2 bills = 213.\" (Likely a euphemistic reference to sexual activity, with 'Indian hole' often referring to female genitalia in Thistlewood's diaries, and the number a tally.)",
+      "\"Cock hole\" (Potentially a euphemistic reference to genitalia or a specific sexual act/location.)"
+    ],
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11864880.pdf_44"
+  }
+]

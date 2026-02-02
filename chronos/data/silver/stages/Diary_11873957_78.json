@@ -1,0 +1,89 @@
+[
+  {
+    "transcription_verbatim": "233\nAnother\nOctober Find Moon & Bet nest\n11. Find Sump & Bet 10\u00bd Juby.\n12: . . . 7 . . . 9.6\n13: . . . 8 . . . 8\nTh: . . . 9 . . . 3\n15: . . . 9 . . . 11\n16: . . . 10 . . . 8\u00bd\n17: . . . 11 . . . 6\n18: . . . 12 . . . 3\u00bd\n19: . . . 13 . . . .\n20: . . . 13 . . . 10\u00bd\n21: . . . 14 . . . 8\n22: . . . 15 . . . 6\u00bd\n23: . . . 16 . . . 4\n24: . . . 17 . . . 4 \u00be\n25: . . . 18 . . . .\n26: . . . 18 . . . 11\n27: . . . (19 . . . 10\n28: . . . 20 . . . 7\u00bd\n29: . . . 21 . . . 2\n30: . . . 21 . . . 10\u00bd\n31: . . . 22 . . . 9\n\n17 November 23 Bet 5 Juby.\n2: 24 . . . 2\u00bd\n3: 25 . . . .\n4: 25 . . . 9\n5: 26 . . . 3\n6: 26 . . . 10\n7: 27 . . . 2\n8: 28 . . . 3\n9: 28 . . . 10\n10: 29 . . . 3\n11: 29 . . . 8\n12: 30 . . . 2\n13: 32 . . . 6 or Better.\n\nEnconfrance of Dr. Cole about the Jacken\nat 6 feet high\n\ndr mije July 1779?\n\n234\n\n(blank page)\n\n[BLANK PAGE]",
+    "transcription_normalized": "Page 233\nAnother\nOctober: First Moon and Bet's nest.\n11th: Found Sump and Bet, 10\u00bd Juby.\n12th: [Found Sump and Bet], 7 [units], 9.6 Juby.\n13th: [Found Sump and Bet], 8 [units], 8 Juby.\nThursday: [Found Sump and Bet], 9 [units], 3 Juby.\n15th: [Found Sump and Bet], 9 [units], 11 Juby.\n16th: [Found Sump and Bet], 10 [units], 8\u00bd Juby.\n17th: [Found Sump and Bet], 11 [units], 6 Juby.\n18th: [Found Sump and Bet], 12 [units], 3\u00bd Juby.\n19th: [Found Sump and Bet], 13 [units], [no Juby recorded].\n20th: [Found Sump and Bet], 13 [units], 10\u00bd Juby.\n21st: [Found Sump and Bet], 14 [units], 8 Juby.\n22nd: [Found Sump and Bet], 15 [units], 6\u00bd Juby.\n23rd: [Found Sump and Bet], 16 [units], 4 Juby.\n24th: [Found Sump and Bet], 17 [units], 4\u00be Juby.\n25th: [Found Sump and Bet], 18 [units], [no Juby recorded].\n26th: [Found Sump and Bet], 18 [units], 11 Juby.\n27th: [Found Sump and Bet], 19 [units], 10 Juby.\n28th: [Found Sump and Bet], 20 [units], 7\u00bd Juby.\n29th: [Found Sump and Bet], 21 [units], 2 Juby.\n30th: [Found Sump and Bet], 21 [units], 10\u00bd Juby.\n31st: [Found Sump and Bet], 22 [units], 9 Juby.\n\nNovember 17th: 23 [units], Bet, 5 Juby.\nNovember 2nd: 24 [units], 2\u00bd Juby.\nNovember 3rd: 25 [units], [no Juby recorded].\nNovember 4th: 25 [units], 9 Juby.\nNovember 5th: 26 [units], 3 Juby.\nNovember 6th: 26 [units], 10 Juby.\nNovember 7th: 27 [units], 2 Juby.\nNovember 8th: 28 [units], 3 Juby.\nNovember 9th: 28 [units], 10 Juby.\nNovember 10th: 29 [units], 3 Juby.\nNovember 11th: 29 [units], 8 Juby.\nNovember 12th: 30 [units], 2 Juby.\nNovember 13th: 32 [units], 6 Juby or Better.\n\nEncounter with Dr. Cole about the Jacken at 6 feet high.\n\nDr. Mije, July 1779?\n\nPage 234\n\n(blank page)\n\n[BLANK PAGE]",
+    "people": [
+      {
+        "name": "Bet",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Sump",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Dr. Cole",
+        "role": "professional"
+      },
+      {
+        "name": "Dr. Mije",
+        "role": "professional"
+      }
+    ],
+    "geography": null,
+    "economy": {
+      "transactions": null,
+      "prices_of_goods": null,
+      "debts": null,
+      "wagers": null,
+      "production_records": [
+        {
+          "item": "Juby",
+          "quantities": [
+            10.5,
+            9.6,
+            8,
+            3,
+            11,
+            8.5,
+            6,
+            3.5,
+            10.5,
+            8,
+            6.5,
+            4,
+            4.75,
+            11,
+            10,
+            7.5,
+            2,
+            10.5,
+            9,
+            5,
+            2.5,
+            9,
+            3,
+            10,
+            2,
+            3,
+            10,
+            3,
+            8,
+            2,
+            6
+          ],
+          "notes": "Daily records of 'Juby' quantities, likely agricultural output or labor units, associated with enslaved individuals Bet and Sump."
+        }
+      ]
+    },
+    "weather": {
+      "lunar_observations": [
+        "Find Moon"
+      ],
+      "rainfall": null,
+      "storms": null,
+      "temperature_notes": null
+    },
+    "punishment": null,
+    "slavery": {
+      "general_notes": "Daily records of labor or output ('Juby') associated with enslaved individuals 'Bet' and 'Sump'.",
+      "slave_resistance": null,
+      "purchases": null
+    },
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11873957.pdf_78"
+  }
+]

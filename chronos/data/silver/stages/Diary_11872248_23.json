@@ -1,0 +1,63 @@
+[
+  {
+    "transcription_verbatim": "Plate, abraham, Johnie & Lyddie had to day\nM. & M. Moulds Went away to y. Savona this Morning\nWent a Letter to M. Henry huwit, by m. W.M. Mould, of yesterday,\nhus Date, He goes in y. dispatch Capt. Watt, P.M. with two C. Moulds.\nP.M. m. and Mrs Cope Went into y. Savona to Letto their\nReoves of m. & Mrs Moulds & Carried Corth from y. French Side into y.\nCattle Pins\nThe Cattle Boys have let Some of the Cattle Strong away\nEgypt now Sums very dull. However I had a Bottle of good\nAle at my Supper, Which I mixd With Sugor & Water & gooted\nSome Nutmeg over it: Roost Beef, Roost Turkey, Cold Tongue,\nChuse &c to my Supper. At Night Com Gibber\nTuesday 6th: Shot a Pair of Red legg'd Horsemen in y. 9th. Pond\nIn y. Morning m. & Mrs Cope Come home, but they first Son\nm. & m. Mould for England, aboard y. dispatch Capt. Watt, Who\nWas already got Without y. Muff (J. Phillis, alias Ugly, Wait on\nthem home; Nancy, Domfel, Josher, Tom, Dago, Ingal &c Come home.\n* gave Nancy a Whipping: Jessie Come home With a large Sore\nupon his Leg, Sums Corruptly Made, gave him a good Whipping:\nTookd a Cost Chain about his Neck, and Put him offter y. Cattle again.\n61",
+    "transcription_normalized": "Plate, Abraham, Johnie, and Lyddie had today. Mr. and Mrs. Moulds went away to the Savanna this morning. Sent a letter to Mr. Henry Hewitt, by Mr. W.M. Mould, of yesterday's date. He goes in the Dispatch, Captain Watt, this afternoon, with two C. Moulds. This afternoon, Mr. and Mrs. Cope went into the Savanna to relieve their duties/posts of Mr. and Mrs. Moulds and carried corn from the French Side into the Cattle Pens. The Cattle Boys have let some of the cattle stray away. Egypt now seems very dull. However, I had a bottle of good ale at my supper, which I mixed with sugar and water and grated some nutmeg over it: Roast beef, roast turkey, cold tongue, cheese, etc., for my supper. At night, Gibber came. Tuesday 6th: Shot a pair of red-legged horsemen (birds) in the 9th Pond. In the morning, Mr. and Mrs. Cope came home, but they first sent Mr. and Mrs. Mould for England, aboard the Dispatch, Captain Watt, who was already outside the mouth (of the harbor/reef). J. Phillis, alias Ugly, waited on them home; Nancy, Domfel, Josher, Tom, Dago, Ingal, etc., came home. Gave Nancy a whipping. Jessie came home with a large sore upon his leg, seems corruptly made (infected), gave him a good whipping. Took a heavy chain about his neck, and put him off to the cattle again.",
+    "people": {
+      "enslaved_people": [
+        "Plate",
+        "Abraham",
+        "Johnie",
+        "Lyddie",
+        "J. Phillis (alias Ugly)",
+        "Nancy",
+        "Domfel",
+        "Josher",
+        "Tom",
+        "Dago",
+        "Ingal",
+        "Gibber",
+        "Jessie",
+        "Cattle Boys"
+      ],
+      "white_overseers_owners": [
+        "M. & M. Moulds",
+        "M. Henry huwit",
+        "m. W.M. Mould",
+        "Capt. Watt",
+        "m. and Mrs Cope",
+        "two C. Moulds"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Savona",
+      "French Side",
+      "Cattle Pins",
+      "Egypt",
+      "9th. Pond",
+      "England",
+      "y. Muff"
+    ],
+    "economy": [
+      "Letter communication (business)",
+      "Carried Corth from y. French Side into y. Cattle Pins"
+    ],
+    "weather": null,
+    "punishment": [
+      "gave Nancy a Whipping",
+      "gave him [Jessie] a good Whipping",
+      "Tookd a Cost Chain about his Neck"
+    ],
+    "slavery": [
+      "Mentions of numerous enslaved individuals by name (Plate, Abraham, Johnie, Lyddie, J. Phillis, Nancy, Domfel, Josher, Tom, Dago, Ingal, Jessie, Gibber)",
+      "\"Cattle Boys\" (a group of enslaved laborers)",
+      "Punishments inflicted on enslaved people (whipping, chain)",
+      "Reassignment of labor: \"Put him offter y. Cattle again\""
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11872248.pdf_23"
+  }
+]

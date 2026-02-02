@@ -1,0 +1,57 @@
+[
+  {
+    "transcription_verbatim": "Thursday June 13th: 1771. & Compay\nD: & Negroes D:\nViewed the fence round\nJosh hide Provision ground &c.\n\nH.M. Rode to Sav: to Mr. Donht Tea with Mr. North\nAnd Hard Supper with Mr. Hayward, then rode home.\n\nPaid ombertond A bill for Scales he made mee: + For benaburg\nThaved 2 bills: + And Postage of a letter from Mr. May to Mr.\nHayward about our Negrow hire 2 bills.\n\nFriday 14th: X Compay D: & Negroes D: + Hot Bread a bill n\n\nFor Bread, Flouer, and\nStones tart, to Mr. Hamblet, Jenny, 14 bills\nWhich gave to Whib: - Nine - Abba, Sampl & Giff:\n\n+ Luacoo fatt John, young hoss, &c.\n\nRode into the Savanna, Called at Mr. Hughes, & returned the\nCond: May: for 1766. also left Some Lillie Seed for Mr. John\nScott, that I give him.\n\nThen rode to Mr. Howards, dined and Drank Tea there, Hether.\n\n107",
+    "transcription_normalized": "Thursday, June 13th, 1771. And Company\nDebit and Negroes Debit:\nViewed the fence around\nJosh's provision ground, etc.\n\nThis morning, rode to Savannah to Mr. Don's. Had tea with Mr. North\nand a hearty supper with Mr. Hayward, then rode home.\n\nPaid Pemberton a bill for scales he made me: plus for Osnaburg\nI had 2 bills: plus postage of a letter from Mr. May to Mr.\nHayward about our Negro hire, 2 bills.\n\nFriday, 14th: Company Debit and Negroes Debit: plus hot bread, a bill.\n\nFor bread, flour, and\nstone tart, to Mr. Hamblet. Jenny, 14 bills.\nWhich I gave to Whib: Nine, Abba, Sampl, and Giff:\n\nPlus Luacoo, fat John, young horse, etc.\n\nRode into the Savanna. Called at Mr. Hughes's and returned the\nconditions for May for 1766. Also left some lily seed for Mr. John\nScott, that I gave him.\n\nThen rode to Mr. Howard's, dined and drank tea there, together.\n\n107",
+    "people": {
+      "enslaved_people": [
+        "Whib",
+        "Nine",
+        "Abba",
+        "Sampl",
+        "Giff",
+        "Luacoo",
+        "John"
+      ],
+      "white_overseers_owners": [
+        "Mr. Don",
+        "Mr. North",
+        "Mr. Hayward",
+        "Pemberton",
+        "Mr. May",
+        "Mr. Hamblet",
+        "Jenny",
+        "Mr. Hughes",
+        "Mr. John Scott",
+        "Mr. Howard"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Savannah",
+      "Josh's Provision ground",
+      "Savanna"
+    ],
+    "economy": [
+      "Paid Pemberton a bill for scales",
+      "Paid for Osnaburg",
+      "Received 2 bills (unspecified)",
+      "Paid postage of a letter (2 bills)",
+      "Negro hire",
+      "Paid a bill for hot bread",
+      "Paid 14 bills to Mr. Hamblet for bread, flour, and stone tart"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Negroes D:",
+      "Negrow hire",
+      "Negroes D:",
+      "Distribution of goods to enslaved people (Whib, Nine, Abba, Sampl, Giff, Luacoo, John)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 10,
+    "entry_id": "Diary_11864880.pdf_36"
+  }
+]

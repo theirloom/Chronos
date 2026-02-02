@@ -1,0 +1,67 @@
+[
+  {
+    "transcription_verbatim": "Saturday October 4th 1793. & Negroes I gave them\nthe afternoon.\nJos. Doret d. Paid him 30 bits for Bobe Work & finishing.\nMr. Lincoln have mind to get first wine, bought up & hunted\nout for the first time.\n\nIn the Morning Mr. Th. Anderson came over, & I sold\nhim my other 26 in Number, at D. 10 a head, round\nto be paid in bills next July. He had his bond to take them.\nFor Ihned a bit. & Ud. for French Wine a bit \u2013 1336.\n+ J.M. & that & I sold Mr. Dobson 3 of them.\nMr. Wilson came over & Staid the Evening. Half gallon Wine\nRecd. for Chocolate 6 bits = 146 bits sold.\nSunday 5th: & for G. Holman, 6 bits. The Weather has a very\nSuspicious look.\nI owed Mr. R. Polly 12 bits till Sunday 26th. Corrett.\n181",
+    "transcription_normalized": "Saturday October 4th, 1793. I gave the Negroes the afternoon off.\nJoseph Doret, deceased. Paid him 30 bits for 'Bobe Work' and finishing.\nMr. Lincoln had a mind to get the first wine, bought up and hunted out for the first time.\n\nIn the morning, Mr. Thomas Anderson came over, and I sold him my other 26 [enslaved people] in number, at 10 dollars a head, approximately, to be paid in bills next July. He had his bond to take them.\nFor 'Ihned' a bit. And 'Ud' for French Wine a bit \u2013 1336.\nPlus J.M. and that, and I sold Mr. Dobson 3 of them.\nMr. Wilson came over and stayed the evening. Half gallon of wine.\nReceived for Chocolate 6 bits, which made a total of 146 bits sold.\nSunday 5th: And for G. Holman, 6 bits. The weather has a very suspicious look.\nI owed Mr. R. Polly 12 bits until Sunday 26th. Correct.\n[Page number] 181",
+    "people": {
+      "enslaved_people": [
+        "Negroes",
+        "26 in Number",
+        "3 of them"
+      ],
+      "white_overseers_owners": [
+        "Jos. Doret",
+        "Mr. Lincoln",
+        "Mr. Th. Anderson",
+        "Mr. Dobson",
+        "Mr. Wilson",
+        "G. Holman",
+        "Mr. R. Polly"
+      ],
+      "family": null
+    },
+    "geography": null,
+    "economy": {
+      "transactions": [
+        "Paid Jos. Doret 30 bits for Bobe Work & finishing",
+        "Sold 26 enslaved people to Mr. Th. Anderson at D. 10 a head, to be paid in bills next July",
+        "Sold 3 enslaved people to Mr. Dobson",
+        "Recd. for Chocolate 6 bits",
+        "146 bits sold (total)",
+        "Paid G. Holman 6 bits"
+      ],
+      "prices": [
+        "30 bits for Bobe Work & finishing",
+        "D. 10 a head (for enslaved people)",
+        "6 bits for Chocolate",
+        "6 bits for G. Holman"
+      ],
+      "debts": [
+        "Owed Mr. R. Polly 12 bits till Sunday 26th"
+      ],
+      "wagers": null
+    },
+    "weather": "The Weather has a very Suspicious look.",
+    "punishment": null,
+    "slavery": "Negroes were given the afternoon off. Thomas Thistlewood sold 26 enslaved people to Mr. Th. Anderson for 10 dollars a head, with payment due in bills next July, and Anderson provided a bond. Thistlewood also sold 3 enslaved people to Mr. Dobson.",
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11875017.pdf_31"
+  },
+  {
+    "transcription_verbatim": ". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+    "transcription_normalized": ". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+    "people": null,
+    "geography": null,
+    "economy": null,
+    "weather": null,
+    "punishment": null,
+    "slavery": null,
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 2,
+    "entry_id": "Diary_11875017.pdf_31"
+  }
+]

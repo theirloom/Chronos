@@ -1,0 +1,100 @@
+[
+  {
+    "transcription_verbatim": null,
+    "transcription_normalized": null,
+    "people": null,
+    "geography": null,
+    "economy": null,
+    "weather": null,
+    "punishment": null,
+    "slavery": null,
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 1,
+    "entry_id": "Diary_11998629.pdf_109"
+  },
+  {
+    "transcription_verbatim": "326.\nCh: Holm, as the Kings, Attorney was instructed to\nAccordingly Went to Tod: la More, and Was before the grand\nJury to prove m: Cox Property to temporary\na Still Hound also against.",
+    "transcription_normalized": "326.\nCharles Holm, as the King's Attorney, was instructed to. Accordingly, [he] went to Tod: la More, and was before the grand jury to prove Mr. Cox's property to a temporary still hound, also against [an unnamed party/charge].",
+    "people": [
+      {
+        "name": "Ch: Holm",
+        "role": "King's Attorney"
+      },
+      {
+        "name": "m: Cox",
+        "role": "Property owner"
+      }
+    ],
+    "geography": [
+      "Tod: la More"
+    ],
+    "economy": [
+      "Legal dispute over property (a still hound)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": null,
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 2,
+    "entry_id": "Diary_11998629.pdf_109"
+  },
+  {
+    "transcription_verbatim": "Saturday 29th: Octobr: 1764. Continued. + Took a dose of Salt this\nMorning, Workd me very Well. V: F: that a Cost & 2 Swine.\nOur White man, horny bor got the ague & Fever.\n2: Still at home, Moking Huble Post yeart Thank-ye.\nSunday 30th: gave out Victualls.\n*bm Fwise he got.\n# J: F: that a 1/2: Grey ducks: and 2 fowls.\n+\nMonday 31st: Hinden, Jno, and I other hand, fetching out\nthe pudding, and bringing it in finute old Conoe unto ye: Still\nD.M. had it had home.\n\nFor a Bottle of Swut oil 6 Still: 2 a Florme Stork.\nEmployd Cutting Caper Wood as last Week: London moking home.\n* Im of m: hoywood, Nigroes upon the Wood\nJack, George, Will, Mitt & Jolly at Work in our Field, Vizah Jom\nin pl. Pothroche. horny Throphine, Morina & 327\nMr. John horny, his Wife, & one Miss Jolly Jom at Pothfield.",
+    "transcription_normalized": "Saturday, 29th October 1764. Continued. Took a dose of salt this morning, it worked me very well. V.F. [reported] that a cost and 2 swine.\nOur white man, Hornybor, got the ague and fever.\nTwo [people] still at home, making humble post-year thank-you.\nSunday, 30th: Gave out victuals.\nFurthermore, he got.\nJ.F. [reported] that a half-dozen grey ducks and 2 fowls.\nMonday, 31st: Hinden, John, and another hand, fetching out the pudding, and bringing it in a fine old canoe unto the still. D.M. had it at home.\n\nFor a bottle of sweet oil: 6 shillings, 2 pence a Florme Stork.\nEmployed cutting Caper Wood as last week. London making his way home.\nItem: of Mr. Hoywood's Negroes upon the wood.\nJack, George, Will, Mitt, and Jolly at work in our field, namely Jom in plot Pothroche. Horny Throphine, Morina, and [page number] 327.\nMr. John Horny, his wife, and one Miss Jolly Jom at Pothfield.",
+    "people": {
+      "enslaved_people": [
+        "Hinden",
+        "Jno (John)",
+        "London",
+        "Jack",
+        "George",
+        "Will",
+        "Mitt",
+        "Jolly",
+        "horny Throphine (Throphine)",
+        "Morina"
+      ],
+      "white_overseers_owners": [
+        "Thomas Thistlewood (implied 'I')",
+        "horny bor (Hornybor)",
+        "V.F.",
+        "J.F.",
+        "D.M.",
+        "Mr. Hoywood",
+        "Mr. John horny (Horny)",
+        "Mr. John horny's Wife",
+        "Miss Jolly Jom"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Pothroche (field)",
+      "Pothfield (field)",
+      "the Wood"
+    ],
+    "economy": [
+      "Cost & 2 Swine (transaction/goods)",
+      "1/2: Grey ducks: and 2 fowls (goods obtained)",
+      "For a Bottle of Swut oil 6 Still: 2 a Florme Stork (price of sweet oil: 6 shillings, 2 pence per Florme Stork)",
+      "gave out Victualls (distribution of provisions)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Labor: Hinden, Jno, and another hand fetching out pudding and bringing it in a canoe.",
+      "Labor: Employed cutting Caper Wood; London making his way home.",
+      "Labor: Mr. Hoywood's Negroes upon the Wood.",
+      "Labor: Jack, George, Will, Mitt, and Jolly at work in our field, Jom in Pothroche, along with Horny Throphine and Morina.",
+      "Provisioning: Gave out victuals."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 4,
+    "entry_id": "Diary_11998629.pdf_109"
+  }
+]

@@ -1,0 +1,180 @@
+[
+  {
+    "transcription_verbatim": "1774 Hits mode of Sundries.\nFrendh Oions\n250 bits\nKidney beans\n170\nLima beans\n2\nTurnips\n96\nCabbage\n27\n565\nWater Melons\n5\nJardin hole\n6\nDinder\n2\nMelongens\n3\nHarbedos Cherries\n4\nGoose\n102\n4\nFish\n30\n535\nMutton\n150\nTool. 8\n96\nTurnips\n92\n227\nDucks\n30\n1613 bits\nEggs\n9\n\u00a350.1.1\u00bd\n\n217\n\nBought Corn 176 bits worth (P. Turkeys 96\n(ducks - 30\nEggs - 9\n227 bits\n19/6\n51 bits gone.\n\nBeside (killed) 1 young Cock.\n4 Hens.\n3 Turkey Cock.\n4 Quail Moravia Feathers.\n5 End Turtle, but Flesh I bought.\n\n218\n\n219\n\nyealing Cows to one\n214\n35\n35",
+    "transcription_normalized": "1774 Account of Sundries.\nFrench Onions\n250 bits\nKidney beans\n170\nLima beans\n2\nTurnips\n96\nCabbage\n27\n565\nWater Melons\n5\nGarden hole [item]\n6\nDinder [item]\n2\nMelongenes [eggplants]\n3\nBarbados Cherries\n4\nGoose\n102\n4\nFish\n30\n535\nMutton\n150\nTool [item] 8\n96\nTurnips\n92\n227\nDucks\n30\n1613 bits\nEggs\n9\n\u00a350, 1 shilling, 1 and a half pence.\n\n217\n\nBought Corn worth 176 bits. (Paid for Turkeys 96, ducks 30, Eggs 9, totaling 227 bits, which is 19 shillings and 6 pence). 51 bits are gone.\n\nBesides, killed 1 young Cock, 4 Hens, 3 Turkey Cocks. 4 Quail Moravia Feathers. 5 pieces of Turtle meat, but the flesh I bought.\n\n218\n\n219\n\nCalving Cows, one.\n214\n35\n35",
+    "people": null,
+    "geography": null,
+    "economy": {
+      "items_and_quantities_values": [
+        {
+          "item": "French Onions",
+          "value": "250 bits"
+        },
+        {
+          "item": "Kidney beans",
+          "value": "170"
+        },
+        {
+          "item": "Lima beans",
+          "value": "2"
+        },
+        {
+          "item": "Turnips",
+          "value": "96"
+        },
+        {
+          "item": "Cabbage",
+          "value": "27"
+        },
+        {
+          "item": "Water Melons",
+          "value": "5"
+        },
+        {
+          "item": "Jardin hole [item]",
+          "value": "6"
+        },
+        {
+          "item": "Dinder [item]",
+          "value": "2"
+        },
+        {
+          "item": "Melongenes [eggplants]",
+          "value": "3"
+        },
+        {
+          "item": "Barbados Cherries",
+          "value": "4"
+        },
+        {
+          "item": "Goose",
+          "value": "102"
+        },
+        {
+          "item": "Fish",
+          "value": "30"
+        },
+        {
+          "item": "Mutton",
+          "value": "150"
+        },
+        {
+          "item": "Tool [item]",
+          "value": "8"
+        },
+        {
+          "item": "Turnips",
+          "value": "92"
+        },
+        {
+          "item": "Ducks",
+          "value": "30"
+        },
+        {
+          "item": "Eggs",
+          "value": "9"
+        },
+        {
+          "item": "Corn",
+          "value": "176 bits worth"
+        },
+        {
+          "item": "Turkeys",
+          "value": "96 (paid for)"
+        },
+        {
+          "item": "Ducks",
+          "value": "30 (paid for)"
+        },
+        {
+          "item": "Eggs",
+          "value": "9 (paid for)"
+        },
+        {
+          "item": "Young Cock",
+          "value": "1 (killed)"
+        },
+        {
+          "item": "Hens",
+          "value": "4 (killed)"
+        },
+        {
+          "item": "Turkey Cocks",
+          "value": "3 (killed)"
+        },
+        {
+          "item": "Quail Moravia Feathers",
+          "value": "4"
+        },
+        {
+          "item": "Turtle",
+          "value": "5 (pieces, flesh bought)"
+        },
+        {
+          "item": "Calving Cows",
+          "value": "1"
+        }
+      ],
+      "monetary_values_totals": [
+        {
+          "description": "Subtotal",
+          "value": "565"
+        },
+        {
+          "description": "Subtotal",
+          "value": "535"
+        },
+        {
+          "description": "Subtotal",
+          "value": "227"
+        },
+        {
+          "description": "Grand total",
+          "value": "1613 bits"
+        },
+        {
+          "description": "Monetary value",
+          "value": "\u00a350.1.1\u00bd"
+        },
+        {
+          "description": "Subtotal for corn/poultry purchase",
+          "value": "227 bits"
+        },
+        {
+          "description": "Monetary value",
+          "value": "19/6"
+        },
+        {
+          "description": "Amount gone",
+          "value": "51 bits"
+        },
+        {
+          "description": "Associated with calving cows",
+          "value": "214"
+        },
+        {
+          "description": "Associated with calving cows",
+          "value": "35"
+        },
+        {
+          "description": "Associated with calving cows",
+          "value": "35"
+        }
+      ],
+      "transactions": [
+        "Bought Corn",
+        "Paid for Turkeys, ducks, eggs",
+        "Bought Turtle flesh",
+        "Killed 1 young Cock, 4 Hens, 3 Turkey Cocks"
+      ]
+    },
+    "weather": null,
+    "punishment": null,
+    "slavery": null,
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_12045829.pdf_73"
+  }
+]

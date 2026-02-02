@@ -1,0 +1,61 @@
+[
+  {
+    "transcription_verbatim": "63\nFriday 24: About 24 Casks in fr. Fride: (Contr\n(Cider) topping One top: + (Josephie in fr. Boiling house.\nCooper as usual of Cider.\nMan of a Cisten & Att a Cisten.\nsaid Negroes as before & mending D:o:\n* Much as usual at school at John D:o:\nto go. Cooper to Savanna la Mar. To m: North for a Bench of\nLime, with one 3 yds of black Ribbon 6 Gills.\nTo m: Clark Walker for the Tables of Giljoy, Corrected, improved,\nenlarged; and adorned with over 70 Casks neatly engraved. 2000 1779.\n2. Lime. 4 Gills. a Second hand one, As late m: Richard Groestly.\nDelivered the Letter to m: John Davis, and m: Samuel Lee\nm: Frig 16th Inst.\nRode home to Dinner; m: Carpenter dined with me, he is going\nto live with m: John Williams at the Old Hope.\nJ.M. Wood 54 Gills of Sugar into the Curing house = 570 Gills.\nUsd. Freash, now Commonly goes a fishing with J. Jardin.\n\n64",
+    "transcription_normalized": "Friday 24: About 24 casks from Friday. (Contract)\n(Cider) topping one top. Josephie in the Boiling house.\nCooper as usual, working with cider.\nMan of a cistern and Att a cistern.\nSaid Negroes as before and mending ditto.\nMuch as usual at school at John's.\nCooper to go to Savanna la Mar. To Mr. North for a bench of lime, with one 3 yards of black ribbon, 6 gills.\nTo Mr. Clark Walker for the Tables of Giljoy, corrected, improved, enlarged; and adorned with over 70 casks neatly engraved. 2000 [copies/items] 1779.\n2. Lime. 4 gills. A second-hand one, as late Mr. Richard Groestly.\nDelivered the letter to Mr. John Davis, and Mr. Samuel Lee, Mr. Frig, 16th instant.\nRode home to dinner; Mr. Carpenter dined with me, he is going to live with Mr. John Williams at the Old Hope.\nJ.M. Wood: 54 gills of sugar into the Curing house = 570 gills.\nUsed Fresh, now commonly goes a fishing with J. Jardin.",
+    "people": {
+      "enslaved_people": [
+        "Josephie",
+        "Cooper",
+        "Man",
+        "Att",
+        "John D:o:",
+        "Freash"
+      ],
+      "white_overseers_owners": [
+        "m: North",
+        "m: Clark Walker",
+        "m: Richard Groestly",
+        "m: John Davis",
+        "m: Samuel Lee",
+        "m: Frig",
+        "m: Carpenter",
+        "m: John Williams",
+        "J.M. Wood",
+        "J. Jardin"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Boiling house",
+      "Savanna la Mar",
+      "Old Hope",
+      "Curing house"
+    ],
+    "economy": [
+      "24 Casks (of Cider)",
+      "Bench of Lime",
+      "3 yds of black Ribbon 6 Gills",
+      "Tables of Giljoy (publication)",
+      "2000 (quantity of publication)",
+      "Lime 4 Gills",
+      "54 Gills of Sugar",
+      "570 Gills (total sugar)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Josephie in fr. Boiling house.",
+      "Cooper as usual of Cider.",
+      "Man of a Cisten & Att a Cisten.",
+      "said Negroes as before & mending D:o:",
+      "John D:o: at school.",
+      "Cooper to Savanna la Mar.",
+      "Usd. Freash, now Commonly goes a fishing with J. Jardin."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11998629.pdf_22"
+  }
+]

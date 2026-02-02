@@ -1,0 +1,170 @@
+[
+  {
+    "transcription_verbatim": "April 1789 Joseph Williams, and his Wife, Find hose\nDiging out of Old Coming house, Duell for Planting. Supplying\ngone Little Mimber, a Thus hoe, London, Chodman, thest hoe, on\nWednesday 15:th: Timpfd Supplying of: Old Negroe gooing\nabout 9. a.m. Began to hole, of: Old Coming house, Duell",
+    "transcription_normalized": "April 1789. Joseph Williams and his wife, at Findhouse, were digging out of Old Coming House, Duell, for planting. Those supplying/working included Little Mimber, Thus (with a hoe), London, Chodman, and Thest (with a hoe). On Wednesday the 15th, [Timpfd - possibly a person or location] was supplying an Old Negro, who began to dig holes at Old Coming House, Duell, around 9 a.m.",
+    "people": [
+      {
+        "name": "Joseph Williams",
+        "role": "white overseer/owner"
+      },
+      {
+        "name": "Joseph Williams's Wife",
+        "role": "white overseer/owner"
+      },
+      {
+        "name": "Little Mimber",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Thus",
+        "role": "enslaved person"
+      },
+      {
+        "name": "London",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Chodman",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Thest",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Old Negroe",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Timpfd",
+        "role": "ambiguous (possibly a person or group responsible for supplying labor)"
+      }
+    ],
+    "geography": [
+      "Find hose (Findhouse)",
+      "Old Coming house (Old Coming House)",
+      "Duell"
+    ],
+    "economy": null,
+    "weather": null,
+    "punishment": null,
+    "slavery": "The text details the forced labor of enslaved people (Little Mimber, Thus, London, Chodman, Thest, Old Negroe) under the direction of Joseph Williams and his wife. Their tasks include digging and preparing land for planting.",
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11874023.pdf_27"
+  },
+  {
+    "transcription_verbatim": "Bittle Justhe and the Joshua Negroes, Bending the old Negroes & Josephs Corner.\n89th\nEper and Johnnie, went with a Cart / or Cottle in it / to Mr. Wm. Tomlinsons\nSon: in the Savanna for Bullstone Shingles, viz: at Thorofare.\nMr. Williams / Jo: Williams / Wife / Son. She is informed that Ivory Futh\nin England, are immediately got on y: Place off one drown, that the\ngum grows So is as it was then from, &e Willy Wistills Sind to hove one.\n\nSunday 20: Employed holing as yesterday. (Little Justhe & gong as before.\nThe Cooper, hewing the Shingles, viz: yesterday, for Nailing.\nMason Justhe, hewing the Still: Pers & Townsy, loading him.\n\nFinished of Stilling, yt 20th: Cotton yielded 19 Joists of low Pines.\n*Hafts Elijah that Sent for Mr. Mason, Sent him one Canoe to Carry\nit on Board, & 441: on Yellow. *Westly Signed, Edward Hopper.\n\nNo. gauge Wonth M\n23. 18. 92. 7. 85\n24. 19. 102. 9. 93",
+    "transcription_normalized": "Bittle Justhe and the Joshua Negroes, bending the old Negroes and Joseph's Corner.\nEper and Johnnie went with a cart (or Cottle in it) to Mr. William Tomlinson's son in the Savanna for Bullstone Shingles, specifically at Thorofare.\nMr. Williams (Joseph Williams) wife and son. She is informed that ivory tusks in England are immediately obtained from the place of one drowned [animal], that the gum grows as it was then from, and Willy Wistills signed to have one.\n\nSunday 20: Employed holing as yesterday. (Little Justhe and [going/gang] as before.\nThe Cooper, hewing the shingles, specifically yesterday, for nailing.\nMason Justhe, hewing the still; Pers and Townsy, loading him.\n\nFinished of stilling, that 20th. Cotton yielded 19 joists of low pines.\nAfter Elijah, who sent for Mr. Mason, sent him one canoe to carry it on board, and 441 [units] on Yellow. Westly signed, Edward Hopper.\n\nNumber, gauge, [unclear, possibly 'Weight' or 'Width'], M\n23. 18. 92. 7. 85\n24. 19. 102. 9. 93",
+    "people": {
+      "enslaved_people": [
+        "Bittle Justhe",
+        "Joshua Negroes",
+        "old Negroes",
+        "Eper",
+        "Johnnie",
+        "Little Justhe",
+        "The Cooper",
+        "Mason Justhe",
+        "Pers",
+        "Townsy",
+        "Elijah"
+      ],
+      "white_overseers_owners": [
+        "Mr. Wm. Tomlinson's Son",
+        "Mr. Williams (Jo: Williams)",
+        "Mr. Williams' Wife",
+        "Mr. Williams' Son",
+        "Willy Wistills",
+        "Mr. Mason",
+        "Westly",
+        "Edward Hopper"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Josephs Corner",
+      "Savanna",
+      "Thorofare",
+      "England"
+    ],
+    "economy": [
+      "Bullstone Shingles (goods acquired)",
+      "Cotton yielded 19 Joists of low Pines (production/yield, though the unit for cotton is unusual)",
+      "Canoe (used for transport)",
+      "441: on Yellow (quantity of goods/material)",
+      "Numerical data (23. 18. 92. 7. 85, 24. 19. 102. 9. 93 - likely measurements or accounts)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Enslaved people (Bittle Justhe, Joshua Negroes, old Negroes) engaged in labor ('Bending')",
+      "Enslaved people (Eper, Johnnie) performing transport tasks with a cart",
+      "Enslaved people ('Little Justhe') employed in 'holing'",
+      "Enslaved person ('The Cooper') skilled in 'hewing the Shingles'",
+      "Enslaved person ('Mason Justhe') skilled in 'hewing the Still'",
+      "Enslaved people (Pers, Townsy) performing labor ('loading him')",
+      "Enslaved person (Elijah) involved in sending for a white individual and transporting goods by canoe"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": [
+      "Mention of 'Sunday 20:' indicating the day of the week, but no specific religious activities."
+    ],
+    "chunk_id": 1,
+    "entry_id": "Diary_11874023.pdf_27"
+  },
+  {
+    "transcription_verbatim": "25. 20. 100. 10. 90\n26. 21. 113. 10. 103\n27. 22. 100. 5. 95\n28. 23. 99. 5. 94\n29. 24. 103. 5. 98\n30. 25. 109. 5. 104\n762 Mts: equals 24847. gells. 97th: y: 25 Mts:\n12/54 gells. Deduct for y: 50th: Cent\n2362. at 14/2 = 142: 14: 5\n\n*Thomshry Come to the Work with y: Cooper.\nSaturday 21: A.M. Finishe'd holing the old Casing house, Pines. P.M.\nMonday in y: Place. The Cooper as yesterday.\n\nMason Justhe hewing y: Still. Pers & Townsy loading finished.\n80",
+    "transcription_normalized": "25. 20. 100. 10. 90\n26. 21. 113. 10. 103\n27. 22. 100. 5. 95\n28. 23. 99. 5. 94\n29. 24. 103. 5. 98\n30. 25. 109. 5. 104\n762 Mounts equals 24847 gills. 97th: the 25 Mounts:\n12/54 gills. Deduct for the 50th percent\n2362. at 14 shillings and 2 pence = 142 pounds, 14 shillings, and 5 pence.\n\nThomshry came to the work with the Cooper.\nSaturday 21: A.M. Finished holing the old Casing house, Pines. P.M. Monday in the Place. The Cooper as yesterday.\n\nMason Justhe hewing the Still. Pers and Townsy loading finished.\n80",
+    "people": [
+      {
+        "name": "Thomshry",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Cooper",
+        "role": "enslaved person or artisan"
+      },
+      {
+        "name": "Mason Justhe",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Pers",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Townsy",
+        "role": "enslaved person"
+      }
+    ],
+    "geography": [
+      "old Casing house",
+      "Pines",
+      "the Place"
+    ],
+    "economy": [
+      "762 Mts: equals 24847. gells.",
+      "97th: y: 25 Mts:",
+      "12/54 gells.",
+      "Deduct for y: 50th: Cent",
+      "2362. at 14/2 = 142: 14: 5"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Thomshry Come to the Work with y: Cooper.",
+      "Finishe'd holing the old Casing house, Pines.",
+      "Mason Justhe hewing y: Still.",
+      "Pers & Townsy loading finished."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 2,
+    "entry_id": "Diary_11874023.pdf_27"
+  }
+]

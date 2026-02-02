@@ -1,0 +1,56 @@
+[
+  {
+    "transcription_verbatim": "Monday 27th X gave my Negroe 5.0 it is said those Negroe's Will not turn in there be (Cider Good n thrist roser. it is supposed the mile is offensive to them; the young Cedars whom they that at have an in toloratte Stinch. (See Tolley.) X.m. Tolley Colom Was Married Some Weeks ago to a Relation of James Whites. X to Night in Whiting m. Elliot. Tuesday 28th X. Godwood at Negroes toiling the Matter to the town Well off the Boys John X Negroe Comen leaning of his ground over the causeway. Sent in 2 Tolley of Cocoa Chocolate. X.M. Mode to fill a Will of 5.0 each for Sally & had some roser removed. Delivered to W.m. on 9th a Will of 5.0 each for Sally & Mary at 4.0 oClock in the Buthorf Piazza before I.M. by in.",
+    "transcription_normalized": "Monday 27th, I gave my Negro 5 shillings. It is said those Negroes will not turn in there [to drink?] (Cider, good and thirst-quenching roser). It is supposed the smell is offensive to them; the young Cedars, whom they [refer to?], have an intolerable stench. (See Mr. Tolley.) Mr. Tolley Colom was married some weeks ago to a relation of James White's. I [was] to-night in Whiting, Mr. Elliot. Tuesday 28th, I [was at] Godwood. Negroes toiling the matter to the town well off. The boys, John, a Negro, commonly leaning on his ground over the causeway. Sent in 2 [units] of cocoa chocolate. Mr. Mode to fill a will of 5 shillings each for Sally and had some roser removed. Delivered to William on the 9th a will of 5 shillings each for Sally and Mary at 4 o'clock in the Buthorf Piazza before I.M. by Mr. In.",
+    "people": {
+      "enslaved_people": [
+        "my Negroe",
+        "those Negroe's",
+        "John"
+      ],
+      "white_overseers_owners": [
+        "X (Thomas Thistlewood)",
+        "Tolley",
+        "Tolley Colom",
+        "James Whites",
+        "m. Elliot (Mr. Elliot)",
+        "Godwood",
+        "X.M. Mode (Mr. Mode)",
+        "Sally",
+        "W.m. (William)",
+        "Mary",
+        "I.M.",
+        "in. (Mr. In.)"
+      ],
+      "family": []
+    },
+    "geography": [
+      "Whiting",
+      "Godwood",
+      "the town Well",
+      "causeway",
+      "Buthorf Piazza"
+    ],
+    "economy": [
+      "gave my Negroe 5.0 (5 shillings)",
+      "2 Tolley of Cocoa Chocolate",
+      "Will of 5.0 each for Sally & Mary (5 shillings each)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Mentions of enslaved people ('my Negroe', 'those Negroe's', 'Negroes', 'John')",
+      "Enslaved people 'toiling the Matter'",
+      "Possible resistance or refusal by enslaved people: 'those Negroe's Will not turn in there be (Cider Good n thrist roser. it is supposed the mile is offensive to them; the young Cedars whom they that at have an in toloratte Stinch.'"
+    ],
+    "sex_and_sexuality": [
+      "Tolley Colom Was Married Some Weeks ago"
+    ],
+    "family_matters": [
+      "a Relation of James Whites"
+    ],
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_12045829.pdf_70"
+  }
+]

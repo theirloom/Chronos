@@ -1,0 +1,113 @@
+[
+  {
+    "transcription_verbatim": "Saturday 22: June 1765. Lincoln Pht a Whistling Jack.\nHorton as usual. & Jago drawing Ingwing. & Stuck in ye. garden.\nDining the Hoopsia Juice. & gave the P. for the afternoon.\n+ W.M. Com. Fuel, Sugar, & flower in Gordi: Comst: gave D: 2 Jitts.\n+ Started 2 That Yours & Ring Schemes in ye. Garden.\n\n10 food of Dong led out equally, 74 food, led out\nthe Bush, 371 food, upon the Cimento-Sue & Juice, 41 food upon\nthe Anabaptist Juice, & 412 food, in all.\n\nJut: # George Williams 1/9 of \u00a376. in full for Mr.\nCom: Hayward, Order. Mr. Williams dined here.\n# for J: Tommy Lincoln, Pht a Whistling Jack.\nMr. M. rode over to Paradise, dined, Soon returnd.\n\nSunday 23: Mr. Hartnoll gone into the Savanna, Shorry\nMr. Hayward dined with me.\n+ The Hither Julia Tryed the Chappies.\n151\n\n* Whitten Julia Croyed Sie\nto Mr. Goale looks 6. Whitten & Rabby\nDick, Because rongd\nG.M. & rode to\nright\ngood Dick & Stilly.",
+    "transcription_normalized": "Saturday 22: June 1765. Lincoln bought a Whistling Jack.\nHorton as usual, and Jago drawing Ingwing, and Stuck in the garden.\nDining on the Hoopsia Juice, and gave the provision for the afternoon.\nW.M. commissioned fuel, sugar, and flour from Gordian's Comestibles; gave [someone] 2 Jitties.\nStarted 2 That Yours and Ring Schemes in the Garden.\n\n10 loads of dung led out equally, 74 loads led out to the Bush, 371 loads upon the Cement-Sue and Juice, 41 loads upon the Anabaptist Juice, and 412 loads in all.\n\nJune: George Williams [paid] 1/9 of \u00a376. in full for Mr. Commission Hayward's Order. Mr. Williams dined here.\nFor J: Tommy Lincoln, bought a Whistling Jack.\nMr. M. rode over to Paradise, dined, [and] soon returned.\n\nSunday 23: Mr. Hartnoll gone into the Savanna. Shortly, Mr. Hayward dined with me.\nThe Hither Julia tried the chappies.\n\nWhitten Julia cried out to Mr. Goale, who observed/administered 6 [lashes/punishment]. Whitten and Rabby Dick, because they wronged G.M., and [someone] rode to correct good Dick and Stilly.",
+    "people": {
+      "enslaved": [
+        "Lincoln (Whistling Jack)",
+        "Horton",
+        "Jago",
+        "Stuck",
+        "J: Tommy Lincoln (Whistling Jack)",
+        "Whitten Julia",
+        "Whitten",
+        "Rabby Dick",
+        "good Dick",
+        "Stilly",
+        "The Hither Julia"
+      ],
+      "white_overseers_owners": [
+        "W.M.",
+        "George Williams",
+        "Mr. Com: Hayward",
+        "Mr. M.",
+        "Mr. Hartnoll",
+        "Mr. Goale",
+        "G.M."
+      ],
+      "family": null
+    },
+    "geography": [
+      "Garden",
+      "Bush",
+      "Cimento-Sue",
+      "Anabaptist Juice",
+      "Paradise",
+      "Savanna"
+    ],
+    "economy": [
+      "Purchase of Lincoln (a Whistling Jack)",
+      "Commission of Fuel, Sugar, & Flour from Gordian's Comestibles",
+      "Payment of 2 Jitties",
+      "Payment to George Williams of 1/9 of \u00a376 for Mr. Com: Hayward's Order",
+      "Purchase of J: Tommy Lincoln (a Whistling Jack)"
+    ],
+    "weather": null,
+    "punishment": [
+      "Whitten Julia cried out to Mr. Goale, who observed/administered 6 [lashes/punishment] to Whitten and Rabby Dick for wronging G.M."
+    ],
+    "slavery": [
+      "Purchase of enslaved person 'Lincoln' (a Whistling Jack)",
+      "Enslaved people (Horton, Jago, Stuck) engaged in daily tasks (drawing Ingwing, working in the garden)",
+      "Enslaved labor involved in leading out dung (manure) to various fields (Bush, Cimento-Sue & Juice, Anabaptist Juice)",
+      "Purchase of enslaved person 'J: Tommy Lincoln' (a Whistling Jack)",
+      "Enslaved person 'The Hither Julia' tried the 'chappies' (likely young enslaved people or animals)",
+      "Enslaved people 'Whitten' and 'Rabby Dick' were punished for 'wronging G.M.'"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_12013702.pdf_51"
+  },
+  {
+    "transcription_verbatim": "Cudjoe.",
+    "transcription_normalized": "Cudjoe.",
+    "people": [
+      {
+        "name": "Cudjoe",
+        "role": "enslaved person"
+      }
+    ],
+    "geography": null,
+    "economy": null,
+    "weather": null,
+    "punishment": null,
+    "slavery": "The mention of 'Cudjoe' is indicative of the presence of enslaved people, as this was a common name given to enslaved men in the Caribbean.",
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 2,
+    "entry_id": "Diary_12013702.pdf_51"
+  },
+  {
+    "transcription_verbatim": null,
+    "transcription_normalized": null,
+    "people": [],
+    "geography": [],
+    "economy": [],
+    "weather": [],
+    "punishment": [],
+    "slavery": [],
+    "sex_and_sexuality": [],
+    "family_matters": [],
+    "religion": [],
+    "chunk_id": 3,
+    "entry_id": "Diary_12013702.pdf_51"
+  },
+  {
+    "transcription_verbatim": null,
+    "transcription_normalized": null,
+    "people": null,
+    "geography": null,
+    "economy": null,
+    "weather": null,
+    "punishment": null,
+    "slavery": null,
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 4,
+    "entry_id": "Diary_12013702.pdf_51"
+  }
+]

@@ -1,0 +1,120 @@
+[
+  {
+    "transcription_verbatim": "Went to Southfield Quarter May 1785/\nand in ye: Evening the returned with Mr. Morris: had him whippd &c\nMr. Rey Corson from Dorabite & hundred Plantones\nfor our Negroes they Cost \u00a3. p. hund:\n\nW.M. Rode to Mr. More=Donelds: found him at home,\nagreed for his Negroes to Come Next Monday Sennight,\nComing home Went to Mr. Coffee Trees towards Colin Campbells\nDin and filled my Pockitts: then rode home round by\nCapt: Forreths Work: got home before noon.\n\nWednesday 20th: Planted Black Eyed Peas, in What situate\nground we had Cleared in Topshill old=Scotch good, Come\nhither & Christhea and Ellin making Pockits\n\n*Cut down all of ye: Fine young Calabasth Trees ye: now just\nbegun to bear by ye: Fence Side, against ye: Road, &\nye: Calabasth Tree Cone Juice: ++ about 2 O.M. Come hither.\nSint a Mule load of Scotch grafs to Mr. Montols.\n\n116\n\nAbout 24.911. Com.\n* Sint a Mule load of Siotit grasp to Mr. Montes.\n\nFinished Hoisting up ye. Home Calabash Tree Cone Juice, and\nbegon upon ye. Old Curing House.\n\nVannheeper Cyrus brought home 4 Mules/\nMr. Wood brought home four ye. Digon rough Posts.\n\nThursday 29th. Mr. Cope & Mr. Gorse here in ye. Morning\ndid not Stay long. xx at Night Cam Whitted.\n\nPlanted a Many Limber of ye. Calabash Trees, up and\nDown ye. Pasture.\n\nThe Vannheeper's found no Mules to day.\n\nEmployed Hoisting up ye. Old Curing House Cane Juice.\n\nFriday 30th. Employed as yesterday, finished Hoisting up ye.\nOld Curing House Cane Juice. & Service any Cattle Run'd to Night.\n\n* Sint a Yoamanry Cooper Ilgroe Nomd. Camiel Said to belong to.\nMr. Frazer's to goal, by W?? he got 8 little from Mr. Marshall\nand Mr. him keep it very Still. Sint a Mule load drop into ye. Savannah.\n\nMr. Wood Employed Carrying out ye. Calabash Tree, Hoisting Trash &c.\nMr. Wood did very impudent, Went into my Room to Whitted.\n\n119\n12/",
+    "transcription_normalized": "Went to Southfield Quarter, May 1785.\nAnd in the evening, they returned with Mr. Morris; had [someone] whipped, etc.\nMr. Rey Corson from Dorabite [brought] a hundred plantains for our Negroes; they cost [missing value] pounds per hundred.\n\n[Thistlewood] rode to Mr. Macdonnell's; found him at home.\nAgreed for his Negroes to come next Monday week.\nComing home, went to Mr. Coffee Trees' [property] towards Colin Campbell's [property].\nDined and filled my pockets; then rode home around by\nCaptain Forreth's work; got home before noon.\n\nWednesday 20th: Planted Black-Eyed Peas in what situated\nground we had cleared in Topshill, old Scotch good, Come\nHither, and Christhea and Ellin making pockets.\n\nCut down all of the fine young calabash trees that now just\nbegun to bear by the fence side, against the road, and\nthe calabash tree cone juice. About 2 PM, [at] Come Hither.\nSent a mule load of Scotch grass to Mr. Montols.\n\nSent a mule load of Siotit grass to Mr. Montes.\n\nFinished hoisting up the home calabash tree cone juice, and\nbegan upon the Old Curing House.\n\nWain-keeper Cyrus brought home 4 mules.\nMr. Wood brought home four Digon rough posts.\n\nThursday 29th. Mr. Cope and Mr. Gorse were here in the morning;\n[they] did not stay long. At night, Cam was whipped.\n\nPlanted many limbs of the calabash trees, up and\ndown the pasture.\n\nThe Wain-keepers found no mules today.\n\nEmployed hoisting up the Old Curing House cane juice.\n\nFriday 30th. Employed as yesterday, finished hoisting up the\nOld Curing House cane juice. And serviced any cattle that ran tonight.\n\nSent a Yeomanry Cooper Negro named Camiel, said to belong to\nMr. Frazer's, to jail. By what [means] he got 8 [unclear] from Mr. Marshall,\nand Mr. [Frazer?] kept it very still. Sent a mule load [to] drop into the Savannah.\n\nMr. Wood employed carrying out the calabash tree, hoisting trash, etc.\nMr. Wood acted very impudently; went into my room to be whipped.\n",
+    "people": [
+      {
+        "name": "Mr. Morris",
+        "type": "white"
+      },
+      {
+        "name": "Mr. Rey Corson",
+        "type": "white"
+      },
+      {
+        "name": "Mr. More=Donelds",
+        "type": "white"
+      },
+      {
+        "name": "Mr. Coffee Trees",
+        "type": "white_owner_or_associated_with_property"
+      },
+      {
+        "name": "Colin Campbells",
+        "type": "white_owner_or_associated_with_property"
+      },
+      {
+        "name": "Capt: Forreths",
+        "type": "white"
+      },
+      {
+        "name": "Christhea",
+        "type": "enslaved"
+      },
+      {
+        "name": "Ellin",
+        "type": "enslaved"
+      },
+      {
+        "name": "Mr. Montols",
+        "type": "white"
+      },
+      {
+        "name": "Mr. Montes",
+        "type": "white"
+      },
+      {
+        "name": "Cyrus",
+        "type": "enslaved"
+      },
+      {
+        "name": "Mr. Wood",
+        "type": "white"
+      },
+      {
+        "name": "Mr. Cope",
+        "type": "white"
+      },
+      {
+        "name": "Mr. Gorse",
+        "type": "white"
+      },
+      {
+        "name": "Cam",
+        "type": "enslaved"
+      },
+      {
+        "name": "Camiel",
+        "type": "enslaved"
+      },
+      {
+        "name": "Mr. Frazer",
+        "type": "white"
+      },
+      {
+        "name": "Mr. Marshall",
+        "type": "white"
+      }
+    ],
+    "geography": [
+      "Southfield Quarter",
+      "Dorabite",
+      "Mr. Coffee Trees",
+      "Colin Campbells",
+      "Capt: Forreths Work",
+      "Topshill",
+      "old=Scotch good",
+      "Come hither",
+      "Fence Side",
+      "Road",
+      "Old Curing House",
+      "Pasture",
+      "Savannah"
+    ],
+    "economy": [
+      "Cost \u00a3. p. hund: (plantains)",
+      "got 8 little from Mr. Marshall (unclear transaction)"
+    ],
+    "weather": null,
+    "punishment": [
+      "had him whippd (unnamed enslaved person)",
+      "Cam Whitted (Cam, enslaved)",
+      "Mr. Wood did very impudent, Went into my Room to Whitted (Mr. Wood, white)",
+      "Sint a Yoamanry Cooper Ilgroe Nomd. Camiel Said to belong to. Mr. Frazer's to goal (Camiel, enslaved, sent to jail)"
+    ],
+    "slavery": [
+      "Plantones for our Negroes",
+      "agreed for his Negroes to Come Next Monday Sennight",
+      "Christhea and Ellin making Pockits",
+      "Vannheeper Cyrus brought home 4 Mules",
+      "The Vannheeper's found no Mules to day",
+      "Cam Whitted",
+      "Sint a Yoamanry Cooper Ilgroe Nomd. Camiel Said to belong to. Mr. Frazer's to goal"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11873958.pdf_40"
+  }
+]

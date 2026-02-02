@@ -1,0 +1,86 @@
+[
+  {
+    "transcription_verbatim": "The raw text exactly as it appears in the image, preserving all spelling peculiarities and abbreviations.",
+    "transcription_normalized": "The raw text exactly as it appears in the image, preserving all spelling peculiarities and abbreviations.",
+    "people": null,
+    "geography": null,
+    "economy": null,
+    "weather": null,
+    "punishment": null,
+    "slavery": null,
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 1,
+    "entry_id": "Diary_11872823.pdf_24"
+  },
+  {
+    "transcription_verbatim": ", & m. Hope, & m.\nFor Viel, & bills. Sunt m. Hayward, Some asparagus.\nFor a small Pot with a spout. 2 bills. x at Night for Phisick,\nm. Hayward gave me Some bottles, which m. Rob: Middle yook him.\nRode to Saponna la Ford. Sunt at m. Jones Colbertson's, &\nDocto. op. m. Miller. m. Gregory, &c. m. Campbell &c.\nin y. Tomah rode home. x Made Jenny my Inge Telescope home,\nfrom m. Hayward.\nRecd: a Note from m. Copie, with 2 Orange Trees, & a Cocoa Nutt Plants,\nShe has Sunt only.\nIn y: Evening m. John Hartshole Called at my house, & Staid a\nWhile.\n* all things I got of the Wild Negroes, Impudence, and\nImpositions.\n\n70\n\nSunday April 17th: 1774. X. Sowed my Negroes, 30 bills.\nRecd: a Note from Mr: David Maffhole.\n* Recd: a Note from Mr: Tom: Hayward, with 2 Butter of Peach\nStrongly he Sent me as a Present: he also returned the 2 fowls,\nI Sent him on Friday last: Wrote to him & now Sent him\nHawkesworths Voyages, 3 Vol: 8vo.\n+ This morning I Started 2 Orange Trees, Mr: Copel Sent me in home\ngarden, and I Cocoa nutt plants in New garden bottom.\ngave Shub a New Hill.\n\n* Having had bn old Sow killed, that dont thrive, recd: for Cash Sold\namong the Negroes, 12 bills. = 377 bills.\n\n* Tommy & Pompey, Who Slept in Cookroom, Say, that in Mr. Middle\nof last night, they Something for a long time, about my Judge in di:\nLod: like the flame of a Candle, which at last Seemed to go down into\nthe Earth bottom: they were both frightened very.\n\nMonday 18th: X they Sifting, &c: & Dull in the garden, & Fromhe.\nPompey Still at home, Some. * No News off Coolbah this Morning.\n\n+ 13 hands at Shewcastle: Tommy busy gone to Will: Thorne.",
+    "transcription_normalized": "And Mr. Hope, and Mr. For Viel, and bills. Sent Mr. Hayward some asparagus. For a small pot with a spout, 2 bills. At night for physic, Mr. Hayward gave me some bottles, which Mr. Robert Middle took him. Rode to Saponella Ford. Spent at Mr. Jones Colbertson's, and Doctor operated. Mr. Miller, Mr. Gregory, etc., Mr. Campbell, etc. In the Tomah rode home. Made Jenny my Indian Telescope home, from Mr. Hayward. Received a note from Mr. Copie, with 2 orange trees, and a coconut plant. She has sent only. In the evening Mr. John Hartshole called at my house, and stayed a while. All things I got of the wild Negroes: impudence and impositions. Sunday, April 17th, 1774. Sowed my Negroes, 30 bills. Received a note from Mr. David Maffhole. Received a note from Mr. Thomas Hayward, with 2 butter of peach, strong, he sent me as a present. He also returned the 2 fowls I sent him on Friday last. Wrote to him and now sent him Hawkesworth's Voyages, 3 volumes, octavo. This morning I planted 2 orange trees Mr. Copel sent me in the home garden, and 1 coconut plant in New Garden Bottom. Gave Shub a new hill. Having had an old sow killed that didn't thrive, received for cash sold among the Negroes, 12 bills. Total 377 bills. Tommy and Pompey, who slept in the cookroom, say that in the middle of last night, they saw something for a long time, about my judge in the lodging, like the flame of a candle, which at last seemed to go down into the earth bottom. They were both very frightened. Monday, 18th. They were sifting, etc., and dull in the garden, and Fromhe. Pompey still at home, somewhat. No news of Coolbah this morning. 13 hands at Shewcastle. Tommy busy, gone to William Thorne.",
+    "people": {
+      "enslaved_people": [
+        "Jenny",
+        "Shub",
+        "Tommy",
+        "Pompey",
+        "Coolbah",
+        "my Negroes",
+        "the Negroes",
+        "Wild Negroes",
+        "13 hands"
+      ],
+      "white_overseers_owners": [
+        "m. Hope",
+        "m. Viel",
+        "m. Hayward",
+        "m. Rob: Middle",
+        "m. Jones Colbertson",
+        "m. Miller",
+        "m. Gregory",
+        "m. Campbell",
+        "m. Copie",
+        "m. John Hartshole",
+        "Mr: David Maffhole",
+        "Mr: Tom: Hayward",
+        "Mr: Copel",
+        "Will: Thorne"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Saponna la Ford",
+      "Tomah",
+      "home garden",
+      "New garden bottom",
+      "Cookroom",
+      "Shewcastle",
+      "Fromhe"
+    ],
+    "economy": [
+      "2 bills (for a small Pot)",
+      "Sowed my Negroes, 30 bills",
+      "recd: for Cash Sold among the Negroes, 12 bills",
+      "377 bills (total)",
+      "2 fowls (returned)",
+      "Hawkesworths Voyages, 3 Vol: 8vo (sent as a gift/exchange)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Sowed my Negroes, 30 bills (distribution/payment to enslaved people)",
+      "Wild Negroes, Impudence, and Impositions (Thistlewood's negative perception of enslaved people, possibly indicating resistance or defiance)",
+      "recd: for Cash Sold among the Negroes, 12 bills (economic interaction with enslaved people)",
+      "Tommy & Pompey, Who Slept in Cookroom (living conditions of enslaved people)",
+      "No News off Coolbah this Morning (suggests Coolbah might be absent or a runaway)",
+      "13 hands at Shewcastle (refers to enslaved laborers)",
+      "gave Shub a New Hill (task assigned to an enslaved person)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": [
+      "Sunday April 17th: 1774 (mention of Sunday, but no religious activity)"
+    ],
+    "chunk_id": 3,
+    "entry_id": "Diary_11872823.pdf_24"
+  }
+]

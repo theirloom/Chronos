@@ -1,0 +1,106 @@
+[
+  {
+    "transcription_verbatim": "Ace: With Mr. Hewitt - Cannot be much either way.\nFoundry Plate for Negroes Labour yet D:\nBlackmore Plate D:\nMr. Conway D. 3. Cows of Jamaica and bills encrews of ye. Royal Society.\nMr. Coy D. 1. Union Mechanics.\n\u00a3A. 6. 3\nEgypt Maria Debtor to me for Teeth.\nMr. Joseph Oliphant D. 10/ for a Turkey Cock Vide July 16th: 1791.\n\nMr. Hughes in Paid for John Schooling, to Novr. 14th: 1791.\nWillett him Paid to Novr. 16th: 1791.\nKingston Journals Subscription Paid to April 21st: 1792.\n\nI have 2 Nots: 12 me of Somer, Upwards of Mr. King, to send same Poor\nI am 4 or 5 Pound in Mr: Hayward, Will for hosp Showing &c.\nI owe Dr. Fenton for a glass tube and some Medicines.\nD.r to Mr. Tomlins 14 bills - 6 for half Postage of a Letter - 8. D. such D.\nD.r to Capt. Benjamin Wright, for a Parcell of Alusion. \u00a31.7.6\nD.r to Mr. George Doughly for a hatt. \u00a32.10.0\n2",
+    "transcription_normalized": "Ace: With Mr. Hewitt - Cannot be much either way.\nFoundry Plate for Negroes' Labour yet Debtor.\nBlackmore Plate Debtor.\nMr. Conway Debtor. 3 Cows of Jamaica and bills [in arrears] of the Royal Society.\nMr. Coy Debtor. 1 Union Mechanics.\nAccount/Amount: \u00a36 3s.\nEgypt Maria Debtor to me for Teeth.\nMr. Joseph Oliphant Debtor. 10 shillings for a Turkey Cock. Refer to July 16th, 1791.\n\nMr. Hughes paid for John Schooling, up to November 14th, 1791.\nWillett paid up to November 16th, 1791.\nKingston Journals Subscription paid up to April 21st, 1792.\n\nI have 2 notes: 12 [currency unit] owed to me by Somer, upwards of Mr. King, to send to the poor.\nI am 4 or 5 Pounds in debt to Mr. Hayward, for hospitality/showing etc.\nI owe Dr. Fenton for a glass tube and some Medicines.\nDebtor to Mr. Tomlins for 14 bills - 6 for half postage of a letter - 8. Debtor such Debtor.\nDebtor to Captain Benjamin Wright, for a parcel of 'Alusion'. \u00a31.7.6\nDebtor to Mr. George Doughly for a hat. \u00a32.10.0",
+    "people": [
+      {
+        "name": "Mr. Hewitt",
+        "role": "white associate"
+      },
+      {
+        "name": "Mr. Conway",
+        "role": "white associate"
+      },
+      {
+        "name": "Mr. Coy",
+        "role": "white associate"
+      },
+      {
+        "name": "Egypt Maria",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Mr. Joseph Oliphant",
+        "role": "white associate"
+      },
+      {
+        "name": "Mr. Hughes",
+        "role": "white associate"
+      },
+      {
+        "name": "John Schooling",
+        "role": "individual"
+      },
+      {
+        "name": "Willett",
+        "role": "individual"
+      },
+      {
+        "name": "Somer",
+        "role": "individual"
+      },
+      {
+        "name": "Mr. King",
+        "role": "white associate"
+      },
+      {
+        "name": "Mr. Hayward",
+        "role": "white associate"
+      },
+      {
+        "name": "Dr. Fenton",
+        "role": "white associate, doctor"
+      },
+      {
+        "name": "Mr. Tomlins",
+        "role": "white associate"
+      },
+      {
+        "name": "Capt. Benjamin Wright",
+        "role": "white associate, captain"
+      },
+      {
+        "name": "Mr. George Doughly",
+        "role": "white associate"
+      },
+      {
+        "name": "Negroes",
+        "role": "enslaved people (collective)"
+      }
+    ],
+    "geography": [
+      "Jamaica",
+      "Kingston"
+    ],
+    "economy": [
+      "Wager/financial assessment: 'Cannot be much either way' with Mr. Hewitt.",
+      "Debt: Foundry Plate for Negroes Labour.",
+      "Debt: Blackmore Plate.",
+      "Debt: Mr. Conway owes 3 Cows of Jamaica and bills [in arrears] of the Royal Society.",
+      "Debt: Mr. Coy owes 1 Union Mechanics.",
+      "Account/Amount: \u00a36 3s.",
+      "Debt: Egypt Maria owes for Teeth.",
+      "Debt: Mr. Joseph Oliphant owes 10 shillings for a Turkey Cock.",
+      "Payment: Mr. Hughes paid for John Schooling to Novr. 14th, 1791.",
+      "Payment: Willett paid to Novr. 16th, 1791.",
+      "Payment: Kingston Journals Subscription paid to April 21st, 1792.",
+      "Debt/Notes: 2 notes, 12 [currency unit] owed by Somer to Thistlewood, related to Mr. King for the poor.",
+      "Debt: Thistlewood owes Mr. Hayward 4 or 5 Pounds for hospitality/showing etc.",
+      "Debt: Thistlewood owes Dr. Fenton for a glass tube and some Medicines.",
+      "Debt: Thistlewood owes Mr. Tomlins for 14 bills, including 6 for half postage of a letter and 8 other items.",
+      "Debt: Thistlewood owes Capt. Benjamin Wright \u00a31.7.6 for a parcel of 'Alusion'.",
+      "Debt: Thistlewood owes Mr. George Doughly \u00a32.10.0 for a hat."
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Mention of 'Negroes Labour' indicating forced labor of enslaved people.",
+      "Egypt Maria, likely an enslaved person, is recorded as a debtor for teeth, reflecting the master-slave relationship where the master provides services/goods."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11864881.pdf_1"
+  }
+]

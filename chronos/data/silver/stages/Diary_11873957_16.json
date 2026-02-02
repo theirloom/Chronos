@@ -1,0 +1,88 @@
+[
+  {
+    "transcription_verbatim": "+ Mr Hayward Sent me Some Potatoes.\nMr Mead Sent a Compleat History of Sommersetshire for my Perusal,\nby Coll. John Collinson Printed 1792. 206 Pages.\nWrote to Mr Mead by Louisa.\n+ Wrote to Mr Hayward by Jemmy & Tolson & Sent him 2\nCo: letts of Mr Dodson also I wrote him 2 I swam of today\nin the little Yards, I sent a good While ago.\n\nSaturday 21. X gave my Pigeons today.\nMr Redwood Come just after Dinner, however, I got Some\nthing for him. He Went away in the Evening.\n+ gave him Three Troots, in 4to, Wrote by Th. Simpson, on\nMathematica Subjects, also his Trigonometry 8vo. The one of\nMr Somervells, Vide Catalogue, Part of my Legacy.\n\nSunday 22d. X To Mary to buy Sponges, 3 bills.\nR. Mr John Shot a Teal.\n\nFor 150 Com, 6 bills.\n\nTo David for his Days Work, 4 bills, Setting up an Arbor for the\n(Old Nine) in Hope garden.\nMr Wilson Come over in Evening X Had Site 10 o Clock.\n\n48",
+    "transcription_normalized": "Mr. Hayward sent me some potatoes.\nMr. Mead sent a complete history of Somersetshire for my perusal, by Colonel John Collinson, printed 1792, 206 pages.\nWrote to Mr. Mead by Louisa.\nWrote to Mr. Hayward by Jemmy and Tolson, and sent him two commercial letters of Mr. Dodson. Also, I wrote him two [letters]. I swam today in the little Yards. I sent [something] a good while ago.\n\nSaturday 21st. Gave my pigeons today.\nMr. Redwood came just after dinner; however, I got something for him. He went away in the evening.\nGave him three treatises, in quarto, written by Thomas Simpson, on mathematical subjects, also his 'Trigonometry' in octavo. The one of Mr. Somervell's, [see] catalogue, part of my legacy.\n\nSunday 22nd. [Sent] Mary to buy sponges, 3 bills.\nReceived. Mr. John shot a teal.\n\nFor 150 commodities, 6 bills.\n\nTo David for his day's work, 4 bills, setting up an arbor for the 'Old Nine' in Hope Garden.\nMr. Wilson came over in the evening. Had sight [of him] at 10 o'clock.",
+    "people": [
+      {
+        "name": "Mr Hayward",
+        "type": "white_acquaintance"
+      },
+      {
+        "name": "Mr Mead",
+        "type": "white_acquaintance"
+      },
+      {
+        "name": "Coll. John Collinson",
+        "type": "white_author"
+      },
+      {
+        "name": "Louisa",
+        "type": "enslaved_person"
+      },
+      {
+        "name": "Jemmy",
+        "type": "enslaved_person"
+      },
+      {
+        "name": "Tolson",
+        "type": "enslaved_person"
+      },
+      {
+        "name": "Mr Dodson",
+        "type": "white_business_contact"
+      },
+      {
+        "name": "Mr Redwood",
+        "type": "white_visitor"
+      },
+      {
+        "name": "Th. Simpson",
+        "type": "white_author"
+      },
+      {
+        "name": "Mr Somervells",
+        "type": "white_previous_owner"
+      },
+      {
+        "name": "Mary",
+        "type": "enslaved_person"
+      },
+      {
+        "name": "Mr John",
+        "type": "white_acquaintance"
+      },
+      {
+        "name": "David",
+        "type": "enslaved_person"
+      },
+      {
+        "name": "Mr Wilson",
+        "type": "white_visitor"
+      }
+    ],
+    "geography": [
+      "Sommersetshire",
+      "little Yards",
+      "Hope garden"
+    ],
+    "economy": [
+      "Sent him 2 Co: letts of Mr Dodson (commercial letters)",
+      "For 150 Com, 6 bills (transaction for 150 commodities for 6 bills)",
+      "To David for his Days Work, 4 bills (payment for labor)",
+      "3 bills (for sponges)",
+      "Part of my Legacy (inheritance of books)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Louisa, Jemmy, Tolson, Mary, and David are mentioned performing tasks, indicating their status as enslaved people (messengers, buying supplies, labor).",
+      "David, an enslaved person, is paid '4 bills' for his day's work.",
+      "An arbor is being set up for the '(Old Nine)' in Hope Garden, which could refer to a specific group of enslaved people or a designated area for them."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11873957.pdf_16"
+  }
+]

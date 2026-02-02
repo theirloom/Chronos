@@ -1,0 +1,61 @@
+[
+  {
+    "transcription_verbatim": "Thursday 7th November 1782. X Fetching up Hearts, & Shingle from\nCabaretta Bridge.\n\nMr. Saunders, & 2 had it\nafter Regine buddington since he had it\nLincoln ill of the Mange.\n\nMr. Francis Scott Came early this Morning.\n\nMr. Scott Shot a Duck and a Teal: then 2 Ducks & 4 F.C.\nP.M. a Duck, & a Teal.\nLittle Pompy knowing the News Shingley, which are exceeding fine Ones.\n\nYd. after a Duck, & 3 Teal, 7 bits \u2013 1093 bits.\n\nPaid Mr. Scott 4 bits he gave a Woman to Battle of Shingley, &\nboard, on Sheffields, beach, & 4 bits he gave the Canoe or Filattina\nin Gum, in all 15 bits.\n\nMy Flooring boards are Hearted of Attle Fine, which is most excellent\nTimber. & The Hu or Hight Attle Fine or Mulberry Attle Fine is good\nfor Coggs or Spokes. & The Black Attle Fine under Cover, or under\nWater, but not where (exposed to ye. Weather).\n\nMr. Scott says, Mr. Walter, got a Canella alba, From, in\nRakendown Mountain, 44 feet long, and Squared 10 Inches, by 12.\na fine Stick of Timber indeed.\n\nMr. Semer has 65 Negroes, & Mulattoes, &c, about for house.\n201\nMr. Dent above 60, a few years ago: in grannage time.\nGrey face & Strop nose, Mark & Filley Can't be found, Joe Jucking.",
+    "transcription_normalized": "Thursday 7th November 1782. X Fetching up heartwood, and shingles from Cabaretta Bridge.\n\nMr. Saunders, and two [others] had it after Regine Buddington since he had it. Lincoln is ill of the mange.\n\nMr. Francis Scott came early this morning.\n\nMr. Scott shot a duck and a teal; then two ducks and four [fowl caught]. In the afternoon, a duck and a teal.\nLittle Pompy knowing the news [about] Shingley, which are exceedingly fine ones.\n\nYield after [hunting] a duck and three teal: 7 bits. Total: 1093 bits.\n\nPaid Mr. Scott 4 bits he gave a woman to [work on] Battle of Shingley, and board, on Sheffield's beach, and 4 bits he gave for the canoe or 'Filattina' in Gum, in all 15 bits.\n\nMy flooring boards are made from the heartwood of Attle Fine [wood], which is most excellent timber. And the 'Hu' or 'Hight' Attle Fine or Mulberry Attle Fine is good for cogs or spokes. And the Black Attle Fine [is good] under cover, or under water, but not where exposed to the weather.\n\nMr. Scott says Mr. Walter got a Canella alba [tree/log] from Rakendown Mountain, 44 feet long, and squared 10 inches by 12. A fine stick of timber indeed.\n\nMr. Semer has 65 Negroes and Mulattoes, etc., about for [his] house. [Page number] 201.\nMr. Dent [had] above 60 [enslaved people] a few years ago, in 'grannage' time [possibly a harvest or specific work season].\nGrey Face and Strop Nose [are descriptions of people]. Mark and Filley can't be found. Joe Jucking [is also mentioned].",
+    "people": {
+      "enslaved_people": [
+        "Regine Buddington",
+        "Lincoln (possibly enslaved person or animal)",
+        "Little Pompy",
+        "a Woman (laborer)",
+        "Negroes",
+        "Mulattoes",
+        "Mark",
+        "Filley",
+        "Joe Jucking"
+      ],
+      "white_overseers_owners": [
+        "Mr. Saunders",
+        "Mr. Francis Scott",
+        "Mr. Walter",
+        "Mr. Semer",
+        "Mr. Dent"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Cabaretta Bridge",
+      "Sheffields (beach)",
+      "Gum (location or material)",
+      "Rakendown Mountain",
+      "Battle of Shingley (task/location)"
+    ],
+    "economy": [
+      "Fetching up Hearts & Shingle (resource gathering)",
+      "Hunting (Duck, Teal)",
+      "7 bits (currency/value)",
+      "1093 bits (total currency/value)",
+      "Paid Mr. Scott 4 bits",
+      "Payment to a Woman (laborer) for work on Shingley",
+      "Payment for Canoe or Filattina",
+      "Discussion of timber (Attle Fine, Canella alba) for construction/use"
+    ],
+    "weather": [
+      "exposed to ye. Weather (general note on timber durability)"
+    ],
+    "punishment": null,
+    "slavery": [
+      "Lincoln ill of the Mange (possible enslaved person's ailment)",
+      "Little Pompy (enslaved person)",
+      "Mr. Semer owns 65 Negroes & Mulattoes",
+      "Mr. Dent owned above 60 enslaved people",
+      "Mark & Filley Can't be found (runaway enslaved people)",
+      "Joe Jucking (enslaved person)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_12030322.pdf_67"
+  }
+]

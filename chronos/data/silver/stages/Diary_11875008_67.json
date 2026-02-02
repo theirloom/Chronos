@@ -1,0 +1,73 @@
+[
+  {
+    "transcription_verbatim": "Tuesday 11th December 1791. X Negroes employed as beffore.\nRecd: a Note from Mr. Fielding Jones, dated Thursday. Mr. Joseph\nWrite to Miss Effie Hayward by Andrews.\n\n+ Lincoln Shot a G. of Teal, but did not Come tile after Shebbes.\nDich brought good for Nothing, &th made him Idle them & bring\nme the Money.\n\nRecd: for a G. of Teal, 3 bits. And for Fish, 3 bits = 1064 bits.\n\nMr. Wood to Mr. B. on Woollings, at Mr. Goodins Anna, &\nagreed with Mr. Woolling for a Quart of Milk every Morning\nat 9/2. Mr. Just to begin To-morrow Morning.\ngoing home Called at Mr. Robertsons. X gave Mr. Woollings home a bits.\n\nMr. Lincoln & Solon file a Mohoggony Face over the Pond.\nabout 54 Inches in circumference.\n\nX at Night Tom White.\n\nWednesday 12th X Negroes Employed D\u00b0.\n\nRecd. a Quart of Milk from Mr. Woollings, being the 9th time.\n\nRecd. for Fish 3 bits, & off oranges, 1 D\u00b0. = 1072 bits.\n201\nMr. Munyon rode over & Groblerte with one, then I rode tilt.",
+    "transcription_normalized": "Tuesday 11th December 1791. Negroes employed as before.\nReceived a note from Mr. Fielding Jones, dated Thursday. Mr. Joseph.\nWrote to Miss Effie Hayward by Andrews.\n\nLincoln shot a brace of Teal, but did not come until after Shebbes.\nDich brought good for nothing, and I made him idle them and bring\nme the money.\n\nReceived for a brace of Teal, 3 bits. And for Fish, 3 bits = 1064 bits.\n\nMr. Wood went to Mr. B. at Woollings, at Mr. Goodin's Anna, and\nagreed with Mr. Woolling for a quart of milk every morning\nat 9 shillings, 2 pence. It is agreed to begin tomorrow morning.\nGoing home, I called at Mr. Robertson's. I gave Mr. Woolling's home some bits.\n\nMr. Lincoln and Solon felled a Mahogany tree over the Pond,\nabout 54 inches in circumference.\n\nAt night, Tom White.\n\nWednesday 12th Negroes employed ditto (as before).\n\nReceived a quart of milk from Mr. Woolling, being the 9th time.\n\nReceived for Fish 3 bits, and for oranges, 1 ditto (bit) = 1072 bits.\nMr. Munyon rode over and conversed with one, then I rode until.",
+    "people": {
+      "enslaved": [
+        "Lincoln",
+        "Dich",
+        "Andrews",
+        "Solon",
+        "Tom White"
+      ],
+      "white_overseers_owners": [
+        "Mr. Fielding Jones",
+        "Mr. Joseph",
+        "Mr. Wood",
+        "Mr. B.",
+        "Mr. Woolling",
+        "Mr. Goodin",
+        "Mr. Robertson",
+        "Mr. Munyon"
+      ],
+      "family": [],
+      "other": [
+        "Miss Effie Hayward"
+      ]
+    },
+    "geography": [
+      "Shebbes",
+      "Woollings",
+      "Mr. Goodin's Anna",
+      "the Pond"
+    ],
+    "economy": {
+      "transactions": [
+        "Received for a brace of Teal, 3 bits",
+        "Received for Fish, 3 bits",
+        "Agreed with Mr. Woolling for a quart of milk every morning at 9 shillings, 2 pence",
+        "Gave Mr. Woolling's home some bits",
+        "Received a quart of milk from Mr. Woolling (9th time)",
+        "Received for Fish 3 bits",
+        "Received for oranges, 1 bit"
+      ],
+      "prices": [
+        "3 bits (for Teal)",
+        "3 bits (for Fish)",
+        "9 shillings, 2 pence (for a quart of milk)",
+        "1 bit (for oranges)"
+      ],
+      "debts": null,
+      "wagers": null,
+      "currency_totals": [
+        "1064 bits",
+        "1072 bits"
+      ]
+    },
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Negroes employed as before (general labor)",
+      "Lincoln shot a brace of Teal (specific task)",
+      "Dich brought good for nothing, and I made him idle them (labor management/performance issue)",
+      "Mr. Lincoln and Solon felled a Mahogany tree (specific labor)",
+      "Tom White (mentioned at night, possibly for a task or watch)",
+      "Negroes employed ditto (general labor)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11875008.pdf_67"
+  }
+]

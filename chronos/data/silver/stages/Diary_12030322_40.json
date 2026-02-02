@@ -1,0 +1,90 @@
+[
+  {
+    "transcription_verbatim": "Sunday June 30th: 1792. X for 140 Montons, 12-bits.\nRode into the Savanna (Colled to See Mr. Chambon, & found him\nBetter then I expected \u2013 then Went to Gilfays, & Dined in Mr.\nHagwards, Negroes, & Staid Down till Past 3 OClock, then to Mr. Delfons\nand one, rode home (with Mr. Delfon to see his new house) Between\nThe Coast house & Mr. Zeitis, We Staid, & Dined with him, &\nMr. Solfok, and in the Evening Went home.\n\nX The Catherine, (of Mr. James Barguey, Came into Jos: Le May\nthis afternoon.\nX The Sea round very low all day.\nRecd: a Letter from Mr. John Monroe, over by Mr.\nHoward, with Mr. Driver.\n\nX About 10 OClock at Night, Come Jolly (Ma) Lyn: Board, in\nOld Corner of Old Cook room.\n\nX Between 9 and 10 at Night, Come on excessive hard\nof Wind from the S.E. With a mighty roaring Wind,\nOne Hour, & Staid about.\non Hour, till a very black Cloud Past over. X The\nAbundance of Lightning. X People at Mr. Le May here in the\n119",
+    "transcription_normalized": "Sunday, June 30th, 1792. [Note/Transaction] for 140 Montons, 12 bits.\nRode into the Savanna. Called to see Mr. Chambon and found him better than I expected. Then went to Gilfay's and dined among Mr. Hagward's Negroes, and stayed down until past 3 o'clock. Then to Mr. Delfon's, and one rode home (with Mr. Delfon to see his new house). Between the Coast House and Mr. Zeitis, we stayed and dined with him and Mr. Solfok, and in the evening went home.\n\n[Note] The Catherine (of Mr. James Barguey) came into Joseph Le May's this afternoon.\n[Note] The sea was very low all day.\nReceived a letter from Mr. John Monroe, delivered by Mr. Howard, with Mr. Driver.\n\n[Note] About 10 o'clock at night, Jolly (Ma) Lynboard came in, in the old corner of the old cook room.\n\n[Note] Between 9 and 10 at night, an excessively hard wind came on from the southeast, with a mighty roaring wind. [It lasted] one hour, and stayed about one hour, until a very black cloud passed over. [Note] There was an abundance of lightning. [Note] People at Mr. Le May's here in the [page number 119].",
+    "people": [
+      {
+        "name": "Mr. Chambon",
+        "role": "white acquaintance"
+      },
+      {
+        "name": "Mr. Hagwards",
+        "role": "white owner"
+      },
+      {
+        "name": "Mr. Delfons",
+        "role": "white acquaintance"
+      },
+      {
+        "name": "Mr. Zeitis",
+        "role": "white acquaintance"
+      },
+      {
+        "name": "Mr. Solfok",
+        "role": "white acquaintance"
+      },
+      {
+        "name": "Mr. James Barguey",
+        "role": "white ship owner"
+      },
+      {
+        "name": "Jos: Le May",
+        "role": "white owner/resident"
+      },
+      {
+        "name": "Mr. John Monroe",
+        "role": "white acquaintance"
+      },
+      {
+        "name": "Mr. Howard",
+        "role": "white acquaintance/messenger"
+      },
+      {
+        "name": "Mr. Driver",
+        "role": "white acquaintance/messenger"
+      },
+      {
+        "name": "Jolly (Ma) Lyn: Board",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Mr. Hagwards, Negroes",
+        "role": "enslaved people"
+      },
+      {
+        "name": "People at Mr. Le May",
+        "role": "people at an estate (likely enslaved or servants)"
+      }
+    ],
+    "geography": [
+      "Savanna",
+      "Gilfays",
+      "Coast house",
+      "Mr. Zeitis (residence)",
+      "Mr. Delfon's (residence)",
+      "Jos: Le May (residence/estate)",
+      "Old Corner of Old Cook room"
+    ],
+    "economy": [
+      "Transaction: 140 Montons, 12-bits",
+      "Ship movement: The Catherine (of Mr. James Barguey) came into Jos: Le May"
+    ],
+    "weather": [
+      "Sea round very low all day",
+      "Excessive hard wind from the S.E. with a mighty roaring Wind (lasted about one hour)",
+      "Very black Cloud passed over",
+      "Abundance of Lightning"
+    ],
+    "punishment": null,
+    "slavery": [
+      "Dined in Mr. Hagwards, Negroes (implies presence of enslaved people)",
+      "Jolly (Ma) Lyn: Board (enslaved person mentioned)",
+      "People at Mr. Le May (likely refers to enslaved people or servants)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_12030322.pdf_40"
+  }
+]

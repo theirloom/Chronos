@@ -1,0 +1,73 @@
+[
+  {
+    "transcription_verbatim": "Rut, Wale of a Con\nTolley & bit. Quin, &c to\nSiel du Hagwod, a Small frittis.\nMr. Wilson, Part of fritted\nJeach young & Acheronte\nMr. Pomber, a lifetret.\nMr. Myller, a Shennt. (and half Jaund)\nMr. Elshe, Part of a Con\nInfr. Wilson & Johnson D:\nhalf Jaund\nState! Mr. Jans Sullyster, Did not take de, Jenthe, he, hefche.\nSold in 1.2.3.4.5 & a bit Vines, dr\nBrought back, the Frat which Swaped. Unfold.\na Give of a frittis. (Which Corned)\na Give of a Stick, (Which gave loyd, Flondon & Job)\nPartige Jain, (Which gave Jimmy Heart)\nJimmy dr. cut to the\nWhite Wistle of Hody 96\u00bd. Sefen hud, &c.\nSold only 573 = for 03 bit.\nA.\nInder dite in her of the Red Sunday, &c.\n1294 bit\n180",
+    "transcription_normalized": "Rut, Wale of a Cow.\nTolley and bit. Quin, etc. Sold to Hagwood, a small fritter.\nMr. Wilson, part of fritters.\nEach young and Acheronte.\nMr. Pomber, a 'lifetret'.\nMr. Myller, a 'Shennt' (and half 'Jaund').\nMr. Elshe, part of a Cow.\nInferior Wilson and Johnson Debtor:\nhalf 'Jaund'.\nState! Mr. Jans Sullyster, did not take the 'Jenthe', he 'hefche'.\nSold in 1, 2, 3, 4, 5 and a bit Vines, debtor.\nBrought back, the 'Frat' which swapped. Unsold.\nA 'Give' of a fritter (which 'Corned').\nA 'Give' of a Stick (which gave Lloyd, Flondon, and Job).\n'Partige Jain' (which gave Jimmy Heart).\nJimmy debtor. Cut to the White Wistle of Hody 96\u00bd. Seven 'hud', etc.\nSold only 573 [items] for 3 bits.\nA.\nUnder date in here of the Red Sunday, etc.\n1294 bits.\n180",
+    "people": {
+      "enslaved_people": [
+        "Lloyd",
+        "Flondon",
+        "Job",
+        "Jimmy Heart",
+        "Jimmy"
+      ],
+      "white_overseers_owners": [
+        "Hagwood",
+        "Mr. Wilson",
+        "Mr. Pomber",
+        "Mr. Myller",
+        "Mr. Elshe",
+        "Johnson",
+        "Mr. Jans Sullyster"
+      ],
+      "family": null,
+      "other": [
+        "Tolley",
+        "Quin",
+        "Acheronte",
+        "Vines"
+      ]
+    },
+    "geography": [
+      "White Wistle of Hody"
+    ],
+    "economy": {
+      "transactions": [
+        "Sold to Hagwood, a small fritter",
+        "Sold in 1, 2, 3, 4, 5 and a bit Vines",
+        "Brought back, the 'Frat' which swapped. Unsold.",
+        "Sold only 573 [items] for 3 bits."
+      ],
+      "prices_of_goods": [
+        "3 bits (for 573 items)",
+        "1294 bits"
+      ],
+      "debts": [
+        "Inferior Wilson and Johnson Debtor",
+        "Vines, debtor",
+        "Jimmy debtor"
+      ],
+      "wagers": null,
+      "goods_mentioned": [
+        "Con (Cow)",
+        "frittis (fritters)",
+        "lifetret",
+        "Shennt",
+        "Jaund",
+        "Vines",
+        "Frat",
+        "Stick",
+        "Partige Jain"
+      ]
+    },
+    "weather": null,
+    "punishment": null,
+    "slavery": "The text mentions several individuals (Lloyd, Flondon, Job, Jimmy Heart, Jimmy) who are likely enslaved people, indicated by the context of 'gave' (suggesting distribution of items or rations) and 'debtor' (implying financial tracking or obligations within the system of enslavement).",
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": [
+      "Red Sunday"
+    ],
+    "chunk_id": 0,
+    "entry_id": "Diary_11875001.pdf_60"
+  }
+]

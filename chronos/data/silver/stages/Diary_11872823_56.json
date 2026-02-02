@@ -1,0 +1,115 @@
+[
+  {
+    "transcription_verbatim": "Wednesday 31: X Solon Dix (Whabe d: X (Negroes d:\nFind Mr. White a few grozer, but indifferent, don't thrive.\nRode to Tav: la Mas, Dined at Mr: Dobson, & I went Southsea\nTea, at Mr: Hayward, in ye: Evening going home Called at Mr: Edwards,\nto Speak to her about Thabe & Fanny, who are near this time.\n\nTo Dr: Vach for 2lb of Glaubers Salts, 8 bitts and 1 \u00bd Oz of Vin:\nSy: of Snails, 6 bitts, Oiled him.\nViz: a letter from Mr: Mattos\nSmith of the 16: Inst: Date.\nKe: for Westforager, 4 bitts, Indian hole & Rockroot, & d: Dios,\nDios 2 d: = 1196 bitts.\n\nMr: Morrey gave me Some Salts, brought from the Missisipi.\nCalled Thicia.\nStially, about as big as a Filbert, sorto\nbetween a hicory Nutt & a Walnut. intend to Start Then.\n\nMr: Haber sent one of London Society's Book of Premiums for 1793.\nFemale Orchis Orchis Morio Femina, for making Salep, much use; to be Cultivated.\nBed in ye: West Indies, St: Vincent's Tree, 25 in N\u00b0: \u00a350 Sterling.\nQuinquena, or Jesuit's Bark Tree. 10 in N\u00b0: \u00a350 Sterling.\nMalaga or red Smyrna grozer for Guafini. #56. The gold Medal.\nIn 1793. Brian Higgins M.D. sent that Soho, got ye: gold Medal for making White Copper.\nCuthbert Routh 15 Guineas for his comparative Excellence of Wheat Vinegar.\nIbble, Samuel Newbitt Esq: Mosquito Shore, The gold Medal for imitating\n114303 Full Superficial Measure of Zezebra Wood.\n166 Viz: a letter from John Codon Esq:",
+    "transcription_normalized": "Wednesday 31: Cross Solon Dix (Whabe died: Cross (Negroes died:\nFound Mr. White a few grozer, but indifferent, they don't thrive.\nRode to Tav: la Mas, Dined at Mr. Dobson, and I went Southsea\nTea, at Mr. Hayward, in the evening. Going home, I called at Mr. Edwards's,\nto speak to her about Thabe and Fanny, who are near their time (likely referring to pregnancy/childbirth).\n\nTo Dr. Vach for 2 pounds of Glauber's Salts, 8 bitts, and 1 \u00bd ounces of Vinous\nSyrup of Snails, 6 bitts. Oiled him.\nNamely: a letter from Mr. Mattos\nSmith of the 16th instant's date.\nKept for Westforager, 4 bitts, Indian hole & Rockroot, & died: Dios,\nDios 2 died: = 1196 bitts.\n\nMr. Morrey gave me some Salts, brought from the Mississippi.\nCalled Thicia.\nEspecially, about as big as a Filbert, a sort of\nbetween a hickory nut and a walnut. I intend to start then.\n\nMr. Haber sent one of the London Society's Book of Premiums for 1793.\nFemale Orchis, Orchis Morio Femina, for making Salep, much use; to be cultivated.\nBed in the West Indies, St. Vincent's Tree, 25 in number: \u00a350 Sterling.\nQuinquena, or Jesuit's Bark Tree. 10 in number: \u00a350 Sterling.\nMalaga or red Smyrna grozer for Guafini. #56. The gold Medal.\nIn 1793. Brian Higgins M.D. sent that Soho, got the gold Medal for making White Copper.\nCuthbert Routh 15 Guineas for his comparative Excellence of Wheat Vinegar.\nIbble, Samuel Newbitt Esq: Mosquito Shore, The gold Medal for imitating\n114303 Full Superficial Measure of Zezebra Wood.\n166 Namely: a letter from John Codon Esq:",
+    "people": [
+      {
+        "name": "Solon Dix",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Whabe",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Mr. White",
+        "role": "acquaintance"
+      },
+      {
+        "name": "Mr. Dobson",
+        "role": "acquaintance"
+      },
+      {
+        "name": "Mr. Hayward",
+        "role": "acquaintance"
+      },
+      {
+        "name": "Mr. Edwards",
+        "role": "acquaintance"
+      },
+      {
+        "name": "Thabe",
+        "role": "enslaved woman"
+      },
+      {
+        "name": "Fanny",
+        "role": "enslaved woman"
+      },
+      {
+        "name": "Dr. Vach",
+        "role": "doctor"
+      },
+      {
+        "name": "Mr. Mattos Smith",
+        "role": "correspondent"
+      },
+      {
+        "name": "Mr. Morrey",
+        "role": "acquaintance"
+      },
+      {
+        "name": "Mr. Haber",
+        "role": "correspondent"
+      },
+      {
+        "name": "Brian Higgins M.D.",
+        "role": "award recipient"
+      },
+      {
+        "name": "Cuthbert Routh",
+        "role": "award recipient"
+      },
+      {
+        "name": "Samuel Newbitt Esq:",
+        "role": "award recipient"
+      },
+      {
+        "name": "John Codon Esq:",
+        "role": "correspondent"
+      }
+    ],
+    "geography": [
+      "Tav: la Mas",
+      "Southsea",
+      "Missisipi",
+      "London",
+      "West Indies",
+      "St: Vincent's",
+      "Malaga",
+      "Smyrna",
+      "Soho",
+      "Mosquito Shore"
+    ],
+    "economy": [
+      "grozer (indifferent, don't thrive)",
+      "2lb of Glaubers Salts (8 bitts)",
+      "1 \u00bd Oz of Vin: Sy: of Snails (6 bitts)",
+      "Westforager (4 bitts)",
+      "Indian hole & Rockroot",
+      "Dios (2 d:, total 1196 bitts)",
+      "Salts (gift)",
+      "London Society's Book of Premiums for 1793",
+      "Female Orchis (for Salep, to be Cultivated)",
+      "St: Vincent's Tree (25 in N\u00b0: \u00a350 Sterling)",
+      "Quinquena, or Jesuit's Bark Tree (10 in N\u00b0: \u00a350 Sterling)",
+      "Malaga or red Smyrna grozer for Guafini (#56, Gold Medal)",
+      "Gold Medal for making White Copper (Brian Higgins M.D.)",
+      "15 Guineas for comparative Excellence of Wheat Vinegar (Cuthbert Routh)",
+      "Gold Medal for imitating Zezebra Wood (Samuel Newbitt Esq:)",
+      "114303 Full Superficial Measure of Zezebra Wood"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Deaths of enslaved individuals (Solon Dix, Whabe, Negroes)",
+      "Enslaved women Thabe and Fanny are 'near this time' (likely pregnancy/childbirth)"
+    ],
+    "sex_and_sexuality": [
+      "Thabe & Fanny, who are near this time (implying pregnancy/childbirth of enslaved women)"
+    ],
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11872823.pdf_56"
+  }
+]

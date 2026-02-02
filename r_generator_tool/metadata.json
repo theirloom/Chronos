@@ -1,0 +1,5 @@
+{
+  "name": "R Markdown Generator",
+  "description": "Generate R Markdown files using a prompt with Gemini.",
+  "requestFramePermissions": []
+}

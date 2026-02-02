@@ -1,0 +1,83 @@
+[
+  {
+    "transcription_verbatim": "Sunday May 16th: 1792. x Pompey & ( Coobah in y. Garden\nRecd. for 10 Squab Ducks Sold by Jimmy 32 billts = 435 billts.\n\nWm. Allie very ill of the Fever and not better, pr.\nMr. Frail dined with me. had a Boiled Chicken, and Osperagus,\nGood Motton (rats 8 & 8 x In the Evening Mr. Walker rode over.\n+ Recd. 2 New Serages of Mr. Hayward, to Scrape the dirt from\nof a Parsons. Shoes &c.\n\nWednesday 20th: x Pompey & ( Coobah. Do:\nDined at Mr. Hayward my Wife Jimmy, & Martin Philosophy, Made\nJimmy very Some.\n\nI rode to Savanna to Enor this Morning, Mr. Hayward Jimmy &\nme. Holled of a hh. of Molasses, excellent, run 23 dozen and 2\nBottles, that is 11 dozen and 9 bottles each: Made Jimmy Come home.\n\nFor a groff of Corks 8 billts.\n\nRecd. for Osperagus 7 billts, Mared Melon 2 billts, and Oker 1 billt = 445 billts\nDined at Mr. Hayward, in the Evening Went home.\n\n87",
+    "transcription_normalized": "Sunday May 16th: 1792. Pompey and Coobah in the Garden.\nReceived for 10 squab ducks sold by Jimmy, 32 bits, totaling 435 bits.\n\nWilliam Allie very ill of the fever and not better, per [report/person].\nMr. Frail dined with me. Had a boiled chicken and asparagus.\nGood mutton (rats 8 & 8). In the evening Mr. Walker rode over.\nReceived 2 new serges from Mr. Hayward, to scrape the dirt from\na parson's shoes, etc.\n\nWednesday 20th: Pompey and Coobah. Ditto.\nDined at Mr. Hayward's with my wife, Jimmy, and Martin Philosophy. Made\nJimmy very [unclear, possibly 'somewhat ill' or 'troubled'].\n\nI rode to Savanna-la-Mar this morning, with Mr. Hayward, Jimmy, and\nme. Holed off a hogshead of molasses, excellent, which ran 23 dozen and 2\nbottles, that is 11 dozen and 9 bottles each. Made Jimmy come home.\n\nFor a gross of corks, 8 bits.\n\nReceived for asparagus 7 bits, matured melon 2 bits, and okra 1 bit, totaling 445 bits.\nDined at Mr. Hayward's. In the evening went home.",
+    "people": [
+      {
+        "name": "Thomas Thistlewood",
+        "role": "diarist/owner"
+      },
+      {
+        "name": "Pompey",
+        "role": "enslaved"
+      },
+      {
+        "name": "Coobah",
+        "role": "enslaved"
+      },
+      {
+        "name": "Jimmy",
+        "role": "enslaved"
+      },
+      {
+        "name": "Wm. Allie",
+        "role": "white associate"
+      },
+      {
+        "name": "Mr. Frail",
+        "role": "white associate"
+      },
+      {
+        "name": "Mr. Walker",
+        "role": "white associate"
+      },
+      {
+        "name": "Mr. Hayward",
+        "role": "white associate"
+      },
+      {
+        "name": "Thistlewood's Wife",
+        "role": "family"
+      },
+      {
+        "name": "Martin Philosophy",
+        "role": "white associate"
+      }
+    ],
+    "geography": [
+      "Garden",
+      "Mr. Hayward's (house/estate)",
+      "Savanna-la-Mar",
+      "Home (Thistlewood's residence)"
+    ],
+    "economy": [
+      "Sale of 10 squab ducks for 32 bits.",
+      "Running total of receipts: 435 bits.",
+      "Receipt of 2 new serges from Mr. Hayward (purpose: cleaning shoes).",
+      "Processing/packaging of a hogshead of molasses (23 dozen and 2 bottles).",
+      "Purchase of a gross of corks for 8 bits.",
+      "Sale of asparagus for 7 bits.",
+      "Sale of matured melon for 2 bits.",
+      "Sale of okra for 1 bit.",
+      "Running total of receipts: 445 bits."
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Pompey and Coobah are noted working in the garden.",
+      "Jimmy, an enslaved person, is involved in selling ducks.",
+      "Jimmy accompanies Thistlewood and Mr. Hayward to Savanna-la-Mar.",
+      "The phrase \"Made Jimmy very Some\" is ambiguous but could imply a form of discipline or adverse effect on Jimmy.",
+      "\"Made Jimmy Come home\" indicates Thistlewood's control over Jimmy's movements."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": [
+      "Thistlewood's wife is mentioned dining at Mr. Hayward's with him."
+    ],
+    "religion": [
+      "A 'parson' is mentioned in the context of cleaning shoes, but no religious activities or observations are noted."
+    ],
+    "chunk_id": 0,
+    "entry_id": "Diary_11864881.pdf_29"
+  }
+]

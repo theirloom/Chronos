@@ -1,0 +1,124 @@
+[
+  {
+    "transcription_verbatim": "Sunday November 11th 1791. Continued & Dr. Hall\n& Had Still with me\nin the Evening. *Recd: a Note from Mr.\nJeffries.\n* Loyer bad and blifter troublesome, &c. quite unwell.\n\nMonday 12th: X Had in Still Paid 17/, Dumpy, Both Hyges.\nDick Hissing, brought at fine Snook.\n+ Lincoln that a 1/2 of Grey Duck.\n\n+ Negroes bringing Home to Dock up Abba's house: & Heard,\nabout the Nat. He. Mr. a Negroes guilty to 5/2/6 (hospitably) drowned, & has to\nat Cabarthe Judge. forsteing off by Mr. Humphries.\n\n+ Gave out Cake off the Syce, Married to Jame 12 Ducks.\n\nRecd: for by forage, a bit and before a bit \u2013 795 bits.\n\nRecd: a Summons by Mr. Finlayson for Negroes in on from\nMr. Hodson, for Money due them from Mr. Ommelles, State,\nthey must Levy upon the Negroes, in Mr. W. H. Cuthbert's hands.\n\nMiss Jessie Hagwood Come to See me this Morning, in Mr. J. M'Leod.\nMr. Witherspoon: Din'd with one, & Had Still the Evening there.\nShe bout home & Dawne with her, She brought me 35/.\ngibbers, Setter, &c.\n183\nMr. Wilson Come over in the Evening & Drank Tea &c.",
+    "transcription_normalized": "Sunday, November 11th, 1791. [I] continued [to have] Dr. Hall and Still with me in the evening. Received a note from Mr. Jeffries. [My] Loyer [a wound or ailment] was bad and a blister troublesome, etc., [I was] quite unwell.\n\nMonday, 12th: Had in Still. Paid 17 shillings. Dumpy, both Hyges. Dick Hissing brought a fine Snook [fish]. Lincoln [brought] a half of Grey Duck.\n\nNegroes bringing home to dock up Abba's house. And heard about the natural [event/death]. Mr. [X], a Negro, [was found] guilty [of a sum of] 5 pounds, 2 shillings, 6 pence. (Hospitably) drowned, and has to [go] to Cabarthe Judge, [being] forced off by Mr. Humphries.\n\nGave out cake from the Syce. [Someone was] married to Jame. [Also noted:] 12 ducks.\n\nReceived for forage, a bit and before a bit \u2013 795 bits [Spanish dollars or fractions].\n\nReceived a summons by Mr. Finlayson for Negroes from Mr. Hodson, for money due them from Mr. Ommelles' estate. They must levy upon the Negroes in Mr. W. H. Cuthbert's hands.\n\nMiss Jessie Hagwood came to see me this morning, in [company with] Mr. J. M'Leod. Mr. Witherspoon dined with me, and I had Still [with me] the evening there. She [Miss Hagwood] went home and Dawne with her. She brought me 35 shillings. Gibbers, Setter, etc.\n\nMr. Wilson came over in the evening and drank tea, etc.",
+    "people": [
+      {
+        "name": "Dr. Hall",
+        "status": "white"
+      },
+      {
+        "name": "Still",
+        "status": "white, companion"
+      },
+      {
+        "name": "Mr. Jeffries",
+        "status": "white"
+      },
+      {
+        "name": "Dumpy",
+        "status": "enslaved"
+      },
+      {
+        "name": "Hyges",
+        "status": "enslaved"
+      },
+      {
+        "name": "Dick Hissing",
+        "status": "enslaved"
+      },
+      {
+        "name": "Lincoln",
+        "status": "enslaved"
+      },
+      {
+        "name": "Abba",
+        "status": "enslaved"
+      },
+      {
+        "name": "Mr. [X], a Negro",
+        "status": "enslaved, name unclear"
+      },
+      {
+        "name": "Cabarthe Judge",
+        "status": "white, legal figure"
+      },
+      {
+        "name": "Mr. Humphries",
+        "status": "white"
+      },
+      {
+        "name": "Syce",
+        "status": "enslaved (role, e.g., stable hand)"
+      },
+      {
+        "name": "Jame",
+        "status": "person, status unclear"
+      },
+      {
+        "name": "Mr. Finlayson",
+        "status": "white, legal figure"
+      },
+      {
+        "name": "Mr. Hodson",
+        "status": "white"
+      },
+      {
+        "name": "Mr. Ommelles",
+        "status": "white, deceased (estate owner)"
+      },
+      {
+        "name": "Mr. W. H. Cuthbert",
+        "status": "white"
+      },
+      {
+        "name": "Miss Jessie Hagwood",
+        "status": "white"
+      },
+      {
+        "name": "Mr. J. M'Leod",
+        "status": "white"
+      },
+      {
+        "name": "Mr. Witherspoon",
+        "status": "white"
+      },
+      {
+        "name": "Dawne",
+        "status": "person, status unclear (companion to Miss Hagwood)"
+      },
+      {
+        "name": "Mr. Wilson",
+        "status": "white"
+      }
+    ],
+    "geography": [
+      "Abba's house",
+      "Cabarthe Judge (likely a location where a judge presides or a specific judge's residence/court)"
+    ],
+    "economy": [
+      "Paid 17 shillings",
+      "Debt/fine of 5 pounds, 2 shillings, 6 pence (related to an enslaved person)",
+      "Received 795 bits (Spanish dollars or fractions) for forage",
+      "Money due from Mr. Ommelles' estate",
+      "Levy upon the Negroes (seizure of enslaved people as assets for debt)",
+      "Received 35 shillings from Miss Jessie Hagwood"
+    ],
+    "weather": null,
+    "punishment": [
+      "An enslaved person was found 'guilty' and 'drowned' (ambiguous, could be accidental death or punishment, with 'hospitably' being a perplexing modifier).",
+      "An enslaved person was 'forced off by Mr. Humphries' (could imply removal or punitive action)."
+    ],
+    "slavery": [
+      "Mention of enslaved individuals: Dumpy, Hyges, Dick Hissing, Lincoln, Abba, Syce.",
+      "Enslaved people (Negroes) performing labor: 'bringing Home to Dock up Abba's house'.",
+      "Death of an enslaved person: 'Mr. a Negroes guilty to 5/2/6 (hospitably) drowned'.",
+      "Legal action involving enslaved people as property/assets: 'Recd: a Summons by Mr. Finlayson for Negroes... they must Levy upon the Negroes, in Mr. W. H. Cuthbert's hands' to satisfy a debt."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11875008.pdf_61"
+  }
+]

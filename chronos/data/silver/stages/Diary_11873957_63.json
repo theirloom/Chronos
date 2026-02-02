@@ -1,0 +1,54 @@
+[
+  {
+    "transcription_verbatim": "Sunday 15th November 1779. * Was exceeding Good all last Night & this Morning, Neither had ach, & Evening fower, Bitter Sickne\u017fs at my Stomach at Dinr. B.M. Took 7 grains off James's Fever Powder, Which made me Sweat Very softly, Vomitted me a good Deal, & then washed & Dressed. * For 75 Com 3 bills. For Ceder 4 bills. * H. Sigour to town, thus bought of Wilson and Thompson. Mr. Wilson Came to See Morning & Evening. * John Shot 3. Tel. Monday 16th. x Franke ill of Di ague & Fever. Jimmy Sick at A. Honock. * Negroes Cleaning Home Garden. Recd: a Letter from Mr. Hayward by Tom, Wrote on Business, & Sent Messes. 8 Sweet Times. x Took 7 dozes of Salts today. For Wooll weed a little. x a Pint of Wine a little. x Killed a Chicken. Recd: for a 9. # Teal, 3 bills, & Riding home a little = 1137 bills. D.M. gave Jimmy, & Franke, each 30 grains off Gypsomaconha. Lincoln Shot 2 Ducks, & 2 Teal. Recd: for them 8 bills = 145 bills. For a Bottle of Rum, 2 bills. x John Come to Mr. Chamberlayne's. Tues Day 17th. x Franke Still ill, gave him a Dose of Salts. Negroes Cleaning Home Garden.",
+    "transcription_normalized": "Sunday, 15th November 1779. I was exceedingly good all last night and this morning, neither had an ache, and in the evening, I felt a bitter sickness at my stomach at dinner. Before noon, I took 7 grains of James's Fever Powder, which made me sweat very softly, vomited me a good deal, and then I washed and dressed. I paid 3 bills for 75 [commodity, possibly 'common']. I paid 4 bills for cedar. H. Sigour went to town, thus bought from Wilson and Thompson. Mr. Wilson came to see me morning and evening. John shot 3 Teal. Monday, 16th. Franke is ill with ague and fever. Jimmy is sick at A. Honock. The enslaved people are cleaning the Home Garden. Received a letter from Mr. Hayward by Tom, written on business, and sent messages 8 Sweet Times. I took 7 doses of Salts today. For wool, I weeded a little. I had a pint of wine. I killed a chicken. Received 3 bills for 9 Teal, and a little for riding home, totaling 1137 bills. In the afternoon, I gave Jimmy and Franke each 30 grains of Gypsomaconha. Lincoln shot 2 ducks and 2 teal. Received 8 bills for them, totaling 145 bills. For a bottle of rum, 2 bills. John came to Mr. Chamberlayne's. Tuesday, 17th. Franke is still ill; I gave him a dose of Salts. The enslaved people are cleaning the Home Garden.",
+    "people": {
+      "enslaved_people": [
+        "James",
+        "Franke",
+        "Jimmy",
+        "Tom",
+        "John",
+        "Lincoln"
+      ],
+      "white_overseers_owners": [
+        "Thomas Thistlewood",
+        "Mr. Wilson",
+        "Mr. Hayward",
+        "Mr. Chamberlayne",
+        "H. Sigour"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Home Garden",
+      "Town",
+      "A. Honock"
+    ],
+    "economy": [
+      "75 Com for 3 bills",
+      "Ceder for 4 bills",
+      "Bought from Wilson and Thompson",
+      "Letter on Business",
+      "9 Teal for 3 bills",
+      "Riding home (a little money received, part of 1137 bills total)",
+      "2 Ducks & 2 Teal for 8 bills",
+      "Bottle of Rum for 2 bills",
+      "Total bills mentioned: 1137 bills",
+      "Total bills mentioned: 145 bills"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Enslaved people cleaning Home Garden",
+      "Enslaved people (Franke, Jimmy) ill and receiving medicine",
+      "Enslaved people (John, Lincoln) engaged in hunting",
+      "Enslaved person (Tom) delivering letters"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11873957.pdf_63"
+  }
+]

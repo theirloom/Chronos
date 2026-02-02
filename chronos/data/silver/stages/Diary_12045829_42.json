@@ -1,0 +1,62 @@
+[
+  {
+    "transcription_verbatim": "toticable will behaved, & Sassow.\n+\nMr Simpson Come over in ye. bonny & rot Some Supper, &c.\nThursday 5th: x Higood Do: x Bonny Do:\nDoubt Complains of Pains very much, Dr. xx fat Night on White.\nI gave the Parson Suching Comply breakfast, then he\nWent away.\nx To day John Linn &c. Sent a Cart and began to\nCarry Logwood from Mr. Goodins Town to Commons Wharf.\nR.M. I rode to ye. Logwood Keys, Called at Mr. Robertson,\nrode home to the Thatch, & home to dinner.\nx Sent a hand to assist in loading, Minding the draw.\nMarch 3d.\nBought to Mr. George Woodbine, by Hambel and &c:\n50 th. weight of Cocoa for which Paid \u00a33. had a Bill.\nor Schininger.\n& From Mr. Schrimshaw has left Three Mile Town, already.\n& From Mr. Mitchel is got Some, & is in Samewwel better,\nbut Mr. Asylin Paid in Mr. Gofreys, also the Do. Mate.\n124",
+    "transcription_normalized": "tolerable, well-behaved, and Sassow.\nMr. Simpson came over in the 'Bonny' and ate some supper, etc.\nThursday 5th: [Observation] Higood [ditto]: [Observation] Bonny [ditto]:\nDoubt complains of pains very much. Dr. [unknown] [unknown] night on White.\nI gave the Parson such a complying breakfast, then he went away.\nToday, John Linn, etc., sent a cart and began to carry logwood from Mr. Goodin's Town to Commons Wharf.\nR.M. (Rode Morning/Right Morning?) I rode to the Logwood Keys, called at Mr. Robertson's, rode home to The Thatch, and home to dinner.\nSent a hand to assist in loading, minding the draw.\nMarch 3rd.\nBought from Mr. George Woodbine, by Hambel and others: 50 pounds weight of cocoa for which [I] paid \u00a33. Had a bill. Or Schininger.\nAnd Mr. Schrimshaw has already left Three Mile Town.\nAnd Mr. Mitchel has got some, and is in Samewwel better, but Mr. Asylin paid in Mr. Gofrey's, also the [ditto] Mate.\n124",
+    "people": {
+      "enslaved_people": [
+        "Sassow",
+        "Higood",
+        "Bonny",
+        "Doubt",
+        "White",
+        "a hand"
+      ],
+      "white_overseers_owners_acquaintances": [
+        "Mr Simpson",
+        "The Parson",
+        "John Linn",
+        "Mr. Goodin",
+        "Mr. Robertson",
+        "Mr. George Woodbine",
+        "Hambel",
+        "Schininger",
+        "Mr. Schrimshaw",
+        "Mr. Mitchel",
+        "Samewwel",
+        "Mr. Asylin",
+        "Mr. Gofrey",
+        "Do. Mate"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Mr. Goodin's Town",
+      "Commons Wharf",
+      "Logwood Keys",
+      "The Thatch",
+      "Three Mile Town"
+    ],
+    "economy": [
+      "Supper (social meal)",
+      "Carrying logwood (labor/trade)",
+      "Purchase of 50 lbs of cocoa for \u00a33",
+      "Mention of a bill",
+      "Payment made by Mr. Asylin at Mr. Gofrey's"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Mentions enslaved individuals by name (Sassow, Higood, Bonny, Doubt, White)",
+      "Notes on behavior of enslaved people (\"toticable will behaved\")",
+      "Mentions health issues of an enslaved person (\"Doubt Complains of Pains\")",
+      "Use of enslaved labor (\"Sent a hand to assist in loading\")"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": [
+      "Interaction with \"the Parson\""
+    ],
+    "chunk_id": 0,
+    "entry_id": "Diary_12045829.pdf_42"
+  }
+]

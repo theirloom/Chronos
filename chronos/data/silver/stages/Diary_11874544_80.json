@@ -1,0 +1,24 @@
+[
+  {
+    "transcription_verbatim": "Jany 14th 1789\nThis day I went to\nMr. Wms. & paid him\n\u00a31..1..0 for the use of\nthe poor of this parish\n& I recd. a receipt for\nthe same.\nJany 15th 1789\nThis day I went to\nMr. Wms. & paid him\n\u00a31..1..0 for the use of\nthe poor of this parish\n& I recd. a receipt for\nthe same.",
+    "transcription_normalized": "January 14th, 1789. This day I went to Mr. Williams and paid him \u00a31.1.0 for the use of the poor of this parish, and I received a receipt for the same.\nJanuary 15th, 1789. This day I went to Mr. Williams and paid him \u00a31.1.0 for the use of the poor of this parish, and I received a receipt for the same.",
+    "people": [
+      "Mr. Wms."
+    ],
+    "geography": [
+      "this parish"
+    ],
+    "economy": [
+      "paid him \u00a31..1..0 for the use of the poor",
+      "recd. a receipt"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": null,
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11874544.pdf_80"
+  }
+]

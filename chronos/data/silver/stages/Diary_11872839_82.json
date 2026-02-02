@@ -1,0 +1,161 @@
+[
+  {
+    "transcription_verbatim": "1776 Made of Sundries.\n\nWild Ducks, Teal &c. . . . . . . 168 . . . 163 Ditto\nMatton . . . . . . . . . . . 70\nVeal . . . . . . . . . . . 67\n153\nGoat . . . . . . . . . . . 46\nTurkeys . . . . . . . . . . 105\nMonrooy Ducks . . . . . . . . 40\nDunghill Fowls . . . . . . . . 1\n303\nguinia Fowls . . . . . . . . . 40\nEggs . . . . . . . . . . . 101\nFish . . . . . . . . . . . 33 . . . 33\nHoney . . . . . . . . . . . 139\n355\nWax Candles . . . . . . . . . 216\n\nDim. . . . . . . . . . . . 43\nMusk Melons . . . . . . . . . 2\nWater Melons . . . . . . . . . 5\nTurnips . . . . . . . . . . . 6\nIndian Hole . . . . . . . . . 63\nOchroe . . . . . . . . . . . 25\n619\nKidney Beans . . . . . . . . . 243 15\nLima Beans . . . . . . . . . . 25\n\nKidny Beans\nLima Beans\nAsporagor\nColabor\nCoco Halls\nRadishes\n\n05\n25\n309\n41\n14\n2\n1626. bith \u00a350:16:3\n\n244\n\n1776\nNegroe Labour. at Thee Coitte Estate from Jany 5th to May 25th\nInclusive. 20 Weeks. \u00a3 139:11:11\u00bd\n\nAgain, at Thee Coitte Estate from Novr 11th to Decr 28:\nInclusive. 2 Weeks. 156\u2154 Days. \u00a3 14:13:9\n\nUpon the Kings Road Near Coburtha Bridge &c\n(employed by Mr George Lesley) at time. \u00a3 41: 6:10\u00bd\nin October, Novr, & Decr. 441 Days at 1/10\u00bd",
+    "transcription_normalized": "1776 Made of Sundries.\n\nWild Ducks, Teal etc. . . . . . . 168 . . . 163 Ditto\nMutton . . . . . . . . . . . 70\nVeal . . . . . . . . . . . 67\n153\nGoat . . . . . . . . . . . 46\nTurkeys . . . . . . . . . . 105\nMonrooy Ducks . . . . . . . . 40\nDunghill Fowls . . . . . . . . 1\n303\nGuinea Fowls . . . . . . . . . 40\nEggs . . . . . . . . . . . 101\nFish . . . . . . . . . . . 33 . . . 33\nHoney . . . . . . . . . . . 139\n355\nWax Candles . . . . . . . . . 216\n\nDim. . . . . . . . . . . . 43\nMusk Melons . . . . . . . . . 2\nWater Melons . . . . . . . . . 5\nTurnips . . . . . . . . . . . 6\nIndian Hole . . . . . . . . . 63\nOkra . . . . . . . . . . . 25\n619\nKidney Beans . . . . . . . . . 243 15\nLima Beans . . . . . . . . . . 25\n\nKidney Beans\nLima Beans\nAsparagus\nCalabash\nCocoa Pods\nRadishes\n\n05\n25\n309\n41\n14\n2\n1626. total \u00a350:16:3\n\n244\n\n1776\nNegro Labor. at The Coitte Estate from January 5th to May 25th\nInclusive. 20 Weeks. \u00a3 139:11:11\u00bd\n\nAgain, at The Coitte Estate from November 11th to December 28th:\nInclusive. 2 Weeks. 156\u2154 Days. \u00a3 14:13:9\n\nUpon the King's Road Near Coburtha Bridge etc.\n(employed by Mr George Lesley) at time. \u00a3 41: 6:10\u00bd\nin October, November, & December. 441 Days at 1 shilling 10\u00bd pence.",
+    "people": [
+      "Mr George Lesley"
+    ],
+    "geography": [
+      "Thee Coitte Estate",
+      "Kings Road",
+      "Coburtha Bridge"
+    ],
+    "economy": {
+      "sundries_produced_or_consumed": [
+        {
+          "item": "Wild Ducks",
+          "quantity": 168
+        },
+        {
+          "item": "Teal",
+          "quantity": 163
+        },
+        {
+          "item": "Matton",
+          "quantity": 70
+        },
+        {
+          "item": "Veal",
+          "quantity": 67
+        },
+        {
+          "item": "Goat",
+          "quantity": 46
+        },
+        {
+          "item": "Turkeys",
+          "quantity": 105
+        },
+        {
+          "item": "Monrooy Ducks",
+          "quantity": 40
+        },
+        {
+          "item": "Dunghill Fowls",
+          "quantity": 1
+        },
+        {
+          "item": "guinia Fowls",
+          "quantity": 40
+        },
+        {
+          "item": "Eggs",
+          "quantity": 101
+        },
+        {
+          "item": "Fish",
+          "quantity": 33
+        },
+        {
+          "item": "Honey",
+          "quantity": 139
+        },
+        {
+          "item": "Wax Candles",
+          "quantity": 216
+        },
+        {
+          "item": "Dim",
+          "quantity": 43
+        },
+        {
+          "item": "Musk Melons",
+          "quantity": 2
+        },
+        {
+          "item": "Water Melons",
+          "quantity": 5
+        },
+        {
+          "item": "Turnips",
+          "quantity": 6
+        },
+        {
+          "item": "Indian Hole",
+          "quantity": 63
+        },
+        {
+          "item": "Ochroe",
+          "quantity": 25
+        },
+        {
+          "item": "Kidney Beans",
+          "quantity": 243
+        },
+        {
+          "item": "Kidney Beans",
+          "quantity": 15
+        },
+        {
+          "item": "Lima Beans",
+          "quantity": 25
+        },
+        {
+          "item": "Kidny Beans",
+          "quantity": 5
+        },
+        {
+          "item": "Lima Beans",
+          "quantity": 25
+        },
+        {
+          "item": "Asporagor",
+          "quantity": 309
+        },
+        {
+          "item": "Colabor",
+          "quantity": 41
+        },
+        {
+          "item": "Coco Halls",
+          "quantity": 14
+        },
+        {
+          "item": "Radishes",
+          "quantity": 2
+        }
+      ],
+      "total_sundries_value": "\u00a350:16:3",
+      "labor_costs": [
+        {
+          "description": "Negroe Labour at Thee Coitte Estate",
+          "period": "Jany 5th to May 25th",
+          "duration_weeks": 20,
+          "cost": "\u00a3139:11:11\u00bd"
+        },
+        {
+          "description": "Negroe Labour at Thee Coitte Estate",
+          "period": "Novr 11th to Decr 28",
+          "duration_weeks": 2,
+          "duration_days": 156.66,
+          "cost": "\u00a314:13:9"
+        },
+        {
+          "description": "Labour on Kings Road Near Coburtha Bridge (employed by Mr George Lesley)",
+          "period": "October, Novr, & Decr",
+          "duration_days": 441,
+          "daily_rate": "1/10\u00bd",
+          "cost": "\u00a341:6:10\u00bd"
+        }
+      ]
+    },
+    "weather": null,
+    "punishment": null,
+    "slavery": "The text explicitly mentions \"Negroe Labour\" and details its duration and cost at \"Thee Coitte Estate\" and on the \"Kings Road,\" indicating the use and economic valuation of enslaved labor.",
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11872839.pdf_82"
+  }
+]

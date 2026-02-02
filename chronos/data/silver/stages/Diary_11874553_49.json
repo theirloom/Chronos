@@ -1,0 +1,50 @@
+[
+  {
+    "transcription_verbatim": "June 11th: 1767. Recd: a Note from Mr: Cope,\nBy William Deacon, Whom he has hired for a\nat Egypt, at 30 \u00a3: p: Ann:\n\n+ In ye: Evening 6th: 2 Whitting Ducke flying over, by\nThe great Pond & gave our Person Jn: Ormott the Clothier.\n\nFriday 12th: had 2 Loads of Dung Carried out upon the\nWhich we Price = 14 Load.\n\nEmployed as yesterday & Monders as before.\n\n* Sie: Dents, Cutting fenner round Top Hill. finished.\n\nMr: Jones Atkinson dined With me, and Staid all Night\nin ye: Evening Pint with his Mare got away.\n\nMr: Sims, the Surveyor Call'd in ye: afternoon, Supped &\nSlept here, (both in ye: green Room)\n\nIn ye: Evening Mr: Cope. Mr: Rich: Hungerford and Mr: Jn:\nHorwood Call'd going towards ye: Long, from Springfield.\n\n148\n\nSaturday 13th: finished Building the upper (uthe ye: G: Clothier)",
+    "transcription_normalized": "June 11th, 1767. Received a note from Mr. Cope, by William Deacon, whom he has hired for a [term/year] at Egypt, at 30 Pounds per Annum. In the evening, 6th: 2 Whistling Ducks flying over by the great Pond, and gave our person John Ormott the Clothier. Friday 12th: Had 2 loads of dung carried out upon the [land/field], which we price at 14 per load. Employed as yesterday, and Monders as before. Sie: Dents, cutting fenner round Top Hill, finished. Mr. Jones Atkinson dined with me and stayed all night. In the evening, his mare got away with a pint. Mr. Sims, the Surveyor, called in the afternoon, supped and slept here (both in the green Room). In the evening, Mr. Cope, Mr. Richard Hungerford, and Mr. John Horwood called, going towards The Long, from Springfield. Saturday 13th: Finished building the upper [part] (with the Great Clothier).",
+    "people": {
+      "enslaved_people": [
+        "Monders (group of laborers, likely enslaved)",
+        "Sie: Dents (individual, likely enslaved laborer)"
+      ],
+      "white_overseers_owners": [
+        "Mr. Cope"
+      ],
+      "white_visitors_tradesmen_employees": [
+        "William Deacon (hired employee)",
+        "John Ormott (the Clothier)",
+        "Mr. Jones Atkinson (visitor)",
+        "Mr. Sims (the Surveyor, visitor)",
+        "Mr. Richard Hungerford (visitor)",
+        "Mr. John Horwood (visitor)",
+        "The Great Clothier (tradesman, possibly John Ormott)"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Egypt (estate/location)",
+      "The great Pond",
+      "Top Hill (specific field/area)",
+      "green Room (part of Thistlewood's residence)",
+      "The Long (destination)",
+      "Springfield (origin)"
+    ],
+    "economy": [
+      "Hiring of William Deacon for \u00a330 per annum",
+      "Transaction with John Ormott the Clothier (goods/payment implied)",
+      "2 loads of dung priced at 14 per load (unit unclear)",
+      "Building project (finished building the upper part)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Ongoing labor by 'Monders' (likely enslaved people)",
+      "Labor performed by 'Sie: Dents' (likely an enslaved person) cutting fenner"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11874553.pdf_49"
+  }
+]

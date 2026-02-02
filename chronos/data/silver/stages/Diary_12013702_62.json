@@ -1,0 +1,149 @@
+[
+  {
+    "transcription_verbatim": "Monday August 5th, 1765. Finishd Clearing ye Thatch Fud:\nover ye Ctyx: & bigon to Clear ye ongo follo Gond.\n\nFlondon as usual. & Mr. Chamberzi Jinny ill in ye hithouse.\nDogo. E.dill & Nytone lining out ground J.M. State Magazin\nMr. Gill: Chod. With about 45 Negroes, bigon to hide ye Intesto\n& home Catabesta for True Guine.\n\nIn ye hithouse. Judy. Hetty. Sizidell. Abigail. Plato. ledom\nCafar: for Driver Johnie.\nJinny. E. Mimber & Winda at Paradife.\n\nX Mr. & I from Paradife. Finn 300 Plantons, by Grace in a\nMall, quelle 550 vud: from home in all.\n\nSent for Wess home from Paradife Finn, to help to Wash.\nA.M. Rode to Sow: la",
+    "transcription_normalized": "Monday, August 5th, 1765. Finished clearing the Thatch Fud over the Cattle House and begun to clear the ongoing following ground.\n\nFlooding as usual. Mr. Chamberzi's Jinny is ill in the sickhouse. Doctor Eddill and Newton are laying out ground for J.M.'s Estate Magazine. Mr. Gill charged, with about 45 Negroes, begun to dig the intestines and home Cattle Bestia for True Guinea.\n\nIn the sickhouse: Judy, Hetty, Sizidell, Abigail, Plato, led him, Caesar for Driver Johnie.\nJinny, E. Mimber, and Winda are at Paradise.\n\nMr. and I from Paradise. Finished 300 plantains, by Grace in a Mall, which would be 550 from home in all.\n\nSent for Wess home from Paradise, finished, to help to wash.\nIn the morning, rode to Sow: land.",
+    "people": {
+      "enslaved_people": [
+        "Jinny",
+        "Judy",
+        "Hetty",
+        "Sizidell",
+        "Abigail",
+        "Plato",
+        "Caesar",
+        "Johnie (Driver)",
+        "Wess",
+        "Grace",
+        "E. Mimber",
+        "Winda"
+      ],
+      "white_overseers_owners": [
+        "Mr. Chamberzi",
+        "Dogo. E.dill (Doctor Eddill)",
+        "Nytone (Newton)",
+        "Mr. Gill",
+        "I (Thomas Thistlewood)"
+      ],
+      "family": null
+    },
+    "geography": {
+      "estates": [
+        "Paradise"
+      ],
+      "towns": null,
+      "specific_fields": [
+        "Thatch Fud",
+        "Ctyx (Cattle House)",
+        "ongo follo Gond (ongoing following ground)",
+        "hithouse (sickhouse)",
+        "Mall",
+        "Sow: la (Sow: land/plantation)"
+      ]
+    },
+    "economy": {
+      "transactions": null,
+      "prices_of_goods": null,
+      "debts": null,
+      "wagers": null,
+      "other_economic_notes": [
+        "Finn 300 Plantons (Finished 300 Plantains)",
+        "550 vud: from home in all (550 would be from home in all - likely referring to plantains or some other produce count)",
+        "lining out ground (surveying/preparing land for cultivation/development)",
+        "J.M. State Magazin (J.M.'s Estate Magazine - possibly a storehouse or a specific area of the estate)"
+      ]
+    },
+    "weather": {
+      "meteorological_conditions": [
+        "Flondon as usual (Flooding as usual)"
+      ],
+      "rainfall": null,
+      "storms": null,
+      "temperature_notes": null
+    },
+    "punishment": null,
+    "slavery": {
+      "general_notes": [
+        "Mentions of enslaved people by name (Jinny, Judy, Hetty, Sizidell, Abigail, Plato, Caesar, Johnie, Wess, Grace, E. Mimber, Winda)",
+        "45 Negroes working (large group of enslaved people engaged in labor)",
+        "Driver Johnie (indicates a hierarchical role among enslaved people, often tasked with overseeing others)",
+        "Jinny ill in ye hithouse (enslaved person suffering from illness, being cared for in the sickhouse)",
+        "Sent for Wess home from Paradife Finn, to help to Wash (enslaved person assigned a specific domestic task)"
+      ],
+      "slave_resistance": null,
+      "purchases": null
+    },
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 2,
+    "entry_id": "Diary_12013702.pdf_62"
+  },
+  {
+    "transcription_verbatim": "May. Called at Mr. Finnitty, gave\nMrs. Cunningham a Coache: got home to Dinner.\n\nYount of ye: & rofin in ye: Inach be Guiel. Fat Night Com Chito:\nSaw a Morting of Berrie & Beletris, Bite in Mr. Wess Woolerys.\nand in an ugly Manner. (Brown & Smilse.)\n\nWrite to Mr. John Breech, & Mr. Wess. I'll see you. & for by Grace.\n185\n\nTuesday 6th. & Employd Clearing the ongo follo Gond Guine.",
+    "transcription_normalized": "May. Called at Mr. Finnitty, gave Mrs. Cunningham a coach; got home to dinner.\nAccount of the roughing in a patch by Guiel. That night, Chito came.\nSaw a meeting of Berrie and Beletris, [who had] an altercation at Mr. Wess's Woollery's, and in an ugly manner. (Brown and Smilse.)\nWrote to Mr. John Breech and Mr. Wess. [Note:] 'I'll see you,' and [note:] 'for by Grace.'\nTuesday 6th. And employed clearing the ongoing fallow ground, Guinea grass.",
+    "people": [
+      {
+        "name": "Mr. Finnitty",
+        "role": "social contact"
+      },
+      {
+        "name": "Mrs. Cunningham",
+        "role": "social contact"
+      },
+      {
+        "name": "Guiel",
+        "role": "enslaved person/worker"
+      },
+      {
+        "name": "Chito",
+        "role": "enslaved person/worker"
+      },
+      {
+        "name": "Berrie",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Beletris",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Mr. Wess",
+        "role": "social contact/landowner"
+      },
+      {
+        "name": "Brown",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Smilse",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Mr. John Breech",
+        "role": "social contact"
+      }
+    ],
+    "geography": [
+      "Mr. Wess's Woollery's (property/estate)",
+      "Home (Thistlewood's residence)",
+      "a patch (general work area)"
+    ],
+    "economy": null,
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Guiel (implied enslaved labor for 'roughing in a patch')",
+      "Chito (implied enslaved person, 'Chito came')",
+      "Berrie (implied enslaved person, involved in an altercation)",
+      "Beletris (implied enslaved person, involved in an altercation)",
+      "Brown (implied enslaved person, involved in an altercation)",
+      "Smilse (implied enslaved person, involved in an altercation)",
+      "Clearing the ongoing fallow ground, Guinea grass (task performed by enslaved labor)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 3,
+    "entry_id": "Diary_12013702.pdf_62"
+  }
+]

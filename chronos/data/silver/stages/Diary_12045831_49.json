@@ -1,0 +1,75 @@
+[
+  {
+    "transcription_verbatim": "Monday 29th August 1785. Continued & Walking about today, find Several large Hortilloe, & Dogwood Tree, &c blown down in the Orchard. among which is the Mangellitto upon the Hill overlooking the Pond, North westerly from the House, also the Cotton Tree near it, a little to the West. The Mock Hinked & Frustities, broke & tore Sadly alligator Pear Tree, Near large Cave hole, broke of & Spoilid. indeed the limbs of most of the Trees are broke & Shattered. (Five or 6 large Sapath Trees, full of fruit blown up by the roots, also the finest Shuffin Tree: The Maduriral Peach. In sight of about 6 Inches above ground. The Vines, Japon, & fruit beat to pieces. all the Peaches, & forbidden fruit blown off, Morongo Tree, Peaches, Nectarines, apples, Plums, Cherries, Sycamores, olives, almonds, Sweet Haws, &c. broke & Spoiled, &c and almost all the young Baringer & Shadely down. also Pimento, & Hope apples, &c &c &c Old garden The Mumboo, Sadly broke & tore, the large Star apple Tree, which was full of flowers, has all its limbs tore off. The fine Comilla alba is Sight of that. The Guarda Tree blown up by the roots, alligator Pear Tree, Sweet Hops, Cactad (Orange, Cordias, &c blown down, the Wild Nid Powin eygles, Nunsery, Chorge, Cordion, &c blown Down Down, the Wild Stone, Watland, Fadley, also the Seaward acre, the young Orage Tree, & all Mr. Town, thotory Thomas, Jo. The Sandbook Tree top Stettend all solscheine. * The Seed Seed totitch red greppet Soill act will wate bits be also the Hope, Refinths, Lucern, Clover, Timothy, Sainfoin Cinguefoil, Broom, Forge, Illinois Nuts, &c. Some of the Trees had worked a hole round their stems. What a Sugar loaf headed the ground being so lost & soft * Think this, thatm are blown Down more Fun, thot Vegetable, more than the and we Job Sent me a large bonch off Moidin (and lost given on tom, by Minda, gave him 2 bits. Tuesday 30th X Nigrows funking up the blown Down Trees, getting Water, &c. Jonathan Thugs did. Jimmy & Lincoln repairing Jimmy house, blown Down. The a Note from Mr. Ritchie & Sent the Good Mr. Hayford, French Pear, Lima beans, Kidney beans, Melongena, Melon, behoor, Eelline. Cabbage, Savoy & Brocolil Seed to plant. 144",
+    "transcription_normalized": "Monday 29th August 1785. Continued walking about today, [I] found several large Hortilloe and Dogwood trees, etc., blown down in the Orchard. Among which is the Mangellitto upon the Hill overlooking the Pond, northwesterly from the House, also the Cotton Tree near it, a little to the west. The Mock Hinked and Frustities broke and tore sadly. Alligator Pear Tree, near large Cave hole, broke off and spoiled. Indeed, the limbs of most of the trees are broken and shattered. Five or six large Sapodilla Trees, full of fruit, blown up by the roots, also the finest Shaddock Tree: The Maduriral Peach. [It was] in sight of about 6 inches above ground. The Vines, Japon, and fruit beat to pieces. All the Peaches and forbidden fruit blown off. Moringa Tree, Peaches, Nectarines, apples, Plums, Cherries, Sycamores, olives, almonds, Sweet Haws, etc., broke and spoiled, etc., and almost all the young Baringer and Shadely down. Also Pimento and Hope apples, etc., etc., etc. Old garden: The Mumboo, sadly broke and tore. The large Star Apple Tree, which was full of flowers, has all its limbs torn off. The fine Comilla alba is in sight of that. The Guarda Tree blown up by the roots. Alligator Pear Tree, Sweet Hops, Cactus (Orange, Cordia, etc.) blown down. The Wild Nid Powin eygles, Nursery, Chorge, Cordia, etc., blown down. The Wild Stone, Wetland, Fallow, also the Seaward acre, the young Orange Tree, and all Mr. Town, [property of] Thomas, Jo. The Sandbook Tree top shattered, all exposed to the sun. The seed [something] red [something] soil [something] will [something] bits be; also the Hops, Refinths, Lucerne, Clover, Timothy, Sainfoin, Cinquefoil, Broom, Forage, Illinois Nuts, etc. Some of the trees had worked a hole round their stems. What a sugar loaf [shape] headed, the ground being so loose and soft. I think this, that more [trees] are blown down, more fruit than vegetables, more than [what] we [expected]. Job sent me a large bunch of Moidin (and [it was] lost, given on [his] behalf by Minda, [I] gave him 2 bits. Tuesday 30th. Ten Negroes clearing up the blown down trees, getting water, etc. Jonathan Thugs did. Jimmy and Lincoln repairing Jimmy's house, [which was] blown down. Received a note from Mr. Ritchie and sent the good Mr. Hayford, French Pear, Lima beans, Kidney beans, Melongena, Melon, behoor, Eelline, Cabbage, Savoy, and Broccoli seed to plant. 144",
+    "people": [
+      {
+        "name": "Job",
+        "status": "enslaved"
+      },
+      {
+        "name": "Minda",
+        "status": "enslaved"
+      },
+      {
+        "name": "Jonathan Thugs",
+        "status": "enslaved"
+      },
+      {
+        "name": "Jimmy",
+        "status": "enslaved"
+      },
+      {
+        "name": "Lincoln",
+        "status": "enslaved"
+      },
+      {
+        "name": "Mr. Ritchie",
+        "status": "white"
+      },
+      {
+        "name": "Mr. Hayford",
+        "status": "white"
+      },
+      {
+        "name": "Mr. Town",
+        "status": "white"
+      },
+      {
+        "name": "Thomas",
+        "status": "white"
+      },
+      {
+        "name": "Jo.",
+        "status": "white"
+      }
+    ],
+    "geography": [
+      "Orchard",
+      "Hill overlooking the Pond",
+      "House",
+      "large Cave hole",
+      "Old garden",
+      "Seaward acre",
+      "Jimmy house"
+    ],
+    "economy": [
+      "2 bits (payment to Minda)",
+      "Sending seeds (French Pear, Lima beans, Kidney beans, Melongena, Melon, behoor, Eelline, Cabbage, Savoy, Broccoli seed)"
+    ],
+    "weather": [
+      "Strong winds (implied by 'blown down', 'broke & tore', 'shattered', 'blown up by the roots')",
+      "Soft ground (implied by 'ground being so lost & soft')"
+    ],
+    "punishment": null,
+    "slavery": [
+      "Labor of enslaved people (clearing blown down trees, getting water, repairing house, bringing produce)",
+      "Payment to enslaved person (Minda received 2 bits)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_12045831.pdf_49"
+  }
+]

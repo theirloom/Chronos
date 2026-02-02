@@ -1,0 +1,87 @@
+[
+  {
+    "transcription_verbatim": "Thursday 5th: Febry 1778. & Came &c: of Nigros &c: In Mr: Scotts & one Went away, and Travelforted with Mr: Wilson &c to the Case Course about 10 P.M. along with Mr: Scotts. Four Horses Halted for Mr: Scotts & at the Chilly Williams, Rese threw his Horse Offor Rese round, get the Horse right on, & Come in first. D: Died but two Stald. Hir-Tail Won.\nI rode home to Dinner. Mr: Scotts Diner with Mr: Scott & * Wife Sally Says, in Mr: R..... but for very much, just before she Died. Mr: Wilsons (Perhaps Did this Morning. She was greatly Swelled about the Stomach, & is Supposed by Dr: Gill, wither to have eat Dirt, or Swallowed the Cane-hoffe, when Chewing Cane Which is Spungy & indigestible. * My Lincoln gets him.\nMr: Wilson has two Stage gone, Suspects Mr: Lacky Nigros, who are to Work on the Road.\n+ I also Miss a Diddon, and had an old Ewe Died. What became off the Diddon Cannot learn. Suspect Mota.\n\nFriday 6th: Sick &c: of Shober Child also ill.\nNigros employed on Coffers. X Stopped a gum-old Face.\n\nCounted &c: my Sheep this Morning: 1. Ram. 16 Wedders. 2. She Lambs. 38 Ewes = 57 head.",
+    "transcription_normalized": "Thursday 5th: February 1778. And came, etc., of Negroes, etc. In Mr. Scott's [group], one went away, and I travelled with Mr. Wilson, etc., to the race course about 10 p.m. along with Mr. Scott. Four horses halted for Mr. Scott, and at Chilly Williams', Rese threw his horse off, then Rese turned around, got the horse right on, and came in first. D. died, but two stalled. Hir-Tail won.\nI rode home to dinner. I dined with Mr. Scott and his wife Sally. Sally says, in Mr. R.....'s [presence/house], that [the deceased woman] was very much [ill/suffering] just before she died. Mr. Wilson's [person/wife] perhaps died this morning. She was greatly swelled about the stomach, and it is supposed by Dr. Gill, either to have eaten dirt, or swallowed the cane-husk, when chewing cane, which is spongy and indigestible. My enslaved man, Lincoln, gets him/it.\nMr. Wilson has two stages gone. He suspects Mr. Lacky's Negroes, who are to work on the road.\nI also miss a dildo, and had an old ewe die. What became of the dildo I cannot learn. I suspect Mota.\n\nFriday 6th: Sick, etc., of Shober. Shober's child also ill.\nNegroes employed on coffers. Stopped a gum-old face.\n\nI counted, etc., my sheep this morning: 1 ram, 16 wethers, 2 ewe lambs, 38 ewes = 57 head.",
+    "people": [
+      {
+        "name": "Mr. Scotts",
+        "type": "white overseer/owner"
+      },
+      {
+        "name": "Mr. Wilson",
+        "type": "white overseer/owner"
+      },
+      {
+        "name": "Chilly Williams",
+        "type": "white"
+      },
+      {
+        "name": "Rese",
+        "type": "white"
+      },
+      {
+        "name": "Sally",
+        "type": "white",
+        "relationship": "Mr. Scott's wife"
+      },
+      {
+        "name": "Mr. R.....",
+        "type": "white"
+      },
+      {
+        "name": "Dr. Gill",
+        "type": "white",
+        "occupation": "doctor"
+      },
+      {
+        "name": "Lincoln",
+        "type": "enslaved person",
+        "owner": "Thistlewood"
+      },
+      {
+        "name": "Mr. Lacky",
+        "type": "white overseer/owner"
+      },
+      {
+        "name": "Mota",
+        "type": "enslaved person"
+      },
+      {
+        "name": "Shober",
+        "type": "enslaved person"
+      },
+      {
+        "name": "Shober's Child",
+        "type": "enslaved person"
+      }
+    ],
+    "geography": [
+      "Case Course (race course)",
+      "Chilly Williams"
+    ],
+    "economy": [
+      "Horse race outcome (D. died, Hir-Tail won)",
+      "Loss of two stages (property, possibly horses or carriages)",
+      "Loss of a dildo (item)",
+      "Loss of an old ewe (livestock)",
+      "Sheep inventory (1 Ram, 16 Wedders, 2 She Lambs, 38 Ewes = 57 head)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "An enslaved person ran away from Mr. Scott's.",
+      "Mr. Lacky's enslaved people are assigned to road work.",
+      "Enslaved people employed on 'Coffers'.",
+      "Thistlewood's enslaved man, Lincoln, is involved in a task.",
+      "Mota, likely an enslaved person, is suspected of theft.",
+      "Shober and Shober's child are ill."
+    ],
+    "sex_and_sexuality": [
+      "Mention of a missing 'Diddon' (dildo)."
+    ],
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11873957.pdf_7"
+  }
+]

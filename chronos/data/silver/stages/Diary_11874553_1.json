@@ -1,0 +1,118 @@
+[
+  {
+    "transcription_verbatim": null,
+    "transcription_normalized": null,
+    "people": null,
+    "geography": null,
+    "economy": null,
+    "weather": null,
+    "punishment": null,
+    "slavery": null,
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 1,
+    "entry_id": "Diary_11874553.pdf_1"
+  },
+  {
+    "transcription_verbatim": "W. Empson Esq. Tom Jones?\n2\n2\n\n1761. 8. Exept Thursday January 1st: Flondon Suwing Reading.\nMason Zache rejoining under yt: Copper, & Mr. Dows & Mr. Hepbinger tending\nhim, making Morton, & Mr. Hamilton and miss Bessy Winn Married.\nMulatto David Sawing Laths. First Tickett this year, 1728.\nGunthing and bringing Copper Wood, out of ye. Sutt Sovanna\nMorass Islands, into ye: Gartons, not for froom ye: Cotton tree.\n20 Loads of Copper Wood lead home, qualls 127 Loads now at home\n* Nun Somewhat get, and Trine Scalds a little. Northra\nSore, &c. Take Balm Coze:\nFriday 2d: Employed as yesterday. + Flondon as yesterday.\nMason Zache, Dows & Hepbone as Before, David as yesterday.\nRecd: Home 12 loads of Copper Wood.\nSent across Copper 18 Laths to Mr: Grime, Wrote to Mr. Gorham\nand returned his Conice & half Conice Weights, he but me last year.\nR.M. Mr. Gorham here. (Tago has got ye: Clays &c. for this year.\n* Nun a little, &c. Urine Scald a little: at Night took a Memory Pill.\nIn ye: Morning Sent Lincola into ye: Morass with my gun\nHe Stole & Brought me 5 & Shilling Ducks: Wrote to Mr: Enston\nand Sent her 2 by him. * She Sent me a 2s: 4d: fine Chese.\nThe Hogshead, ye: Thrice\nthis Christmas, but Discovered by Decident and luckily Commanded,\nthe Chief finds Concurrs Sizd.",
+    "transcription_normalized": "W. Empson Esquire. Tom Jones?\n1761. 8. Except Thursday, January 1st: Flondon sewing, reading.\nMason Zache rejoining under the copper [work], and Mr. Dows and Mr. Hepbinger tending him, making mortar. And Mr. Hamilton and Miss Bessy Winn married.\nMulatto David sawing laths. First ticket this year, 1728.\nGathering and bringing copper wood out of the South Savannah Morass Islands into the Gartons, not from the cotton tree.\n20 loads of copper wood led home, which equals 127 loads now at home.\nNun somewhat ill, and urine scalds a little. Northra sore, etc. Take Balm Coze.\nFriday 2nd: Employed as yesterday. Flondon as yesterday.\nMason Zache, Dows, and Hepbone as before. David as yesterday.\nReceived home 12 loads of copper wood.\nSent across copper 18 laths to Mr. Grime. Wrote to Mr. Gorham and returned his conice and half conice weights, which he bought from me last year.\nR.M. Mr. Gorham here. Tago has got the clays, etc., for this year.\nNun a little [ill], etc. Urine scalds a little. At night took a memory pill.\nIn the morning, sent Lincola into the morass with my gun. He stole and brought me 5 shilling ducks. Wrote to Mr. Enston and sent her 2 by him. She sent me a 2 shilling, 4 pence fine cheese.\nThe hogshead, the third time this Christmas, but discovered by accident and luckily commanded, the chief finds concurrence seized.",
+    "people": [
+      {
+        "name": "W. Empson",
+        "role": "White, gentleman"
+      },
+      {
+        "name": "Tom Jones",
+        "role": "Unclear, possibly a person or reference"
+      },
+      {
+        "name": "Flondon",
+        "role": "Enslaved person"
+      },
+      {
+        "name": "Mason Zache",
+        "role": "Enslaved person, skilled laborer"
+      },
+      {
+        "name": "Mr. Dows",
+        "role": "White, overseer/gentleman"
+      },
+      {
+        "name": "Mr. Hepbinger",
+        "role": "White, overseer/gentleman"
+      },
+      {
+        "name": "Mr. Hamilton",
+        "role": "White, gentleman"
+      },
+      {
+        "name": "Miss Bessy Winn",
+        "role": "White, lady"
+      },
+      {
+        "name": "Mulatto David",
+        "role": "Enslaved person, skilled laborer"
+      },
+      {
+        "name": "Nun",
+        "role": "Enslaved person"
+      },
+      {
+        "name": "Northra",
+        "role": "Enslaved person"
+      },
+      {
+        "name": "Mr. Grime",
+        "role": "White, gentleman"
+      },
+      {
+        "name": "Mr. Gorham",
+        "role": "White, gentleman"
+      },
+      {
+        "name": "Tago",
+        "role": "Enslaved person"
+      },
+      {
+        "name": "Lincola",
+        "role": "Enslaved person"
+      },
+      {
+        "name": "Mr. Enston",
+        "role": "White, gentleman/lady"
+      }
+    ],
+    "geography": [
+      "Sutt Sovanna Morass Islands",
+      "Gartons",
+      "Morass"
+    ],
+    "economy": [
+      "Copper Wood (commodity)",
+      "Laths (commodity)",
+      "Conice & half Conice Weights (measurement tools/goods)",
+      "5 & Shilling Ducks (value of goods)",
+      "2s: 4d: fine Chese (price of goods)",
+      "Hogshead (container/commodity)",
+      "Debt (Mr. Gorham bought from Thistlewood last year)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Flondon engaged in sewing and reading (labor/activity)",
+      "Mason Zache involved in copper work and mortar making (skilled labor)",
+      "Mulatto David sawing laths (skilled labor)",
+      "First Tickett this year, 1728 (reference to a system of passes or permissions for enslaved people)",
+      "Enslaved people (unnamed) gathering and bringing Copper Wood (labor)",
+      "Nun and Northra experiencing illness and receiving treatment (condition of enslaved people)",
+      "Tago acquiring clays (labor)",
+      "Lincola sent into the morass with a gun, 'stole' and brought ducks (labor, provisioning, potential resistance/theft)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 2,
+    "entry_id": "Diary_11874553.pdf_1"
+  }
+]

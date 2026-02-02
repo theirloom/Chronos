@@ -1,0 +1,121 @@
+[
+  {
+    "transcription_verbatim": "Thursday 20th: July 1768. X. Negroe D:\nHad a little of yesterday. Salt from Mr: Jones\npowder and lint\nfrom my Apothecary. Mr: Hodinle Called\nSunday 24th: X. Negroe D:\nMr: Oliphants as\nright. Had a little from Mr: Hayward. Sent\nSaturday 30: X. Negroe D:\nHad a Whitting Duck. B.d to Mr: one and\nDuck, boy, penny on Machiny hose\nMr: C.m. Jenny Miss\nNorthwardly from my house\nSawd Candles, Postings, Oyl, Vinegar, Spinnets,\nCabbage, Savoy, Turnips, Radish\nMr: for Baker Melon 3 bitty, Lime one bitty\nSunday 31: For 10 lbs of fresh Beef to Mr: Mardie, 10 bitty.\nX. D.\n132\n\nCabbage, Savoy, & Brocoli,\nM. for Beet, Melons & lettice, & some Beans one bill\n31: Hor 10th of faith but to m. Moodie, 10 bill.\nThis Morning turning of I Dyn.\nof Dyn. gloves of my Pocket Telescope\nout and I for it.\nSat. m. Hindle (some) may Beans and Goosbry.\nW. m. Hayward and m. Morris filled at my house and\nrode with them to Egypt, where we dined.\n\nIt Seems that yesterday Evening, my Company with m. Coyn\nJunry, and Devonshire took my Father down to S. Sea Side\na Colling, where they (credibly) left her, and Cant find her\nagain.",
+    "transcription_normalized": "Thursday, July 20th, 1768. Ten Negroes died.\nHad a little [of something] yesterday. [Received] salt from Mr. Jones, powder and lint from my Apothecary. Mr. Hodinle called.\nSunday, [July] 24th. Ten Negroes died.\nMr. Oliphant's [affairs were] all right. Had a little [of something] from Mr. Hayward. Sent [something].\nSaturday, [July] 30th. Ten Negroes died.\nHad a Whitting Duck. Bought [something] for Mr. [unnamed] and Duck, boy. [A] penny on Machiny hose.\nMr. C. M. Jenny Miss [something] northwardly from my house.\nSold candles, postings, oil, vinegar, spinnets, cabbage, savoy, turnips, radish.\nMr. [paid] for Baker's melon, 3 bitty; lime, one bitty.\nSunday, [July] 31st. For 10 pounds of fresh beef to Mr. Mardie, 10 bitty. Ten [Negroes] died.\nCabbage, Savoy, and Broccoli.\nMr. [paid] for beet, melons, lettuce, and some beans, one bill.\n31st: [Possibly a re-entry or correction for] 10 pounds of fresh beef to Mr. Moodie, 10 bill.\nThis morning, turning [something], [I found] my gloves and pocket telescope out, and I [searched] for it.\nSaturday. Mr. Hindle [had] some May beans and gooseberry.\nWednesday. Mr. Hayward and Mr. Morris called at my house and rode with them to Egypt, where we dined.\n\nIt seems that yesterday evening, my company, with Mr. Coyn Junior and Devonshire, took my Father down to South Sea Side for an outing, where they (credibly) left her [a female person or animal they were also taking], and cannot find her again.",
+    "people": [
+      {
+        "name": "Mr. Jones",
+        "role": "white, supplier"
+      },
+      {
+        "name": "Apothecary",
+        "role": "white, professional"
+      },
+      {
+        "name": "Mr. Hodinle",
+        "role": "white"
+      },
+      {
+        "name": "Mr. Oliphant",
+        "role": "white"
+      },
+      {
+        "name": "Mr. Hayward",
+        "role": "white"
+      },
+      {
+        "name": "Mr. C.m. Jenny Miss",
+        "role": "white, possibly a woman's name or title"
+      },
+      {
+        "name": "Baker",
+        "role": "white, supplier"
+      },
+      {
+        "name": "Mr. Mardie",
+        "role": "white, supplier"
+      },
+      {
+        "name": "Mr. Moodie",
+        "role": "white, supplier (likely same as Mardie)"
+      },
+      {
+        "name": "Mr. Hindle",
+        "role": "white"
+      },
+      {
+        "name": "Mr. Morris",
+        "role": "white"
+      },
+      {
+        "name": "Mr. Coyn Junior",
+        "role": "white"
+      },
+      {
+        "name": "Devonshire",
+        "role": "white"
+      },
+      {
+        "name": "my Father",
+        "role": "Thistlewood's acquaintance/friend (male)"
+      },
+      {
+        "name": "Duck, boy",
+        "role": "enslaved person, male"
+      },
+      {
+        "name": "her",
+        "role": "lost female (possibly enslaved person or pet)"
+      }
+    ],
+    "geography": [
+      "my house",
+      "Egypt",
+      "S. Sea Side (South Sea Side)"
+    ],
+    "economy": [
+      "Salt (good)",
+      "powder and lint (goods)",
+      "Whitting Duck (good)",
+      "Machiny hose (good)",
+      "Candles (good, sold)",
+      "Postings (good, sold)",
+      "Oyl (oil, good, sold)",
+      "Vinegar (good, sold)",
+      "Spinnets (good, sold)",
+      "Cabbage (good, sold)",
+      "Savoy (good, sold)",
+      "Turnips (good, sold)",
+      "Radish (good, sold)",
+      "Melon (good)",
+      "Lime (good)",
+      "Beef (good)",
+      "Beet (good)",
+      "Lettice (lettuce, good)",
+      "Beans (good)",
+      "May Beans (good)",
+      "Gooseberry (good)",
+      "3 bitty (currency/price)",
+      "one bitty (currency/price)",
+      "10 bitty (currency/price)",
+      "one bill (currency/price)",
+      "10 bill (currency/price)",
+      "transaction for beef",
+      "transaction for produce"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "X. Negroe D: (Ten Negroes died) - mentioned on July 20th, 24th, 30th, 31st, indicating a high death toll among enslaved people.",
+      "Duck, boy (enslaved person, male, mentioned in a transaction context).",
+      "\"her\" (a lost female, possibly an enslaved person, as losing people was a common occurrence in the context of slavery)."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": [
+      "my Father (Thistlewood's acquaintance/friend, not his biological father, mentioned in an outing and a loss incident)."
+    ],
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_17390945.pdf_44"
+  }
+]

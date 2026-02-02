@@ -1,0 +1,27 @@
+[
+  {
+    "transcription_verbatim": "Jovan, our of von Jumonguy\nnur (Char) Hermes 206.\n\nCutting yl. Co.\nMaker & a Co.\nto the Corporation",
+    "transcription_normalized": "Jovan, one of von Jumonguy.\nNumber (Charles) Hermes 206.\n\nCutting yield Company.\nMaker and a Company.\nto the Corporation.",
+    "people": [
+      "Jovan",
+      "Charles",
+      "Maker"
+    ],
+    "geography": [
+      "Jumonguy"
+    ],
+    "economy": [
+      "Cutting yield Company",
+      "Maker and a Company",
+      "Corporation"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": null,
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11871650.pdf_84"
+  }
+]

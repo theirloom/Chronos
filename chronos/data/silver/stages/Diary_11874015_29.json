@@ -1,0 +1,119 @@
+[
+  {
+    "transcription_verbatim": "Augt: 1759/ Was all y: Forenoon about y: W: D:\n= book, Sadly Plagued. G. M. Sent in 907 Cannington\nMry Wuch, Coffee, Cobinna, Juomina, and Luow, on Board\nCaptr: Lovelace 3 Casks off Sugar on y: Hollow.\nE No. 177. 13:3:0.114\n178.15.0:0:115\n179.7.2.0.75\n36.1.0/304\nequals 3756 Nett.\n\nCash for mr Jas: Wuch. 2:2:14\nfor mr Clarke. 2:1:21\n\nMry Hayward Dunchion off Rum zouger 114 gall: Nett.\n\nI tato get out looking Lincolne\nat Night Plagued Cyner for Storving his Boy\nSearchd his house & gave Towning Some Provisions.\n++ Ingh: Coming Com Chrispha Toys: Time in Coffee ground\nChrispha and Mr: Seconde mething Doubts for Lining out ground\nSaturday, 12: Time Hd. Wusing y: Willwood Free Cone Will.\n\nTwo Loads Dung Carried out. equals 42 ths Wuch and 75 in all.\nThe Time 2 hands os yesterday mething Smiths. (London mething a ground Line.\nG.M. Willer Wonting, at Night returnd. ++ at Night Cam Whib:\nG.M. Sent to Vandhe D: W: Wachen, a Jag. of Rice?\n* at Night Ru: a Fishin of Butter 99 Jago, from Mr: Spring\n+ Ingh: Morning Nud: G:7 Juomina, a little from Mr: Hory Wuch",
+    "transcription_normalized": "August 1759. Was all the forenoon about the Work Diary book, sadly plagued. G. M. sent in 907 [units of] Cannington [produce], and the enslaved people Mary Wuch, Coffee, Cobinna, Juomina, and Luow, on board Captain Lovelace. 3 casks of sugar on the Hollow. Entry No. 177: 13 hundredweight, 3 quarters, 0 pounds, 114 [units]; Entry No. 178: 15 hundredweight, 0 quarters, 0 pounds, 115 [units]; Entry No. 179: 7 hundredweight, 2 quarters, 0 pounds, 75 [units]; 36 hundredweight, 1 quarter, 0 pounds / 304 [total units], equals 3756 Nett.\n\nCash for Mr. James Wuch: 2 pounds, 2 shillings, 14 pence. For Mr. Clarke: 2 pounds, 1 shilling, 21 pence.\n\nMary Hayward [received/supplied] a puncheon of rum sugar, 114 gallons Nett.\n\nI tried to get out looking for Lincoln. At night, plagued Cyner for starving his boy. Searched his house and gave Towning some provisions.\nIngham coming. Christopher Toys: time in coffee ground. Christopher and Mr. Seconde making doubts for lining out ground. Saturday, 12: Time had working the Willwood Free Cone Will.\n\nTwo loads of dung carried out, equals 42 [units] Wuch and 75 in all. The time: 2 hands as of yesterday making Smiths. (London making a ground line. G.M. Willer wanting, at night returned. At night came Whib. G.M. sent to Vandhe D. W. Wachen, a jag of rice.\nAt night, received a firkin of butter, 99 Jago, from Mr. Spring.\nIngham: Morning [nudged?] G:7 Juomina, a little from Mr. Hory Wuch.",
+    "people": {
+      "enslaved_people": [
+        "Mry Wuch",
+        "Coffee",
+        "Cobinna",
+        "Juomina",
+        "Luow",
+        "Lincoln",
+        "Cyner",
+        "Cyner's Boy",
+        "Towning",
+        "Chrispha Toys",
+        "Chrispha",
+        "Juomina"
+      ],
+      "white_overseers_owners": [
+        "G. M.",
+        "Captr: Lovelace",
+        "mr Jas: Wuch",
+        "mr Clarke",
+        "Mry Hayward",
+        "Mr: Seconde",
+        "G.M. Willer",
+        "Whib",
+        "Vandhe D: W: Wachen",
+        "Mr: Spring",
+        "Mr: Hory Wuch",
+        "Ingh"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Cannington",
+      "The Hollow",
+      "London",
+      "Willwood Free Cone Will"
+    ],
+    "economy": {
+      "goods": [
+        "Cannington (produce)",
+        "Coffee",
+        "Sugar",
+        "Rum sugar",
+        "Dung",
+        "Rice",
+        "Butter"
+      ],
+      "transactions": [
+        "G. M. Sent in 907 Cannington Mry Wuch, Coffee, Cobinna, Juomina, and Luow, on Board Captr: Lovelace",
+        "3 Casks off Sugar on y: Hollow",
+        "Cash for mr Jas: Wuch. 2:2:14",
+        "Cash for mr Clarke. 2:1:21",
+        "Mry Hayward Dunchion off Rum zouger 114 gall: Nett",
+        "Two Loads Dung Carried out",
+        "G.M. Sent to Vandhe D: W: Wachen, a Jag. of Rice",
+        "Ru: a Fishin of Butter 99 Jago, from Mr: Spring"
+      ],
+      "prices_debts_wagers": [
+        "2 pounds, 2 shillings, 14 pence (for Mr. Jas: Wuch)",
+        "2 pounds, 1 shilling, 21 pence (for Mr. Clarke)"
+      ],
+      "weights_measures": [
+        "907 (units of Cannington)",
+        "3 Casks (of Sugar)",
+        "13:3:0.114 (cwt:qtr:lb:units)",
+        "15:0:0:115 (cwt:qtr:lb:units)",
+        "7:2:0.75 (cwt:qtr:lb:units)",
+        "36:1:0/304 (cwt:qtr:lb/total units)",
+        "3756 Nett (total units)",
+        "114 gall: Nett (of Rum sugar)",
+        "42 ths Wuch (of Dung)",
+        "75 (units of Dung)",
+        "Jag (of Rice)",
+        "99 Jago (of Butter)"
+      ]
+    },
+    "weather": null,
+    "punishment": [
+      "Plagued Cyner for Storving his Boy",
+      "Searchd his house"
+    ],
+    "slavery": {
+      "enslaved_individuals_mentioned": [
+        "Mry Wuch",
+        "Coffee",
+        "Cobinna",
+        "Juomina",
+        "Luow",
+        "Lincoln",
+        "Cyner",
+        "Cyner's Boy",
+        "Towning",
+        "Chrispha Toys",
+        "Chrispha"
+      ],
+      "labor_activities": [
+        "Time in Coffee ground",
+        "Lining out ground",
+        "Two Loads Dung Carried out",
+        "2 hands os yesterday mething Smiths"
+      ],
+      "control_and_discipline": [
+        "Transportation of enslaved people (Mry Wuch, Coffee, Cobinna, Juomina, and Luow, on Board Captr: Lovelace)",
+        "Intervention in enslaved family matters (Plagued Cyner for Storving his Boy)",
+        "Surveillance and intrusion (Searchd his house)",
+        "Provision of sustenance (gave Towning Some Provisions)"
+      ]
+    },
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11874015.pdf_29"
+  }
+]

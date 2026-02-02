@@ -1,0 +1,72 @@
+[
+  {
+    "transcription_verbatim": "Monday May 29th: 1786. X (Mizzy) thie Tage up of her hand.\nThobe late up of a bed (Cold), & gave herbe a Dose of epsom salts.\nto hir, #thing again (as you &\n& Higson (Bung) Cloth grofs fine.\nMr: Wilson Come over & Spent the Evening with one.\n\nTuesday 30th: X (Higson's):\nA.M. Rode to the Hay, Wont with Mr: Collerton & Mr:\nCollerton to Mr: Goodin's, & made him Sensible of the Home\nAffairs, Bung Bung Placed, & he Promises to make\nMr: Collerton Satisfaction for the Intrusions.\n\nFor a Shrouds, very fine Cloth & Grand Tomb, 10 bits, to Mr: Jobson.\nLet in Company, going Down, with a Man, who Says he is from\nSouth in Lincoln/hire, & Knows my foother very Well.\n+\nbm told hir Name is\n& lives ver little London.\n\nMr: Wilson Sent one a few Jd: off Mutton, gave Billy a 5:\nSent to Mr: Wilson Jeans.\n\n93\nHud: a Jug of Brandy from (Capt: Curling) filled 8: gin (off bottles.\n\nSoul Mr Wilson Ivens.\n\nX\nJuel: a Jug of Brandy from Mr: Corling filled in Gin Case botton.\nSaid to be worth 3 galls. at 12/6.\nX\n\"Your Jane, Who brought it, a bit.\nDr. Smith Dinid with me.\nX\nat Night Cum\nDr. Hill gave me Some Cucumber Seed.\n\nWednesday 31: X Mr. govers Jr.\n\nX\nNo Gender as that given out this Month, but timelin that\none shilling Duck.\n\nWrote to Mr. Francis Scott, by Mr. Wilson\n\nOne of the Fat Cat Lamb, Home Dead.\n\n94",
+    "transcription_normalized": "Monday May 29th: 1786. Mizzy tied a tag up of her hand.\nThobe was late getting out of bed (cold), and I gave her a dose of Epsom salts.\nto her, [something] again (as you [something]\nand Higson (Bung) cloth, gross, fine.\nMr. Wilson came over and spent the evening with me.\n\nTuesday 30th: Higson's:\nA.M. Rode to The Hay. Went with Mr. Collerton and Mr.\nCollerton to Mr. Goodin's, and made him sensible of the home\naffairs, Bung Bung placed, and he promises to make\nMr. Collerton satisfaction for the intrusions.\n\nFor a shroud, very fine cloth and grand tomb, 10 bits, to Mr. Jobson.\nI met in company, going down, with a man who says he is from\nSouth in Lincolnshire, and knows my father very well.\n[something] told her name is\nand lives near Little London.\n\nMr. Wilson sent me a few pounds of mutton. I gave Billy 5 [shillings/pence].\nSent to Mr. Wilson jeans.\n\nHud: a jug of brandy from Captain Curling, filled 8 [bottles] of gin.\n\nSold Mr. Wilson Ivens.\n\nJuel: a jug of brandy from Mr. Corling, filled in a gin case bottom.\nSaid to be worth 3 gallons at 12 shillings 6 pence.\n\"Your Jane, who brought it, a bit.\nDr. Smith dined with me.\nAt night, [someone] came.\nDr. Hill gave me some cucumber seed.\n\nWednesday 31: Mr. Govers Jr.\n\nNo gender as that given out this month, but timely that\none shilling duck.\n\nWrote to Mr. Francis Scott, by Mr. Wilson.\n\nOne of the fat ewe lamb, home dead.",
+    "people": {
+      "enslaved_people": [
+        "Mizzy",
+        "Thobe",
+        "Billy",
+        "Ivens",
+        "Jane"
+      ],
+      "white_overseers_owners": [
+        "Mr. Wilson",
+        "Mr. Collerton",
+        "Mr. Goodin",
+        "Mr. Jobson",
+        "Capt: Curling",
+        "Mr: Corling",
+        "Dr. Smith",
+        "Dr. Hill",
+        "Mr. govers Jr.",
+        "Mr. Francis Scott"
+      ],
+      "family": [
+        "my foother"
+      ],
+      "other_individuals": [
+        "Higson",
+        "Man from South in Lincoln/hire"
+      ]
+    },
+    "geography": [
+      "The Hay",
+      "Mr. Goodin's",
+      "South in Lincoln/hire",
+      "Little London"
+    ],
+    "economy": [
+      "10 bits for a Shrouds, very fine Cloth & Grand Tomb to Mr: Jobson",
+      "Mr: Wilson Sent one a few Jd: off Mutton",
+      "gave Billy a 5:",
+      "Sent to Mr: Wilson Jeans",
+      "Hud: a Jug of Brandy from (Capt: Curling) filled 8: gin (off bottles",
+      "Soul Mr Wilson Ivens",
+      "Juel: a Jug of Brandy from Mr: Corling filled in Gin Case botton. Said to be worth 3 galls. at 12/6.",
+      "\"Your Jane, Who brought it, a bit.",
+      "one shilling Duck",
+      "One of the Fat Cat Lamb, Home Dead."
+    ],
+    "weather": [
+      "Cold"
+    ],
+    "punishment": null,
+    "slavery": [
+      "Mizzy) thie Tage up of her hand.",
+      "Thobe late up of a bed (Cold), & gave herbe a Dose of epsom salts.",
+      "gave Billy a 5:",
+      "Soul Mr Wilson Ivens.",
+      "\"Your Jane, Who brought it, a bit."
+    ],
+    "sex_and_sexuality": [
+      "No Gender as that given out this Month"
+    ],
+    "family_matters": [
+      "Knows my foother very Well."
+    ],
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_12045832.pdf_32"
+  }
+]

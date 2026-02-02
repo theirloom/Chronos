@@ -1,0 +1,124 @@
+[
+  {
+    "transcription_verbatim": "June 1764\nme\nreborne\ngave a White Mon Some Dinner\nI baked Some Caffee Nutts\nfroste Corn Quies\n#N.B: a Note from Billy of J. ff: 11th: of February 6 date\nbt\nSeven loads of Manore Carried out.\nFinished houghing over, and Dunging ye garden\nFinished Binding ye Brendant Tree Cone Juice, Begon\nupon ye Thatth Tree di:\n\nhad ye New Negroes out at Work with ye old ones: had\nthem with Salt Give & Thad 3 times di: Day\n# at Night gave all ye Negroes, 2 Corn each to Plant\nin their grounds.\n\n139\n\n*.M. A gentlemen Call'd with Capt.\nMinister, who offerd\nme if I Could lett him where to get a good overseer.\nSind one off ye. Draughtr Here, Nom'd Charles\nSaturday 15: Gave ye. Negroes to day. xx at Night Com.\nA.M. Myself, &m. & Shillock, Went to ye. End ground & took\nWith, ye. Colone Day Corn, yams, &c. in Shillocks ground.\n# That- Blue gitting in ye. Trench\n*.M. * Went down in ye. Canoe to Sell Sea Side, &e. took\na gun, and a little Powder away from downards Negroes, who\nhave liberty to Cutt Timber for Capt. Snow\nalso took a Canoe belonging to Math:s. bringing and 3 off his Negroes\nfrom belonging to Colon Campbells Town one of to? Jennings Negroes\nNom'd Peter, from Capt. ye. Nevis, or south from ye. Sea) quite to Sell\nSea Side, but we Hollowed and took him, Had them and there\nCanoe all home. thath from them above 30 Wonder off Victuals\ngrosh, Crab Boshetty, Callthoun, Cooper, Calliloo, Cobler, & Knives.\na Shirt & frock, 2 Handk, with that 139 Hats, &c. &c. &c.",
+    "transcription_normalized": "June 1764\n[Personal note, possibly 'reborn' or 're-borne' in a health or spiritual sense.]\nGave a white man some dinner.\nI baked some coffee nuts and frosted corn pies/cakes.\nN.B: A note from Billy of J. F. F. [or February] 11th, dated February 6th.\nBought.\nSeven loads of manure carried out.\nFinished hoeing over and dunging the garden.\nFinished binding the 'Brendant Tree Cone Juice' [unclear plant/process], begun upon the 'Thatch Tree' [unclear plant/process].\n\nHad the new Negroes out at work with the old ones; had them given salt and fed three times a day.\nAt night, gave all the Negroes two corn [ears/seeds] each to plant in their grounds.\n\n[Page number] 139\n\nA gentleman called with Captain Minister, who offered me [assistance] if I could let him know where to get a good overseer.\nSent one off the 'Draughtr Here' [unclear location/person], named Charles.\nSaturday 15: Gave the Negroes today. [Unclear note about night activities].\nA.M. Myself, and M. [or Mr.], and Shillock went to the End ground and took with [us] the Colonel's Day Corn, yams, etc., from Shillock's ground.\nThat Blue [unclear, possibly a person or plant] getting in the trench.\nWent down in the canoe to Sell Sea Side, etc. Took a gun and a little powder away from 'downwards Negroes' [possibly enslaved people from downriver or a specific group], who have liberty to cut timber for Captain Snow.\nAlso took a canoe belonging to Mathews, bringing three of his Negroes from Colonel Campbell's Town, one of Jennings' Negroes named Peter, from Captain [Nevis, or south from the sea] quite to Sell Sea Side, but we shouted and took him. Had them and their canoe all home. [Took] from them above 30 bundles/quantity of victuals: grosh, crab, boshetty, callthoun, cooper, calliloo, cobler, and knives. A shirt and frock, two handkerchiefs, with 139 hats, etc., etc., etc.",
+    "people": [
+      {
+        "name": "Thomas Thistlewood",
+        "role": "owner/diarist"
+      },
+      {
+        "name": "White Mon",
+        "role": "acquaintance"
+      },
+      {
+        "name": "Billy",
+        "role": "acquaintance"
+      },
+      {
+        "name": "Capt. Minister",
+        "role": "acquaintance"
+      },
+      {
+        "name": "Charles",
+        "role": "overseer"
+      },
+      {
+        "name": "Shillock",
+        "role": "acquaintance/worker"
+      },
+      {
+        "name": "Capt. Snow",
+        "role": "acquaintance/owner"
+      },
+      {
+        "name": "Math:s.",
+        "role": "owner"
+      },
+      {
+        "name": "Colon Campbells",
+        "role": "owner"
+      },
+      {
+        "name": "Jennings",
+        "role": "owner"
+      },
+      {
+        "name": "Peter",
+        "role": "enslaved person"
+      },
+      {
+        "name": "New Negroes",
+        "role": "enslaved people"
+      },
+      {
+        "name": "old ones",
+        "role": "enslaved people"
+      },
+      {
+        "name": "all ye Negroes",
+        "role": "enslaved people"
+      },
+      {
+        "name": "downards Negroes",
+        "role": "enslaved people"
+      },
+      {
+        "name": "his Negroes (Math:s.)",
+        "role": "enslaved people"
+      },
+      {
+        "name": "Colon Campbells Town Negroes",
+        "role": "enslaved people"
+      },
+      {
+        "name": "Jennings Negroes",
+        "role": "enslaved people"
+      }
+    ],
+    "geography": [
+      "garden",
+      "End ground",
+      "Shillocks ground",
+      "the Trench",
+      "Sell Sea Side",
+      "Colon Campbells Town",
+      "Nevis",
+      "south from ye. Sea"
+    ],
+    "economy": [
+      "Manure",
+      "Corn",
+      "Yams",
+      "Victuals",
+      "Grosh",
+      "Crab Boshetty",
+      "Callthoun",
+      "Cooper",
+      "Calliloo",
+      "Cobler",
+      "Knives",
+      "Shirt",
+      "Frock",
+      "Handkerchiefs",
+      "Hats",
+      "Timber",
+      "Gun",
+      "Powder"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Deployment of enslaved labor (new and old Negroes)",
+      "Provisioning of enslaved people (salt, corn for planting)",
+      "Enslaved people granted liberty to cut timber for Captain Snow",
+      "Apprehension of enslaved people (Peter and others) and their canoe",
+      "Confiscation of property from enslaved people (victuals, clothing, hats)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11871650.pdf_47"
+  }
+]

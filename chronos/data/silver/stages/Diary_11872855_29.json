@@ -1,0 +1,60 @@
+[
+  {
+    "transcription_verbatim": "Wednesday May 29th 1792. Continued & Did best to\nbe bitty of D. Hobb\nDining for returning Satisfaction J. J. Edwards.\nDined at Mr. Jones Robartsons & Drank Tea with Mr. King's\n& Doctor: in the Evening rode home.\n\nThursday 30: x Suit & Come D: x 4 Negroes (Chasing Jontons.)\nLast Night Fronke thought the Bon going to be brought to\nbed. Sent for Eggget grannie Justheba, She Come, but today\nWent home again.\n\nTo Mr. Mrs. Wilson, Loch & Gill, Come over, & Staied a While.\nTook a Swarm of Bees = 2 this year.\n\nDined at Mr. Wilson's, or Did Mr. B: Mr. Loch also.\n\nFriday 30: x Suit & Come D: x 4 Negroes imployed D:\n* D.M. Sohey had a fit in the Field (fit Sun.)\n\nThis Morning Wat Honny in the Hillber, or the Shaws Sick.\n\nSent Mr. Hayward Some Asparagus, & Sent him Quistley on his\n21st. MS.",
+    "transcription_normalized": "Wednesday May 29th, 1792. Continued and did my best to be a bit of D. Hobb.\nDining for returning satisfaction to J. J. Edwards.\nDined at Mr. Jones Robertson's and drank tea with Mr. King's and Doctor: in the evening rode home.\n\nThursday 30th: [Crossed out] Suit and came [crossed out]: [crossed out] 4 Negroes (Chasing Jontons.)\nLast night Fronke thought the Bon (possibly 'boy' or 'woman') was going to be brought to bed (give birth). Sent for Eggget, Grannie Justheba. She came, but today went home again.\n\nMr. and Mrs. Wilson, Loch, and Gill came over and stayed a while.\nTook a swarm of bees, making it 2 this year.\n\nDined at Mr. Wilson's, or did Mr. B: Mr. Loch also.\n\nFriday 30th: [Crossed out] Suit and came [crossed out]: [crossed out] 4 Negroes employed [crossed out]:\n* D.M. Sohey had a fit in the field (fit from the sun).\n\nThis morning Wat Honny in the Hillber, or the Shaws, was sick.\n\nSent Mr. Hayward some asparagus, and sent him Quistley on his 21st manuscript.",
+    "people": {
+      "enslaved_people": [
+        "Fronke",
+        "Bon (possibly enslaved, giving birth)",
+        "Eggget (possibly enslaved, sent for, perhaps the one giving birth or a midwife)",
+        "Grannie Justheba (possibly enslaved, sent for, likely a midwife/helper)",
+        "D.M. Sohey",
+        "Wat Honny",
+        "Jontons (possibly enslaved, being chased)",
+        "4 Negroes (unnamed, chasing Jontons)",
+        "4 Negroes (unnamed, employed)"
+      ],
+      "white_overseers_owners": [
+        "D. Hobb",
+        "J. J. Edwards",
+        "Mr. Jones Robertson",
+        "Mr. King",
+        "Doctor (unnamed)",
+        "Mr. Wilson",
+        "Mrs. Wilson",
+        "Loch",
+        "Gill",
+        "Mr. B",
+        "Mr. Hayward"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Field",
+      "Hillber",
+      "The Shaws"
+    ],
+    "economy": [
+      "Took a Swarm of Bees = 2 this year (implies honey/wax production)"
+    ],
+    "weather": [
+      "fit Sun. (D.M. Sohey's fit attributed to the sun, implying hot or sunny weather)"
+    ],
+    "punishment": null,
+    "slavery": [
+      "4 Negroes (Chasing Jontons.)",
+      "Fronke thought the Bon going to be brought to bed.",
+      "Sent for Eggget grannie Justheba",
+      "4 Negroes imployed D:",
+      "D.M. Sohey had a fit in the Field",
+      "Wat Honny in the Hillber, or the Shaws Sick."
+    ],
+    "sex_and_sexuality": [
+      "Fronke thought the Bon going to be brought to bed (refers to childbirth)"
+    ],
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11872855.pdf_29"
+  }
+]

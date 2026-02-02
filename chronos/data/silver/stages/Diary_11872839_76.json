@@ -1,0 +1,84 @@
+[
+  {
+    "transcription_verbatim": "Monday 16th December 1796. x (char Stile Paid yr, & Cadieu\nat home getting Walther & for his thutt.\n15 handl upon the Hood.\nxx\nHol Night (on Exhibition\nFor chand a bill. Josh a bit, & Salt fish a bit.\nNie zhe Ossenger a bill. Her Dr. & Indien Bele Dr\u20131463.\n\nSunday 17th x (char Dr: x Cadieu as before.\n14 handl upon Dr. Hood. J.M. Fronchel Dish, but Jimmy in Her Sted.\nx\nWrote to Mr. Lewis, Robertson, & Sent Jimmy with my A\nThat & het zor bank to get Bested with (ayson\nor the gold ones or flown out or\nV.M. Hz: Thom, Done. & Paid him, 10: for doing them.\n# a In. Shot a Caba Frol, & a Coute.\n\nWednesday 18th x (char Dr: x Cadieu Dr: x Fronche Stile Dish.\nLincoln fishing. Holon a Crabbing: brought 21 (caber)\nFor M a bill (Salt fish a bit.\n225\nFor Hand, a bit. Salt Fish, a bit.\nRice for Asparagus, a bit. & Gun, a bit. 1465 bit.\n+ a M. Shot a Gun Such & a Cost, then a Glover.\nSent m. Little 13 Horbidder Fruit, & She Sent me a Small\nJar of Wallnuts.\n12 hands only upon y. Hood.\nDined at m. Wilford, or Did else, m. Dilford over Gothon\nand m. Booker!\n\nThursday 19th x (Casar & Franke Laid up. Casar & Lincoln\nCutting up a Botch hat in Negroes. after Lincoln.\nhad Brought Fish. Jemmy at home after it to d.\nGardner. & x Killed a She Lamb, very fine.\nFor 10 (Stones a bit; & for Hand 3 bit.\nWrote to m. Smith & Bloodwine & we: a little of Corn.\nSent m. Robeson 3 Eels, by Oakey & She Sent one Some\nSalt Fish. & Nu: a Note from m. Hayward.\n226",
+    "transcription_normalized": "Monday 16th December 1796. [Task marker] (charcoal stile) Paid your [account], and Cadieu.\nAt home getting Walther and for his [unclear, possibly 'hut' or 'throat'].\n15 enslaved people working upon the Hood.\n[Task marker]\nHoliday Night (on Exhibition).\nFor Chandler a bill. Josh a bit, and salt fish a bit.\nNiece Zhe Ossenger a bill. Her Debtor and Indian Belle Debtor \u2013 1463.\n\nSunday 17th [Task marker] (charcoal Debtor) [Task marker] Cadieu as before.\n14 enslaved people working upon Doctor Hood. J.M. Fronchel Dish, but Jimmy in her stead.\n[Task marker]\nWrote to Mr. Lewis, Robertson, and sent Jimmy with my [letter/account].\nThat and he set your bank to get invested with Cayson,\nor the gold ones or flown out or [unclear].\nV.M. Hz: Thom, done. And paid him 10 [shillings/pounds] for doing them.\n[Marker] An individual. Shot a Caba Frol, and a Coute (types of game birds).\n\nWednesday 18th [Task marker] (charcoal Debtor) [Task marker] Cadieu Debtor [Task marker] Fronche Stile Dish.\nLincoln fishing. Holon crabbing: brought 21 crabs.\nFor M. a bill (salt fish a bit).\n225\nFor Hand, a bit. Salt Fish, a bit.\nRice for asparagus, a bit. And gun, a bit. 1465 bit.\n[Marker] A M. Shot a gun [such as] a Coot, then a Glover (type of bird).\nSent Mr. Little 13 Horbidder Fruit, and she sent me a small\njar of walnuts.\n12 enslaved people only upon the Hood.\nDined at Mr. Wilford, or did elsewhere, Mr. Dilford over Gothon\nand Mr. Booker!\n\nThursday 19th [Task marker] (Caesar and Franke laid up. Caesar and Lincoln\ncutting up a batch of hogs among the enslaved people. After Lincoln\nhad brought fish. Jemmy at home after it to Doctor/Debtor\nGardner. And [Task marker] killed a she-lamb, very fine.\nFor 10 stones, a bit; and for Hand, 3 bit.\nWrote to Mr. Smith and Bloodwine and weighed a little of corn.\nSent Mr. Robeson 3 eels, by Oakey, and she sent one some\nsalt fish. And now: a note from Mr. Hayward.\n226",
+    "people": {
+      "enslaved_people": [
+        "Walther",
+        "Jimmy",
+        "Lincoln",
+        "Holon",
+        "Casar",
+        "Franke",
+        "Oakey"
+      ],
+      "white_overseers_owners": [
+        "Cadieu",
+        "Josh",
+        "Mr. Lewis",
+        "Robertson",
+        "Thom",
+        "M.",
+        "Mr. Little",
+        "Mr. Wilford",
+        "Mr. Dilford",
+        "Mr. Booker",
+        "Gardner",
+        "Mr. Smith",
+        "Bloodwine",
+        "Mr. Robeson",
+        "Mr. Hayward"
+      ],
+      "family": [
+        "Niece Zhe Ossenger"
+      ]
+    },
+    "geography": [
+      "the Hood",
+      "Gothon"
+    ],
+    "economy": [
+      "Paid yr, & Cadieu",
+      "For chand a bill",
+      "Josh a bit",
+      "Salt fish a bit",
+      "Nie zhe Ossenger a bill",
+      "Her Dr. & Indien Bele Dr\u20131463",
+      "Cadieu as before",
+      "Paid him, 10: for doing them",
+      "For M a bill (Salt fish a bit)",
+      "For Hand, a bit",
+      "Salt Fish, a bit",
+      "Rice for Asparagus, a bit",
+      "Gun, a bit",
+      "1465 bit",
+      "For 10 (Stones a bit",
+      "for Hand 3 bit",
+      "we: a little of Corn",
+      "Sent m. Robeson 3 Eels, by Oakey",
+      "She Sent one Some Salt Fish",
+      "Nu: a Note from m. Hayward"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "15 handl upon the Hood",
+      "14 handl upon Dr. Hood",
+      "Jimmy in Her Sted",
+      "Lincoln fishing",
+      "Holon a Crabbing",
+      "12 hands only upon y. Hood",
+      "Casar & Franke Laid up",
+      "Casar & Lincoln Cutting up a Botch hat in Negroes",
+      "Jemmy at home after it to d. Gardner",
+      "Sent m. Robeson 3 Eels, by Oakey"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": [
+      "Niece Zhe Ossenger a bill. Her Dr."
+    ],
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11872839.pdf_76"
+  }
+]

@@ -1,0 +1,125 @@
+[
+  {
+    "transcription_verbatim": "Wednesday 17th: April 1764. Int. Jorke to Salt\nShower with\nof. Own Mule, viz: by him a Bag of 250 Corn\n*In ye Morning Wrote to Mr. Landon by. Dinah. Viz: sent back\nBetter & Witte, and Six Pair of White Thread Stockins\na Letter from Mr. Imotton, a 1/2 Pint Punch Bowl, & Pound of\nt.i.g. all equall 1:12:6\n+\nAll day long imploy'd about ye Fire.\nThursday 18: Imploy'd about ye Fire again, which burnt\nwith great Violence all ye Heat of ye Day: Dangerous Coming\nNight, ye large Mangroves fell So frequently\n#a.M. Shot a Blue Curlew in ye great Pond\nJa.M. Rode to Jacob Allen's Ygr. to See iff he Would\nIll me a Puncheon of Rum to Send home, but his\nWen all Perruched. I Saw Mr. Allwell & Archer, and\nJohn Wife of. Hitter. \u2014 Wnt. Mr. Walker to I Wont home.\n\n90\n\nFriday 19th: We finishd Gutting, & Second Clay upon ye Inger.\nThe day eat up last of our Oranges, & last years Coop.\nImploy'd good Part of ye day about ye. Fire.\nG.M. Was at ye haythyes, I sow Sompson those Shillings.\nSunday 20th: About 7 O'Clock in ye Morning, Mrs: Dormill\nyoung wife, Mrs: Anderson, Miss Milly, and I. Michory\nWife Came here, Wind about on Veer, then rebernd.\n\n+ Gave Mr: William Jowett Some Rignum Vitae Boughs.\n* Paid Mr: Tho: Williams the 1:2:6 I owed him.\n# Gave Phibbeh a Testtle to buy Cloaths.\nThe fire Continues to rage in ye North, but not so dangerous\nfor our Corn Prices as beffore.\n\nSunday 21: * all my old Cogie done.\nA little before Sunrise in ye Morning, St out for North\nSide, son my horse Toby, & for the Jimmison's Tavern a While.\n91",
+    "transcription_normalized": "Wednesday 17th: April 1764. Interrogated Jorke about Salt.\nShower with\nof. Own Mule, namely: by him a Bag of 250 Corn.\nIn the Morning wrote to Mr. Landon by Dinah. Namely: sent back\nBetter & Witte, and Six Pair of White Thread Stockings,\na Letter from Mr. Imotton, a 1/2 Pint Punch Bowl, & Pound of\nt.i.g. all equal to 1 pound, 12 shillings, 6 pence.\nAll day long employed about the fire.\nThursday 18: Employed about the fire again, which burnt\nwith great violence all the heat of the day: dangerous coming\nnight, the large mangroves fell so frequently.\nIn the morning shot a Blue Curlew in the great Pond.\nIn the morning rode to Jacob Allen's Younger to see if he would\nsell me a puncheon of rum to send home, but his\nmen all perruqued. I saw Mr. Allwell & Archer, and\nJohn Wife of Hitter. \u2014 Went. Mr. Walker to I went home.\n\nFriday 19th: We finished gutting, & second clay upon the ginger.\nThe day ate up last of our oranges, & last year's coop.\nEmployed good part of the day about the fire.\nIn the morning was at the haythyes, I saw Sompson those shillings.\nSunday 20th: About 7 O'Clock in the Morning, Mrs: Dormill's\nyoung wife, Mrs: Anderson, Miss Milly, and I. Michory's\nwife came here, wind about on veer, then reversed.\n\nGave Mr: William Jowett some Lignum Vitae boughs.\nPaid Mr: Thomas Williams the 1 pound, 2 shillings, 6 pence I owed him.\nGave Phibbeh a testtle to buy clothes.\nThe fire continues to rage in the North, but not so dangerous\nfor our corn prices as before.\n\nSunday 21: All my old Cogie done.\nA little before sunrise in the morning, set out for North\nSide, on my horse Toby, & for the Jimmison's Tavern a while.",
+    "people": [
+      {
+        "name": "Jorke",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Mr. Landon",
+        "role": "white person"
+      },
+      {
+        "name": "Dinah",
+        "role": "enslaved person",
+        "description": "messenger"
+      },
+      {
+        "name": "Mr. Imotton",
+        "role": "white person"
+      },
+      {
+        "name": "Jacob Allen",
+        "role": "white person",
+        "description": "Ygr. (Younger), potential rum seller"
+      },
+      {
+        "name": "Mr. Allwell",
+        "role": "white person"
+      },
+      {
+        "name": "Archer",
+        "role": "white person"
+      },
+      {
+        "name": "John Wife of Hitter",
+        "role": "white person"
+      },
+      {
+        "name": "Mr. Walker",
+        "role": "white person"
+      },
+      {
+        "name": "Sompson",
+        "role": "white person"
+      },
+      {
+        "name": "Mrs. Dormill",
+        "role": "white person"
+      },
+      {
+        "name": "Mrs. Anderson",
+        "role": "white person"
+      },
+      {
+        "name": "Miss Milly",
+        "role": "white person"
+      },
+      {
+        "name": "Michory",
+        "role": "white person"
+      },
+      {
+        "name": "Mr. William Jowett",
+        "role": "white person"
+      },
+      {
+        "name": "Mr. Tho. Williams",
+        "role": "white person"
+      },
+      {
+        "name": "Phibbeh",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Toby",
+        "role": "horse"
+      }
+    ],
+    "geography": [
+      "great Pond",
+      "Jacob Allen's",
+      "haythyes",
+      "North",
+      "North Side",
+      "Jimmison's Tavern"
+    ],
+    "economy": [
+      "Bag of 250 Corn",
+      "Better & Witte (goods)",
+      "Six Pair of White Thread Stockins",
+      "Letter from Mr. Imotton",
+      "1/2 Pint Punch Bowl",
+      "Pound of t.i.g.",
+      "1:12:6 (debt/transaction value)",
+      "Puncheon of Rum",
+      "Shillings (payment to Sompson)",
+      "Rignum Vitae Boughs (gift)",
+      "1:2:6 (debt paid to Mr. Tho. Williams)",
+      "Testtle (gift to Phibbeh to buy Cloaths)",
+      "Corn Prices"
+    ],
+    "weather": [
+      "Shower",
+      "great Violence all ye Heat of ye Day",
+      "Wind about on Veer, then rebernd"
+    ],
+    "punishment": null,
+    "slavery": [
+      "Int. Jorke to Salt (interrogation of enslaved person)",
+      "Dinah (enslaved messenger)",
+      "his Wen all Perruched (referring to Jacob Allen's enslaved men)",
+      "Phibbeh (enslaved person, given money for clothes)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": [
+      "Mrs: Dormill young wife",
+      "I. Michory Wife"
+    ],
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11871650.pdf_31"
+  }
+]

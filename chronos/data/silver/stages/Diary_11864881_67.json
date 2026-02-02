@@ -1,0 +1,98 @@
+[
+  {
+    "transcription_verbatim": "Friday November 13th: 1772. X Cubbah. Solly, lincoln, Jo:\nI Negroe Winding the Windster ground.\nReceived in Mr. Wuch a Magazin the Contine. Sent into Wuch\nMilton and a forbiddin fruit. X flogged Cubbah for tosing with ducks, &\nXX In the Morning Com Abbah Nice Suspect: Jomo. X gave Ji 2 bilty.\n+ In the Morning What a Tube Jool: then a of of Guns ducks.\nIt is Said Mr. Arnett hor Purchased the late thodes Cooks house, in the\nNome of Halimline Nobats who lives with her for Ma. Holb, or Annie Ward.\nX Nur for 2 Mush Milton, 2 bilty. Indian hole & Ochroe, a bilty. And a of\nDucks 5 bilty. 1352 Bitte.\nIn the Morning rode to Mr. Thombers, and Mr. Wuchss, down to sea\nat Mr. Windster, then rode home X carried Mr. Thombers and Mr. Wuch\nSome Swont Maths, in Swwal Naty.\n\nSaturday 14th: X gave my Ingroes today. XX at Night and White.\n+ Nur for Mush Milton, a bilty. monben a bilty. Asparagus, 2 bilty. 1356 bilty.\n+ Mr. J. That a black duck in Margs duck Side.",
+    "transcription_normalized": "Friday November 13th: 1772. Cubbah, Solly, Lincoln, Jo:\nOne Negro winding the Windsor ground.\nReceived from Mr. Wuch a magazine, the content [or 'continuation']. Sent to Wuch Milton [a book, likely *Paradise Lost*] and a forbidden fruit.\nFlogged Cubbah for tossing [playing/gambling] with ducks.\nIn the morning, [came/with] Abbah Nice Suspect: Jomo. Gave Ji 2 bits.\nIn the morning, [unclear phrase, possibly 'What a tube, Jool'] then a [shot/lot] of guns, ducks.\nIt is said Mr. Arnett has purchased the late Rhodes Cook's house, in the name of Halimline Nobats, who lives with her for Mrs. Holb, or Annie Ward.\nNur for 2 [measures of] Mush Milton, 2 bits. Indian hole and Ochroe, a bit. And a [lot] of ducks, 5 bits. Total: 1352 bits.\nIn the morning, rode to Mr. Thombers and Mr. Wuch's, down to see Mr. Windster, then rode home. Carried Mr. Thombers and Mr. Wuch some [unclear, possibly 'sweetmeats' or 'swamp mats'], in [unclear, possibly 'several nets' or 'swampy area'].\n\nSaturday 14th: Gave my Negroes today. At night, [unclear, possibly 'and white' referring to a person or a type of activity/food].\nNur for Mush Milton, a bit. Monben, a bit. Asparagus, 2 bits. Total: 1356 bits.\nMr. J. [saw/had] a black duck in Marg's duck side.",
+    "people": {
+      "enslaved": [
+        "Cubbah",
+        "Solly",
+        "Lincoln",
+        "Jo",
+        "Abbah Nice Suspect",
+        "Jomo",
+        "Ji",
+        "Nur",
+        "my Ingroes"
+      ],
+      "white_overseers_owners": [
+        "Mr. Wuch",
+        "Mr. Arnett",
+        "Mr. Thombers",
+        "Mr. Windster",
+        "Mr. J"
+      ],
+      "family": null,
+      "other": [
+        "Halimline Nobats",
+        "Ma. Holb",
+        "Annie Ward",
+        "Marg"
+      ]
+    },
+    "geography": [
+      "Windster ground",
+      "Mr. Wuch's",
+      "Rhodes Cook's house",
+      "Indian hole",
+      "Mr. Thombers'",
+      "Mr. Windster's",
+      "Marg's duck Side"
+    ],
+    "economy": {
+      "transactions": [
+        "Received in Mr. Wuch a Magazin the Contine",
+        "Sent into Wuch Milton and a forbiddin fruit",
+        "gave Ji 2 bilty",
+        "Nur for 2 Mush Milton, 2 bilty",
+        "Indian hole & Ochroe, a bilty",
+        "a of Ducks 5 bilty",
+        "1352 Bitte",
+        "Purchased the late thodes Cooks house",
+        "Nur for Mush Milton, a bilty",
+        "monben a bilty",
+        "Asparagus, 2 bilty",
+        "1356 bilty"
+      ],
+      "goods": [
+        "Magazin",
+        "Milton and a forbiddin fruit",
+        "Mush Milton",
+        "Indian hole",
+        "Ochroe",
+        "Ducks",
+        "Swont Maths",
+        "monben",
+        "Asparagus"
+      ],
+      "currency": [
+        "bilty",
+        "Bitte"
+      ],
+      "debts_wagers": [
+        "tosing with ducks"
+      ]
+    },
+    "weather": null,
+    "punishment": [
+      "flogged Cubbah"
+    ],
+    "slavery": [
+      "I Negroe Winding the Windster ground",
+      "flogged Cubbah for tosing with ducks",
+      "gave my Ingroes today",
+      "Cubbah",
+      "Solly",
+      "lincoln",
+      "Jo",
+      "Abbah Nice Suspect",
+      "Jomo",
+      "Ji",
+      "Nur"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11864881.pdf_67"
+  }
+]

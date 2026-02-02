@@ -1,0 +1,88 @@
+[
+  {
+    "transcription_verbatim": "Wednesday 29th November 1770. x. Regiment.\n1770. Disbursmts. off Bills. Fowl.\nM: Kingston. 11 Fowl, & 2 large Glawn.\nM: Chambers. 9 Fowl.\nM: Wilson. 15 Fowl, & 3 Ducks.\nM: Hayward. 13 Fowl, & a Duck.\nM: R: Blake. 5 Fowl, & 2 Snipes.\nM: North. 2 Fowl, 2 Ducks.\nM: Wicksted. 3 Fowl.\nInfs. Hospise. grant. 7 Fowl. 2 Ducks.\nJos. Dorment. a Fowl.\nDriver. Justice, at Sotherton, a Fowl.\n\n1770. Bills. Ld. Fatte D.\nTurkey Cocks. 3.\nD: Hunn. 1.\nD: Wuttets. 3.\nFlat Gufs. 3.\nCapons. 6.\nHens. 3.\nWuttets. 3.\nyoung Cocks. 1.\nChickens. 2.\n\nx Turkeys Sold.\nGufs.\nSunghill Howsh.\nFor 3 young Cocks. 7\n& 2 Hens. 6\nFor Corn. 190\n\n104\n95\n10\n219\n103\nOff: 706 bth.\nEggs. 20\nLd. Sandwich. Ducks. 11\nWhite Jipe. 137 bth.\nBeside Colver & Hay, In\na Fowl Harrow.\n\n1770. Disb. made of Sundries.",
+    "transcription_normalized": "Wednesday, 29th November 1770. 10th Regiment.\n1770. Disbursements off Bills. Fowl.\nMr. Kingston. 11 Fowl, and 2 large Guinea Fowl.\nMr. Chambers. 9 Fowl.\nMr. Wilson. 15 Fowl, and 3 Ducks.\nMr. Hayward. 13 Fowl, and a Duck.\nMr. R. Blake. 5 Fowl, and 2 Snipes.\nMr. North. 2 Fowl, 2 Ducks.\nMr. Wicksted. 3 Fowl.\nInfirmary Hospice granted 7 Fowl, 2 Ducks.\nJoseph Dorment. a Fowl.\nDriver Justice, at Sotherton, a Fowl.\n\n1770. Bills. Lord Fatte D.\nTurkey Cocks. 3.\nD. Hunn. 1.\nD. Wuttets. 3.\nFlat Geese. 3.\nCapons. 6.\nHens. 3.\nWuttets. 3.\nYoung Cocks. 1.\nChickens. 2.\n\n10 Turkeys Sold.\nGeese.\nSunghill House.\nFor 3 young Cocks. 7 [units of currency]\nAnd 2 Hens. 6 [units of currency]\nFor Corn. 190 [units of currency/quantity]\n\n104\n95\n10\n219\n103\nOff: 706 [bushels/units].\nEggs. 20\nLord Sandwich. Ducks. 11\nWhite Jipe. 137 [bushels/units].\nBesides Clover and Hay, In\na Fowl Harrow.\n\n1770. Disbursements made of Sundries.",
+    "people": {
+      "enslaved_people": [
+        "Justice (Driver)"
+      ],
+      "white_overseers_owners": [
+        "M: Kingston",
+        "M: Chambers",
+        "M: Wilson",
+        "M: Hayward",
+        "M: R: Blake",
+        "M: North",
+        "M: Wicksted",
+        "Jos. Dorment",
+        "Ld. Fatte D",
+        "Ld. Sandwich"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Sotherton",
+      "Sunghill Howsh"
+    ],
+    "economy": {
+      "transactions": [
+        "Disbursements off Bills",
+        "Distribution/Sale to M: Kingston: 11 Fowl, 2 large Glawn",
+        "Distribution/Sale to M: Chambers: 9 Fowl",
+        "Distribution/Sale to M: Wilson: 15 Fowl, 3 Ducks",
+        "Distribution/Sale to M: Hayward: 13 Fowl, 1 Duck",
+        "Distribution/Sale to M: R: Blake: 5 Fowl, 2 Snipes",
+        "Distribution/Sale to M: North: 2 Fowl, 2 Ducks",
+        "Distribution/Sale to M: Wicksted: 3 Fowl",
+        "Grant to Infs. Hospise: 7 Fowl, 2 Ducks",
+        "Distribution/Sale to Jos. Dorment: 1 Fowl",
+        "Distribution/Sale to Driver Justice: 1 Fowl",
+        "10 Turkeys Sold",
+        "Sale of 3 young Cocks for 7 [units of currency]",
+        "Sale of 2 Hens for 6 [units of currency]",
+        "Transaction for Corn: 190 [units of currency/quantity]",
+        "Distribution/Sale to Ld. Sandwich: 11 Ducks",
+        "Disbursements made of Sundries"
+      ],
+      "prices": [
+        "3 young Cocks: 7",
+        "2 Hens: 6",
+        "Corn: 190"
+      ],
+      "debts": null,
+      "wagers": null,
+      "inventory_or_quantities": [
+        "Turkey Cocks: 3",
+        "D: Hunn: 1",
+        "D: Wuttets: 3",
+        "Flat Gufs: 3",
+        "Capons: 6",
+        "Hens: 3",
+        "Wuttets: 3",
+        "young Cocks: 1",
+        "Chickens: 2",
+        "Gufs (Geese)",
+        "706 bth",
+        "Eggs: 20",
+        "White Jipe: 137 bth",
+        "Colver (Clover)",
+        "Hay"
+      ],
+      "numerical_entries": [
+        104,
+        95,
+        10,
+        219,
+        103
+      ]
+    },
+    "weather": null,
+    "punishment": null,
+    "slavery": "Mention of 'Driver. Justice' indicates an enslaved person in a supervisory role on an estate.",
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11875006.pdf_77"
+  }
+]

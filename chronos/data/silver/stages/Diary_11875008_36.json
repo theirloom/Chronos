@@ -1,0 +1,73 @@
+[
+  {
+    "transcription_verbatim": "Diary. Want of of Plant, &c. At twan 80 &c. Suple\nfind. Here, this is the Letting of Chambers & Cruikshanks'\nCommission, &c. m: Balfour, Murray, A.W. Wobe, Grahame,\n&c. Duthie, m.t. John Somerville, Sam: Delap, Joseph Sonn\nHugh Kelly, Richard Dobson, Wm: Tomlison, Tho: Gardner,\nWm: Haddington, D. Gill, J: Lutterby, Bobb Stewart, &c. Lewis\nfrom the Merchant. Redress in: Hastone, &c. &c.\nI got home about 11 in the Evening.\nto the. Whittle, Andrew Black. (lement Cook, Josh. Tomlison.\n\nm: Haddington sent me the Scotsman after Magaziner for March & April &c.\nRecd. for Dr. Is. Is. 3 bits = 361 bits.\n\nM. Munday 11th. Martilla has ny. of Higgons Din: or yesterday.\nm: Wilson breakfasted with me, gave him 60 grains of\nCorrosive Sublimate, & I sent Simon Wite.\n\nto Adjen, Cotched Little doll, sold Right, in the Negroe ground.\nm: Hinyon by June. m: Hinyon gave Cudjoe, 2 bits.\ngave Jemmy a bit to buy Proshane with at Is. Islay.\nRecd. for 12 oranges, 2 bits. Indim rice, &c. Is: and Kidney beans, 1 d: = 366.\n106",
+    "transcription_normalized": "Diary. Want of plant, etc. At between 80, etc. Supple\nfind. Here, this is the letting of Chambers & Cruikshanks'\ncommission, etc. Mr. Balfour, Murray, A.W. Wobe, Grahame,\netc. Duthie, Mr. John Somerville, Sam. Delap, Joseph Sonn,\nHugh Kelly, Richard Dobson, William Tomlison, Thomas Gardner,\nWilliam Haddington, D. Gill, J. Lutterby, Bob Stewart, etc. Lewis\nfrom the merchant. Redress in: Hastone, etc., etc.\nI got home about 11 in the evening.\nTo the. Whittle, Andrew Black. Clement Cook, Josh. Tomlison.\n\nMr. Haddington sent me the Scotsman after Magaziner for March & April, etc.\nReceived for Doctor Is. Is. 3 bits = 361 bits.\n\nMonday 11th. Martilla has [no/any] of Higgons' dinner or yesterday.\nMr. Wilson breakfasted with me, gave him 60 grains of\ncorrosive sublimate, and I sent Simon White.\n\nTo Adjen, caught Little Doll, sold Right, in the Negro ground.\nMr. Hinyon by June. Mr. Hinyon gave Cudjoe, 2 bits.\nGave Jemmy a bit to buy provisions with at Is. Islay.\nReceived for 12 oranges, 2 bits. Indian rice, etc., 1 shilling; and kidney beans, 1 penny.",
+    "people": {
+      "enslaved_people": [
+        "Martilla",
+        "Simon White",
+        "Adjen",
+        "Little Doll",
+        "Right",
+        "Cudjoe",
+        "Jemmy"
+      ],
+      "white_overseers_owners": [
+        "Mr. Balfour",
+        "Murray",
+        "A.W. Wobe",
+        "Grahame",
+        "Duthie",
+        "Mr. John Somerville",
+        "Sam. Delap",
+        "Joseph Sonn",
+        "Hugh Kelly",
+        "Richard Dobson",
+        "William Tomlison",
+        "Thomas Gardner",
+        "William Haddington",
+        "D. Gill",
+        "J. Lutterby",
+        "Bob Stewart",
+        "Lewis (from the Merchant, likely white/unspecified role)",
+        "Whittle",
+        "Andrew Black",
+        "Clement Cook",
+        "Josh. Tomlison",
+        "Dr. Is. Is.",
+        "Higgons",
+        "Mr. Wilson",
+        "Mr. Hinyon"
+      ],
+      "family": []
+    },
+    "geography": [
+      "Negro ground",
+      "Is. Islay"
+    ],
+    "economy": [
+      "Letting of Chambers & Cruikshanks' Commission",
+      "Received for Dr. Is. Is. 3 bits = 361 bits",
+      "Mr. Hinyon gave Cudjoe, 2 bits",
+      "Gave Jemmy a bit to buy provisions",
+      "Received for 12 oranges, 2 bits",
+      "Indian rice, 1 shilling",
+      "Kidney beans, 1 penny"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Caught Little Doll",
+      "Sold Right",
+      "Negro ground (area worked by enslaved people)",
+      "Mr. Hinyon gave Cudjoe, 2 bits (interaction with enslaved person)",
+      "Gave Jemmy a bit to buy provisions (interaction with enslaved person)",
+      "Sent Simon White (sending an enslaved person on an errand)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11875008.pdf_36"
+  }
+]

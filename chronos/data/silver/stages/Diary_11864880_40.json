@@ -1,0 +1,72 @@
+[
+  {
+    "transcription_verbatim": "117\nMonday July 4th 1791. x Dompey Minding Her goods.\nNegroes, Dilling Her Clothes.\nWagon to ash a New brown Benabing Towells and 3 D: Table Clothes.\n\nrode into the Savanna Called at Mr Thombersons on\nMr John Grahams Bill Cooper at Mr. Owens. Dated Sept: 1st: 1754. Witnessed\nby James Kerr, George Spence, John Kelhorn. Dated 1st: Decr: 1750.\nL: 31. Folio 173. In left his wife Ann Graham, Sole Executrix\nwith Power to Sell &c. And after her Death to his daughter Elisabeth\na house with Lucca Hay, with all furniture and other onenumus. 19\nNegroes, Vizt: Mamba & her 2 Children Luophiba, Dinah, Phillis & Mastot.\nNegroes, genenoch, Esther, Luemma, Anton, Joanna & her 3 Children, Dick\nTom & Love Lace, Venus & her Child Sophia Mary Diamond & &c.\nPaid Mr. Chambers 7/6 for it and 2 bills Postage of Letter 8/9.\nAlso Paid him 17/6 for Copy of The Courtiers Inventory.\n\nrode home to Savanna to Mor. And in Mr. Haywards Boat with me calld\nto dine with the others Mr. Howell and Mr. Hill\nwas obliged to left out just after Dinner, to Lucca to\nAttend a out Martiall.\nTom Mr. Job: Moodie for 6 Soup and Shallow Plate, Lucca, 10.\nTom Mr. Gray for 14 of Tortonvilla at 2/. \u00a31:0:0. Indefults.\nTo Mr. Jobson for Shuck Mending. a bit \u00a3118",
+    "transcription_normalized": "Monday, July 4th, 1791. Dompey minding her goods. Negroes, dilling her clothes. Wagon to fetch a new brown 'Benabing' towels and 3 dozen table clothes.\n\nRode into the Savanna. Called at Mr. Thombersons regarding Mr. John Graham's Bill Cooper at Mr. Owens. Dated September 1st, 1754. Witnessed by James Kerr, George Spence, John Kelhorn. Dated December 1st, 1750. Ledger: 31, Folio 173. He left his wife Ann Graham, sole executrix with power to sell, etc. And after her death, to his daughter Elisabeth, a house with Lucca Hay, with all furniture and other appurtenances. 19 Negroes, namely: Mamba and her 2 children (Luophiba, Dinah), Phillis, Mastot, Genenoch, Esther, Luemma, Anton, Joanna and her 3 children (Dick, Tom, and Love Lace), Venus and her child Sophia, Mary Diamond, etc.\nPaid Mr. Chambers 7 shillings and 6 pence for it and 2 bills. Postage of a letter cost 8 shillings and 9 pence. Also paid him 17 shillings and 6 pence for a copy of The Courtiers Inventory.\n\nRode home to Savanna in the morning. And in Mr. Hayward's boat with me, called to dine with the others, Mr. Howell and Mr. Hill. Was obliged to leave just after dinner, to Lucca to attend a court martial.\nTo Mr. Job Moodie for 6 soup and shallow plates, Lucca, 10. To Mr. Gray for 14 of 'Tortonvilla' (a type of goods or produce) at 2 shillings each, totaling \u00a31:0:0. In default (or indebtedness). To Mr. Jobson for shuck mending, a small amount, \u00a3118.",
+    "people": {
+      "enslaved_people": [
+        "Dompey",
+        "Mamba",
+        "Luophiba",
+        "Dinah",
+        "Phillis",
+        "Mastot",
+        "Genenoch",
+        "Esther",
+        "Luemma",
+        "Anton",
+        "Joanna",
+        "Dick",
+        "Tom",
+        "Love Lace",
+        "Venus",
+        "Sophia",
+        "Mary Diamond"
+      ],
+      "white_overseers_owners": [
+        "Mr. Thombersons",
+        "Mr. John Graham",
+        "Mr. Owens",
+        "James Kerr",
+        "George Spence",
+        "John Kelhorn",
+        "Ann Graham",
+        "Elisabeth",
+        "Mr. Chambers",
+        "Mr. Hayward",
+        "Mr. Howell",
+        "Mr. Hill",
+        "Mr. Job Moodie",
+        "Mr. Gray",
+        "Mr. Jobson"
+      ],
+      "family": []
+    },
+    "geography": [
+      "Savanna",
+      "Lucca Hay",
+      "Lucca"
+    ],
+    "economy": [
+      "Acquisition of New brown Benabing Towells and 3 dozen Table Clothes (no price mentioned)",
+      "Reference to Mr. John Graham's Bill Cooper (financial document/debt)",
+      "Estate assets: a house with Lucca Hay, furniture, and 19 enslaved people",
+      "Payment to Mr. Chambers: 7 shillings 6 pence for unspecified item and 2 bills",
+      "Payment for Postage of Letter: 8 shillings 9 pence",
+      "Payment to Mr. Chambers for Copy of The Courtiers Inventory: 17 shillings 6 pence",
+      "Transaction with Mr. Job Moodie: 6 Soup and Shallow Plates, Lucca, 10 (unclear if 10 is quantity or price)",
+      "Transaction with Mr. Gray: 14 of Tortonvilla at 2 shillings each, totaling \u00a31:0:0 (with note 'Indefults' possibly meaning 'in default' or 'indebtedness')",
+      "Payment to Mr. Jobson for Shuck Mending: a bit, \u00a3118"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Daily activities of enslaved people: Dompey minding her goods, Negroes dilling their clothes",
+      "Detailed list of 19 enslaved people as part of an inheritance/estate, including family units (Mamba & her 2 children, Joanna & her 3 children, Venus & her child)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11864880.pdf_40"
+  }
+]

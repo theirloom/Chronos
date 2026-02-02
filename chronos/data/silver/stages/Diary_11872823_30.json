@@ -1,0 +1,87 @@
+[
+  {
+    "transcription_verbatim": "Friday 6th May 1774. x Strayd. Did. Did. & Shaved:\n+ From bathinding Wobba.\nX.M. Rode to the Wilderness, m: Sommitts, Returned here, Inglish\nHistory of Barbados, Which he lent me long ago.\nMade Jimmy also Carry him a good bundle of Asparagus. I Went\nhome to Dinner, much not well of en winding bad Cold, &c.\nRecd: for Oma Ocons 2 bills. bad Asparagus, 2 bills \u2014 4t. 9 bills.\nHad another Started with Indian Hale, in ye: Old garden.\n\nSaturday 7th: x Strayd. Did: but Does not bring Tiff enough for a Cat.\nDid. & Shaved:\nx A.M. Started thither twice in ye: Old garden, with Thrum Selmation\nSeed. Plant Out 3 or 4 in each hole, proving, but about 100 Seed.\n+ Recd: a Letter from Mr: David Marshall & Wrote him Answer.\nForlorn a bill. x Recd: for Eggs a bill. x Recd: for Eggs a bill. x Asparagus 2 bills \u2014 452.\nWrote to Mr: Dasher, by Jimmy, & Sent home little Luomma, who is runaway.\nx I not very badly o' Nights, and have a bad Cold yet.\nTook Sworn of Her, N: 29.\nSunday N: x Served my Negroes, 26 bills. x Tal Night for Baby.\nRec: a Note from Mr: David Marshall, I wrote him on business\nas he has McIntosh in tot Debt, dec: I Put down a Negro too little.\nHad a Pullet, killed, to make Broth, as my Cold Still Continues.\nTook Sworn of Her, N: 30.\n* Having had intelligence that my Cobah come last Night to\nMr: Chamberts in ge: Savanna to get him to beg for her, he gave her\noff Major, and She came away from thence this Morning, but however\nis not come home, immediately Sent Rob, and Thorp, to look\nout for her, but they can hear nothing of her: gave them\n2 bills for their loss of time.\n\nMonday N: x Thorp fishing as usual. Fronke attending Abba.\nDick & Robe in the garden. + Cobah Still Runaway.\nx 13 Negroes at Gloucester.\nFor Sund, a bill. Rec: for Asparagus, 3 bills, & Lima Beans, &c: - 45\u00bd bills.\nSent a Letter of this days date to Mr: Matthew Smith, Esq: of Port.",
+    "transcription_normalized": "Friday 6th May 1774. Enslaved people strayed [for work]. Did [work]. Did [work]. & [I] Shaved.\nFrom bathing Wobba.\nAfternoon, [I] Rode to the Wilderness, [to] Mr. Sommitts, Returned here, [with the] English History of Barbados, Which he lent me long ago.\nMade Jimmy also carry him a good bundle of Asparagus. I Went home to Dinner, much not well of a winding bad Cold, &c.\nReceived for Oma Ocons 2 bills. Bad Asparagus, 2 bills \u2014 4t. 9 bills.\nHad another [person] started with Indian Hale, in the Old garden.\n\nSaturday 7th: Enslaved people strayed [for work]. Did [work]: but [Tiff] Does not bring enough [produce/work] for a Cat.\nDid [work]. & [I] Shaved.\nAfternoon, [I] Started thither twice in the Old garden, with Thrum Selmation Seed. Plant Out 3 or 4 in each hole, proving, but about 100 Seed.\nReceived a Letter from Mr. David Marshall & Wrote him [an] Answer.\nForlorn a bill. Received for Eggs a bill. Received for Eggs a bill. Asparagus 2 bills \u2014 452.\nWrote to Mr. Dasher, by Jimmy, & Sent home little Luomma, who is runaway.\nI [was] not very badly [off] at Nights, and have a bad Cold yet.\nTook Sworn of Her, [woman] N: 29.\nSunday Night: Served my Negroes, 26 bills. Talked [all] Night for Baby.\nReceived a Note from Mr. David Marshall, I wrote him on business as he has McIntosh in total Debt, deceased. I Put down a Negro too little [in the accounts].\nHad a Pullet, killed, to make Broth, as my Cold Still Continues.\nTook Sworn of Her, [woman] N: 30.\nHaving had intelligence that my Cobah came last Night to Mr. Chamberts in the Savanna to get him to beg for her, he gave her off Major, and She came away from thence this Morning, but however is not come home, [I] immediately Sent Rob, and Thorp, to look out for her, but they can hear nothing of her: gave them 2 bills for their loss of time.\n\nMonday Night: Thorp fishing as usual. Fronke attending Abba.\nDick & Robe in the garden. Cobah Still Runaway.\n13 Negroes at Gloucester.\nFor Sundries, a bill. Received for Asparagus, 3 bills, & Lima Beans, &c: - 45\u00bd bills.\nSent a Letter of this day's date to Mr. Matthew Smith, Esq: of Port.",
+    "people": {
+      "enslaved_people": [
+        "Wobba",
+        "Jimmy",
+        "Oma Ocons",
+        "Indian Hale",
+        "Tiff",
+        "Thrum Selmation",
+        "Luomma",
+        "Enslaved Woman N: 29",
+        "Baby",
+        "Enslaved Woman N: 30",
+        "Cobah",
+        "Rob",
+        "Thorp",
+        "Fronke",
+        "Abba",
+        "Dick"
+      ],
+      "white_overseers_owners": [
+        "Mr. Sommitts",
+        "Mr. David Marshall",
+        "Mr. Dasher",
+        "McIntosh",
+        "Mr. Chamberts",
+        "Major",
+        "Mr. Matthew Smith, Esq."
+      ],
+      "family": []
+    },
+    "geography": [
+      "Wilderness",
+      "Barbados",
+      "Old garden",
+      "Savanna",
+      "Gloucester",
+      "Port"
+    ],
+    "economy": [
+      "Received 2 bills for Oma Ocons",
+      "Received 2 bills for bad Asparagus",
+      "Transaction total: 4t. 9 bills",
+      "Forlorn (lost) a bill",
+      "Received a bill for Eggs (twice)",
+      "Received 2 bills for Asparagus (total 452, likely quantity)",
+      "McIntosh in total Debt",
+      "Served Negroes 26 bills",
+      "Gave Rob and Thorp 2 bills for their loss of time",
+      "For Sundries, a bill",
+      "Received 3 bills for Asparagus",
+      "Received bills for Lima Beans, &c. (total 45\u00bd bills)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Enslaved people working (Strayd, Did)",
+      "Wobba bathing",
+      "Jimmy carrying asparagus",
+      "Indian Hale working in the Old garden",
+      "Tiff's insufficient work output",
+      "Thrum Selmation planting seed in the Old garden",
+      "Luomma is runaway",
+      "Provisioning enslaved people ('Served my Negroes, 26 bills')",
+      "Accounting for enslaved people ('Put down a Negro too little')",
+      "Cobah seeking intercession from Mr. Chamberts",
+      "Cobah is runaway (twice mentioned)",
+      "Rob and Thorp sent to search for Cobah",
+      "Rob and Thorp paid 2 bills for loss of time",
+      "Thorp fishing",
+      "Fronke attending Abba",
+      "Dick and Robe working in the garden",
+      "13 Negroes at Gloucester (labor deployment)"
+    ],
+    "sex_and_sexuality": [
+      "Took Sworn of Her, N: 29.",
+      "Took Sworn of Her, N: 30."
+    ],
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11872823.pdf_30"
+  }
+]

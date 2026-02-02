@@ -1,0 +1,68 @@
+[
+  {
+    "transcription_verbatim": "Sunday 28th: August 1765. x lincoln made me a\nthe Morth & I Sat them Mr. Lampton bey Dick.\n\nMr. John hortade dined with me: had a fine Cook\nnight to Dinner.\n\nSent Mr. hortade the life of Allexander the great.\nMr. Gibbes's Cook have stood all night. She and Mr. hortade\nnot Disagreed.\n\nMonday 29th: x. Agrow hoeing over the New ground.\n* 45 Minutes West\n9. to Millers Gath\n8. Birguske filt\nNorth on for her\nombertond making & Setting up a Thigh of oder in\nthe Lowble house for the Minni to sitt upon them & begi in\nx. how much not to bill: Join in my Coins, &c.\n\nMr. hortade sent me Six of on hill alligater Meat.\n\nTuesday 30th: a letter of yesterdays date from Mr. Joy and\nreturned an Answer bey Tharp.\n\nNegroes D: x (ombertond &c) x for Sund a bill. 148\nFurby tender & bills for the Country ginea Corn, or Stocklige\n305 bills.",
+    "transcription_normalized": "Sunday 28th: August 1765. Lincoln made me a the north and I set them. Mister Lampton by Dick.\n\nMister John Hortade dined with me; had a fine cook night to dinner.\n\nSent Mister Hortade the life of Alexander the Great.\nMister Gibbes's cook had stood all night. She and Mister Hortade not disagreed.\n\nMonday 29th: A group hoeing over the new ground.\n45 minutes west\n9. to Miller's Gate\n8. Birguske field\nNorth on for her\nOmberton making and setting up a thigh of other in the Lowble house for Minny to sit upon them and begin in.\nHow much not to bill: join in my coins, etc.\n\nMister Hortade sent me six of one whole alligator meat.\n\nTuesday 30th: A letter of yesterday's date from Mister Joy and returned an answer by Tharp.\n\nNegroes died: Omberton and others, for Sunday, a bill. 148.\nFurby tendered bills for the country Guinea corn, or stockpile, 305 bills.",
+    "people": {
+      "enslaved_people": [
+        "lincoln",
+        "Dick",
+        "Mr. Gibbes's Cook",
+        "ombertond",
+        "Minni",
+        "Furby"
+      ],
+      "white_overseers_owners": [
+        "Mr. Lampton",
+        "Mr. John hortade",
+        "Mr. Gibbes",
+        "Mr. Joy",
+        "Tharp"
+      ],
+      "family": null
+    },
+    "geography": [
+      "New ground",
+      "Millers Gath",
+      "Birguske filt",
+      "Lowble house"
+    ],
+    "economy": {
+      "transactions": [
+        "Mr. hortade sent me Six of on hill alligater Meat.",
+        "Furby tender & bills for the Country ginea Corn, or Stocklige 305 bills."
+      ],
+      "prices_of_goods": [
+        "Country ginea Corn",
+        "alligater Meat"
+      ],
+      "debts": null,
+      "wagers": null,
+      "currency": [
+        "bills",
+        "Coins"
+      ],
+      "amounts": [
+        "148 bills",
+        "305 bills"
+      ]
+    },
+    "weather": [
+      "fine Cook night"
+    ],
+    "punishment": [
+      "Mr. Gibbes's Cook have stood all night."
+    ],
+    "slavery": [
+      "lincoln made me a the Morth & I Sat them Mr. Lampton bey Dick.",
+      "Mr. Gibbes's Cook have stood all night.",
+      "Agrow hoeing over the New ground.",
+      "ombertond making & Setting up a Thigh of oder in the Lowble house for the Minni to sitt upon them & begi in",
+      "Negroes D: x (ombertond &c) x for Sund a bill."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_17390945.pdf_49"
+  }
+]

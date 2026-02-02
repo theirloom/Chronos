@@ -1,0 +1,75 @@
+[
+  {
+    "transcription_verbatim": "209\nSunday 19: X Mr. Moon. Howfasted With me.\nSavonna la Moor.\n\nTo Egypt Com. for a Loin off Work \u00a316. A Sile.\nMonday 20: X Cudjie & Company, Wathman. & Lincoln fitting.\nEmployed Cleaning the Hand Garden.\n\nX gathered elvon rye What, from J. John oil Tour. H. Compy\nhome garden: finished it.\n\nHos Sem: Shell Dined With me.\n\nTo Water to Mr. John Mc.Niffe, by Dish, & and: a Jug Containing\n21 Quarts of Wine for Mr. White, Yd. at 5.6.3. Had his Water\nEach weight 14.46. So but washd.\nSunday 21: X Cleaned the New Garden, Got it Walked &c.\n\nMr. Hayward Came & Dined With me. Hard Sile. I homing.\n\nX Saturday, Sunday, Monday of this Evening, Saw Venus & Mercury\nMany a little above Venus. Mercury not Near So large or bright\nas Venus, they are about 23: South Distination.\n\nFor a Douglas & Aikman's, Almanack & Register for ye. Month of Jamaica\nfor 1788. Saw one Gather. Painted at Kingston 6 Sile.\n\nKilled a Coon. The last Cat. Lamb died.\n210\nXt at Night in Thob:",
+    "transcription_normalized": "Sunday 19: [Cross mark]. Mr. Moon breakfasted with me.\nSavanna-la-Mar.\n\nTo Egypt Common for a loin of pork, sixteen pounds and one shilling.\nMonday 20: [Cross mark]. Cudjie and Company, Watchman, and Lincoln fitting.\nEmployed cleaning the Hand Garden.\n\n[Cross mark]. Gathered eleven rye wheat from J. John, our home company/garden; finished it.\n\n[Unclear abbreviation] Shell dined with me.\n\nTo water for Mr. John McNiffe, by dish, and a jug containing\n21 quarts of wine for Mr. White, [unclear abbreviation] at five shillings, six pence, three farthings. Had his water.\nEach weighed 14.46. So much was washed.\nSunday 21: [Cross mark]. Cleaned the New Garden, got it walked [tended], etcetera.\n\nMr. Hayward came and dined with me. Hard soil. I am hoeing.\n\n[Cross mark]. Saturday, Sunday, Monday of this evening, saw Venus and Mercury.\nMercury was a little above Venus, not nearly so large or bright\nas Venus. They are about 23 degrees south distance.\n\nFor a Douglas & Aikman's Almanack & Register for the Month of Jamaica\nfor 1788. Saw one printed at Kingston for six shillings.\n\nKilled a raccoon. The last Cat Lamb died.\n[Cross mark] at night in Tobias.",
+    "people": [
+      {
+        "name": "Mr. Moon",
+        "role": "white visitor"
+      },
+      {
+        "name": "Cudjie",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Watchman",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Lincoln",
+        "role": "enslaved person"
+      },
+      {
+        "name": "J. John",
+        "role": "unclear, likely trusted worker or overseer"
+      },
+      {
+        "name": "Shell",
+        "role": "white visitor"
+      },
+      {
+        "name": "Mr. John Mc.Niffe",
+        "role": "white visitor/neighbor"
+      },
+      {
+        "name": "Mr. White",
+        "role": "white visitor/neighbor"
+      },
+      {
+        "name": "Mr. Hayward",
+        "role": "white visitor"
+      },
+      {
+        "name": "Tobias",
+        "role": "enslaved person"
+      }
+    ],
+    "geography": [
+      "Savanna-la-Mar",
+      "Egypt Common",
+      "Hand Garden",
+      "New Garden",
+      "Kingston",
+      "Jamaica"
+    ],
+    "economy": [
+      "Loin of pork purchased for \u00a316 1s",
+      "21 quarts of wine for Mr. White, priced at 5s 6d 3f (per unit or total, unclear)",
+      "Douglas & Aikman's Almanack & Register for 1788 purchased for 6s"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Cudjie & Company, Watchman, and Lincoln are mentioned, likely enslaved people working on the estate.",
+      "Enslaved people were employed cleaning the Hand Garden.",
+      "Enslaved people likely gathered eleven rye wheat, possibly under J. John's supervision.",
+      "Enslaved people cleaned and tended the New Garden.",
+      "Tobias, likely an enslaved person, is mentioned at night."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11875001.pdf_70"
+  }
+]

@@ -1,0 +1,54 @@
+[
+  {
+    "transcription_verbatim": "A Manufcript-Treatise on Harting, My m\nJohn Dalby\n& Edwards.\nLe desire of being Serviceable to ye Community I live in,\ninduces me to write this; Ift it answers the end propos'd I shall\nbe happy, if not there is no Vice in the Attempt, and did\nbe in England Communicate freely on Sentiments on this\nSubject by my Publick Paper, the Improvements in Sugar\nWorks had Certainly have been much greater than it is at\nthis Day, &c.\nI have but little, I do not Dwell enough in me to Manage Subjects\n(for a hard Expression from ye Mouth of a Christian; or\nfree born Subject). It is a gross Mistake to be Eternally\nFlogging & Hurrying them, Business is to be Done with\nPrudent Corrections, &c.\nIt must be Confess'd, tis very ridiculous to hear many\nBoasters, Sounding the Name & Valuing Themselves\nfor being Gentlemen forsooth, but their Outward\nBehaviour, Ceremonies and Ceremony in their Inside\nare exceedingly ridiculous, they have\nThat Name \u2013 Why in the Name of Wonder if they",
+    "transcription_normalized": "A manuscript-treatise on Harting, My m\nJohn Dalby\nand Edwards.\nThe desire of being serviceable to the community I live in,\ninduces me to write this; If it answers the end proposed I shall\nbe happy, if not there is no vice in the attempt, and had I\nbeen in England to communicate freely my sentiments on this\nsubject by my public paper, the improvements in sugar\nworks would certainly have been much greater than it is at\nthis day, etc.\nI have but little, I do not have enough within me to manage subjects\n(for a hard expression from the mouth of a Christian; or\nfreeborn subject). It is a gross mistake to be eternally\nflogging and hurrying them, business is to be done with\nprudent corrections, etc.\nIt must be confessed, it is very ridiculous to hear many\nboasters, sounding the name and valuing themselves\nfor being gentlemen forsooth, but their outward\nbehaviour, ceremonies and ceremony in their inside\nare exceedingly ridiculous, they have\nthat name \u2013 Why in the name of wonder if they",
+    "people": [
+      {
+        "name": "John Dalby",
+        "role": "unclear (likely white, possibly author/dedicatee)"
+      },
+      {
+        "name": "Edwards",
+        "role": "unclear (likely white, possibly author/dedicatee)"
+      },
+      {
+        "name": "them",
+        "role": "enslaved people (implied)"
+      },
+      {
+        "name": "Christian",
+        "role": "general reference"
+      },
+      {
+        "name": "freeborn Subject",
+        "role": "general reference"
+      },
+      {
+        "name": "Gentlemen",
+        "role": "general reference (likely white)"
+      }
+    ],
+    "geography": [
+      "Harting",
+      "England"
+    ],
+    "economy": [
+      "Improvements in Sugar Works"
+    ],
+    "weather": null,
+    "punishment": [
+      "Flogging & Hurrying them",
+      "Prudent Corrections"
+    ],
+    "slavery": [
+      "Commentary on the management of enslaved labor, advocating for 'Prudent Corrections' over 'Eternally Flogging & Hurrying them'."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": [
+      "Mouth of a Christian"
+    ],
+    "chunk_id": 0,
+    "entry_id": "Diary_11995937.pdf_132"
+  }
+]

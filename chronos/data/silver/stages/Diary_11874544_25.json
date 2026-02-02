@@ -1,0 +1,67 @@
+[
+  {
+    "transcription_verbatim": "Wednesday 23. April 1780. Hope my Pocket Book\n*\nGot in 31. Cother for liquor, got 29. long of Food\nWhich Out up 3. Will\nMondon Selling up Sugar\nFines, no bidding, little\nCother.\nNegroe. Mrs. Climming ys. Intreated from ys. Hayd\nBridges on yesterday\nNegroe, at gl: New Montone, Wolly finisht\n& Broad 192 feet\n10 feet distance way long, qualls, 600 in A. B.\nat ys: Hatton ys. ys. Hills. 5 more Fines, qualls 1190,\nand States Sucker.\nhad Inops ys. Earth made round States\nWill Com also. ys. Hills are best bid, one ys. Jonathan A.\nys: States Soverana. States Windsor from. Between the\nMontone States, States towards ys: Lower end ys: 2, 3, & 4th. four.\nhad bottom, they Sojourner\nFine White Oranges.\nGreen round Oranges.\nSweet Garden.\nLower End, Montford\nthe 10 Lower End,\nthe 4th. Did Igo, some things.\n13: 14: 15: & 16. gone.\n18th. Did. Onions.\nHave States Sucker remaining.\n* a Climming Continues yet, and have got a Cold.\nStates.\nGot a Cold. W. Hills.\n75",
+    "transcription_normalized": "Wednesday, 23 April 1780. Hope my pocket book.\nGot in 31 'Cother' for liquor; got 29 long [units] of food.\nWhich was out for 3 [days/units]. Will [did something].\nMondon selling up sugar.\nFines [were imposed], no bidding, little 'Cother'.\nNegro. Mrs. Climming was entreated from 'Hayd Bridges' yesterday [regarding a] Negro.\nNegro, at 'New Montone'. 'Wolly' finished [work] and [it was] broad 192 feet, 10 feet distance long. Qualities [or 'quarries'] 600 in A.B. at 'Hatton' and 'Hills'. 5 more fines, qualities 1190, and 'States Sucker'.\nHad 'Inops' [or 'in-house operations'] this earth made round. Estates. Will [or 'William'] come also. These 'Hills' are best bid. One is Jonathan A. This is 'States Soverana'. 'States Windsor' from [there]. Between the 'Montone' estates, estates towards the lower end of the 2nd, 3rd, and 4th [plots/sections]. Had bottom, they sojourner.\nFine white oranges.\nGreen round oranges.\nSweet garden.\nLower end, Montford.\nThe 10 [plots at the] lower end, the 4th. Did I go [to], some things.\n13, 14, 15, & 16 gone.\n18th. Did. Onions.\nHave 'States Sucker' remaining.\nA 'Climming' continues yet, and [I] have got a cold. States. Got a cold. W. Hills.",
+    "people": [
+      {
+        "name": "Will",
+        "role": "unclear"
+      },
+      {
+        "name": "Mondon",
+        "role": "white overseer/owner"
+      },
+      {
+        "name": "Mrs. Climming",
+        "role": "white overseer/owner"
+      },
+      {
+        "name": "Hayd Bridges",
+        "role": "unclear"
+      },
+      {
+        "name": "Wolly",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Jonathan A.",
+        "role": "white overseer/owner"
+      },
+      {
+        "name": "W. Hills",
+        "role": "unclear"
+      }
+    ],
+    "geography": [
+      "New Montone",
+      "Hatton",
+      "Hills",
+      "Montone States",
+      "States Soverana",
+      "States Windsor",
+      "Sweet Garden",
+      "Montford"
+    ],
+    "economy": [
+      "Selling up Sugar",
+      "Fines",
+      "Bidding",
+      "Best bid",
+      "Cother for liquor",
+      "long of Food",
+      "States Sucker"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Negroe (explicit mention of enslaved people)",
+      "Wolly finisht & Broad 192 feet 10 feet distance way long (work performed by an enslaved person, Wolly)",
+      "Mrs. Climming was entreated from 'Hayd Bridges' yesterday [regarding a] Negro (implies an interaction involving an enslaved person)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11874544.pdf_25"
+  }
+]

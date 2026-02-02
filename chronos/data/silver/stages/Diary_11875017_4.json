@@ -1,0 +1,71 @@
+[
+  {
+    "transcription_verbatim": "Thursday Jany 30th: 1703. X. Higgons dr: X. at Night from Tribs\nthong, Painting Celling of ye B: Room\n& In the Morning I went to Dr. Fiel: & Sat in ye B: & Post at Mair.\n&e M. Jorde to M. Mortison, they at ye Bay & Son returned\n35.C. Jests hant down also: but did not acture to day.\nFryed ye Mr. Higg: Sud in Jown, & see bottom.\n\nFriday 31: X. Higgons dr: & finished New Room\nthong, finished Painting of ye Room Celling.\nBound by Mr. Wachtel to attend on Cael at Sheffeld\nfflates, on Tuesday Feby 10th:\nQuarts\nFor 3 (3/4) of Salt 2. bits: X. (the rest for Riding been 2 bits = 9 bits\nMr. Jests Come in &e. &e. &e. brought some English Peas &\nGarden Quid.\nD. M. Hooted Frank Yeoman and Riding Room in New garden.\n\n21\n\nSaturday Feboury 1: 1703. X. gave to Higgons to day.\nX. beyond Fudras of Mutton bought of in M. Nifles\nAbba very ill, Bente to Dr. Will by Wachtel, and then\nDoctor ohrietent Mr. Smith Come & Std Bers, &e.\nhe Stand & dined beitt us, then went home.\nPd: a fetting from Dr. Will, by him\n\nX. Pd: a fetting from Mr. Abie: Parker, beitt &e. &e. &e. &e.\nye Nigger Hootes, Bente on business. & Stand by ye young\nDippin in the New garden.\n\nPd: 16. Hither, A gold: & 1/2. y. of Frank Horody & 2. y. of fannas\nbeitt Mr. Jests bought for one off to ye Towden, at 15 (1/2) bits\nPaid 3 bits It. X. for Showing them, I beitt one y. of Butter, of Mr. Horody.\nfilled a Widdon.\n\n22",
+    "transcription_normalized": "Thursday, January 30th, 1703. X. Higgons debtor. X. at night from Tribs Thong, painting the ceiling of the Bed Room. And in the morning I went to Doctor Field and sat in the Bed [Room] and Post at Mair. And Mister Jorde to Mister Mortison, they at the Bay and Son returned. 35.C. Jests was not down also, but did not act today. Fired the Mister Higgons said in town, and see bottom. Friday 31st: X. Higgons debtor, and finished New Room Thong, finished painting of the Room Ceiling. Bound by Mister Wachtel to attend on Cael at Sheffield Flats, on Tuesday, February 10th. Quarts. For 3 and 3/4 of Salt, 2 bits. X. (the rest for riding, being 2 bits = 9 bits). Mister Jests came in, etc., etc., etc., brought some English Peas and Garden Quid. D. M. Hooted Frank Yeoman and riding room in New Garden. Saturday, February 1st, 1703. X. gave to Higgons today. X. beyond Fodder of Mutton bought of in Mister Nifles. Abba very ill, sent to Doctor Will by Wachtel, and then Doctor attended Mister Smith came and stayed [with us], etc. He stayed and dined with us, then went home. Paid a settling/fee from Doctor Will, by him. X. Paid a settling/fee from Mister Abie Parker, bought/with etc., etc., etc., etc. The Nigger Hootes, sent on business, and stayed by the young Dippin in the New Garden. Paid 16. Hither, a gold [coin], and 1/2 yard of Frank Horody and 2 yards of fannas [cloth], bought by Mister Jests for one [person] off to the Town, at 15 and 1/2 bits. Paid 3 bits. Item X. for showing them. I bought one yard of Butter, of Mister Horody. Filled a Window.",
+    "people": {
+      "enslaved_people": [
+        "Abba",
+        "Frank Yeoman",
+        "Hootes",
+        "Dippin",
+        "Cael"
+      ],
+      "white_overseers_owners": [
+        "Higgons",
+        "Dr. Fiel",
+        "M. Jorde",
+        "M. Mortison",
+        "Mr. Jests",
+        "Mr. Wachtel",
+        "M. Nifles",
+        "Dr. Will",
+        "Mr. Smith",
+        "Mr. Abie Parker",
+        "Mr. Horody"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Tribs Thong",
+      "B: Room",
+      "Mair",
+      "The Bay",
+      "New Room Thong",
+      "Sheffeld fflates",
+      "New garden",
+      "Towden"
+    ],
+    "economy": [
+      "Higgons dr: (debtor)",
+      "3 (3/4) of Salt 2. bits",
+      "Riding been 2 bits",
+      "total 9 bits",
+      "Mr. Jests brought some English Peas & Garden Quid",
+      "X. gave to Higgons",
+      "Fudras of Mutton bought",
+      "Pd: a fetting from Dr. Will",
+      "Pd: a fetting from Mr. Abie: Parker",
+      "Pd: 16. Hither",
+      "A gold:",
+      "1/2. y. of Frank Horody",
+      "2. y. of fannas",
+      "bought for one off to ye Towden, at 15 (1/2) bits",
+      "Paid 3 bits It. X. for Showing them",
+      "I beitt one y. of Butter, of Mr. Horody"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Abba very ill",
+      "Bente to Dr. Will by Wachtel (Abba sent for medical attention)",
+      "ye Nigger Hootes, Bente on business (Hootes sent on business)",
+      "Stand by ye young Dippin in the New garden (Dippin mentioned)",
+      "Bound by Mr. Wachtel to attend on Cael (Cael to be attended on)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11875017.pdf_4"
+  }
+]

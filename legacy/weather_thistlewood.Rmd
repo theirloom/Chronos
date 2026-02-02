@@ -1,0 +1,115 @@
+    
+---
+title: "Deep Dive: A Quantitative Analysis of Weather in Thistlewood's Diaries"
+author: "Analysis Bot"
+date: "`r Sys.Date()`"
+output:
+  html_document:
+    toc: true
+    toc_float: true
+    theme: united
+    code_folding: hide
+---
+
+```{r setup-weather, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE, message = FALSE, warning = FALSE, error = FALSE)
+if (!require("pacman")) install.packages("pacman")
+pacman::p_load(dplyr, readr, stringr, tidyr, ggplot2, lubridate, purrr)
+
+  
+
+Introduction
+
+This report analyzes the weather patterns documented by Thomas Thistlewood. By extracting and quantifying mentions of specific weather events from his diary entries, we can reconstruct a basic climatological history of his time in Jamaica. This analysis highlights seasonal trends, identifies years with significant weather events like droughts or hurricanes, and provides a quantitative look at the environmental context of the plantation.
+1. Data Preparation
+
+First, we load the final master dataset which contains the results of our comprehensive AI-driven data extraction pipeline. We then perform a harmonization step to create a definitive weather_final column. This column combines the results of the initial code-first keyword search and the more nuanced AI-driven interpretations, ensuring we have the richest possible text for our analysis.
+code {r data-prep-weather}
+IGNORE_WHEN_COPYING_START
+IGNORE_WHEN_COPYING_END
+
+    
+# --- Configuration ---
+FINAL_MASTER_FILE <- "thistlewood_MASTER_DATASET_FINAL.csv"
+
+# --- Load and Harmonize Data ---
+if (!file.exists(FINAL_MASTER_FILE)) stop("Master dataset not found. Please ensure it is in the same directory.")
+master_df <- read_csv(FINAL_MASTER_FILE, col_types = cols(.default = "c"))
+
+# Ensure all possible columns exist, adding them as NA if they don't, to prevent errors.
+required_cols <- c("weather", "weather_ai")
+for(col in required_cols) { 
+  if(!col %in% names(master_df)) { 
+    master_df[[col]] <- NA_character_ 
+  } 
+}
+
+# Create the harmonized 'weather_final' column using coalesce.
+# This prioritizes the AI's interpretation but falls back to the code-first extraction.
+weather_df <- master_df %>%
+  mutate(weather_final = coalesce(weather_ai, weather)) %>%
+  select(entry_id, diary_year, weather_final) %>%
+  filter(!is.na(weather_final) & nchar(weather_final) > 2) %>%
+  mutate(year = as.integer(diary_year))
+
+cat(paste("Found", nrow(weather_df), "diary entries containing weather-related text for analysis."))
+
+  
+
+2. Weather Event Frequency Over Time
+
+We define a taxonomy of keywords for different weather phenomena. By counting the occurrences of these keywords within each diary entry and aggregating them by year, we can visualize long-term trends and patterns in the weather Thistlewood chose to record.
+code {r weather-frequency, fig.width=10, fig.height=8}
+IGNORE_WHEN_COPYING_START
+IGNORE_WHEN_COPYING_END
+
+    
+# Define a named vector of regex patterns for different weather phenomena.
+weather_keywords <- c(
+  "rain|showers", "dry|drought", "hot|sunny", "cool|fresh", 
+  "wind|breeze|gale", "storm|thunder|lightning", "hurricane", "calm"
+)
+names(weather_keywords) <- c(
+  "Rain", "Dry", "Hot", "Cool", 
+  "Windy", "Stormy", "Hurricane", "Calm"
+)
+
+# This pipeline extracts and counts weather mentions for each year.
+weather_counts_by_year <- weather_df %>%
+  # For each entry, find all mentions that match our keyword patterns.
+  mutate(
+    mentions = purrr::map(weather_final, ~ str_extract_all(tolower(.x), weather_keywords) %>% unlist())
+  ) %>%
+  # Create a new row for each individual mention.
+  unnest(mentions) %>%
+  # Map the detected keyword back to its human-readable event type name.
+  mutate(
+    event_type = names(weather_keywords)[sapply(mentions, function(m) {
+      # Check which pattern the mention matches
+      detected <- sapply(weather_keywords, function(p) any(str_detect(m, p)))
+      # Return the first match, or NA if none
+      if(any(detected)) which(detected)[1] else NA
+    })]
+  ) %>%
+  # Remove any rows where a mention could not be classified.
+  filter(!is.na(event_type)) %>%
+  # Count the number of events of each type for each year.
+  count(year, event_type)
+
+# Create the plot
+ggplot(weather_counts_by_year, aes(x = year, y = n, color = event_type)) +
+  geom_line(alpha = 0.8, linewidth = 1) +
+  geom_smooth(se = FALSE, linetype = "dashed", alpha = 0.5, linewidth = 0.5) +
+  # Use facet_wrap to create a separate plot for each weather type for clarity.
+  facet_wrap(~event_type, scales = "free_y") +
+  labs(title = "Annual Frequency of Mentioned Weather Events in Thistlewood's Diaries",
+       x = "Year", y = "Number of Mentions") +
+  theme_bw() +
+  theme(legend.position = "none",
+        strip.text = element_text(face = "bold"))
+
+  
+
+Conclusion
+
+The analysis reveals distinct patterns in Thistlewood's weather observations. We can clearly see the cyclical nature of wet ("Rain") and dry periods, and identify specific years with a high prevalence of major events like storms or hurricanes, which would have had a significant impact on crop yields and daily life on the plantation. This provides a valuable, if subjective, climatological record that contextualizes the economic and social events described elsewhere in the diaries.

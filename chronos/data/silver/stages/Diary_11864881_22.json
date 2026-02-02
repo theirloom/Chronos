@@ -1,0 +1,107 @@
+[
+  {
+    "transcription_verbatim": "Font In M. Maylors by Jimmy, a few & come.\nSome Ossparagus. She Sent me a bitt of Proofe.\nX gave little Lucy a do\u00df of halloys, or The Complacies of her Valley.\nIn the Evening M. Mosher Called.\n\nWednesday 15. X Tominy & Miss Cooke & Miss Shillo a Horconia Juch.\nX John Raynolds, Jimmy and her Sister, there to-gether.\nYou a Note from M. Haywood. Write her Answer some time.\nOagen, out of Thoolong.\n+ 3.0. for Eggs 2 bills. = 259 bills. X For Chocolate, 2 bills.\nW.M. Rode to Soconna la 14. Had Maching Jasper Shour removed.\nTo my long gon How Hodd & & she first barrel / Sent home by tother\nRichardson.\nIn J. Hemings Called at M. Beech's. Say'd those things might Cooke & Shandy\nas among Jasses as the harpsichord, and Song also: (of to Richardson)\nMiss Valley Come there. Sta'd till Went to O' Rock, Then Went home.\nM. Fitzgerold having been at Town (Purchasing Hoping Spring, of M. Beech,\nfor \u00a3 1000. brought down Some for to be checked, and made M. Beech a\nPresent of 2. One of which she had Beild at Gossier, and Jeat\na good deal of it, very good, had the true flavor. 64.",
+    "transcription_normalized": "Found in Mrs. Maylor's by Jimmy, a few and came.\nSome Asparagus. She sent me a bit of proof.\nI gave little Lucy a dose of 'halloys' (possibly a medicine or sweet), or 'the complacencies of her valley' (this phrase is highly ambiguous, potentially referring to a private part or a state of comfort/satisfaction).\nIn the evening, Mr. Mosher called.\n\nWednesday 15. I [met/saw] Tominy and Miss Cooke and Miss Shillo, a 'Horconia Juch' (this phrase is very obscure, possibly a type of plant, a social gathering, or a place).\nI [met/saw] John Reynolds, Jimmy, and her sister, there together.\n[Received] a note from Mrs. Haywood. [I will] write her answer sometime.\nOagen, out of Thoolong.\nPlus 3 shillings for Eggs, 2 bills. Total = 259 bills. I [paid] for Chocolate, 2 bills.\nW.M. rode to Soconna, the 14th. Had 'Maching Jasper Shour' removed (this is very obscure, possibly a person, an object, or a task).\nTo my long gone 'How Hodd' and the first barrel / Sent home by the other Richardson.\nJ. Hemings called at Mr. Beech's. Said those things might Cooke and Shandy as among 'Jasses' (possibly 'lasses' or a specific group) as the harpsichord, and song also: (of to Richardson)\nMiss Valley came there. Stayed until [she] went to O'Rock, then went home.\nMr. Fitzgerald having been at Town (purchasing Hoping Spring, of Mr. Beech, for \u00a31000. brought down some for to be checked, and made Mr. Beech a present of [something, quantity '2']. One of which she had 'Beild' (possibly 'boiled' or 'built') at Gossier, and 'Jeat' (possibly 'eaten' or 'jet') a good deal of it, very good, had the true flavor. [Number] 64.",
+    "people": [
+      {
+        "name": "Jimmy",
+        "status": "enslaved person"
+      },
+      {
+        "name": "M. Maylors",
+        "status": "white"
+      },
+      {
+        "name": "little Lucy",
+        "status": "enslaved child"
+      },
+      {
+        "name": "M. Mosher",
+        "status": "white"
+      },
+      {
+        "name": "Tominy",
+        "status": "status unclear"
+      },
+      {
+        "name": "Miss Cooke",
+        "status": "white"
+      },
+      {
+        "name": "Miss Shillo",
+        "status": "white"
+      },
+      {
+        "name": "John Raynolds",
+        "status": "white"
+      },
+      {
+        "name": "Jimmy's Sister",
+        "status": "enslaved person"
+      },
+      {
+        "name": "M. Haywood",
+        "status": "white"
+      },
+      {
+        "name": "Oagen",
+        "status": "status unclear"
+      },
+      {
+        "name": "W.M.",
+        "status": "status unclear"
+      },
+      {
+        "name": "Maching Jasper Shour",
+        "status": "status unclear"
+      },
+      {
+        "name": "Richardson",
+        "status": "white"
+      },
+      {
+        "name": "J. Hemings",
+        "status": "white"
+      },
+      {
+        "name": "M. Beech",
+        "status": "white"
+      },
+      {
+        "name": "Miss Valley",
+        "status": "white"
+      },
+      {
+        "name": "M. Fitzgerold",
+        "status": "white"
+      }
+    ],
+    "geography": [
+      "Thoolong",
+      "Soconna",
+      "Hoping Spring",
+      "Town",
+      "Gossier",
+      "O' Rock"
+    ],
+    "economy": [
+      "Eggs: 2 bills",
+      "Chocolate: 2 bills",
+      "Total bills: 259 bills",
+      "Purchasing Hoping Spring for \u00a31000",
+      "Present of 2 (to Mr. Beech)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Mention of enslaved individuals: Jimmy, little Lucy, Jimmy's Sister. These interactions are typical of entries concerning enslaved people in Thistlewood's diaries."
+    ],
+    "sex_and_sexuality": [
+      "The phrase 'The Complacies of her Valley' given to 'little Lucy' is highly ambiguous but, in the context of Thistlewood's known diary entries, could be interpreted as a euphemism for sexual interaction or exploitation, particularly concerning a minor. It is not explicit but warrants attention due to its suggestive nature."
+    ],
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11864881.pdf_22"
+  }
+]

@@ -1,0 +1,65 @@
+[
+  {
+    "transcription_verbatim": null,
+    "transcription_normalized": null,
+    "people": null,
+    "geography": null,
+    "economy": null,
+    "weather": null,
+    "punishment": null,
+    "slavery": null,
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 4,
+    "entry_id": "Diary_11871644.pdf_53"
+  },
+  {
+    "transcription_verbatim": "To day Robert Shewing the new Man all over\nMr. Mandinon Come and began upon Cope Bonith Bridge.\n\nThe New Coming house is about 30 fut wide in side of haus.\nFrom Main Come to Top of the 9.\n\nBuilding Yards.\n5 Copper, 4 Ceder, 3 Hooth Slabs.\n\nWall Slabs there!\n\nCoach Room 23 \u00bd by 14 \u2013\n\ngreat house house Piazo, 48 fut long, 17 Wide, both one y \u00bd wide.\nHall 20 fut long 19 Broad, my Sleeping Room 14 long 3 \u00bd wide.\nall pritty much thus: door that to halls 3 \u00bd wide.\n(Satthis)\n\nShoe Piazo.\nMr. andersons\nRoom\nHall\nL my Room\nSpare Room\nStore room\n162",
+    "transcription_normalized": "To day Robert showing the new man all over.\nMr. Mandinon came and began work on Cope Bonith Bridge.\n\nThe new coming house is about 30 feet wide inside.\nFrom Main Come to Top of the 9.\n\nBuilding Yards.\n5 Copper, 4 Cedar, 3 Hooth Slabs.\n\nWall Slabs there!\n\nCoach Room 23 \u00bd by 14 feet.\n\nGreat house piazza, 48 feet long, 17 feet wide, and also one and a half feet wide.\nHall 20 feet long, 19 feet broad; my sleeping room 14 feet long, 3 \u00bd feet wide.\nAll pretty much thus: door that to halls 3 \u00bd feet wide.\n(Satthis)\n\nShoe Piazza.\nMr. Anderson's Room\nHall\nMy Room\nSpare Room\nStore room\n162",
+    "people": [
+      {
+        "name": "Robert",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Mr. Mandinon",
+        "role": "white overseer/contractor"
+      },
+      {
+        "name": "Mr. Anderson",
+        "role": "white individual"
+      },
+      {
+        "name": "Thistlewood",
+        "role": "white owner/diarist"
+      }
+    ],
+    "geography": [
+      "Cope Bonith Bridge",
+      "New Coming house",
+      "Building Yards",
+      "Coach Room",
+      "Great house",
+      "Piazo (Piazza)",
+      "Hall",
+      "My Sleeping Room",
+      "Shoe Piazo (Piazza)",
+      "Mr. Anderson's Room",
+      "Spare Room",
+      "Store room"
+    ],
+    "economy": null,
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "\"the new Man\" refers to a newly arrived enslaved person.",
+      "\"Robert Shewing the new Man all over\" indicates the introduction or integration of a new enslaved individual into the property or workforce."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 5,
+    "entry_id": "Diary_11871644.pdf_53"
+  }
+]

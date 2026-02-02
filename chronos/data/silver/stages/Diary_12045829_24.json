@@ -1,0 +1,76 @@
+[
+  {
+    "transcription_verbatim": "Sunday May 2: 1794. X Mr. Brown Breakfasted with me.\nFor Provisions 2.6d. To Cash 6d. To enery 3 d. For Cake 6d.\nSally went to the Clay with ye grofe to Sell on Thursday\nand is not returned. *Hopes to hear How Doc.thin fares.\n\nRode to Sursonna to Mar.d. I dined wth Mr. Higgins\nand returned. X Mr. Y. Coming Sally came home.\n\nX.M. Rode to Mr. Finlayfons & Dined there & Stayed the\nthis Evening then returned. + at Mr. Finlayfons to day\nDined himself. Mr. Crawford. Mr. Brown. Mr. Kirkwood. Mr. Fife\nMr. Ford. Mr. Minlock. Mr. Smith. Mr. Hay. Mr. Gwinney. Mr. Horte.\nMr. Crutchinbs & myself. every thing grand & Overrated\nwith Burgundy, Madiera, ale started, der.\n\nX Mr. Horte off Front hill. Says he lives on Horte he lives at\nGravesly State, when one Thompson was, Boucher abunto 1762. &\nCame to Liggitt one tramp in a Case for Something or other.\n\nMonday 3. Pompey Watch Nigroe ground. X Capn. Logwood at\nCobertta bridge. + Viz: (carrying) hard bath with New Garden.\n+ gave Mr. H: Coffee a Fetit & I sent him to look Sally.\n71",
+    "transcription_normalized": "Sunday, May 2, 1794. Mr. Brown breakfasted with me. For Provisions, two shillings and six pence. To Cash, six pence. To 'enery' (possibly 'entry' or a specific item), three pence. For Cake, six pence. Sally went to the Clay with the 'grofe' (possibly 'group' or a specific item/person) to sell on Thursday and has not returned. Hopes to hear how Doctor Thin fares. Rode to Sursonna to 'Mar.d.' (possibly 'market' or a person's initial). I dined with Mr. Higgins and returned. Mr. Y. coming, Sally came home. Rode to Mr. Finlayson's and dined there and stayed this evening, then returned. At Mr. Finlayson's today, dined himself (Thistlewood), Mr. Crawford, Mr. Brown, Mr. Kirkwood, Mr. Fife, Mr. Ford, Mr. Minlock, Mr. Smith, Mr. Hay, Mr. Gwinney, Mr. Horte, Mr. Crutchinbs, and myself. Everything grand and overrated with Burgundy, Madeira, ale 'started' (possibly 'served' or 'begun'), 'der' (possibly 'dessert' or another abbreviation). Mr. Horte (is) off Front Hill. Says he lives on Horte (possibly a property name or a misreading of 'Hills' or 'Estate'). He lives at Gravesly Estate, when one Thompson was (there), Boucher (was there) about 1762, and came to Liggitt, one tramp in a case for something or other. Monday, 3rd. Pompey watches Negro ground. Captain Logwood at Cobertta Bridge. Viz: (carrying) hard bath with New Garden. Gave Mr. H: Coffee a 'Fetit' (possibly 'fettish' or a specific item/task) and I sent him to look for Sally.",
+    "people": {
+      "enslaved": [
+        "Sally",
+        "Pompey",
+        "Mr. H: Coffee"
+      ],
+      "white_overseers_owners": [
+        "Mr. Brown",
+        "Doc.thin",
+        "Mr. Higgins",
+        "Mr. Y",
+        "Mr. Finlayson",
+        "Mr. Crawford",
+        "Mr. Kirkwood",
+        "Mr. Fife",
+        "Mr. Ford",
+        "Mr. Minlock",
+        "Mr. Smith",
+        "Mr. Hay",
+        "Mr. Gwinney",
+        "Mr. Horte",
+        "Mr. Crutchinbs",
+        "Thompson",
+        "Boucher",
+        "Capn. Logwood",
+        "Liggitt"
+      ],
+      "family": [
+        "Thistlewood"
+      ]
+    },
+    "geography": [
+      "The Clay",
+      "Sursonna",
+      "Mr. Finlayson's",
+      "Front hill",
+      "Gravesly State",
+      "Nigroe ground",
+      "Cobertta bridge",
+      "New Garden",
+      "Liggitt"
+    ],
+    "economy": {
+      "transactions": [
+        "Provisions 2s 6d",
+        "Cash 6d",
+        "enery 3d",
+        "Cake 6d"
+      ],
+      "goods_consumed": [
+        "Burgundy",
+        "Madiera",
+        "ale"
+      ],
+      "debts": null,
+      "wagers": null
+    },
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Sally's absence and return",
+      "Pompey watching Negro ground",
+      "Mr. H: Coffee sent to look for Sally",
+      "Mention of 'Nigroe ground'"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_12045829.pdf_24"
+  }
+]

@@ -1,0 +1,24 @@
+---
+title: "Analysis 4: Opposition"
+---
+```{r opposition-analysis-code}
+library(quanteda)
+library(dplyr)
+library(lubridate)
+library(stats)
+
+analyze_slave_opposition <- function(corpus_obj) {
+  tryCatch({
+    toks <- tokens(corpus_obj, remove_punct = TRUE) %>% tokens_tolower()
+    dict_opposition <- dictionary(list(opposition = c("runaway", "absconded", "pretend*", "complain*", "defiant", "absent")))
+    dict_punishment <- dictionary(list(punishment = c("flogged", "whipped", "pickled", "punished", "gagged", "derby*")))
+    dfm_opp <- dfm_lookup(dfm(toks), dict_opposition)
+    dfm_pun <- dfm_lookup(dfm(toks), dict_punishment)
+    timeseries_df <- data.frame(date = lubridate::make_date(docvars(corpus_obj, "year"), 1, 1), opposition_events = as.numeric(dfm_opp), punishment_events = as.numeric(dfm_pun)) %>%
+      mutate(month_date = floor_date(date, "month")) %>% group_by(month_date) %>% summarise(opposition = sum(opposition_events), punishment = sum(punishment_events), .groups = "drop")
+    ccf(timeseries_df$opposition, timeseries_df$punishment, main = "Opposition vs. Punishment Cross-Correlation", ylab = "Correlation", na.action = na.pass)
+  }, error = function(e) {cat("ERROR in Analysis 4 (Slave Opposition):", e$message, "\n")})
+}
+analyze_slave_opposition(thistlewood_corpus)
+```
+

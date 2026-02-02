@@ -1,0 +1,131 @@
+[
+  {
+    "transcription_verbatim": "93\n\nBithorne. * Mr. Budfor Says Lays Oil, or Pitch is Bitter Spirit of.\nJargentine & Good Foster, Hill, Norman, &c.\n* When the Cuts an Old May, the Scars Then, & They Never Die.\n\nA.M. Rode to Sav: la Mar. Dined in Mr. Hayward's, &c. & Then\nrode to Southfield, & Dined There. Mr. Willm: Witter, & a Son &\nDaughter of his Then, also a Mr. Cartwright Whelock, opter the\nChildren. Tommy Pole, &c.\n\nMr. Willson Sent me a Fore 2. of Mutton: he has Company Today.\n\nMr. David Dalgeish Did, at his House in the Savanna.\n\nSent Mr. Turner Guyffare, Hope to go to Maylandfield, &c.\n\nMonday 20th. X Negroes Screwing Lime. Company D: Making\nMortar, Attending the Masons, &c. Dined Joseph Wolshman. Dischiffing.\n\nX Jiggy & Solly Sick. X Mary Wanting Sent Solon to\nlook for her. X Mulatto Mason, at Work, making me Houses.\n\nX Moved Cotton into New House. Found only 111. Hottles, & Several of\nThem Near half out. X To Mr. Robertson, George for a Gigg.\n\nMr. Turner, & 4 hands. Placed the Windows upon the Walls.\n\nMr. Saunders, & 4 hands.\n94",
+    "transcription_normalized": "Bithorne. Mr. Budfor says lays oil, or pitch is bitter spirit of.\nJargentine and Good Foster, Hill, Norman, etc.\nWhen one cuts an old tree, the scars then, and they never die.\n\nA.M. Rode to Savanna-la-Mar. Dined in Mr. Hayward's, etc. and then\nrode to Southfield, and dined there. Mr. William Witter, and a son and\ndaughter of his then, also a Mr. Cartwright Whelock, after the\nchildren. Tommy Pole, etc.\n\nMr. Willson sent me a forequarter of mutton: he has company today.\n\nMr. David Dalgeish did, at his house in the Savanna.\n\nSent Mr. Turner Guyffare, hope to go to Maylandfield, etc.\n\nMonday 20th. Negroes screwing lime. Company D: Making\nmortar, attending the masons, etc. Dined Joseph Wolshman. Dischiffing.\n\nJiggy and Solly sick. Mary wanting. Sent Solon to\nlook for her. Mulatto Mason, at work, making me houses.\n\nMoved cotton into new house. Found only 111 bottles, and several of\nthem near half out. To Mr. Robertson, George for a gig.\n\nMr. Turner, and 4 hands. Placed the windows upon the walls.\n\nMr. Saunders, and 4 hands.",
+    "people": [
+      {
+        "name": "Mr. Budfor",
+        "type": "white"
+      },
+      {
+        "name": "Jargentine",
+        "type": "unspecified"
+      },
+      {
+        "name": "Good Foster",
+        "type": "white"
+      },
+      {
+        "name": "Hill",
+        "type": "white"
+      },
+      {
+        "name": "Norman",
+        "type": "white"
+      },
+      {
+        "name": "Mr. Hayward",
+        "type": "white"
+      },
+      {
+        "name": "Mr. Willm: Witter",
+        "type": "white"
+      },
+      {
+        "name": "Son of Mr. Witter",
+        "type": "white"
+      },
+      {
+        "name": "Daughter of Mr. Witter",
+        "type": "white"
+      },
+      {
+        "name": "Mr. Cartwright Whelock",
+        "type": "white"
+      },
+      {
+        "name": "Tommy Pole",
+        "type": "white"
+      },
+      {
+        "name": "Mr. Willson",
+        "type": "white"
+      },
+      {
+        "name": "Mr. David Dalgeish",
+        "type": "white"
+      },
+      {
+        "name": "Mr. Turner",
+        "type": "white"
+      },
+      {
+        "name": "Joseph Wolshman",
+        "type": "white"
+      },
+      {
+        "name": "Jiggy",
+        "type": "enslaved person"
+      },
+      {
+        "name": "Solly",
+        "type": "enslaved person"
+      },
+      {
+        "name": "Mary",
+        "type": "enslaved person"
+      },
+      {
+        "name": "Solon",
+        "type": "enslaved person"
+      },
+      {
+        "name": "Mulatto Mason",
+        "type": "enslaved person"
+      },
+      {
+        "name": "Mr. Robertson",
+        "type": "white"
+      },
+      {
+        "name": "George",
+        "type": "unspecified"
+      },
+      {
+        "name": "Mr. Saunders",
+        "type": "white"
+      }
+    ],
+    "geography": [
+      "Bithorne",
+      "Sav: la Mar (Savanna-la-Mar)",
+      "Mr. Hayward's (residence)",
+      "Southfield",
+      "The Savanna (area)",
+      "Mr. David Dalgeish's House",
+      "Maylandfield",
+      "New House"
+    ],
+    "economy": [
+      "Received a forequarter of mutton from Mr. Willson.",
+      "Inventory of cotton: 111 bottles found, several near half out (implying shortage or loss).",
+      "Acquisition of a gig from Mr. Robertson via George."
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Enslaved people ('Negroes') engaged in 'Screwing Lime'.",
+      "A work gang ('Company D') making mortar and attending masons.",
+      "Enslaved individuals 'Jiggy' and 'Solly' reported sick.",
+      "Enslaved person 'Mary' is 'Wanting' (missing/absent), and 'Solon' was sent to look for her.",
+      "A 'Mulatto Mason' (enslaved skilled laborer) is working on houses.",
+      "Enslaved laborers ('4 hands') working with Mr. Turner to place windows.",
+      "Enslaved laborers ('4 hands') working with Mr. Saunders."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_12030322.pdf_32"
+  }
+]

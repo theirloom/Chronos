@@ -1,0 +1,118 @@
+[
+  {
+    "transcription_verbatim": "not tumbled Down of: Circle work: Vonte to Mr. Cope by faith\nWegon to Cut the home Thradnat Tree Price 5th: Cattons / about 21 Catton.\nP.M. 16.2\nRecd: a Letter from Coth: Jomes Hoot, Dated in Kingston April 28th: 1769.\nPoste to Mr. John Hoot, by the Boy who brought it: Letter.\n\n*my Abba Come home from Mr. Read, to live at Paradise Down.\nG.M. Vallish, Coolah, foot her I gave her 20/ She is going to\nEngland in ye: sumey Coth: Geo: Edwards, With William Donill Cope.\nSent 27 Eggs, and 12 Galls of Cocoa. to Paradise by Tom. Mr. Everent & Galls.\nJago lost the garden fence. * \u00bd past 3 P.M. Cut about: Mr. Thortender Spells.\n* In the Evening, recd: by Luomina & Waterford, in a Canoe from Paradise\nHoreading, a Horril of herrings, and 10 bundles of Wood soaps in No: 288.\n\nTuesday 5: ye: hour of a 8tm: (Cote ye: of: Henders for di: if youe haget a New bill.\nRecd: a Letter from Mr. B.M. Harmer of yesterday: Date.\n\nRecd: a Letter from Mr. Samuel Hayward, Wrote on behalver, and Delivered to Justice\nHoney, &c. in his Conoe, a Flower Horrill of Sugar 250 lb. H.H. and 2 Plates, the\nFlower. 63 Gall: recd: equals 126 Gall: 9th: No: 1: 064 & No. 2. 861. Ayes greatly.\n24. P.M. Cut down ye: home Thradnut Tree Price. 25 Catton in ye: Field. mowing Cooled the\nTrack With Water this Afternoon at 24. P.M. Cut about again.\n114",
+    "transcription_normalized": "not tumbled down of: Circle work: Vonte to Mr. Cope by faith.\nWe began to cut the home Thradnat Tree, price 5th: cottons / about 21 cotton.\nP.M. 16.2.\nReceived a letter from Cousin James Hoot, dated in Kingston April 28th: 1769.\nPosted to Mr. John Hoot, by the boy who brought the letter.\n\nMy Abba came home from Mr. Read, to live at Paradise Down.\nG.M. Vallish, Coolah, for her I gave her 20 shillings. She is going to\nEngland in the company of Cousin George Edwards, with William Donnell Cope.\nSent 27 eggs, and 12 gallons of cocoa to Paradise by Tom. Mr. Everent & Galls.\nJago lost the garden fence. Half past 3 P.M. Cut about: Mr. Thortender spells.\nIn the evening, received by Luomina & Waterford, in a canoe from Paradise\nHoreading, a barrel of herrings, and 10 bundles of wood soaps in No: 288.\n\nTuesday 5: the hour of an 8th: (Quote the of: Henders for payment: if you have a new bill.\nReceived a letter from Mr. B.M. Harmer of yesterday's date.\n\nReceived a letter from Mr. Samuel Hayward, wrote on behalf of, and delivered to Justice\nHoney, etc. in his canoe, a flour barrel of sugar 250 lb. H.H. and 2 plates, the\nflour. 63 gallons received equals 126 gallons: 9th: No: 1: 064 & No. 2. 861. Eyes greatly.\n24 P.M. Cut down the home Thradnut Tree, price 25 cotton in the field. Mowing cooled the\ntrack with water this afternoon at 24 P.M. Cut about again.",
+    "people": [
+      {
+        "name": "Mr. Cope",
+        "type": "white overseer/owner"
+      },
+      {
+        "name": "Coth: Jomes Hoot",
+        "type": "family"
+      },
+      {
+        "name": "Mr. John Hoot",
+        "type": "white overseer/owner"
+      },
+      {
+        "name": "Abba",
+        "type": "enslaved"
+      },
+      {
+        "name": "Mr. Read",
+        "type": "white overseer/owner"
+      },
+      {
+        "name": "G.M. Vallish",
+        "type": "enslaved"
+      },
+      {
+        "name": "Coolah",
+        "type": "enslaved"
+      },
+      {
+        "name": "Coth: Geo: Edwards",
+        "type": "family"
+      },
+      {
+        "name": "William Donill Cope",
+        "type": "white overseer/owner"
+      },
+      {
+        "name": "Tom",
+        "type": "enslaved"
+      },
+      {
+        "name": "Mr. Everent",
+        "type": "white overseer/owner"
+      },
+      {
+        "name": "Jago",
+        "type": "enslaved"
+      },
+      {
+        "name": "Mr. Thortender",
+        "type": "white overseer/owner"
+      },
+      {
+        "name": "Luomina",
+        "type": "enslaved"
+      },
+      {
+        "name": "Waterford",
+        "type": "enslaved"
+      },
+      {
+        "name": "Mr. B.M. Harmer",
+        "type": "white overseer/owner"
+      },
+      {
+        "name": "Mr. Samuel Hayward",
+        "type": "white overseer/owner"
+      },
+      {
+        "name": "Justice Honey",
+        "type": "white overseer/owner"
+      }
+    ],
+    "geography": [
+      "Kingston",
+      "Paradise Down",
+      "England",
+      "Paradise",
+      "ye: Field"
+    ],
+    "economy": [
+      "Thradnat Tree Price 5th: Cattons / about 21 Catton",
+      "gave her 20/",
+      "Sent 27 Eggs",
+      "Sent 12 Galls of Cocoa",
+      "Horril of herrings",
+      "10 bundles of Wood soaps in No: 288",
+      "Flower Horrill of Sugar 250 lb. H.H.",
+      "2 Plates",
+      "Flower. 63 Gall: recd: equals 126 Gall:",
+      "Thradnut Tree Price. 25 Catton",
+      "Cote ye: of: Henders for di: if youe haget a New bill"
+    ],
+    "weather": [
+      "mowing Cooled the Track With Water this Afternoon"
+    ],
+    "punishment": null,
+    "slavery": [
+      "Abba Come home from Mr. Read, to live at Paradise Down.",
+      "Coolah is going to England in ye: sumey Coth: Geo: Edwards, With William Donill Cope.",
+      "The 'Boy' who brought the letter is likely an enslaved person.",
+      "G.M. Vallish, Tom, Jago, Luomina, and Waterford are mentioned as enslaved people."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": [
+      "Coth: Jomes Hoot",
+      "Coth: Geo: Edwards"
+    ],
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11864865.pdf_38"
+  }
+]

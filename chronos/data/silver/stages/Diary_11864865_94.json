@@ -1,0 +1,45 @@
+[
+  {
+    "transcription_verbatim": "ob. brugte hith.\nogwood &c. had 4. Liency & some thith.\nmore hits got.\nToray ogwood &c.\nLuncheon about Voordrecht\n&c.\nEggs.\nBeste to Mr. nogward by compel & Cint my gun Cock to mind.\nVoordrech\nnow Voordrecht then Voordeel\nMr. Goody,\nVaes\nThim\naway.\nhave to See Voordrecht to day.\n\nTuesday 22d: X Comberlond Voordrecht Abbor book. X hub &c:\nNegroes, chipping ogwood & That thing Abbor book.\n* now Mr. Coyle & Mr. John Cunningham at Egypt to day\nond that Mr. J: Voordrecht got drunk with Mr.\nWednesday 23d: X Comberlond Voordrecht against my\nNegroes, chipping ogwood & hub or before.\nX Voordeel English Dear, & dill &c. X Mr. my gun Cock wounded.\nMr. Coyle sent a Scotch man to Egypt, a Scotchman, who lately lived at Voordrecht.\n(Bill:m Howse.\n283",
+    "transcription_normalized": "Observed, brought hither.\nLogwood, etc., had 4. Liency and some this.\nMore hits got.\nToday, logwood, etc.\nLuncheon about Voordrecht.\nEtc.\nEggs.\nBest to Mr. Nogward by company and sent my gun-cock to mend.\nVoordrecht.\nNow Voordrecht, then Voordeel.\nMr. Goody,\nVaes,\nThem away.\nHave to see Voordrecht today.\n\nTuesday 22nd: Cumberland Voordrecht Abbor book. Hub, etc.\nEnslaved people chipping logwood and that thing Abbor book.\nNow Mr. Coyle and Mr. John Cunningham at Egypt today.\nAnd that Mr. J. Voordrecht got drunk with Mr. [unnamed].\nWednesday 23rd: Cumberland Voordrecht against my [unnamed].\nEnslaved people chipping logwood and hub or before.\nVoordeel, English Dear, and dill, etc. My gun-cock wounded.\nMr. Coyle sent a Scotsman to Egypt, a Scotsman, who lately lived at Voordrecht.\nWilliam Howse.",
+    "people": {
+      "enslaved_people": [
+        "Negroes"
+      ],
+      "white_overseers_owners": [
+        "Mr. Nogward",
+        "Mr. Goody",
+        "Vaes",
+        "Mr. Coyle",
+        "Mr. John Cunningham",
+        "Mr. J. Voordrecht",
+        "William Howse"
+      ],
+      "family": null,
+      "other": [
+        "Liency (uncertain if person)",
+        "Thim (uncertain if person)",
+        "a Scotchman"
+      ]
+    },
+    "geography": [
+      "Voordrecht",
+      "Egypt",
+      "Comberlond (Cumberland)"
+    ],
+    "economy": [
+      "Logwood (commodity)",
+      "Eggs (commodity)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Enslaved people (Negroes) engaged in chipping logwood as labor."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11864865.pdf_94"
+  }
+]

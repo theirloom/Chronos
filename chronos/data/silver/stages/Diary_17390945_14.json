@@ -1,0 +1,72 @@
+[
+  {
+    "transcription_verbatim": "Tuesday March 1st: 1768. \u00d7 Cumberford Morning Goode, &c.\nNegroes D: \u00d7 For Guano 2-bitts.\n\nWednesday 2d: \u00d7 Cumberford D: \u00d7 Negroes D:\n\nHee's a Note from Mr: David Kinloch, by Fudjoe, who is Come\nhome Sick.\n\n* A.M. Mr: Robert Chambers Come here, & rode with him to Legget\nand Dinid there, in the Evening rode home. * About 11. P.M.\nSaw a Water-spout Mr. W., a good way off, Summingly.\n\n* Viz: 5 bitts for Guano, Jimmy Sold = 83 bitts in all.\nThey Were green ones, the Country Sort.\n\nThursday 3d: \u00d7 Cumberford D: \u00d7 Negroes D: \u00d7 A.M. Mr: Say, Mr: Joseph Collett.\nSold Cabbad, Parsley, Sud, Planted out, Turnips & Cabbage Plants.\n* Viz: a letter from Mr: Joseph Collett, with 6 Sud, of the Waternog Tree\nhe Says, from Colo: Davies Garden. Write on Infusors and Plant him a\nGreat Novelty of Seeds, &c. * Planted Viz: Waternog Tree Sud.\nSent Mr: Redlade Sidney Beans, Viz: for Write to him by Jimmy.",
+    "transcription_normalized": "Tuesday, March 1st, 1768. Cumberford Morning Goode, etc.\nNegroes [worked] [as before]. For guano, 2 bitts.\n\nWednesday, 2nd. Cumberford [as before]. Negroes [worked] [as before].\n\nReceived a note from Mr. David Kinloch, delivered by Fudjoe, who has come home sick.\n\nIn the morning, Mr. Robert Chambers came here, and I rode with him to Legget and dined there. In the evening, I rode home. About 11 PM, I saw a water-spout, Mr. W., a good way off, seemingly.\n\nNamely: 5 bitts for guano. Jimmy sold [something for] 83 bitts in all. They were green ones, the country sort.\n\nThursday, 3rd. Cumberford [as before]. Negroes [worked] [as before]. In the morning, Mr. Say [and] Mr. Joseph Collett [were present/visited].\nSold cabbage, parsley, 'sud' (likely 'seed' or 'sod'), planted out turnips and cabbage plants.\nNamely: a letter from Mr. Joseph Collett, with 6 'sud' (seeds/sods) of the Waternog Tree, he says, from Colonel Davies' Garden. [I need to] write on infusors and plant him a great novelty of seeds, etc. Planted, namely: Waternog Tree 'sud' (seeds/sods). Sent Mr. Redlade Sidney Beans, namely: [I need to] write to him by Jimmy.",
+    "people": [
+      {
+        "name": "Goode",
+        "role": "white overseer/owner"
+      },
+      {
+        "name": "Mr: David Kinloch",
+        "role": "white overseer/owner"
+      },
+      {
+        "name": "Fudjoe",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Mr: Robert Chambers",
+        "role": "white overseer/owner"
+      },
+      {
+        "name": "Jimmy",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Mr: Say",
+        "role": "white overseer/owner"
+      },
+      {
+        "name": "Mr: Joseph Collett",
+        "role": "white overseer/owner"
+      },
+      {
+        "name": "Colo: Davies",
+        "role": "white overseer/owner"
+      },
+      {
+        "name": "Mr: Redlade",
+        "role": "white overseer/owner"
+      }
+    ],
+    "geography": [
+      "Cumberford",
+      "Legget",
+      "Colo: Davies Garden"
+    ],
+    "economy": [
+      "Purchase of Guano for 2 bitts.",
+      "Purchase of Guano for 5 bitts.",
+      "Jimmy sold goods totaling 83 bitts.",
+      "Sale of cabbage, parsley, 'sud' (seeds/sods), turnips, and cabbage plants.",
+      "Exchange of Waternog Tree 'sud' (seeds/sods) from Colonel Davies' Garden via Mr. Joseph Collett.",
+      "Sending Sidney Beans to Mr. Redlade."
+    ],
+    "weather": [
+      "Saw a Water-spout"
+    ],
+    "punishment": null,
+    "slavery": [
+      "Enslaved people (Negroes) performing daily labor at Cumberford.",
+      "Fudjoe, an enslaved person, returned home sick.",
+      "Jimmy, an enslaved person, involved in selling goods.",
+      "Jimmy, an enslaved person, used as a messenger."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_17390945.pdf_14"
+  }
+]

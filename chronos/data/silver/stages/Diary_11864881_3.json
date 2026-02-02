@@ -1,0 +1,65 @@
+[
+  {
+    "transcription_verbatim": "Sunday, January 12th: 1791. x for Montany for Cubbah, 2 bitte.\n+ In the Moring I Phot a porohet, ond a foot.\nPilled a Squale Juch. + M: John hostende Dined with me, O.M.\nM: Worker, and M: Gay Called ond Staid a bebite.\nx govern: Nathall. George, 2 bitte, for hanging my New grindstone.\n+ gave Jenny two D: of Hosina drobe, Meucher, not get half word\nIhat did not fit me. And began to Wear it. I: New Hosina drobe.\nMonday 13th: x Dompy Mending the goate. x lincola ond Hat Some 5\nJunk as lost Week, at Work for M: Honbers. x Filogged Dompy.\nThe Besiger at Home, Making Mortar, Schelling ost Wende in the\nMortare, & Shineking in Corn in the Hottote utel\n(2 bodes of Guine som ond Habary Wheat, but it is in a Monny\nall cot op, by the Ting Ting, Corroguts, Den & ground Joves\nVeneh, Howen, &e. a Cattle has also been in lost Night.\nJenny young, (Cobolt) Come here to See her Mother today.\nHote! They Cat Come on Saturday last, at Crypt, and Cat About\n+ In the Evening I Phot a Night Walker.\nThis Moming.\n9",
+    "transcription_normalized": "Sunday, January 12th: 1791. Paid for Montany for Cubbah, 2 bits.\nIn the morning I shot a parrot, and a fowl.\nKilled a squirrel. Mr. John Hostende dined with me, O.M.\nMr. Worker, and Mr. Gay called and stayed a little bit.\nPaid Governor Nathall. George, 2 bits, for hanging my new grindstone.\nGave Jenny two yards of Osnaburg cloth, much, not good, half worn, that did not fit me. And began to wear it. It: New Osnaburg cloth.\nMonday 13th: Paid Dompy for mending the gate. Paid Lincoln and Hat some 5 junk as last week, at work for Mr. Honbers. Flogged Dompy.\nThe Besiger at home, making mortar, shelling old corn in the mortar, and shucking corn in the hot-house until\n(2 bushels of Guinea corn and Habary wheat, but it is in a mess, all cut up by the Ting Ting, Corroguts, Den & ground doves, Venery, Howen, &c. Cattle have also been in last night.\nJenny young, (Cobalt) came here to see her mother today.\nNote! They came on Saturday last, at Crypt, and came about this morning.\nIn the evening I caught a night walker.",
+    "people": {
+      "enslaved_people": [
+        "Montany",
+        "Cubbah",
+        "George",
+        "Jenny",
+        "Dompy",
+        "Lincoln",
+        "Hat",
+        "Jenny young (Cobalt)",
+        "Jenny's Mother",
+        "The Besiger"
+      ],
+      "white_overseers_owners": [
+        "Mr. John Hostende",
+        "Mr. Worker",
+        "Mr. Gay",
+        "Governor Nathall",
+        "Mr. Honbers",
+        "Thomas Thistlewood"
+      ],
+      "family": [
+        "Jenny young (Cobalt) (daughter of Jenny's Mother)"
+      ]
+    },
+    "geography": [
+      "Crypt"
+    ],
+    "economy": [
+      "Payment for Montany for Cubbah (2 bits)",
+      "Payment to George for hanging grindstone (2 bits)",
+      "Giving Osnaburg cloth to Jenny",
+      "Payment to Dompy for mending gate",
+      "Payment to Lincoln and Hat (5 junk) for work for Mr. Honbers",
+      "Mention of Guinea corn and Habary wheat (crops)"
+    ],
+    "weather": null,
+    "punishment": [
+      "Flogged Dompy"
+    ],
+    "slavery": [
+      "Payment for enslaved person Montany for Cubbah",
+      "Enslaved person George paid for work",
+      "Enslaved person Jenny given clothing",
+      "Enslaved person Dompy mending a gate",
+      "Enslaved people Lincoln and Hat working for Mr. Honbers",
+      "Enslaved person Dompy flogged",
+      "Enslaved person/group 'The Besiger' making mortar, shelling corn, shucking corn",
+      "Enslaved child Jenny young (Cobalt) visiting her mother"
+    ],
+    "sex_and_sexuality": [
+      "Encounter with a 'Night Walker' (likely a prostitute)"
+    ],
+    "family_matters": [
+      "Enslaved child Jenny young (Cobalt) visiting her mother"
+    ],
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11864881.pdf_3"
+  }
+]

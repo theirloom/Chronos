@@ -1,0 +1,88 @@
+[
+  {
+    "transcription_verbatim": "Delivand to fr: Westmoreland\nSugar Moshed I \u00a3 90:1.17:0:0:117\n2..17:3:0:117\n3.4:0:0:234\nFriday 17th & fittling Home. & Flarden & Somingy D: & W. M. Knockd onterly\nEmployd D: & Cort & Made Mon D: & Johnnie Spells.\n\nMr. Chamberl. Junng. & 70: Leicester Negroes D: & at Night Sum Shibs.\nW.M. Was at fr: Wm. had 2 young Guise. & a China Jarr. & Tea haush & food\nDavid & C. & David ony Negroes, at fr: Wm. & herring, weh.\nmy Negroes at fr: Wm. & on board D:\nWrite to fr: John Wedderburn by my Will.\n\nWrite to D: John Jones, Goose, by Junng, Sent him a little Cabbage\nSeed. & Mushefs, & Some amount or Mistake, for Propogating Same, &c.\nDelivered to fr: Westmoreland, Most, Cap: & W. m. More 2 Hhds. of Sugar & Hhds.\n\u00a3 C. N: 3.16:0:0:116, 3352 H. H. Bottoms.\n4.16:0:0:116\n32:0:0:232\n* Test: Signed, Geo. Thomas.\n\nW.M. Mounton Very MMarried, having I am told, Drank Contragassa\nPatites, very very on Goosef.\n\n1774\n174",
+    "transcription_normalized": "Delivered to friend Westmoreland.\nSugar mashed 1st hogshead: 90 hundredweight, 1 quarter, 17 pounds, 0 ounces, net 117 (This format typically denotes sugar weight: Cwt:Qrs:Lbs:Tare:Net or similar. The '\u00a3' is likely a misplaced symbol or indicates a value associated with the quantity, not a price in pounds sterling).\n2nd hogshead: 17 hundredweight, 3 quarters, 0 pounds, net 117.\n3rd hogshead: 4 hundredweight, 0 quarters, 0 pounds, net 234.\nFriday 17th and fitting home. And Flarden and Somingy worked today. And W. M. was utterly knocked (either physically struck or extremely exhausted).\nEmployed today. And Cort and Made Mon worked today. And Johnnie Spells.\n\nMr. Chamberl. Junior and 70 Leicester Negroes worked today. And at night, some shibbs (ambiguous: shillings, ships, or shavings).\nW.M. was at friend William's. Had 2 young Guise (likely enslaved children), and a China jar, and tea, and food.\nDavid and C. and David, only Negroes, at friend William's, and herring, which...\nMy Negroes at friend William's and on board today.\nWrote to friend John Wedderburn by my Will (enslaved messenger).\n\nWrote to Doctor John Jones, Goose (an estate or location), by Junng (enslaved messenger). Sent him a little cabbage seed, and mushefs (possibly mushrooms or mushes), and some amount or mistake, for propagating same, etc.\nDelivered to friend Westmoreland, Most, Cap, and W. M. More 2 hogsheads of sugar and hogsheads.\n\u00a3 C. N: 3rd hogshead: 16 hundredweight, 0 quarters, 0 pounds, net 116. 3352 hogshead bottoms.\n4th hogshead: 16 hundredweight, 0 quarters, 0 pounds, net 116.\nTotal: 32 hundredweight, 0 quarters, 0 pounds, net 232.\n* Test: Signed, George Thomas.\n\nW.M. Mounton was very 'married' (a peculiar spelling, possibly meaning miserable, harried, or ill), having, I am told, drunk Contragassa (a specific drink or substance).\nPatients (or 'Patites' as written), very very on Goosefoot (estate).\n\n1774\n174",
+    "people": {
+      "enslaved_people": [
+        "Flarden",
+        "Somingy",
+        "W. M.",
+        "Cort",
+        "Made Mon",
+        "Johnnie Spells",
+        "Leicester Negroes (group)",
+        "Guise (young)",
+        "David",
+        "C.",
+        "Will",
+        "Junng",
+        "Most",
+        "Cap",
+        "W. m. More",
+        "W.M. Mounton"
+      ],
+      "white_overseers_owners": [
+        "Mr. Chamberl. Junng."
+      ],
+      "family": null,
+      "other_white_individuals": [
+        "fr: Westmoreland",
+        "fr: Wm.",
+        "fr: John Wedderburn",
+        "D: John Jones",
+        "Geo. Thomas"
+      ]
+    },
+    "geography": [
+      "Goose",
+      "Goosef"
+    ],
+    "economy": {
+      "transactions": [
+        "Delivered sugar to fr: Westmoreland",
+        "Delivered 2 Hhds. of Sugar & Hhds. to fr: Westmoreland, Most, Cap: & W. m. More",
+        "Sent D: John Jones Cabbage Seed & Mushefs"
+      ],
+      "goods_and_prices": [
+        "Sugar Moshed I \u00a3 90:1.17:0:0:117 (quantity/weight)",
+        "Sugar Moshed 2..17:3:0:117 (quantity/weight)",
+        "Sugar Moshed 3.4:0:0:234 (quantity/weight)",
+        "Sum Shibs (ambiguous, possibly shillings or ships)",
+        "2 young Guise (implied value as property)",
+        "China Jarr",
+        "Tea",
+        "food",
+        "herring",
+        "Cabbage Seed",
+        "Mushefs",
+        "\u00a3 C. N: 3.16:0:0:116 (sugar quantity/weight)",
+        "3352 H. H. Bottoms",
+        "4.16:0:0:116 (sugar quantity/weight)",
+        "32:0:0:232 (sugar quantity/weight)"
+      ],
+      "debts_and_wagers": null
+    },
+    "weather": null,
+    "punishment": [
+      "W. M. Knockd onterly (could imply physical punishment or extreme exhaustion from work)"
+    ],
+    "slavery": {
+      "general_notes": [
+        "Enslaved people (Flarden, Somingy, Cort, Made Mon, Johnnie Spells, Leicester Negroes, my Negroes) employed in daily work.",
+        "70 Leicester Negroes mentioned, indicating a large labor force.",
+        "Enslaved people (Will, Junng) used as messengers.",
+        "Enslaved people (W.M., David, C., David, my Negroes) present at other estates or 'on board'.",
+        "Mention of '2 young Guise' (enslaved children).",
+        "W.M. Mounton's condition ('Very MMarried', having 'Drank Contragassa') implies a state of illness or distress, possibly related to his enslaved status.",
+        "Reference to 'Patites' (patients) on 'Goosef' suggests health issues among enslaved people."
+      ],
+      "resistance": null,
+      "purchases": null
+    },
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11864865.pdf_58"
+  }
+]

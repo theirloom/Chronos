@@ -1,0 +1,99 @@
+[
+  {
+    "transcription_verbatim": "Sunday July 11th 1794. x For 20 plantones 2 bits.\nTo Cofer & D: x G: Mary H: D: x For 60 Corn & D:\nFowed in D: Jelly 12 bits, to Sunday August 15.\nFor 12th of ye Giff, 12 bits.\n+\nA.M. Rode to the Wharf, Saved M: A: D: G: & returnd.\nRode 1th bits for lengelines wages.\nD: Som: C: Hille Dined With one, & Haid Hille y: towing.\n\nMonday 12th: x Wind: Home Garden.\nGoing & Cofer to bath. x Thober Honey & Franke ill.\nSakey ill, gave her a dose of salts. x x Joel H: Gifton & wife\n+\nLincoln & Solon began to logg the Logwood in Ja: Town\n+\nagainst D: Marsh, & Rush Yard, del.\nMich: Nigron Cutting Logwood on M: Goodins Land.\n+\nM: A: a Mate from M: J: x that her Plumeria & Molobon\n+\nhotlicht, bonayllia wode, Cope Jasmine, Unknown Stoff,\nSwindara, Indica Jasmine, Euphorbia lathyroides, Stramonium Seed.\n&c &c.\n109\n\nin the Morning rode into the Savanna, Breakfasted with Mr.\nMinott Cook, (Talk in his New house) Which is exceeding\nDisagreeable. Afterward, attended to Mr. Jeffery, gave in for\nJune 20th. 33. Hower & Stock. Din'd at Mr. Mess, Mr.\nMr. Hewatts house, at Dinner, Mr. Hewatt, & his Son, And\nMr. Saml. Hill, & his Brother. Mr. Hugh Wilson & myself. In\nMr. Honlifton a Merchant, & another Gentleman.\nin the Evening rode home. Mr. Campbell & Mr. Dunlap to, &c.\nWe: for kidney beam 6 bits. & Hannah Year 3 d: = 676 bits.\n\nTuesday 13th. X Nigroes d: x gone out to take up\nJust Soles into ye. Country to buy Cotton, & Nicola with\nthe other Nigroes: did not return to-day. & a Cable Target.\nNever knew so little Thunder hitherto as this year.\nSuch Plenty of Musquitoes as at present.\n\nMosquitoes fight on dark Colourd Cloth, much more than on a\nlight Colour. They ascend off a little, Specially my Coat\nis often Covered with them, & then but few upon lighter Cloaths.\nMy Willy, & myself, I rather overfie.\n110",
+    "transcription_normalized": "Sunday, July 11th, 1794. Paid 2 bits for 20 plantains. To Cofer and [unclear]. [Unclear] Mary [unclear]. Paid 12 bits for 60 corn and [unclear]. [Unclear] in [unclear] Jelly, 12 bits, due Sunday, August 15th. Paid 12 bits for the 12th of the gift. In the morning, rode to the Wharf, saved [unclear] and returned. Paid 1 bit for lengeline's wages. [Unclear] Som. C. Hille dined with me, and Haid Hille [unclear] towing. Monday, 12th. Wind: Home Garden. Going and Cofer to bathe. Thober, Honey, and Franke are ill. Sakey is ill; gave her a dose of salts. Joel H. Gifton and wife. Lincoln and Solon began to cut the logwood in J. Town against [unclear] Marsh and Rush Yard. Michael Nigron cutting logwood on Mr. Goodin's land. Mr. A., a mate from Mr. J., [mentioned] her Plumeria and Molobon hotlicht, bonayllia wood, Cape Jasmine, Unknown Stuff, Swindara, Indica Jasmine, Euphorbia lathyroides, Stramonium Seed, etc. In the morning, rode into the Savanna, breakfasted with Mr. Minott Cook (talked in his new house), which is exceedingly disagreeable. Afterward, attended to Mr. Jeffery, gave in [accounts/report] for June 20th: 33 [unclear] and stock. Dined at Mr. Mess's, Mr. Hewatt's house. At dinner were Mr. Hewatt and his son, Mr. Samuel Hill and his brother, Mr. Hugh Wilson and myself, Mr. Honlifton, a merchant, and another gentleman. In the evening, rode home. Mr. Campbell and Mr. Dunlap also [visited/were there], etc. Paid 6 bits for kidney beans. And Hannah [paid] 3 [unclear] = 676 bits. Tuesday, 13th. Enslaved people [unclear] went out to take up Just Soles into the country to buy cotton, and Nicola with the other enslaved people did not return today. And a cable target. Never knew so little thunder hitherto as this year. Such plenty of mosquitoes as at present. Mosquitoes land on dark-colored cloth much more than on a light color. They ascend off a little, especially my coat is often covered with them, and then but few upon lighter clothes. My Willy and myself, I rather [unclear] overfie.",
+    "people": {
+      "enslaved_people": [
+        "Cofer",
+        "Mary",
+        "Thober",
+        "Honey",
+        "Franke",
+        "Sakey",
+        "Lincoln",
+        "Solon",
+        "Mich: Nigron",
+        "Hannah",
+        "Nicola",
+        "Willy",
+        "other Nigroes"
+      ],
+      "white_overseers_owners": [
+        "Mr. Minott Cook",
+        "Mr. Jeffery",
+        "Mr. Mess",
+        "Mr. Hewatt",
+        "Mr. Hewatt's Son",
+        "Mr. Saml. Hill",
+        "Mr. Saml. Hill's Brother",
+        "Mr. Hugh Wilson",
+        "Mr. Honlifton",
+        "Mr. Campbell",
+        "Mr. Dunlap",
+        "M: Goodins",
+        "M: A:",
+        "M: J:",
+        "Joel H: Gifton",
+        "Joel H: Gifton's wife"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Wharf",
+      "Home Garden",
+      "Ja: Town",
+      "Rush Yard",
+      "M: Goodins Land",
+      "Savanna",
+      "Country"
+    ],
+    "economy": {
+      "transactions_prices": [
+        "20 plantones 2 bits",
+        "60 Corn & D:",
+        "Jelly 12 bits",
+        "12th of ye Giff, 12 bits",
+        "1th bits for lengelines wages",
+        "kidney beam 6 bits",
+        "Hannah Year 3 d: = 676 bits"
+      ],
+      "goods_activities": [
+        "plantones",
+        "Corn",
+        "Jelly",
+        "Logwood",
+        "Hower & Stock",
+        "kidney beam",
+        "Cotton",
+        "Cutting Logwood",
+        "buy Cotton"
+      ],
+      "debts_accounts": [
+        "gave in for June 20th. 33. Hower & Stock"
+      ],
+      "professions": [
+        "Mr. Honlifton a Merchant"
+      ]
+    },
+    "weather": [
+      "Never knew so little Thunder hitherto as this year.",
+      "Such Plenty of Musquitoes as at present.",
+      "Mosquitoes fight on dark Colourd Cloth, much more than on a light Colour.",
+      "They ascend off a little, Specially my Coat is often Covered with them, & then but few upon lighter Cloaths."
+    ],
+    "punishment": null,
+    "slavery": [
+      "Cofer to bath",
+      "Thober Honey & Franke ill",
+      "Sakey ill, gave her a dose of salts",
+      "Lincoln & Solon began to logg the Logwood",
+      "Mich: Nigron Cutting Logwood",
+      "Nigroes d: x gone out to take up Just Soles into ye. Country to buy Cotton, & Nicola with the other Nigroes: did not return to-day."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_12045829.pdf_37"
+  }
+]

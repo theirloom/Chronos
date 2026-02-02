@@ -1,0 +1,58 @@
+[
+  {
+    "transcription_verbatim": "Monday October 1st: 1775\nWent to John Cogie y.\nHad Some Sweet oyl, in a little\nand a dose of Monna to give Ansows Child: also a little fine J.B.\nEmploy'd all hande, Draining of Josephs Tree Drie Corns.\nMade Mould: Franke, Story, and Doth in his own Room\nDinida at Randal yesterday: Indian Jimmy Sent me on to Sloan\nWatch Coffe by him.\nat Night Comid Swift into the City.\nHave\nA.M. I. I. gofre for. In Town and Doolling went home to her\nHusband a few\nher own Accord.\nSent at 930: 2 muttons 2 Hills.\nEmploy'd Wading as yesterday: at Night Comid Swift\nLower Office ground Both Price.\nat Night Com Philbeck. # Ingh: Dening bought at\nTo Some with Huggins, for 2 Hills of Tobacco 6 Hills\nJust as I had done dinner Mr. Mr. Swifter Cold, and Had\nSpent y. afternoon with me. (Mr. Nicholts Mournd to high Town.\n188",
+    "transcription_normalized": "Monday October 1st: 1775. Went to John Cogie. Had some sweet oil, in a little [container/amount], and a dose of Manna to give Ansow's child; also a little fine J.B. [Jamaica Bitters]. Employed all hands, draining Joseph's Tree Dry Corns. Made mould: Frank, Story, and Doth in his own room. Dined at Randal's yesterday. Indian Jimmy sent me on to Sloan. Watched Coffee by him. At night, came Swift into the City. [Unclear phrase: 'Have A.M. I. I. go for.'] In town, Doolling went home to her husband of her own accord. Sent at 9:30: 2 muttons, 2 hides. Employed wading as yesterday. At night, came Swift. Lower Office ground, both price. At night, came Philbeck. Ingh: Dening bought at [an unspecified location/item]. To some [transaction/deal] with Huggins, for 2 hides of tobacco, 6 hides. Just as I had done dinner, Mr. Swift called, and had spent the afternoon with me. (Mr. Nicholls moved to High Town.)",
+    "people": {
+      "enslaved_people": [
+        "Ansow",
+        "Ansow's Child",
+        "Joseph",
+        "Franke",
+        "Story",
+        "Doth",
+        "Indian Jimmy",
+        "Coffee",
+        "Doolling",
+        "Doolling's Husband"
+      ],
+      "white_overseers_owners": [
+        "John Cogie",
+        "Randal",
+        "Sloan",
+        "Swift",
+        "Philbeck",
+        "Ingh: Dening",
+        "Huggins",
+        "Mr. Nicholls"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Josephs Tree Drie Corns",
+      "City",
+      "Lower Office ground",
+      "High Town"
+    ],
+    "economy": [
+      "Sent at 930: 2 muttons 2 Hills (2 muttons, 2 hides)",
+      "Lower Office ground Both Price (mention of price)",
+      "Ingh: Dening bought at (unspecified item/price)",
+      "To Some with Huggins, for 2 Hills of Tobacco 6 Hills (2 hides of tobacco, 6 hides)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Employ'd all hande, Draining of Josephs Tree Drie Corns (forced labor)",
+      "Made Mould: Franke, Story, and Doth in his own Room (forced labor)",
+      "Indian Jimmy Sent me on to Sloan (enslaved person performing a task)",
+      "Watch Coffe by him (surveillance of an enslaved person)",
+      "Doolling went home to her Husband a few her own Accord (movement of an enslaved person, possibly with some autonomy)",
+      "Employ'd Wading as yesterday (forced labor)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11874023.pdf_62"
+  }
+]

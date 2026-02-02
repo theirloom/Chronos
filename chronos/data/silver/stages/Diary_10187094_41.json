@@ -1,0 +1,56 @@
+[
+  {
+    "transcription_verbatim": "Monday 6: gave my Sister Anne Colverley a Mocha Spoon\nIn ye. Forenoon, went to Wm. Robson of Wedingworth,\nfrom thence to Horrington, Find at James Turners Junr.\nWon at Cords 2: gave to Mary Turner 2\nSuppd at Mr. Danl: Bowrings, and after yt. Calld\nan hour or two at Mr. John Newington's, about mid-\n-night Come home, Viz: Arthur Ebblewhite, and John\nJackson Come to J. Bottom of J. Field with me.\n\nTuesday 7: In ye. Forenoon Went to Mr. Wm Robson\nof Wedingworth, and from thence to Wroughtby, but I\nCalld at Gandby Hill, Note Mr. Hynns Died last Night\nbetween 10 and 11 O'Clock, in strong convulsions, or as\nMr. Thorold Says, of ye. Gout at her Stomach.\nI Din'd at Mr. Garnells, as also my Cousin John Robson\nWho was Come for what ye. Mr. Dodds for her Sister\nI Suppd here and staid all night.\n246\n\nI gave Mr. Garnell Some Myrrh, Olibanum or Male\nFrankincense, Some Balsom of Gilead. Note his\nBalsom of Gilead was hardly adulterate thought like\nMine. I sent Some Fedora root or Sarsinia to Mr.\nMr. Garnell tried to pull my aching tooth out, but\nCould not, however he broke a piece of it. Top, and\ngave me a pill to make it Lotion, made of that of\nOpium, Camphire, Sal prunella, and Spirits of Wine\n\nWednesday 8: gave Mr. Garnell, Mood, 1: for shaving 2.\nBreakfasted and took my leave of Mr. and Mrs.\nGarnell, Calld at Mr. Wilsons, she not at home\nCalld at Mr. Wm. Cooks of Budgetts, and satt with\nhim Several hours, Mr. Willm. Cook Junr: Come from\nof ye. Way home with me, I got home in ye. Evening.\nRecd. a Letter by ye. Red. Mr. Baker Man, Directed thus,\nTo\nMr. Joseph Bell\nat Fort St. David belonging to ye. 247\nGunroom on ye. Coast of Cormandel",
+    "transcription_normalized": "Monday 6: Gave my Sister Anne Colverley a Mocha spoon. In the forenoon, went to William Robson of Wadingworth, from thence to Horrington. Dined at James Turner's Junior. Won at cards 2; gave to Mary Turner 2. Supped at Mr. Daniel Bowrings, and after that called an hour or two at Mr. John Newington's. About midnight, came home, namely: Arthur Ebblewhite and John Jackson came to J. Bottom of J. Field with me.\n\nTuesday 7: In the forenoon, went to Mr. William Robson of Wadingworth, and from thence to Wroughtby, but I called at Gandby Hill. Note: Mr. Hynns died last night between 10 and 11 o'clock, in strong convulsions, or as Mr. Thorold says, of the gout at her stomach. I dined at Mr. Garnell's, as also my cousin John Robson, who had come for what Mr. Dodds for her sister. I supped here and stayed all night.\n\nI gave Mr. Garnell some myrrh, olibanum or male frankincense, some balsam of Gilead. Note: his balsam of Gilead was hardly adulterated, though like mine. I sent some Fedor root or sarsaparilla to Mr. Garnell. Mr. Garnell tried to pull my aching tooth out, but could not; however, he broke a piece of its top, and gave me a pill to make it loosen, made of opium, camphor, sal prunellae, and spirits of wine.\n\nWednesday 8: Gave Mr. Garnell, payment 1; for shaving 2. Breakfasted and took my leave of Mr. and Mrs. Garnell. Called at Mr. Wilson's; she not at home. Called at Mr. William Cook's of Budgetts, and sat with him several hours. Mr. William Cook Junior came part of the way home with me. I got home in the evening. Received a letter by the Reverend Mr. Baker's man, directed thus: To Mr. Joseph Bell at Fort St. David, belonging to the Gunroom on the Coast of Coromandel.",
+    "people": [
+      "Thomas Thistlewood",
+      "Anne Colverley",
+      "Wm. Robson",
+      "James Turners Junr.",
+      "Mary Turner",
+      "Mr. Danl: Bowrings",
+      "Mr. John Newington",
+      "Arthur Ebblewhite",
+      "John Jackson",
+      "Mr. Hynns",
+      "Mr. Thorold",
+      "Mr. Garnells",
+      "John Robson",
+      "Mr. Dodds",
+      "Mr. Wilsons",
+      "Mr. Wm. Cooks",
+      "Mr. Willm. Cook Junr:",
+      "Mr. Baker Man",
+      "Mr. Joseph Bell"
+    ],
+    "geography": [
+      "Wedingworth",
+      "Horrington",
+      "J. Bottom of J. Field",
+      "Wroughtby",
+      "Gandby Hill",
+      "Budgetts",
+      "Fort St. David",
+      "Coast of Cormandel"
+    ],
+    "economy": [
+      "Gift of a Mocha Spoon to Sister Anne Colverley",
+      "Won 2 (currency unit implied) at cards",
+      "Gave 2 (currency unit implied) to Mary Turner",
+      "Payment to Mr. Garnell: 'Mood' 1 (currency unit implied), for shaving 2 (currency unit implied)",
+      "Exchange of goods: Myrrh, Olibanum (Male Frankincense), Balsom of Gilead, Fedora root or Sarsinia (Sarsaparilla) given to Mr. Garnell",
+      "Receipt of a letter"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": null,
+    "sex_and_sexuality": null,
+    "family_matters": [
+      "Gave sister Anne Colverley a Mocha Spoon",
+      "Dined with cousin John Robson"
+    ],
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_10187094.pdf_41"
+  }
+]

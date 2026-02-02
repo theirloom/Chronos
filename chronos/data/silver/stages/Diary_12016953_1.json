@@ -1,0 +1,63 @@
+[
+  {
+    "transcription_verbatim": "1766\nRady Money 84:15:0.\n\nNegroes, 25 Night\n\nLincoln. 1.\nChub. 12.\nJunny. 20.\nJohnie. 2.\nCudjoe. 13.\nJosh. 21.\nJonny. 3.\nAgadox. 14.\nAbba. 22.\nJosh. 4.\nJansel. 15.\nMary 23\nWill. 5.\nFranke. 16.\nJohnie 24\nCafar. 6.\nMartilla 17.\nJohn. 7.\nChab. 18.\nSally. 25.\nJonny. 8.\nPeggy. 19.\nMaria 9.\nCobbak. 10.\nHalf of Goodife Dinah\nSahing. 11.\n\nHosper, 2. Night. 2 Hild gainea Howley.\nHackney.\nJumel, or Hemsbury.",
+    "transcription_normalized": "1766\nReady Money \u00a384 15s 0d.\n\nNegroes, 25 [working] Night [shift].\n\nLincoln. 1.\nChub. 12.\nJunny. 20.\nJohnie. 2.\nCudjoe. 13.\nJosh. 21.\nJonny. 3.\nAgadox. 14.\nAbba. 22.\nJosh. 4.\nJansel. 15.\nMary 23\nWill. 5.\nFranke. 16.\nJohnie 24\nCafar. 6.\nMartilla 17.\nJohn. 7.\nChab. 18.\nSally. 25.\nJonny. 8.\nPeggy. 19.\nMaria 9.\nCobbak. 10.\nHalf of Goodwife Dinah\nSahing. 11.\n\nHosper, 2 [working] Night. Two [people named] Hild and Gainea, [belonging to] Howley.\nHackney.\nJumel, or Hemsbury.",
+    "people": {
+      "enslaved_people": [
+        "Lincoln",
+        "Chub",
+        "Junny",
+        "Johnie",
+        "Cudjoe",
+        "Josh",
+        "Jonny",
+        "Agadox",
+        "Abba",
+        "Jansel",
+        "Mary",
+        "Will",
+        "Franke",
+        "Cafar",
+        "Martilla",
+        "John",
+        "Chab",
+        "Sally",
+        "Peggy",
+        "Maria",
+        "Cobbak",
+        "Dinah",
+        "Sahing",
+        "Hosper",
+        "Hild",
+        "Gainea",
+        "Hackney",
+        "Jumel",
+        "Hemsbury"
+      ],
+      "white_overseers_owners": [
+        "Thomas Thistlewood",
+        "Howley"
+      ],
+      "family": null
+    },
+    "geography": null,
+    "economy": [
+      "Ready Money \u00a384 15s 0d",
+      "Half ownership of Dinah",
+      "Transaction involving Hild and Gainea from Howley"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Listing of 25 enslaved people for night work",
+      "Partial ownership of an enslaved woman ('Half of Goodife Dinah')",
+      "Listing of other enslaved people (Hosper, Hackney, Jumel, Hemsbury)",
+      "Mention of two enslaved people (Hild and Gainea) associated with an owner (Howley), implying a transaction or labor arrangement"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_12016953.pdf_1"
+  }
+]

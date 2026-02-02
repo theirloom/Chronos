@@ -1,0 +1,57 @@
+---
+title: "Data Preparation"
+---
+```{r data-prep-code}
+# --- STAGE 3 (DEFINITIVE): FINAL DATA ASSEMBLY ---
+cat("\n--- STAGE 3 (DEFINITIVE): ASSEMBLING FINAL MASTER DATASET ---\n")
+
+# For demonstration, we'll check if the data files exist.
+# Please ensure these files are in your project directory before knitting.
+required_files <- c("entries_to_summarize.rds", "thistlewood_interpretation_FULL_RUN.csv", "thistlewood_interpretation_ULTRA_REPAIRED.csv")
+if (!all(file.exists(required_files))) {
+  stop("Required data files not found. Please add them to your project folder before knitting 'main_report.Rmd'.")
+}
+
+library(readr)
+library(dplyr)
+library(quanteda)
+
+original_data <- readRDS("entries_to_summarize.rds")
+full_run_data <- read_csv("thistlewood_interpretation_FULL_RUN.csv", col_types = cols(.default = "c"))
+ultra_repaired_entries <- read_csv("thistlewood_interpretation_ULTRA_REPAIRED.csv", col_types = cols(.default = "c"))
+
+original_successes <- full_run_data %>% filter(is.na(error_message)) %>% distinct(entry_id, .keep_all = TRUE)
+ultra_successes <- ultra_repaired_entries %>% filter(is.na(error_message)) %>% distinct(entry_id, .keep_all = TRUE)
+final_master_results <- bind_rows(original_successes, ultra_successes) %>% distinct(entry_id, .keep_all = TRUE)
+master_df <- left_join(original_data %>% distinct(entry_id, .keep_all = TRUE), final_master_results, by = "entry_id")
+
+required_cols <- c("people", "geography", "economy", "weather", "punishment", "slavery", "sexuality", "family", "religion", "people_ai", "sex_and_sexuality_ai", "family_matters_ai", "religion_ai", "punishment_ai", "geography_ai", "economy_ai", "weather_ai", "slavery_ai")
+for(col in required_cols) {
+    if(!col %in% names(master_df)) { master_df[[col]] <- NA_character_ }
+}
+
+master_df_harmonized <- master_df %>%
+  mutate(
+    people_final = coalesce(people_ai, people),
+    sex_final = coalesce(sex_and_sexuality_ai, sexuality),
+    family_final = coalesce(family_matters_ai, family),
+    religion_final = coalesce(religion_ai, religion),
+    punishment_final = coalesce(punishment_ai, punishment),
+    geography_final = coalesce(geography_ai, geography),
+    economy_final = coalesce(economy_ai, economy),
+    weather_final = coalesce(weather_ai, weather),
+    slavery_final = coalesce(slavery_ai, slavery)
+  )
+
+corpus_df <- master_df_harmonized %>%
+  filter(!is.na(full_entry_text) & nchar(full_entry_text) > 10) %>%
+  mutate(
+    year = as.integer(diary_year),
+    doc_id = make.names(entry_id, unique = TRUE),
+    has_punishment = ifelse(!is.na(punishment_final) & nchar(punishment_final) > 0, 1, 0),
+    has_sexploit = ifelse(!is.na(sex_final) & nchar(sex_final) > 0, 1, 0)
+  )
+thistlewood_corpus <- corpus(corpus_df, docid_field = "doc_id", text_field = "full_entry_text")
+cat("\n--- DATA ASSEMBLY COMPLETE ---\n")
+```
+

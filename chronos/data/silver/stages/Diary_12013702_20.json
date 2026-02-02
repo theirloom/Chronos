@@ -1,0 +1,79 @@
+[
+  {
+    "transcription_verbatim": "Wednesday 20th March 1765: Continued. bnd Greenwood & Rice\n(P. Cattons) there bung no Interval betwixt them.\nMr. Corwoods Negroes as yesterday. Mr. M. Inochs sent Sugar.\nP.M. Moon 54 Tolly of Sugar into the Coming back = 512 Galls.\ngave Some Negroes a few Clothes coche for Coming thro' the\nSatt Savonnah: they say they belong on Mr. Cathers.\nCut up Synabrig for my Negroes Clothes or fellows, for Abba, Mary\n& Creole Johnie 12 yards. Sally 2 Suits 10 yards. Pompey & C\u00e6sar.\nLondon, Johnie, Dick, Will, Nonny, Moria, Sukey\n5 yards each. London, Johnie, Dick, Will, Nonny, Moria, Sukey\nCookah each 5\u00bd yards: equally 1\u00bd yards: gave them Thread.\nWhite: & 2: Doll making them, &c.\n\nFor Onions & Hitts.\nYou have brought 8 young Softlings. had 19 Eggs broke\nhad a Letter from Mr. Harry Judith Junr. Dated Decr. 20th 1764.\nContaining a Bill of Lading, and an Invoic of things sent\non Mary the Nelly, Captr. Charles Jopach. Good Vintage 3 Hitts.\n\nThursday 21st: About 25 Cotton in the field & Cotton as before.\n\n59\nThursday, Ollie, Wut & 2: Doll as usual. (S.S. Zie Sell to Night.)",
+    "transcription_normalized": "Wednesday 20th March 1765: Continued. Bound Greenwood and Rice (P. Cattons); there being no interval between them. Mr. Corwood's Negroes as yesterday. Mr. M. Inoch sent Sugar. Post Meridian. Moon, 54 Tolly of sugar into the coming back, which equals 512 Gallons. Gave some Negroes a few clothes, 'coche', for coming through the Salt Savannah: they say they belong to Mr. Cathers. Cut up Osnaburg for my Negroes' clothes or fellows, for Abba, Mary, and Creole Johnie, 12 yards. Sally, 2 suits, 10 yards. Pompey and Caesar. London, Johnie, Dick, Will, Nonny, Moria, Sukey, 5 yards each. London, Johnie, Dick, Will, Nonny, Moria, Sukey, Cookah, each 5\u00bd yards: equally 1\u00bd yards: gave them thread. White and 2 Doll making them, etc.\n\nFor Onions and Hitts. You have brought 8 young softlings. Had 19 eggs broken. Had a letter from Mr. Harry Judith Junior, dated December 20th, 1764, containing a Bill of Lading and an Invoice of things sent on Mary the Nelly, Captain Charles Jopach. Good Vintage, 3 Hitts.\n\nThursday 21st: About 25 cotton in the field and cotton as before.\n\n[Page 59]\nThursday, Ollie, Wut, and 2 Doll as usual. (S.S. See Sell tonight.)",
+    "people": {
+      "enslaved_people": [
+        "Greenwood",
+        "Rice",
+        "Moon",
+        "Abba",
+        "Mary",
+        "Creole Johnie",
+        "Sally",
+        "Pompey",
+        "C\u00e6sar",
+        "London",
+        "Johnie",
+        "Dick",
+        "Will",
+        "Nonny",
+        "Moria",
+        "Sukey",
+        "Cookah",
+        "White",
+        "Doll",
+        "Ollie",
+        "Wut"
+      ],
+      "white_overseers_owners": [
+        "Mr. Corwood",
+        "Mr. M. Inoch",
+        "Mr. Cathers",
+        "Mr. Harry Judith Junr.",
+        "Captr. Charles Jopach"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Satt Savonnah"
+    ],
+    "economy": {
+      "goods": [
+        "Sugar",
+        "Clothes (Synabrig/Osnaburg)",
+        "Thread",
+        "Onions",
+        "Hitts",
+        "Softlings",
+        "Eggs",
+        "Cotton"
+      ],
+      "transactions": [
+        "Mr. M. Inochs sent Sugar",
+        "Moon 54 Tolly of Sugar into the Coming back = 512 Galls.",
+        "gave Some Negroes a few Clothes",
+        "Cut up Synabrig for my Negroes Clothes",
+        "White: & 2: Doll making them, &c. (implies labor for making clothes)",
+        "Bill of Lading, and an Invoic of things sent on Mary the Nelly",
+        "Good Vintage 3 Hitts"
+      ],
+      "prices_debts_wagers": null
+    },
+    "weather": null,
+    "punishment": [
+      "bnd Greenwood & Rice (P. Cattons) there bung no Interval betwixt them (binding of enslaved people)"
+    ],
+    "slavery": [
+      "Ownership of enslaved people (Mr. Corwoods Negroes, Mr. Cathers)",
+      "Provisioning of enslaved people (gave Some Negroes a few Clothes, Cut up Synabrig for my Negroes Clothes)",
+      "Labor of enslaved people (Moon processing sugar, Negroes coming through Salt Savannah, making clothes, working in cotton field, daily tasks of Ollie, Wut, and Doll)",
+      "Questioning of enslaved people's ownership ('they say they belong on Mr. Cathers', possibly implying an attempt to pass as belonging to another owner or being questioned while away from their estate)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_12013702.pdf_20"
+  }
+]

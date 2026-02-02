@@ -1,0 +1,49 @@
+[
+  {
+    "transcription_verbatim": "17070. Cts Made of Provisions.\nMutton . . . 31.\nViol . . . 232.\nTurkeys . . . 1014.\nGeese . . . 95.\nMoravian Duck & Drake. 11.\nDunghill Fowl. . . 10.\nEggs . . . 20.\nWild Fowl. . . 330.\nAsparagus . . . 113.\nIndian Isle . . . 49.\nBeets . . . 39.\nCabbage . . . 15.\nKidney Beans . . . 6.\nLima Beans . . . 26.\nCider . . . 4.\nWater Melons . . . 1.\nShallion. . . 1.\nWine Apples . . . 3.\nShallots . . . 2.\nCocoa Nuts . . . 23.\nForbidden Fruit . . . 1.\nHops Apples . . . 32.\nhoney . . . 24.\nWax Candles . . . 236\n1503 bits \u2014 \u00a36.19.4\u00bd\n\nWednesday 29th November 1710. & Regard to Henry Miller a Chapman\n\n1710. Juft: 2nd 101 Starts of her, and had 19 Sworn\nupon the 3d: of October, but took up, Sworn Hosts before them.\n\nall & Schraged October 3d: except 2 Small Parcels which found on\nthe 5th: but Doubted if a Juna with either.",
+    "transcription_normalized": "17070. Counts Made of Provisions.\nMutton . . . 31.\nVeal . . . 232.\nTurkeys . . . 1014.\nGeese . . . 95.\nMoravian Duck & Drake. 11.\nDunghill Fowl. . . 10.\nEggs . . . 20.\nWild Fowl. . . 330.\nAsparagus . . . 113.\nIndian Yam . . . 49.\nBeets . . . 39.\nCabbage . . . 15.\nKidney Beans . . . 6.\nLima Beans . . . 26.\nCider . . . 4.\nWater Melons . . . 1.\nScallion. . . 1.\nWine Apples . . . 3.\nShallots . . . 2.\nCocoa Nuts . . . 23.\nForbidden Fruit . . . 1.\nHop Apples . . . 32.\nHoney . . . 24.\nWax Candles . . . 236\n1503 bits \u2014 \u00a36.19.4\u00bd\n\nWednesday, 29th November 1710. And regard to Henry Miller, a Chapman.\n\n1710. Just: 2nd, 101 starts of her, and had 19 sworn upon the 3rd of October, but took up sworn hosts before them.\n\nAll and scragged October 3rd, except 2 small parcels which were found on the 5th, but doubted if a juncture with either.",
+    "people": [
+      "Henry Miller"
+    ],
+    "geography": null,
+    "economy": {
+      "provisions_list": {
+        "Mutton": 31,
+        "Viol": 232,
+        "Turkeys": 1014,
+        "Geese": 95,
+        "Moravian Duck & Drake": 11,
+        "Dunghill Fowl": 10,
+        "Eggs": 20,
+        "Wild Fowl": 330,
+        "Asparagus": 113,
+        "Indian Isle": 49,
+        "Beets": 39,
+        "Cabbage": 15,
+        "Kidney Beans": 6,
+        "Lima Beans": 26,
+        "Cider": 4,
+        "Water Melons": 1,
+        "Shallion": 1,
+        "Wine Apples": 3,
+        "Shallots": 2,
+        "Cocoa Nuts": 23,
+        "Forbidden Fruit": 1,
+        "Hops Apples": 32,
+        "honey": 24,
+        "Wax Candles": 236
+      },
+      "total_value": "1503 bits \u2014 \u00a36.19.4\u00bd",
+      "economic_actors": "Henry Miller, a Chapman (merchant/trader)",
+      "goods_mentioned": "parcels"
+    },
+    "weather": null,
+    "punishment": null,
+    "slavery": null,
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11875006.pdf_78"
+  }
+]

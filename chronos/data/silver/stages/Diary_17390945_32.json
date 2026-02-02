@@ -1,0 +1,45 @@
+[
+  {
+    "transcription_verbatim": "From of the hill, at abobe a quatter of a Mile\nMile distant: but\nSuppofe they Did not \u2013 they So. far, however he mode aut.\n\nSent in Soloon, who found and brought tout 2 long and Short fiffetys.\nDid I see him here at Dinner time.\n\nAbout 2 OClock. Three Negro Men Went into my Stock myself\n(viz) Jack & Tommy, immediately Went in with 2 gons and a futton and\nStaid till near Sunset Waiting for them oje to go to Middle in Batent\nbut Saw nothing of them. About 9 in ye: Evening a Mulatto\nColor Song, Went by the Small Box bute with fill with.\n\nIn ye: Evening Nonibol, Who is Returned from I Gale Colled with\nmy Negroes took back the: and on Confe he had done I gave him\na Doubloon for looking after my Negroes.\n\nSunday 5: For 10 to of July, 10 bills. In ye: Morning Bathed &c.\n\nDined at Egypt, & Did also Whitlock. rode home in ye: Evening.\nMost not Still. + Connt 777. Shortnote Some of my Stock I.\n\nNegroes a fishing bout of ye: Small Box bute in ye: Evening. Bathed &c.\nye: Month. + today 777: and 777: &c. Sold 95 for England, in ye: Evening.",
+    "transcription_normalized": "From off the hill, at above a quarter of a mile\nmile distant: but\nSuppose they did not \u2013 they so far, however, he made out.\n\nSent in Soloon, who found and brought out 2 long and short fifties.\nDid I see him here at dinner time.\n\nAbout 2 o'clock, three enslaved men went into my stock. I myself (was present). (Specifically) Jack and Tommy immediately went in with 2 guns and a shotgun and\nstayed till near sunset, waiting for one of them to go to Middle in Batton,\nbut saw nothing of them. About 9 in the evening, a Mulatto\nColor Song went by the small box boat, with [it] full with [something].\n\nIn the evening, Noniball, who is returned from Gale's Hole with\nmy enslaved people, took back [something]: and on consideration of what he had done, I gave him\na doubloon for looking after my enslaved people.\n\nSunday 5: For 10 to of July, 10 bills. In the morning, bathed, etc.\n\nDined at Egypt, and Whitlock also did. Rode home in the evening.\nMost not still. + Count 777. Short note: Some of my stock I.\n\nEnslaved people fishing out of the small box boat in the evening. Bathed, etc.\nthe month. + today 777: and 777: etc. Sold 95 for England, in the evening.",
+    "people": {
+      "enslaved_people": [
+        "Soloon",
+        "Jack",
+        "Tommy",
+        "Color Song",
+        "Nonibol"
+      ],
+      "white_individuals": [
+        "Whitlock"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Middle in Batton",
+      "Small Box boat",
+      "Gale's Hole",
+      "Egypt"
+    ],
+    "economy": [
+      "Doubloon",
+      "10 bills",
+      "Sold 95 for England"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Three Negro Men Went into my Stock",
+      "my Negroes",
+      "Mulatto Color Song",
+      "looking after my Negroes",
+      "Negroes a fishing",
+      "Some of my Stock"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_17390945.pdf_32"
+  }
+]

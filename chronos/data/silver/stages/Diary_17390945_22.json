@@ -1,0 +1,50 @@
+[
+  {
+    "transcription_verbatim": "Tuesday 19: April 1769. X Audioe & D:\nCumberland Painting ye: Wood Case &c in my Study Green.\nye: Rheumatism Still Continuing in my right hand, am much\nind. Will: Violent Itching &c about ye: knees.\nXPd. for Coma. fecons Sold by Jomsel. 9 bills = 117 bills.\nFor Vinegar 1 Quart 2 bills. X had a young fowl killed for dinner.\nPd: a Letter from Mr: Tho: Worhus.\n\nP.M. Rode to Foo: ta Mor: in the Evening Looked through\nMr: hagward's Refleting Telescope. I answer 460 times at Jupiter,\nthe Moon &c. got home about 9. P.M.\n\nWednesday 20: X Audioe & D: X for Bread a little.\nCumberland Morning Goody.\nMr: hagward Sent me a Qt: of Cherrys by Jomsel.\nWrote to Mr: Ch: Hostende by Swansea: ad: on behalf of Some Staved Cushions.\n67\nThursday 21: X Audioe & D: X Cumberland &c. X for Bread a little.",
+    "transcription_normalized": "Tuesday 19: April 1769. Attended church service and had dinner.\nCumberland was painting the wood case etc. in my study green.\nThe rheumatism still continuing in my right hand, I am much\nindisposed. [Enslaved person] Will had violent itching etc. about the knees.\nPaid for common [unclear item] sold by Jomsel. 9 bills [of exchange?] = 117 bills.\nFor vinegar 1 quart, 2 bills. Had a young fowl killed for dinner.\nPaid for a letter from Mr. Thomas Worhus.\n\nP.M. Rode to Foo: ta Mor: in the evening. Looked through\nMr. Hagward's reflecting telescope. I observed 460 times at Jupiter,\nthe Moon etc. Got home about 9 P.M.\n\nWednesday 20: Attended church service and had dinner. Purchased a little bread.\nCumberland was occupied in the morning [with] Goody.\nMr. Hagward sent me a quart of cherries by Jomsel.\nWrote to Mr. Charles Hostende by Swansea, advertising on behalf of some staved cushions.\nThursday 21: Attended church service and had dinner. [Attended to] Cumberland etc. Purchased a little bread.",
+    "people": {
+      "enslaved_people": [
+        "Cumberland",
+        "Will",
+        "Jomsel",
+        "Goody",
+        "Swansea"
+      ],
+      "white_overseers_owners": [],
+      "family": [],
+      "other_individuals": [
+        "Mr. Tho. Worhus",
+        "Mr. Hagward",
+        "Mr. Ch. Hostende"
+      ]
+    },
+    "geography": [
+      "my Study",
+      "Foo: ta Mor:",
+      "home"
+    ],
+    "economy": [
+      "Paid for Coma. fecons (9 bills = 117 bills)",
+      "Paid for Vinegar (1 Quart 2 bills)",
+      "Paid for a letter",
+      "Purchased bread",
+      "Advertising for Staved Cushions"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Cumberland (painting, likely an enslaved person)",
+      "Will (illness, likely an enslaved person)",
+      "Jomsel (delivering goods, likely an enslaved person or vendor)",
+      "Goody (ambiguous, possibly an enslaved person or local woman)",
+      "Swansea (delivering letters, likely an enslaved person or messenger)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": [
+      "Attended Audioe (church service/religious reading)"
+    ],
+    "chunk_id": 0,
+    "entry_id": "Diary_17390945.pdf_22"
+  }
+]

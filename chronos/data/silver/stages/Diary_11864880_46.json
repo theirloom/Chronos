@@ -1,0 +1,92 @@
+[
+  {
+    "transcription_verbatim": "in the great om rour, where any\nSent John to School, By Jemmy, on Werdeng Roche\nreturned in: hugher for the Gentlemen's Magazine for 1766, he lat me.\ngave Thabe & Josh of Gallop &end Weibbet one also worked in exceedingly\nSolon and did drawing Imguins round the Garden did within & Solon\non the out side. \u2013 Shuts sailing Birds, & from Negroes; And also from\nStockhole Grovision ground.\nSet of Negroes making a fork from N:E: Comer of m: Day garden\nalong the dividing line, to my Gate.\nThabe Atte Paid up, Come at bed, & Jonny at home Atte roofing & Weibbet.\nJosh Went this morning to mick Sipsy Murray, to learn to Sow Morthe\nM: W: Sowed Yos: They Sad. Cabbage Sowed Farts, Brocoli, Savoy,\nColleflower, Forage and Radish Seed, &c in the garden\nTuesday 30th X Somping d: X Negroes d: X Dick & Solon d:\nTo lincoln for Muffills & betts. X Sent m: hughes a betts Worth of\nMuffills and Some Asparagus. m: Nagwood & m: Introbus, cald a betts\nWorth of Matthew Thromper: recd: a Note from m: Nagwood betts: Valu: of d: betts\nRecd: a Note from m: Morthe X for thwood a bett. Recd: for Eggs a bett \u2013 21 betts.",
+    "transcription_normalized": "In the great room, where any [activity occurred].\nSent John to school, by Jemmy, on Wednesday [or 'Werdeng Roche' as a specific location/person].\n[He] returned in: Hughes for the Gentlemen's Magazine for 1766, he let me.\nGave Thabe and Josh of Gallop and Weibbet. One also worked exceedingly.\nSolon did drawing images around the garden, did within, and Solon\non the outside. \u2013 [Drawings of] sailing birds, and from Negroes; and also from\nStockhole provision ground.\nA set of Negroes making a path from the Northeast corner of Mr. Day's garden\nalong the dividing line, to my gate.\nThabe at [the] Paid Up [a location or task], came to bed, and Jonny at home at roofing, and Weibbet.\nJosh went this morning to Mr. Sipsy Murray, to learn to sow [a plant, possibly 'millet' or 'Morthe' as a specific crop].\nMr. W. sowed yams, they said. Cabbage sowed plants, broccoli, savoy,\ncauliflower, forage and radish seed, etc. in the garden.\nTuesday 30th. [Sowing done]; Negroes [working]; Dick and Solon [working].\nTo Lincoln for muffles and bits. Sent Mr. Hughes a bit's worth of\nmuffles and some asparagus. Mr. Nagwood and Mr. Introbus called a bit's\nworth of Matthew Thromper. Received a note from Mr. Nagwood, bits: value of ditto bits.\nReceived a note from Mr. Morthe for Thistlewood, a bit. Received for eggs, a bit \u2013 21 bits.",
+    "people": {
+      "enslaved_people": [
+        "John",
+        "Jemmy",
+        "Thabe",
+        "Josh",
+        "Gallop",
+        "Weibbet",
+        "Solon",
+        "Jonny",
+        "Dick"
+      ],
+      "white_overseers_owners": [
+        "Hughes",
+        "Mr. Day",
+        "Mr. Sipsy Murray",
+        "Mr. W.",
+        "Mr. Nagwood",
+        "Mr. Introbus",
+        "Matthew Thromper",
+        "Mr. Morthe",
+        "Thistlewood"
+      ],
+      "family": []
+    },
+    "geography": [
+      "Werdeng Roche",
+      "Stockhole provision ground",
+      "Mr. Day's garden",
+      "my Gate",
+      "Lincoln",
+      "the garden"
+    ],
+    "economy": {
+      "transactions": [
+        "Sent Mr. Hughes a bit's worth of muffles and some asparagus",
+        "Mr. Nagwood & Mr. Introbus called a bit's worth of Matthew Thromper",
+        "Received a note from Mr. Nagwood, bits: value of ditto bits",
+        "Received a note from Mr. Morthe for Thistlewood, a bit",
+        "Received for Eggs a bit"
+      ],
+      "prices_of_goods": [
+        "a bit's worth of Muffills",
+        "a bit's worth of Asparagus",
+        "a bit's worth of Matthew Thromper",
+        "a bit for Eggs"
+      ],
+      "debts": [
+        "Note from Mr. Nagwood",
+        "Note from Mr. Morthe"
+      ],
+      "wagers": [],
+      "goods_mentioned": [
+        "Muffills",
+        "Asparagus",
+        "Eggs",
+        "Cabbage",
+        "Brocoli",
+        "Savoy",
+        "Colleflower",
+        "Forage",
+        "Radish Seed",
+        "Yos (Yams)"
+      ],
+      "currency": [
+        "betts (bits)"
+      ]
+    },
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Sent John to School",
+      "Thabe & Josh of Gallop & Weibbet worked",
+      "Solon did drawing",
+      "Negroes making a path",
+      "Jonny at home Atte roofing & Weibbet",
+      "Josh Went to learn to Sow Morthe",
+      "Negroes working",
+      "Dick & Solon working",
+      "Stockhole provision ground"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11864880.pdf_46"
+  }
+]

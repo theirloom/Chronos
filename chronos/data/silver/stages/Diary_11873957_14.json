@@ -1,0 +1,70 @@
+[
+  {
+    "transcription_verbatim": null,
+    "transcription_normalized": null,
+    "people": null,
+    "geography": null,
+    "economy": null,
+    "weather": null,
+    "punishment": null,
+    "slavery": null,
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 1,
+    "entry_id": "Diary_11873957.pdf_14"
+  },
+  {
+    "transcription_verbatim": "For 2 Yews from Yettle, 10 Cettle: I gave one of them to the\n* Made up a Bed in the Home Garden, Manured it well with\nMocht Earth & Shays Dung, Which day I weeded well to the\nthe Mould. Beginning at ye Bed Bottom, on the South Side,\n2 Juan Vines, 2 grawn Asparagus Vines, 2 Asparagus Vines, then again\n2 Do: . . . .",
+    "transcription_normalized": "For 2 Ewes from Yettle, 10 Cattle: I gave one of them to the\n* Made up a bed in the Home Garden, manured it well with\nmoist earth and horse dung, which day I weeded well to the\nthe mould. Beginning at the bed bottom, on the south side,\n2 Yam vines, 2 grown asparagus vines, 2 asparagus vines, then again\n2 Ditto: . . . .",
+    "people": [
+      "Thomas Thistlewood"
+    ],
+    "geography": [
+      "Home Garden",
+      "Yettle"
+    ],
+    "economy": [
+      "Purchase of 2 ewes from Yettle for 10 cattle (or equivalent value)",
+      "Gift of one ewe (recipient unknown)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": null,
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 2,
+    "entry_id": "Diary_11873957.pdf_14"
+  },
+  {
+    "transcription_verbatim": "2 Juan Vines, 2 grawn Asparagus Vines, 2 Asparagus Vines, then again 2 Do:",
+    "transcription_normalized": "2 Yam Vines, 2 grown Asparagus Vines, 2 Asparagus Vines, then again 2 [more] Asparagus Vines.",
+    "people": null,
+    "geography": null,
+    "economy": null,
+    "weather": null,
+    "punishment": null,
+    "slavery": null,
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 4,
+    "entry_id": "Diary_11873957.pdf_14"
+  },
+  {
+    "transcription_verbatim": null,
+    "transcription_normalized": null,
+    "people": null,
+    "geography": null,
+    "economy": null,
+    "weather": null,
+    "punishment": null,
+    "slavery": null,
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 5,
+    "entry_id": "Diary_11873957.pdf_14"
+  }
+]

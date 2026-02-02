@@ -1,0 +1,101 @@
+[
+  {
+    "transcription_verbatim": "Friday 3: Was at Paradife\nSettling Mifsore. Gave to\nday: Some Suars and Butter.\n\nSaturday 4th. Was at Blue hole house and planten Welt\nMr. Hooks house throws him, and he is Somewhat bruised.\nRet: my 6. Sunny Shirts made from Mr. Anderson\nThe took Nothing of Hogs. Making thereftee good her Hogsore\ngirl Haney a Cobb. * Prodiph Negroes hove to day.\n\n* Sent Mr. Norman a Romp out of gr. Borting house.\n+ Robert Vine here: deliverd to him two hours for London & Hope.\n\"your Moll and Coromanthe Silvia of this Estate with a New hough.\n# A Match of yl. Blonts at Salt River this Evening: Concluded with\nWhiskey: Was fined Mostly in yl. Some places by Lightening,\na year or two ago! Certainly Some Attraction in Particular places.\n\nSunday 5: Gave Mr. Swortly Hog a Bath for Showing.\nRode with Mr. Mordecai, Carpenter George, & Robert to goe\nto Howins Mountain, Planton Walth + Robert and me\nWalkd above 2 Miles Indways, but Could not find it:\nthey Went to look for Timber.\n\nThis Morning Congo Shopper brought an hundred of Cattle\nSuits. Had his Whiskey.\n1771",
+    "transcription_normalized": "Friday 3: Was at Paradise, settling Missore. Gave today some sugars and butter.\n\nSaturday 4th: Was at Blue Hole house and plantation. Mr. Hook's horse throws him, and he is somewhat bruised. Received my 6 sunny shirts made from Mr. Anderson. They took nothing of hogs. Making thereafter good her hogsore. Gave the girl Haney a cobb. Prodigal Negroes worked hard today.\n\nSent Mr. Norman a romp out of the great boarding house.\nRobert Vine here: delivered to him two hogsheads for London & Hope.\nYour Moll and Coromanthe Silvia of this estate with a new hoe.\nA match of the blunts at Salt River this evening: concluded with whiskey. Was fined mostly in the same places by lightning a year or two ago! Certainly some attraction in particular places.\n\nSunday 5: Gave Mr. Swortly's hog a bath for showing.\nRode with Mr. Mordecai, Carpenter George, and Robert to go to Howins Mountain, plantation. Robert and I walked above 2 miles inwards, but could not find it. They went to look for timber.\n\nThis morning Congo Shopper brought one hundred cattle hides. Had his whiskey.\n1771",
+    "people": [
+      {
+        "name": "Mifsore",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Mr. Hook",
+        "role": "white overseer/owner/neighbor"
+      },
+      {
+        "name": "Mr. Anderson",
+        "role": "white tailor/merchant"
+      },
+      {
+        "name": "Haney",
+        "role": "enslaved girl"
+      },
+      {
+        "name": "Mr. Norman",
+        "role": "white associate"
+      },
+      {
+        "name": "Robert Vine",
+        "role": "white merchant"
+      },
+      {
+        "name": "Moll",
+        "role": "enslaved woman"
+      },
+      {
+        "name": "Coromanthe Silvia",
+        "role": "enslaved woman"
+      },
+      {
+        "name": "Mr. Swortly",
+        "role": "white neighbor"
+      },
+      {
+        "name": "Mr. Mordecai",
+        "role": "white neighbor"
+      },
+      {
+        "name": "Carpenter George",
+        "role": "enslaved skilled laborer"
+      },
+      {
+        "name": "Robert",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Congo Shopper",
+        "role": "enslaved or free black trader"
+      }
+    ],
+    "geography": [
+      "Paradife (Paradise estate)",
+      "Blue hole house",
+      "Salt River",
+      "Howins Mountain",
+      "London"
+    ],
+    "economy": [
+      "Sugars (goods)",
+      "Butter (goods)",
+      "6 Sunny Shirts (goods received)",
+      "Hogs (livestock)",
+      "Romp (item, possibly fabric or garment)",
+      "Two hogsheads (of goods, for shipment)",
+      "New hough (new hoe)",
+      "Whiskey (beverage, consumed/traded)",
+      "One hundred Cattle Suits (cattle hides/skins for trade)",
+      "Timber (resource sought)"
+    ],
+    "weather": [
+      "Lightening (mentioned in past context)"
+    ],
+    "punishment": [
+      "Gave the girl Haney a Cobb (a form of physical punishment)"
+    ],
+    "slavery": [
+      "Settling Mifsore (Thistlewood's control over an enslaved person)",
+      "girl Haney a Cobb (punishment of an enslaved person)",
+      "Prodiph Negroes hove to day (enslaved people working/active)",
+      "Moll and Coromanthe Silvia of this Estate (identification of enslaved women belonging to the estate)",
+      "Carpenter George (enslaved skilled laborer)",
+      "Robert (enslaved person accompanying Thistlewood)",
+      "Congo Shopper (individual involved in trade, likely enslaved or free black)"
+    ],
+    "sex_and_sexuality": [
+      "Sent Mr. Norman a Romp out of gr. Borting house (A 'romp' could refer to a woman sent for sexual or social purposes, especially from a boarding house, which might have been a place for such arrangements.)"
+    ],
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11871644.pdf_56"
+  }
+]

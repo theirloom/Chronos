@@ -1,0 +1,114 @@
+[
+  {
+    "transcription_verbatim": "Wrote to m\u00b2: John postuole & to m\u00b2: Alex ff f\n201\n*Had: a Note from m\u00b2: Whe?: Parker, And Sent m\u00b2: Cope. by Lezget Jom\na Water Melon, Some Cucumbers, Groper & Flowers.\n*Fort Night a Negrore had from Jn: Pickitts, & Mate Cadjoe\nWhom it Seems has made, or is about making a match with Abba, Nigtige\nThis Morning Sent Vine, Making hope, to ride to The old hope.\nin: I Said being worse again\nD.M. Vine and Honey, (owr, in The York Gold Groovision Groond\nMade Sad Govoch Camouf the om. You Tarowed 5 Piggs in The Stoffe.\nFriday 14th: I: Dick and Toming J: X: Fort had a bill, That fish a bill.\n+A.M. I That al D: White Willy's Jacke and a grey duck.\nHad: a Note from m\u00b2: Hayward, with a Kingstor Hook almanack\nfor 1771. 6 bitth \u2014 also Some Venice For pentine, with as much\nQuickfilous bent omong it or it will take up, Spread open thin Patter\non: applyed to rob yawr after being Well Soaked & Dosed Cloth, in a\nTwo dressing Comes Them: is also Said to use Shanton, &c\nHad: for a Turkey Cock 16 bitth. a Turkey Gallet 12. bills: a Weiry\nWhite Willy's duck, 5 bitth. Ochroe a bill. Water Melons a bitt \u2014 1040 bills\n+A.M. Tom Abba Mea Sup: Tar: by North Side, North Harding Vine hith & Marsh Side.\n+For I: Following I That a Cuba Seal & a Cost.\n222",
+    "transcription_normalized": "Wrote to Mr. John Postle and to Mr. Alex.\nHad a note from Mr. W. Parker, and sent Mr. Cope by Lezget Jom a water melon, some cucumbers, grouper, and flowers.\nA fortnight ago, a Negro had from John Pickitts, and Mate Cadjoe, whom it seems has made, or is about making a match with Abba.\nThis morning sent Vine, making hope, to ride to The Old Hope.\nI said, being worse again.\nD.M. Vine and Honey, our, in The York Gold Provision Ground.\nMade sad commotion. You tarrowed 5 pigs in the sty.\nFriday 14th: Dick and Toming J. X. Fort had a bill, that fish a bill.\nA.M. I that all D. White Willy's Jack and a grey duck.\nHad a note from Mr. Hayward, with a Kingston Hook almanac for 1771. 6 bits. Also some Venice Turpentine, with as much quicksilver blent among it, or it will take up. Spread open thin plaster on, applied to rub your after being well soaked and dosed cloth, in a two dressing. Comes then, it is also said to use shanton, etc.\nHad for a Turkey Cock 16 bits, a Turkey Pullet 12 bits, a White Willy's duck 5 bits, ochro a bit, water melons a bit.\nA.M. Tom and Abba measured up tar by North Side, North Harding, Vine Heath, and Marsh Side.\nFor I: Following I that a Cuba seal and a cost.",
+    "people": [
+      {
+        "name": "John Postle",
+        "type": "white"
+      },
+      {
+        "name": "Alex",
+        "type": "white"
+      },
+      {
+        "name": "W. Parker",
+        "type": "white"
+      },
+      {
+        "name": "Mr. Cope",
+        "type": "white"
+      },
+      {
+        "name": "Lezget Jom",
+        "type": "messenger"
+      },
+      {
+        "name": "John Pickitts",
+        "type": "white"
+      },
+      {
+        "name": "Cadjoe",
+        "type": "enslaved"
+      },
+      {
+        "name": "Abba",
+        "type": "enslaved"
+      },
+      {
+        "name": "Vine",
+        "type": "enslaved"
+      },
+      {
+        "name": "Honey",
+        "type": "enslaved"
+      },
+      {
+        "name": "Dick",
+        "type": "enslaved"
+      },
+      {
+        "name": "Toming",
+        "type": "enslaved"
+      },
+      {
+        "name": "J. X. Fort",
+        "type": "unclear"
+      },
+      {
+        "name": "White Willy",
+        "type": "unclear"
+      },
+      {
+        "name": "Mr. Hayward",
+        "type": "white"
+      },
+      {
+        "name": "Tom",
+        "type": "enslaved"
+      }
+    ],
+    "geography": [
+      "The Old Hope",
+      "The York Gold Provision Ground",
+      "North Side",
+      "North Harding",
+      "Vine Heath",
+      "Marsh Side"
+    ],
+    "economy": [
+      "Water Melon (sent)",
+      "Cucumbers (sent)",
+      "Groper (sent)",
+      "Flowers (sent)",
+      "Kingston Hook almanac for 1771 (6 bits)",
+      "Venice Turpentine",
+      "Quicksilver",
+      "Turkey Cock (16 bits)",
+      "Turkey Pullet (12 bits)",
+      "White Willy's duck (5 bits)",
+      "Ochro (1 bit)",
+      "Water Melons (1 bit)",
+      "5 Pigs (tarrowed)",
+      "Tar (measured up)",
+      "Cuba Seal (with a cost)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Acquisition of a Negro from John Pickitts.",
+      "Enslaved people Cadjoe and Abba forming a 'match' (relationship).",
+      "Enslaved person Vine sent on a task.",
+      "Enslaved people Vine and Honey mentioned together, possibly working.",
+      "Enslaved people Dick and Toming mentioned.",
+      "Enslaved people Tom and Abba performing the task of measuring up tar."
+    ],
+    "sex_and_sexuality": [
+      "Cadjoe and Abba are 'about making a match', implying a relationship or marriage."
+    ],
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11864879.pdf_74"
+  }
+]

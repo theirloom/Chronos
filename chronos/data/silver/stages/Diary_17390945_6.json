@@ -1,0 +1,63 @@
+[
+  {
+    "transcription_verbatim": "Off. Mr. Linedon, Philoboth & me, Went thro the Marsh, to the\nWestword of J. Core, hile, and looked at Some Small Islands\nin J. Marsh, having Some thoughts of making a Negroe g: there.\nThursday 21: + Cumberlard D: + Club D: + Negroes d: also putting\nup Arbors in the garden for the Lima Icons, &c.\n+ Spinned Harrell & having, viz: last year, 9/0: 1. + that night from the\nFriday 22: + Cumberlard D: + Club D: + D: as yesterday also billing\nothers, still digging in ye garden, &c. * a.m. m: Oliphant Called, m\nm: Bruch (intime) (very fine) Turnips.\n+ Wrote to mr. J. Core: nagward by Dompl, and Sent him Some\nKidney Beans: viz: on backward. With the Kidney beans a bill = 31.\n+ Paid a bit Montage for a letter from Lucca it Comes from\nMr. John Roberts, mr. Joseph Roberts, Father, Robert, Cowbridge, Nov. 17:\n1767. I opened it, as it was Directed to me and under no Cover.\nAnd have now enclofed it in a letter to mr. Joseph Roberts, to be left at\nMr. Emottsons Tavern at Savannah to Mar.\nSent mr. Emottson Some Kidney beans and a Joskie, by Dompl.\nThey Contained 12 red herrings, Some Lima Icons, Cabbage Seed, &c.\nThat evening rode into the Savannah to mr. Honey, but he was not at home.",
+    "transcription_normalized": "Off. Mr. Linedon, Philoboth and I went through the Marsh, to the westward of J. Core's hill, and looked at some small islands in J. Marsh, having some thoughts of making a Negro ground there.\nThursday 21: + Cumberland Day: + Club Day: + Negroes did: also putting up arbors in the garden for the Lima beans, etc.\n+ Spinned Harrell and having, namely: last year, 9 shillings, 0 pence: 1. + that night from the\nFriday 22: + Cumberland Day: + Club Day: + Day: as yesterday also billing others, still digging in the garden, etc. * a.m. Mr. Oliphant called, Mr. Bruch (in time) (very fine) Turnips.\n+ Wrote to Mr. J. Core: northward by Dompl, and sent him some Kidney Beans: namely: on backward. With the Kidney beans a bill = 31.\n+ Paid a bit of postage for a letter from Lucca it comes from Mr. John Roberts, Mr. Joseph Roberts, Father, Robert, Cowbridge, Nov. 17: 1767. I opened it, as it was directed to me and under no cover. And have now enclosed it in a letter to Mr. Joseph Roberts, to be left at Mr. Emottson's Tavern at Savannah tomorrow.\nSent Mr. Emottson some Kidney beans and a Joskie, by Dompl. They contained 12 red herrings, some Lima beans, Cabbage Seed, etc.\nThat evening rode into the Savannah to Mr. Honey, but he was not at home.",
+    "people": {
+      "enslaved_people": [
+        "Philoboth",
+        "Harrell",
+        "Dompl"
+      ],
+      "white_overseers_owners": [
+        "Mr. Linedon",
+        "J. Core",
+        "Mr. Oliphant",
+        "Mr. Bruch",
+        "Mr. John Roberts",
+        "Mr. Joseph Roberts",
+        "Mr. Emottson",
+        "Mr. Honey",
+        "Thistlewood (me)"
+      ],
+      "family": [
+        "Robert (possibly Joseph Roberts' father)"
+      ]
+    },
+    "geography": [
+      "Marsh",
+      "J. Core's hill",
+      "Small Islands (in J. Marsh)",
+      "J. Marsh",
+      "garden",
+      "Lucca",
+      "Cowbridge",
+      "Emottson's Tavern",
+      "Savannah"
+    ],
+    "economy": [
+      "9/0: 1 (financial record, 9 shillings, 0 pence)",
+      "billing others (financial accounting)",
+      "a bill = 31 (financial bill)",
+      "Paid a bit Montage (payment for postage)",
+      "Kidney Beans (goods exchanged)",
+      "Joskie (goods exchanged)",
+      "12 red herrings (goods exchanged)",
+      "Lima Icons (Lima beans, goods exchanged)",
+      "Cabbage Seed (goods exchanged)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "planning a 'Negroe g:' (Negro ground/garden)",
+      "Negroes d: (enslaved people performing tasks)",
+      "Philoboth (likely enslaved person)",
+      "Harrell (likely enslaved person)",
+      "Dompl (enslaved messenger)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_17390945.pdf_6"
+  }
+]

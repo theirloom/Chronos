@@ -1,0 +1,57 @@
+[
+  {
+    "transcription_verbatim": "Mr. Bernard Senior and Mr. Senior did, Suppd & Night there.\n*A gentleman in ye. evening by ye. Hye Bridge, very inquisitive\nWho I belong'd to, &c. believe I offernted him he had a lovecoat\non, another gentleman with him and a many attendants.\n\nFriday 14:th: * in ye. evening Met 2 Divest in ye. great Goods.\nFinished Cutting down ye. Morass, between Coffee ground Both Cone &c.\nand Coffee ground, but have not nigh Conquered all ye. Wood out.\nP.M. Made a Yard to Plant Logwood and round ye. Cone\n84",
+    "transcription_normalized": "Mr. Bernard Senior and Mr. Senior dined, supped, and spent the night there.\nA gentleman in the evening by the High Bridge was very inquisitive about who I belonged to, etc. I believe I offended him; he had a 'lovecoat' on, another gentleman with him, and many attendants.\n\nFriday 14th: In the evening, met two 'Divest' (possibly 'diverse people' or 'divers') in the 'great Goods' (possibly a storage area or specific field).\nFinished cutting down the morass (swampy ground) between Coffee Ground, both Cone, etc., and Coffee Ground, but have not nearly cleared all the wood out.\nIn the afternoon, made a yard (enclosure or area) to plant logwood and around the Cone.",
+    "people": [
+      {
+        "name": "Mr. Bernard Senior",
+        "role": "white overseer/owner"
+      },
+      {
+        "name": "Mr. Senior",
+        "role": "white overseer/owner"
+      },
+      {
+        "name": "A gentleman",
+        "role": "white"
+      },
+      {
+        "name": "Another gentleman",
+        "role": "white"
+      },
+      {
+        "name": "attendants",
+        "role": "enslaved people/servants"
+      },
+      {
+        "name": "2 Divest",
+        "role": "unclear, likely people"
+      }
+    ],
+    "geography": [
+      "Hye Bridge (High Bridge)",
+      "great Goods",
+      "Morass",
+      "Coffee ground",
+      "Cone",
+      "Yard"
+    ],
+    "economy": [
+      "Hospitality (Suppd & Night there)",
+      "Labor (Cutting down morass, clearing wood, making a yard, planting logwood)",
+      "Logwood (commodity for dye)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Mention of 'attendants' likely refers to enslaved people or servants.",
+      "The question 'Who I belong'd to' highlights the social structure of a slave society.",
+      "Labor described (cutting down morass, clearing wood, planting logwood) was typically performed by enslaved people."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 1,
+    "entry_id": "Diary_11872248.pdf_30"
+  }
+]

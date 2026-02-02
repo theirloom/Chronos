@@ -1,0 +1,51 @@
+[
+  {
+    "transcription_verbatim": "#from the Sides of 91. A, thereways quite good get.\n111\nR.M. Rode to Egypt, as the Furniture Was Sold to day\nat Windue by shoon the Two Cuttables. Din'd there, &\nin the Evening Went to Home. * Mr. Innes Mr. Heeland in to Supper\nMr. Bell. Mr. Andrews Mr. Furlance. Mr. Rufus Wilson. Mr. Price. Myself\nMr. Jane Cowden. Mr. Wilson the Major.\nBesides those there at the Sale, Mr. Howe. Mr. Woolley.\nMr. Davy Home. Mr. R.C. Woolley. Mr. Sylton. Mr. T.W. Johnson.\nMr. J.R. Tomlinson. Mr. Jennings & Mr. Grant &c &c\nMr. Cowden bought the West of Sanders.\nX Whom I Went Home in the Evening, Mr. Jones & Mr. Thos. Andre\nrode with me to See the House &c. found Mr. John Gee\nthere. Come to See one. They had a little Ale.\nall Went away & I found Mr. Jones (Farmer) Shelton at Hall: 12.17.0\nalmost quite Spoiled in ye. Guests Arrival.\n\n112",
+    "transcription_normalized": "From the sides of 91 A, there was quite good get.\n111\nR.M. Rode to Egypt, as the furniture was sold today\nat Windue by 'shoon' the two 'cuttables'. Dined there, and\nin the evening went home. Mr. Innes, Mr. Heeland came in to supper.\nMr. Bell, Mr. Andrews, Mr. Furlance, Mr. Rufus Wilson, Mr. Price, Myself,\nMr. Jane Cowden, Mr. Wilson the Major.\nBesides those there at the sale: Mr. Howe, Mr. Woolley,\nMr. Davy Home, Mr. R.C. Woolley, Mr. Sylton, Mr. T.W. Johnson,\nMr. J.R. Tomlinson, Mr. Jennings, and Mr. Grant, etc.\nMr. Cowden bought the West of Sanders.\nWith whom I went home in the evening, Mr. Jones and Mr. Thomas Andre\nrode with me to see the house, etc. Found Mr. John Gee\nthere. Came to see one. They had a little ale.\nAll went away and I found Mr. Jones (Farmer) Shelton at Hall: 12 pounds, 17 shillings, 0 pence.\nAlmost quite spoiled in the guests' arrival.\n\n112",
+    "people": [
+      "Thomas Thistlewood (Myself)",
+      "Mr. Innes",
+      "Mr. Heeland",
+      "Mr. Bell",
+      "Mr. Andrews",
+      "Mr. Furlance",
+      "Mr. Rufus Wilson",
+      "Mr. Price",
+      "Mr. Jane Cowden",
+      "Mr. Wilson the Major",
+      "Mr. Howe",
+      "Mr. Woolley",
+      "Mr. Davy Home",
+      "Mr. R.C. Woolley",
+      "Mr. Sylton",
+      "Mr. T.W. Johnson",
+      "Mr. J.R. Tomlinson",
+      "Mr. Jennings",
+      "Mr. Grant",
+      "Mr. Jones",
+      "Mr. Thos. Andre",
+      "Mr. John Gee",
+      "Mr. Jones (Farmer) Shelton"
+    ],
+    "geography": [
+      "Egypt",
+      "Windue",
+      "Home (Thistlewood's residence)",
+      "Sanders (property/estate)",
+      "Hall (location)"
+    ],
+    "economy": [
+      "Furniture Was Sold",
+      "Mr. Cowden bought the West of Sanders",
+      "12.17.0 (monetary value, possibly a debt or loss)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": null,
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_12045829.pdf_38"
+  }
+]

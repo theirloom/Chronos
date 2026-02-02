@@ -1,0 +1,126 @@
+[
+  {
+    "transcription_verbatim": "Thursday 22: April 1793. X Lincoln D. *Turn'd over & I penny by Mistress\nA.M. Rode to Jas: Farmer dined at Mr: Dobson, in fi:\ncoming rode home. X Mr: Hayward Dined at Mr: Gittins, the Euch.\n\nMr: Hayward has got a excellent new Bottom'd out, with\na Hose to it, very convenient, & exceeding high Wheeler, & effect\ntold him and of the Richardson, of the Missilstone of my Telescope.\n\nX Capt: William Tomlinson, Says he has known a person have the\nNerves fatt in each Jaws or Cheek to a violent & Tooth ach,\nwhich he Says it effectually does.\n+ 19 of Mr: Says Mr: at Mr: Foot, Money Sick, I send a hattending\nher. Other Sick, and rode home, by a fall from of: Jumper,\nDined at Work at the Host.\n\nFriday 23: X Lincoln D. X Mr: Says Mr: on yesterday.\n\nSent Mr: North 2 Cabbages: Sent Mr: Wade of\nFoot to Mr: Pont, by Jemmy.\n\nX Sent Mr: Matthews Howen, Some Single, & Double Indian Pink\n69\nSent, also a bunch of Flowers, by his Hoy.\n\nFint Mr. Matthew fower, Jomi Jongly & Double Indian Ink\n69\nSeid, also a bunch of Flower, by his Joy.\n+\nThur: For Osperagor It. bitts 316 bitts.\nFor Shard, a bitt.\n\nIn the Morning rode to hath Patrick, to See Mr. Leslie found\nhim very Ill of an Inflammatory Fever. he thinks he shall\nrecover.\nMr. Graham Would have me to buy it of him all Cothaberton home.\nCond: 1714. 8vo. 3. D. Price 6.\n\nSaturday 24th: X Lincoln Do: X Mr. Joy, Hig: Do:\n+\nX A.M. Com Abbafence, Suy: Far: in Pasture, She of the Marsh Duck Pond\nby Jame, or Logwood left to Joven of Pond/ bottom X gave D: 2 bitts.\n\nFor Sea Fish 2 bitts & Wind: for Egg, a bitt. Jane Flower, a bitt\nand Sugar Scones, 2 bitts 320 bitts.",
+    "transcription_normalized": "Thursday 22: April 1793. Lincoln Day. Turned over one penny by Mistress.\nIn the morning, rode to James Farmer, dined at Mr. Dobson. Finally coming, rode home. Mr. Hayward dined at Mr. Gittins, [attended] the Eucharist.\n\nMr. Hayward has got an excellent new carriage, bottomed out, with a hose to it, very convenient, and exceedingly high wheels. I effectively told him about Richardson, and the millstone of my telescope.\n\nCaptain William Tomlinson says he has known a person have the nerves felt in each jaw or cheek due to a violent toothache, which he says it effectually does.\nNineteen of Mr. [unclear] says Mr. [unclear] at Mr. Foot. [A person named] Money is sick; I send [someone] attending her. Other [people are] sick, and rode home, by a fall from a jumper [horse]. Dined at work at the host [inn].\n\nFriday 23: Lincoln Day. Mr. [unclear] says Mr. [unclear] on yesterday.\n\nSent Mr. North two cabbages. Sent Mr. Wade, of Foot [a place or estate], to Mr. Pont, by Jemmy.\n\nSent Mr. Matthews Howen some single and double Indian Pink [flowers]. Sent also a bunch of flowers by his hoy [boat].\n[This appears to be a garbled repetition of the previous entry]: Sent Mr. Matthew [flowers], some single and double Indian Pink [flowers]. Sent also a bunch of flowers by his hoy [boat].\n\nThursday: For asparagus, one item, three hundred and sixteen bits. For chard, one bit.\n\nIn the morning, rode to Hathpatrick to see Mr. Leslie. Found him very ill of an inflammatory fever. He thinks he shall recover.\nMr. Graham would have me to buy it of him, all Cothaberton estate. Condition: 1714. Octavo. Three [shillings/pence]. Price six [shillings/pence].\n\nSaturday 24th: Lincoln Ditto. Mr. Joy, High Ditto.\n\nIn the morning, came to Abbotsford fence, Survey Farm, in pasture. [Observed] an animal from the Marsh Duck Pond, by Jame, or Logwood, left to Joven of the pond bottom. Gave D. two bits.\n\nFor sea fish, two bits; and for egg, one bit. Jane Flower [a type of flower or item], one bit; and sugar scones, two bits. Total three hundred and twenty bits.",
+    "people": [
+      {
+        "name": "Jas: Farmer",
+        "role": "white overseer/owner/associate"
+      },
+      {
+        "name": "Mr: Dobson",
+        "role": "white overseer/owner/associate"
+      },
+      {
+        "name": "Mr: Hayward",
+        "role": "white overseer/owner/associate"
+      },
+      {
+        "name": "Mr: Gittins",
+        "role": "white overseer/owner/associate"
+      },
+      {
+        "name": "Capt: William Tomlinson",
+        "role": "white overseer/owner/associate"
+      },
+      {
+        "name": "Mr: Foot",
+        "role": "white overseer/owner/associate"
+      },
+      {
+        "name": "Money",
+        "role": "other (possibly a person, or a condition)"
+      },
+      {
+        "name": "Mr: North",
+        "role": "white overseer/owner/associate"
+      },
+      {
+        "name": "Mr: Wade",
+        "role": "white overseer/owner/associate"
+      },
+      {
+        "name": "Jemmy",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Mr: Pont",
+        "role": "white overseer/owner/associate"
+      },
+      {
+        "name": "Mr: Matthews Howen",
+        "role": "white overseer/owner/associate"
+      },
+      {
+        "name": "Mr. Leslie",
+        "role": "white overseer/owner/associate"
+      },
+      {
+        "name": "Mr. Graham",
+        "role": "white overseer/owner/associate"
+      },
+      {
+        "name": "Mr. Joy",
+        "role": "white overseer/owner/associate"
+      },
+      {
+        "name": "Jame",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Joven",
+        "role": "enslaved person"
+      },
+      {
+        "name": "D",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Mistress",
+        "role": "other (ambiguous, could be white or enslaved woman)"
+      }
+    ],
+    "geography": [
+      "home",
+      "Hathpatrick",
+      "Cothaberton",
+      "Marsh Duck Pond",
+      "Abbotsford fence",
+      "Survey Farm",
+      "Foot (place/estate)"
+    ],
+    "economy": [
+      "1 penny",
+      "Price 6.",
+      "2 Cabbages",
+      "Indian Pink (flowers)",
+      "Flowers",
+      "Osperagor It. bitts 316 bitts (Asparagus, 316 bits)",
+      "Shard, a bitt (Chard, 1 bit)",
+      "Sea Fish 2 bitts",
+      "Egg, a bitt",
+      "Jane Flower, a bitt",
+      "Sugar Scones, 2 bitts",
+      "320 bitts (total)",
+      "buy it of him all Cothaberton home (property transaction)",
+      "bitts (currency)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "D (likely an enslaved person)",
+      "Jemmy (likely an enslaved person)",
+      "Jame (likely an enslaved person)",
+      "Joven (likely an enslaved person)",
+      "The 'X' marks often denote tasks performed by enslaved people or specific entries related to them.",
+      "Mistress (could be an enslaved woman in a specific role, or a white woman)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": [
+      "the Euch. (Eucharist)"
+    ],
+    "chunk_id": 0,
+    "entry_id": "Diary_11872335.pdf_24"
+  }
+]

@@ -1,0 +1,56 @@
+[
+  {
+    "transcription_verbatim": "Friday, April 12th 1792. X Negroes D: finished the Lime kiln, has been\n\u2713 Mr. Farmer Negroes Not at Work. Ten days about it.\n\u2713 Mr. Saunders & 3 hands.\nSix days of those taken 1791.\non Right of Wade besides of top.\n* Should be of Wood Sliders for top.\n\nMr. Cruickshanks rode over & Justified with me.\nMr. Haywarde Assignment to Mr. Watson is not\ngood, it Should have been a General Assignment or ministrat.\nhe having no right by the Will, not being Game in it.\nMr. Wilson also come over to understand.\n\n+ Lincoln Shot 2 Teal, & a coot.\nxx at Night Com Whiling.\nX Mr. Sums, the Governor, Still asserts, that two Shall be\nmended Shortly, and has only Sent home Some the Neighbouring\nMilitia, Shall hope from the Distant Quarters, may be better\nAccommodated.\n\nFlogged Dick again, he being So little; & Such bad fish.\nat Dinner Was Nearly Choked, With a Smale broken Teal bone,\nin the Troth, But on Worshipped God, got it up, again.\n\nSaturday 13th. X Negroes getting Stone, for the Dwelling house?\n\u2713 Mr. Farmer 2 Negroes Not at Work.\n\u2713 Mr. Saunders, & 3 Negroes.\n\n67",
+    "transcription_normalized": "Friday, April 12th 1792. My Negroes finished the lime kiln, it has been\nMr. Farmer's Negroes were not at work. Ten days about it.\nMr. Saunders and 3 hands.\nSix days of those taken in 1791.\nOn the right of Wade, besides the top.\nIt should be of wood sliders for the top.\n\nMr. Cruickshanks rode over and justified with me.\nMr. Haywarde's assignment to Mr. Watson is not\ngood; it should have been a general assignment or administration.\nHe having no right by the will, not being named in it.\nMr. Wilson also came over to understand.\n\nLincoln shot 2 teal and a coot.\nAt night, company whoring.\nMr. Sums, the Governor, still asserts that two shall be\nmended shortly, and has only sent home some of the neighboring\nmilitia. I shall hope from the distant quarters, they may be better\naccommodated.\n\nFlogged Dick again, he being so little and such bad fish.\nAt dinner, I was nearly choked with a small broken teal bone\nin my throat, but upon worshipping God, got it up again.\n\nSaturday 13th. My Negroes are getting stone for the dwelling house.\nMr. Farmer's 2 Negroes were not at work.\nMr. Saunders and 3 Negroes.",
+    "people": {
+      "enslaved_people": [
+        "Negroes",
+        "Lincoln",
+        "Dick"
+      ],
+      "white_overseers_owners": [
+        "Mr. Farmer",
+        "Mr. Saunders",
+        "Mr. Cruickshanks",
+        "Mr. Haywarde",
+        "Mr. Watson",
+        "Mr. Wilson",
+        "Mr. Sums (the Governor)"
+      ],
+      "family": []
+    },
+    "geography": [
+      "Lime kiln",
+      "Wade",
+      "Dwelling house",
+      "Distant Quarters"
+    ],
+    "economy": [
+      "Mr. Haywarde Assignment to Mr. Watson",
+      "General Assignment or ministrat"
+    ],
+    "weather": null,
+    "punishment": [
+      "Flogged Dick again"
+    ],
+    "slavery": [
+      "X Negroes D: finished the Lime kiln",
+      "Mr. Farmer Negroes Not at Work",
+      "Mr. Saunders & 3 hands",
+      "Lincoln Shot 2 Teal, & a coot",
+      "Flogged Dick again",
+      "X Negroes getting Stone, for the Dwelling house?",
+      "Mr. Farmer 2 Negroes Not at Work",
+      "Mr. Saunders, & 3 Negroes"
+    ],
+    "sex_and_sexuality": [
+      "Com Whiling"
+    ],
+    "family_matters": null,
+    "religion": [
+      "But on Worshipped God, got it up, again"
+    ],
+    "chunk_id": 0,
+    "entry_id": "Diary_12030322.pdf_23"
+  }
+]

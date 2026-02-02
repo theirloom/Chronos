@@ -1,0 +1,69 @@
+[
+  {
+    "transcription_verbatim": "Monday February 2: 1784 X m.sey Batchmore\nDick a fithing. X Mr. Hayward, M.sey: Cutting Logwood in\nm.\nLogwood, &c. but of Cockshole.\n\nR.M. Mr. Cope & me rode to the Bay, but Soon\nreturned. X are & the Comb. Foyet.\n\nMr. Cope & Mr. Wilson dined with me. X Saw yel. Comett Hite.\nFor Huse a bit. X R. for 2 Smelling Bottles, 12 bits = 30 bits.\n\nQue. Siffert Riding broad 6 bits = 210 bits.\nX Mr. Joseph Roberts died. To-morrow its Suney.\nR.M. Rode to Mr. Simpson, & Spent him Some Kidney beans.\n\nTuesday 3: X M. Di: X Mr. Di:\n\nMr. Cope, Mr. Wilson, & me, Dined at Egypt in the\nEvening rode home.\n\n& in the Evening I Shot a J. of Teal & a\nKilled a fatte Widdon.\n\nWednesday 4th: X Higgons Di: X Mr. Di:\n\n23\n\n23\nLimicola Shot 5 Fool, I a foot\nSent Mr. W. Globe 4/6 a 4/6 off Fool.\nSent Mr. Wilson a fore 20/ off mutton.\nMr. Simpson Sent one a fine and fortler, Called it.\nFor Cabbage a bit. For Wood, 2 bits.\nMutton Sold, 20 bits, for kieng beone white,\nand frowke 2 bits. 236 bits.\nMr. Lower Robertson. Mr. Jones Robertson. Mr. Thompson.\nMr. Simpson. Mr. Wilson I Mr. D. Cope Dined With me\nand Staid till the Evening.\n\nThursday 5th X Mr. D:\nX Mr. W. on Maria Meal Sup: for: by the Massop Side, them are holes.\n+ gave D: 2 bits.\nAbout 10 A.M. Mr. Dorrel ope, away going home to Mr. Horton.\n+ Sent Mr. Dobson 5 Haddock & Some Crayfish by Horton.\n\n24",
+    "transcription_normalized": "Monday, February 2, 1784. My servant Batchmore.\nDick was fishing. Mr. Hayward, my servant, was cutting logwood in\nmy\nlogwood, etc., but from Cockshole.\n\nIn the morning, Mr. Cope and I rode to the Bay, but soon\nreturned. Are and the Comb. Foyet.\n\nMr. Cope and Mr. Wilson dined with me. I saw a yellow comet high.\nFor use, a bit. Received for 2 smelling bottles, 12 bits, totaling 30 bits.\n\nQuery: Siffert riding broad, 6 bits, totaling 210 bits.\nMr. Joseph Roberts died. Tomorrow it is sunny.\nIn the morning, I rode to Mr. Simpson and sent him some kidney beans.\n\nTuesday, 3rd: My servant Dick. Mr. Dick.\n\nMr. Cope, Mr. Wilson, and I dined at Egypt. In the\nevening, we rode home.\n\nAnd in the evening, I shot a brace of teal and\nkilled a fat widgeon.\n\nWednesday, 4th: Higgons, my servant. Mr. Dick.\n\nLimicola shot 5 fowl, I a foot.\nSent Mr. W. Globe 4 shillings 6 pence, a 4 shillings 6 pence off fowl.\nSent Mr. Wilson a forequarter of mutton, 20 shillings.\nMr. Simpson sent one a fine and fertile, called it.\nFor cabbage, a bit. For wood, 2 bits.\nMutton sold, 20 bits, for white kidney beans,\nand frocks, 2 bits. Total 236 bits.\nMr. Lower Robertson, Mr. Jones Robertson, Mr. Thompson,\nMr. Simpson, Mr. Wilson, and Mr. D. Cope dined with me\nand stayed till the evening.\n\nThursday, 5th: Mr. Dick.\nMr. W. on Maria's meal supply for by the Massop Side, those are holes.\nPlus gave Dick 2 bits.\nAbout 10 A.M., Mr. Dorrel opened, away going home to Mr. Horton.\nPlus sent Mr. Dobson 5 haddock and some crayfish by Horton.",
+    "people": {
+      "enslaved": [
+        "Batchmore",
+        "Dick",
+        "Higgons",
+        "Maria"
+      ],
+      "white_overseers_owners": [
+        "Mr. Hayward",
+        "Mr. Cope",
+        "Mr. Wilson",
+        "Mr. Joseph Roberts",
+        "Mr. Simpson",
+        "Mr. W. Globe",
+        "Mr. Lower Robertson",
+        "Mr. Jones Robertson",
+        "Mr. Thompson",
+        "Mr. D. Cope",
+        "Mr. Dorrel",
+        "Mr. Horton",
+        "Mr. Dobson"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Cockshole",
+      "The Bay",
+      "Egypt",
+      "Massop Side"
+    ],
+    "economy": [
+      "Cutting Logwood",
+      "2 Smelling Bottles, 12 bits = 30 bits",
+      "Siffert Riding broad 6 bits = 210 bits",
+      "Sent Mr. Simpson Some Kidney beans",
+      "Sent Mr. W. Globe 4/6 a 4/6 off Fool",
+      "Sent Mr. Wilson a fore 20/ off mutton",
+      "For Cabbage a bit",
+      "For Wood, 2 bits",
+      "Mutton Sold, 20 bits",
+      "for kieng beone white, and frowke 2 bits",
+      "Total 236 bits",
+      "gave D: 2 bits",
+      "Sent Mr. Dobson 5 Haddock & Some Crayfish"
+    ],
+    "weather": [
+      "To-morrow its Suney"
+    ],
+    "punishment": null,
+    "slavery": [
+      "m.sey Batchmore (my servant Batchmore)",
+      "Dick a fithing (Dick fishing)",
+      "Mr. Hayward, M.sey: Cutting Logwood (Mr. Hayward, my servant, cutting logwood)",
+      "M. Di: (My Dick)",
+      "Higgons Di: (Higgons, my servant)",
+      "Mr. W. on Maria Meal Sup: (Maria's meal supply, implying her enslaved status)",
+      "gave D: 2 bits (payment to Dick)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_12045829.pdf_8"
+  }
+]

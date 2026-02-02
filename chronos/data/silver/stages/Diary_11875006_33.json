@@ -1,0 +1,84 @@
+[
+  {
+    "transcription_verbatim": "Thursday 29th June 1780. Continued. X A.M. Moravian Went to the\nWest, & I sent Old Mr. Bauner: gave him A bite.\nRecd. A Note from Mr. Wete, returned in balsom.\n\nAbout 9 O'Clock at Night, recd. my 3 Farthings of Butter, by dict.\ngar. Mr. Horton\nSolon & Jimmy. 2. 10. 13\n2. 24. 14\n2. 22. 13\n\u00a3 2. 0. 0. 40. Wate 192 d 1/3 = 12.0.0\n\nRecd. July 26th.\nFriday 30th: X Maria & Peggy, Lay up. of Dick & Solon, as before.\nEmployed Clearing New Garden. #fal Night Tom Thibin.\nRecd. a Note from Mr. Cope, sent an answer & 2 doses of Mr. Lawton.\n\nFalls, by Shem.\n*A.M. Youkin Caught a Hog gelsober, belonging to Mr. Dorrite Cope\nbut Did not bring the hog: recd. it a few days after, Night July 4th.\nRecd. for 4 younger 2 little Indian Hole & received 2. 8. 4. by dict. = 6/4.\n*Opened & began the use, New Fashin of Sutton, My of Mr. Red. Haning.\nof the # Salt Peter.\nRecd. Mrs. Tully, recd. a dozen and herrings.\nIn the Evening Mr. Brown rode over, gave him a Dollar, to buy Asside.\nBill my young horse having broken his \u2014 her says, her Father.\n101\nI recd. # formerly a Doctor: the family lived hard.",
+    "transcription_normalized": "Thursday, 29th June 1780. Continued. [Time indicator, possibly 10 A.M.] A Moravian went to the West, and I sent Old Mr. Bauner: gave him a bite [a small meal]. Received a note from Mr. Wete, returned in balsam.\n\nAbout 9 o'clock at night, received my 3 farthings of butter, by direction of Mr. Horton, [delivered by] Solon and Jimmy. [Numerical entries, possibly related to weights or measures]: 2 pounds, 10 shillings, 13 pence; 2 pounds, 24 shillings, 14 pence; 2 pounds, 22 shillings, 13 pence. Total: \u00a32. 0s. 0d. [and] 40 [units]. Weight 192 drams and 1/3 [of a dram], equals 12 pounds. Received July 26th.\n\nFriday, 30th: [Time indicator, possibly 10 A.M.] Maria and Peggy, lay up with Dick and Solon, as before. [Enslaved people] employed clearing the New Garden. [Mark] Night Tom Thibin. Received a note from Mr. Cope, sent an answer and 2 doses of Mr. Lawton [medicine].\n\nFalls, by Shem. [Time indicator, possibly 10 A.M.] Youkin caught a hog, 'gelsober' [possibly a specific type or description of hog], belonging to Mr. Dorrite Cope, but did not bring the hog; received it a few days after, night July 4th. Received for 4 younger [animals] 2 little Indian Hole [animals/items] and received 2 pounds, 8 shillings, 4 pence by dictation, which equals 6 shillings, 4 pence. Opened and began the use of the New Fashion of Sutton, my [property] of Mr. Red. Haning. of the saltpeter. Received [from] Mrs. Tully, received a dozen and herrings. In the evening Mr. Brown rode over, gave him a dollar to buy 'Asside' [possibly a specific item or a side of meat]. Bill [for] my young horse having broken his \u2014 her says, her father. [Page number] 101. I received [this information] formerly from a Doctor: the family lived hard.",
+    "people": {
+      "enslaved_people": [
+        "Solon",
+        "Jimmy",
+        "Maria",
+        "Peggy",
+        "Dick",
+        "Tom Thibin",
+        "Shem",
+        "Youkin"
+      ],
+      "white_overseers_owners": [
+        "Mr. Bauner",
+        "Mr. Wete",
+        "Mr. Horton",
+        "Mr. Cope",
+        "Mr. Lawton",
+        "Mr. Dorrite Cope",
+        "Mr. Red. Haning",
+        "Mrs. Tully",
+        "Mr. Brown",
+        "a Doctor"
+      ],
+      "family": [
+        "her Father"
+      ]
+    },
+    "geography": [
+      "West",
+      "New Garden",
+      "Indian Hole"
+    ],
+    "economy": {
+      "transactions": [
+        "recd. my 3 Farthings of Butter",
+        "\u00a3 2. 0. 0. 40. Wate 192 d 1/3 = 12.0.0",
+        "sent an answer & 2 doses of Mr. Lawton",
+        "Recd. for 4 younger 2 little Indian Hole & received 2. 8. 4. by dict. = 6/4",
+        "Recd. Mrs. Tully, recd. a dozen and herrings",
+        "gave him a Dollar, to buy Asside"
+      ],
+      "debts": null,
+      "wagers": null,
+      "goods_and_prices": [
+        "3 Farthings of Butter",
+        "2 doses of Mr. Lawton",
+        "4 younger [animals]",
+        "2 little Indian Hole [animals/items]",
+        "a dozen and herrings",
+        "a Dollar (for Asside)"
+      ],
+      "other_financial_notes": [
+        "Bill my young horse having broken his \u2014"
+      ]
+    },
+    "weather": null,
+    "punishment": null,
+    "slavery": {
+      "general_notes": [
+        "Enslaved people (Solon, Jimmy, Maria, Peggy, Dick, Tom Thibin, Shem, Youkin) are mentioned by name and involved in daily activities.",
+        "Enslaved people employed clearing New Garden.",
+        "Youkin caught a hog."
+      ],
+      "slave_resistance": null,
+      "purchases_sales": null
+    },
+    "sex_and_sexuality": [
+      "Maria & Peggy, Lay up. of Dick & Solon, as before."
+    ],
+    "family_matters": [
+      "her says, her Father.",
+      "the family lived hard."
+    ],
+    "religion": [
+      "Moravian Went to the West"
+    ],
+    "chunk_id": 0,
+    "entry_id": "Diary_11875006.pdf_33"
+  }
+]

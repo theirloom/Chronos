@@ -1,0 +1,64 @@
+[
+  {
+    "transcription_verbatim": "Saturday, September 12th 1795. & Wrote to Mr: Allen McDonald by Sakey & sent: An Answer.\nWrote to Savanna la Man, Dined there at Mr: Haywood, in ye Evening Went home, In ye Forenoon we met at ye flat Night (with ye General) and agreed to keep Guard, a Lieut: & a General at a time, 2 days & 2 Nights. Mr: Bordley, & Mr: Baldone, to take the Monday Morning 96 (Sate Mr: Alexander, & Mr: Wisthead, the Wednesday Morning. Mr: Hayward, & Mr: Hatterton, tile Friday Morning. * Byerly & Mr: Stewart, tile Sunday Morn. Then Mr: Dobson, Junr. * Mr: Loeb is first Lieut: No Captain, Now Capt: Abraham Jones.\n* In ye Evening Mr: Moore Was at my house a While, he is out plowing.\n* Trooper (Mr: Lyon) at my house in ye Evening, Who Showed me on order from the Commander in Chief, to Send an able Negro that Monday Morning to Hulle Head Penn, With a Hille hoe or, Hatchet & Saw. Some Provisions, to assist in Wetting up a Building for the Women and Children in Case of Necessity.\n* Mr: Harvey & brother Shys, Come in today for Safety, Suspecting the Slaves to be trouble some. * my Negro have Worked 13 days this Week.\nSunday 13th X (Sent Sally, Peggy & Mary 9 bills: & 120 to the field Negroes. 24 bills = 33 bills among them.\n155",
+    "transcription_normalized": "Saturday, September 12th, 1795. Wrote to Mr. Allen McDonald by Sakey and sent an answer.\nWrote to Savanna-la-Mar. Dined there at Mr. Haywood's. In the evening, went home. In the forenoon, we met at the Flat Night (with the General) and agreed to keep guard, a Lieutenant and a General at a time, for 2 days and 2 nights. Mr. Bordley and Mr. Baldone to take the Monday morning [guard]. Mr. Alexander and Mr. Wisthead the Wednesday morning. Mr. Hayward and Mr. Hatterton the Friday morning. Mr. Byerly and Mr. Stewart the Sunday morning. Then Mr. Dobson, Junior. Mr. Loeb is first Lieutenant. No Captain. Now Captain Abraham Jones.\nIn the evening, Mr. Moore was at my house for a while. He is out plowing.\nTrooper (Mr. Lyon) was at my house in the evening, who showed me an order from the Commander-in-Chief to send an able Negro that Monday morning to Hulle Head Penn, with a hill hoe or hatchet and saw, and some provisions, to assist in setting up a building for the women and children in case of necessity.\nMr. Harvey and brother Shys came in today for safety, suspecting the slaves to be troublesome. My Negroes have worked 13 days this week.\nSunday, 13th. Sent Sally, Peggy, and Mary 9 bills, and 120 to the field Negroes. 24 bills equals 33 bills among them.",
+    "people": {
+      "enslaved_people": [
+        "Sakey",
+        "Sally",
+        "Peggy",
+        "Mary",
+        "field Negroes",
+        "an able Negro"
+      ],
+      "white_overseers_owners": [
+        "Mr: Allen McDonald",
+        "Mr: Haywood",
+        "ye General",
+        "a Lieut:",
+        "Mr: Bordley",
+        "Mr: Baldone",
+        "Mr: Alexander",
+        "Mr: Wisthead",
+        "Mr: Hayward",
+        "Mr: Hatterton",
+        "Byerly",
+        "Mr: Stewart",
+        "Mr: Dobson, Junr.",
+        "Mr: Loeb",
+        "Capt: Abraham Jones",
+        "Mr: Moore",
+        "Mr: Lyon",
+        "Mr: Harvey",
+        "brother Shys"
+      ],
+      "family": []
+    },
+    "geography": [
+      "Savanna la Man",
+      "Flat Night",
+      "Hulle Head Penn"
+    ],
+    "economy": [
+      "9 bills",
+      "120",
+      "24 bills = 33 bills",
+      "Provisions"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Sakey used as a messenger",
+      "Order to send an able Negro for construction work at Hulle Head Penn for women and children in case of necessity",
+      "Suspecting the Slaves to be troublesome (fear of resistance)",
+      "Enslaved people worked 13 days this week (likely man-days)",
+      "Payment/allowance (bills) given to Sally, Peggy, Mary, and field Negroes",
+      "Reference to 'field Negroes' (a category of enslaved labor)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11873957.pdf_51"
+  }
+]

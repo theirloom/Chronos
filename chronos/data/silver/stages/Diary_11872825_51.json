@@ -1,0 +1,111 @@
+[
+  {
+    "transcription_verbatim": "Friday 4th. Lincoln Assiz: (Sitt & Land:): & Higson, Do:\nA.M. Rode to Mr. B: Sommell, Good, Paid him \u00a315:17:6. Ride\nJune 30: Took up my Note of Hand & returnd home to Dinner.\nMr. James White and another Gentlemen, Called at my House this\nAfternoon When I hors out. & Thos. Good at Hill.\n\n+ Pd. for Barley, Vinegar, 3 bills. Indian hole, 2 Di: Iama Spint, & 2 Sidney Brews, Do:\nScheder, A. Turnage, C. Ether, 2, & Fish, 2 Di: = 1094 bills.\n\n* D.M. Com (Abba Inea) Sgt: Perdeid, in my Haying Room. Gave: 2 bills.\nSaturday 5th. X Lincoln Assiz: & Turnage, & Do: & Higson, Do:\nA.M. Mr. James White rode over and Paid me \u00a327:7:5 in State.\nPd. Mr. Jagdtigere Labour done for him, in 1793.\n\n+ About 1 P.M. Mr. Mr. Donald, Mr. Meyhew Barker Called to See\none off my young Horses he wanted to Purchase.\n\nI am very often Small Jobs, done by my Negroes after Finishing\nthe Garden, Gave him this Afternoon, also Gave him 6 Lemons\neach.\n\nX Began to Wear my New Shoes, Mr. A.\n\n152",
+    "transcription_normalized": "Friday 4th. Lincoln Assizes (Sitting and Land cases) and Higson, ditto.\nIn the morning, rode to Mr. B. Sommell. Good. Paid him \u00a315:17:6. On June 30th, took up my note of hand and returned home to dinner.\nMr. James White and another gentleman called at my house this afternoon when I was out on horseback. And Thomas Good at Hill.\n\nPaid for barley, vinegar, 3 bills. Indian hole, 2 ditto; Iama Spint, and 2 Sidney Brews, ditto; Scheder, A. Turnage, C. Ether, 2; and Fish, 2 ditto = 1094 bills.\n\nDinner time. Come (Abba Inea), Sgt. Perdeid, in my haying room. Gave 2 bills.\nSaturday 5th. Lincoln Assizes and Turnage, and ditto, and Higson, ditto.\nIn the morning, Mr. James White rode over and paid me \u00a327:7:5 in state.\nPaid Mr. Jagdtigere for labor he performed in 1793.\n\nAbout 1 P.M., Mr. Donald and Mr. Meyhew Barker called to see one of my young horses he wanted to purchase.\n\nI often have small jobs done by my Negroes after finishing the garden. Gave him this afternoon, also gave him 6 lemons each.\n\nBegan to wear my new shoes. Mr. A.",
+    "people": [
+      {
+        "name": "Mr. B: Sommell",
+        "type": "white overseer/owner"
+      },
+      {
+        "name": "Mr. James White",
+        "type": "white overseer/owner"
+      },
+      {
+        "name": "another Gentlemen",
+        "type": "white overseer/owner"
+      },
+      {
+        "name": "Thos. Good",
+        "type": "white overseer/owner"
+      },
+      {
+        "name": "Higson",
+        "type": "white overseer/owner"
+      },
+      {
+        "name": "Scheder",
+        "type": "white overseer/owner"
+      },
+      {
+        "name": "A. Turnage",
+        "type": "white overseer/owner"
+      },
+      {
+        "name": "C. Ether",
+        "type": "white overseer/owner"
+      },
+      {
+        "name": "Fish",
+        "type": "white overseer/owner"
+      },
+      {
+        "name": "Abba Inea",
+        "type": "enslaved person"
+      },
+      {
+        "name": "Sgt: Perdeid",
+        "type": "enslaved person"
+      },
+      {
+        "name": "Mr. Jagdtigere",
+        "type": "white overseer/owner"
+      },
+      {
+        "name": "Mr. Donald",
+        "type": "white overseer/owner"
+      },
+      {
+        "name": "Mr. Meyhew Barker",
+        "type": "white overseer/owner"
+      },
+      {
+        "name": "Mr. A.",
+        "type": "white overseer/owner"
+      },
+      {
+        "name": "my Negroes",
+        "type": "enslaved people"
+      }
+    ],
+    "geography": [
+      "Lincoln Assizes",
+      "Hill",
+      "Haying Room",
+      "Indian hole"
+    ],
+    "economy": [
+      "Payment of \u00a315:17:6 to Mr. B: Sommell",
+      "Note of Hand (debt settled)",
+      "Payment for Barley",
+      "Payment for Vinegar",
+      "Payment of 3 bills",
+      "Payment related to Indian hole (2 units)",
+      "Payment related to Iama Spint",
+      "Payment related to Sidney Brews (2 units)",
+      "Payment related to Scheder",
+      "Payment related to A. Turnage",
+      "Payment related to C. Ether (2 units)",
+      "Payment related to Fish (2 units)",
+      "Total payment of 1094 bills",
+      "Payment of 2 bills to Abba Inea/Sgt: Perdeid",
+      "Receipt of \u00a327:7:5 from Mr. James White",
+      "Payment to Mr. Jagdtigere for labour done in 1793",
+      "Attempted purchase of a young horse",
+      "Labor performed by Negroes (small jobs)",
+      "Gift/payment of 6 Lemons",
+      "Purchase of new shoes"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Enslaved people ('my Negroes') performing 'Small Jobs' after finishing the garden.",
+      "Enslaved individuals 'Abba Inea' and 'Sgt: Perdeid' mentioned in the 'Haying Room' and receiving '2 bills', indicating their labor and Thistlewood's control over them."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11872825.pdf_51"
+  }
+]

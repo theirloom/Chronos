@@ -1,0 +1,87 @@
+[
+  {
+    "transcription_verbatim": "Monday March 9th: 1767. X Run off a time At one.\nKnocked out Sugr. & Flonders Sifting up, Wh: I had 9 load, & Mr. Wooded drove.\n+ In ye: Morning got down & I. broken Side Mould. X m? Chamber Jinny in ye: Field.\nV.M. one hout of Mr: Cooks, Sift & Son? Mortimer at work here.\n\n+ Cutting Copper wood, on the Side Age Ridge, where we fall before.\n* In Dr. Aturche, Minne, Malia, Silvia &r.\n\nMy Ingram at Dr. Dunn &t. Cumberland &r.\n* My Child & Jane & Di: exsept Thabe, whom I have took from Old Sarah.\nand that in ye: Atthorpe again, as She has a Surprising bad Sore again\neltho it was almost well, When I let her go out of the Atthorpe to\nOld Sarah. Made Judior also one to ye: Atthorpe, & hey, ye door locked.\nGive a letter from Mr. Edward Leicester, with 5 Nigroes he Put\nhere to work. X Hoor # Mr. C. Coggages, Nigroes at work here.\nV.M. Mr: Cope here: he rode to Mr. Shaker to dine, took al Swood with him.\nMy Cookah has burnt her Child, Come V.M. Sent for her home from Dr. Dunn.\nI allowed to Mr. Shaker to dine home with Mr. Swelly grow.\nTooker loat of ye: Valley Hoog, 2 hhd: of Molasses,\nganging 109: 3:106. K 113: 3: 110. 1716 gold: Mr: Sigard Patt ever.\n67",
+    "transcription_normalized": "Monday, March 9th, 1767. An enslaved person ran off for a time at one o'clock.\nKnocked out sugar and flinders, sifting up, of which I had 9 loads, and Mr. Wooded drove.\nIn the morning, got down and I. broken side mould. My chamber maid Jinny is in the field.\nVery much, one hour of Mr. Cooks, Sift and Son Mortimer at work here.\n\nCutting copper wood on the Side Age Ridge, where we fell before.\nIn the Atthorpe, Minne, Malia, Silvia, etc.\n\nMy enslaved person Ingram is at Dr. Dunn's, etc., Cumberland, etc.\nMy child, Jane, and Di, except Thabe, whom I have taken from Old Sarah.\nAnd that in the Atthorpe again, as she has a surprisingly bad sore again,\nalthough it was almost well when I let her go out of the Atthorpe to\nOld Sarah. Made Judith also go to the Atthorpe, and hey, the door locked.\nReceived a letter from Mr. Edward Leicester, with 5 Negroes he put\nhere to work. Mr. C. Coggages' Negroes are at work here.\nVery much, Mr. Cope here; he rode to Mr. Shaker's to dine, took all the wood with him.\nMy enslaved woman Cookah has burnt her child. Come very much. Sent for her home from Dr. Dunn's.\nI allowed Mr. Shaker to dine at home with Mr. Swellygrow.\nTook a load of the Valley Hoog, 2 hogsheads of molasses,\ngauging 109:3:106. K 113:3:110. 1716 gold. Mr. Sigard Patt, ever.",
+    "people": {
+      "enslaved_people": [
+        "Jinny",
+        "Minne",
+        "Malia",
+        "Silvia",
+        "Ingram",
+        "My Child",
+        "Jane",
+        "Di",
+        "Thabe",
+        "Judior",
+        "5 Nigroes (from Mr. Edward Leicester)",
+        "Mr. C. Coggages' Nigroes",
+        "Cookah",
+        "Cookah's Child"
+      ],
+      "white_overseers_owners": [
+        "Mr. Wooded",
+        "Mr. Cooks",
+        "Mortimer",
+        "Dr. Dunn",
+        "Mr. Edward Leicester",
+        "Mr. C. Coggages",
+        "Mr. Cope",
+        "Mr. Shaker",
+        "Mr. Swelly grow",
+        "Mr. Sigard Patt"
+      ],
+      "family": [
+        "My Child"
+      ],
+      "other": [
+        "Old Sarah"
+      ]
+    },
+    "geography": [
+      "Side Age Ridge",
+      "Atthorpe",
+      "Cumberland",
+      "Valley Hoog"
+    ],
+    "economy": {
+      "goods_and_transactions": [
+        "9 load (of sugar & flinders)",
+        "5 Nigroes he Put here to work (labor)",
+        "2 hhd: of Molasses"
+      ],
+      "prices_and_values": [
+        "1716 gold"
+      ],
+      "measurements": [
+        "ganging 109: 3:106",
+        "K 113: 3: 110"
+      ]
+    },
+    "weather": null,
+    "punishment": [
+      "Made Judior also one to ye: Atthorpe, & hey, ye door locked."
+    ],
+    "slavery": [
+      "X Run off a time At one.",
+      "m? Chamber Jinny in ye: Field.",
+      "In Dr. Aturche, Minne, Malia, Silvia &r.",
+      "My Ingram at Dr. Dunn &t. Cumberland &r.",
+      "My Child & Jane & Di: exsept Thabe, whom I have took from Old Sarah.",
+      "Thabe has a Surprising bad Sore again eltho it was almost well, When I let her go out of the Atthorpe to Old Sarah.",
+      "Made Judior also one to ye: Atthorpe, & hey, ye door locked.",
+      "Give a letter from Mr. Edward Leicester, with 5 Nigroes he Put here to work.",
+      "Mr. C. Coggages, Nigroes at work here.",
+      "My Cookah has burnt her Child, Come V.M. Sent for her home from Dr. Dunn."
+    ],
+    "sex_and_sexuality": [
+      "My Child (implies a sexual relationship between Thistlewood and an enslaved woman)"
+    ],
+    "family_matters": [
+      "My Child"
+    ],
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11864865.pdf_22"
+  }
+]

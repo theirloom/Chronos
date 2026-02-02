@@ -1,0 +1,56 @@
+[
+  {
+    "transcription_verbatim": "Wednesday December 10: 1766. * Flonders & Co:\nDavis and Shapper D: to B: Chamber Junr D:\nWhite & Cabenna made 8 Din Foster. At Night Com: Phil:\nHad 3 Loads of Lime did home from ye: Malatte ground.\nCutting Nails, &c. for repairing the Pennis: and had toth, ght:\n* Finished, &c. Nailing down the Board, in my Hall Floor.\nat ye: Din\nx my Horse at ye: Din, or yesterday.\nWent in Hayward Some little after Big Tom, & returned home\nThe Female Quixote. Sent me the Musical Works of Mr: Mad: 38th:\n129110\nin ye: Evening Shot a grey Duck, & a Swan in the ye: Pond.\nMr: W: West to the Vine, thence to Sowonna Ja Mar Called at\nMr: Hayward's, in the Evening rode home.\nFor 3 yards of black Ribbon 6 ditts.\nHad a Bill from D: Jones Wedderburn, by Jaunna. 300\nMr: Allenton Parkinson, & his Holley, Sappia, & Holly, & kept in ye:",
+    "transcription_normalized": "Wednesday, December 10, 1766. Flonders & Company.\nDavis and Shapper Debtor to B. Chamber Junior Debtor.\nWhite and Cabenna made 8 [dinners/days work for] Foster. At night, Company [with] Philip.\nHad 3 loads of lime brought home from the Malatte ground.\nCutting nails, etc., for repairing the Pennis [a structure or enclosure]. And had [unclear: toth, ght:].\nFinished, etc., nailing down the board in my hall floor.\nAt the dinner.\n[Fed/Exercised] my horse at the dinner, or yesterday.\nWent to Hayward, some little after Big Tom, and returned home.\n[Received] 'The Female Quixote'. Sent me the musical works of Mr. Mad[dison/Madox?], 38th [volume/page].\n[Number: 129110]\nIn the evening, shot a grey duck and a swan in the pond.\nMr. W. West went to The Vine, thence to Savanna-la-Mar. Called at\nMr. Hayward's, in the evening rode home.\nFor 3 yards of black ribbon, 6 pence/shillings.\nHad a bill from Doctor Jones Wedderburn, by Jaunna. [Amount:] 300.\nMr. Allenton Parkinson, and his [enslaved people] Holley, Sappia, and Holly, and kept in the [unclear/incomplete].",
+    "people": {
+      "enslaved_people": [
+        "White",
+        "Cabenna",
+        "Big Tom",
+        "Jaunna",
+        "Holley",
+        "Sappia",
+        "Holly"
+      ],
+      "white_overseers_owners": [
+        "Davis",
+        "Shapper",
+        "B. Chamber Junr",
+        "Foster",
+        "Phil",
+        "Mr. Mad",
+        "Mr. W. West",
+        "Mr. Hayward",
+        "D. Jones Wedderburn",
+        "Mr. Allenton Parkinson"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Malatte ground",
+      "Hayward",
+      "The Vine",
+      "Sowonna Ja Mar (Savanna-la-Mar)",
+      "Mr. Hayward's"
+    ],
+    "economy": [
+      "Flonders & Co (Company mentioned)",
+      "Davis and Shapper D: to B: Chamber Junr D: (Debt/transaction)",
+      "For 3 yards of black Ribbon 6 ditts (Purchase, price)",
+      "Had a Bill from D: Jones Wedderburn, by Jaunna. 300 (Financial transaction, bill, amount)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "White & Cabenna made 8 Din Foster (Labor of enslaved people)",
+      "Went in Hayward Some little after Big Tom (Movement of an enslaved person)",
+      "Had a Bill from D: Jones Wedderburn, by Jaunna (Enslaved person delivering a bill)",
+      "Mr: Allenton Parkinson, & his Holley, Sappia, & Holly (Ownership of enslaved people)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_12016953.pdf_97"
+  }
+]

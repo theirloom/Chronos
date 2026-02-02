@@ -1,0 +1,65 @@
+[
+  {
+    "transcription_verbatim": "Tuesday 29: August 1795. X Lincoln D: X Dompey, Shabe, Maria\n& Patrick D:\nX gave out a foke of Sope 97: 10.\nAbout Noon me: a little hen M: Ale: Warden by Thos, With\n4 fine Egg Stout. Some Onions &c, 5 young Sate & Stout, &\n7 Cuttings of the african Sope: D.M. Stated them in my Garden.\n* Had head ache, Tooth ache, Feverish & not will by ffor, got\nno Sleep last Night to very Sathy.\nIn the Evening Chube Come home ill of the Fever & head ache.\n\nWednesday 30: X Lincoln D: X Dompey, Shabe, Maria, Patrick &\nChube had up: gave the fat to cook a Dose of Physick.\nFord found a little, And Shelter 2 bills of D.M. Stated they to be off to\nworh.\nWrote & Sent a little of the days Sate, to Mr: Charles Graham\nof Will Patrick Hall State, A: Jones!. Paid Postage, a bill.\n\nR: for Asparagus 2 bills. Wife & D: Indien hale & Behove 2 D: = 12.06. Wife\ngave Mr: Hayward Mary Some Indien hale & Behove.\nMr: Homing returned Yougainville, Voyage, And that from to\n\n167",
+    "transcription_normalized": "Tuesday, August 29, 1795. The enslaved person Lincoln died. The enslaved people Dompey, Shabe, Maria, and Patrick died.\nI gave out a cake of soap weighing 97 pounds, 10 ounces.\nAbout noon, I received a small hen from Mr. Ale: Warden, delivered by Thomas. Along with\n4 fine eggplants. Some onions, etc., 5 young sate plants and stout plants, and\n7 cuttings of the African soap plant. I planted them in my garden.\nI had a headache, toothache, was feverish, and not well by far; I got\nno sleep last night, to my great discomfort.\nIn the evening, Chube came home ill with a fever and headache.\n\nWednesday, August 30. The enslaved person Lincoln died. The enslaved people Dompey, Shabe, Maria, Patrick, and\nChube had their bodies brought up. I gave the enslaved cook a dose of physic.\nFord found a little, and Shelter [found] 2 bills of daily matters. I stated that they were off to\nwork.\nI wrote and sent a little of the day's sate [produce] to Mr. Charles Graham\nof William Patrick Hall Estate, A. Jones! I paid postage, a bill.\n\nReceived for Asparagus 2 bills. My wife and daughter [received/sold] Indien hale and Behove, 2 units, for 12.06 [currency]. My wife\ngave Mr. Hayward Mary some Indien hale and Behove.\nMr. Homing returned [the book] \"Yougainville, Voyage,\" and that from [an unspecified source] to [an unspecified recipient].",
+    "people": {
+      "enslaved": [
+        "Lincoln",
+        "Dompey",
+        "Shabe",
+        "Maria",
+        "Patrick",
+        "Chube",
+        "the cook",
+        "Ford",
+        "Shelter"
+      ],
+      "white_overseers_owners": [
+        "Thomas Thistlewood",
+        "Mr. Ale: Warden",
+        "Thomas",
+        "Mr. Charles Graham",
+        "Mr. Hayward Mary",
+        "Mr. Homing"
+      ],
+      "family": [
+        "Wife",
+        "Daughter"
+      ]
+    },
+    "geography": [
+      "Garden (Thistlewood's)",
+      "William Patrick Hall Estate"
+    ],
+    "economy": [
+      "Gave out a cake of soap (97 lbs, 10 oz)",
+      "Received a hen",
+      "Received 4 fine eggplants",
+      "Received some onions",
+      "Received 5 young sate plants",
+      "Received 5 stout plants",
+      "Received 7 cuttings of African soap plant",
+      "Paid postage, a bill",
+      "Received for Asparagus 2 bills",
+      "Wife and daughter transaction: Indien hale and Behove, 2 units, for 12.06 (currency)",
+      "Wife gave Mr. Hayward Mary some Indien hale and Behove"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Deaths of enslaved people (Lincoln, Dompey, Shabe, Maria, Patrick)",
+      "Illness of enslaved person (Chube)",
+      "Medical care for enslaved person (Chube given physic)",
+      "Enslaved people working (Ford and Shelter off to work)",
+      "Handling of deceased enslaved people ('Chube had their bodies brought up' - though Chube was ill, this phrase often refers to the deceased in Thistlewood's diaries, or could mean brought up for treatment/inspection)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": [
+      "Wife mentioned in a transaction and giving an item",
+      "Daughter mentioned in a transaction"
+    ],
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11872825.pdf_57"
+  }
+]

@@ -1,0 +1,159 @@
+[
+  {
+    "transcription_verbatim": "Saturday, January 24th 1794. x My. D.\n+ Mr. Wilson. D: Cope, & Jo. Williams. Breakfasted with me, then\nWent to Thd: Cubitts, John Jos. & Co: - by his bay\na hee Lamb (bought) ** for Night am Whitting?\nThe Comet this Coming above the Moon, So She Lyte\nx is I suppose it in Pisces at the beginning of her Lyte.\n\nSunday 25th x For Montanez, 6 bits.\n+ Began to Wear Shoes (finished) & in treatd Mr. I. Goodinelly.\n+ I recd: my Watch from Mr. George Allan at Montego bay\nby the hand of Mr. Barker, Lewis Warburton, & I paid him\n20/ for Coming her.\n+ Recd: from Mr. Ino: Munro Junr: \u00a313.6.3. by Mr. John\nWedderburn, of sic, for Negroes labour performed at\nMount Forgah Estate, last year, by Mr. Haywood & Co:\n\n17.\n\nRecd. a Letter from John Tharp, Esqr. dated 11th. Instt.\nRode to the Bay, & rowed in Mr. Hayward's Highin. &c.\nRecd. for bingelean Wages 14 bits.\nSmoked from the Marsh, intercepted a sight of ye: Comet, this Eveng.\nDined at Mr. Robertson's, and in the Evening rowed home.\nat Dinner, Mr. James Robertson, Mr. Lewis Robertson, Colby\nLewis Robertson, (Colby Robertson, Junr.) Mr. Dodd, Mr. Hofedens,\nMr. Thompson, Mr. Gordon, myself, &c. &c. &c.\nMonday 26th. X Pompey, Watchman. Dick, &c. &c. &c.\nNegroes weeding Hide Garden. X For Manad, a bit.\nRecd. for found Guans 5 bits. 89 bits. X a the found dropt.\nMr. Hayward, Negroes began to Cut Logwood, in Kirkys botton.\nDinn/40 of them, Mr. Robertson is to feed it down, and them\nWe halve it. I Breakfasted at Mr. Robertson's.\nD.M. Mr. Simpson rode over, & staid a while.\n\n18",
+    "transcription_normalized": "Saturday, January 24th, 1794. My Diary.\nMr. Wilson, D. Cope, and Jo. Williams breakfasted with me, then went to Thomas Cubitt's, John Joseph & Company. By his bay, a male lamb (bought) for night, I am whitting?\nThe comet is coming above the moon, so she light. I suppose it is in Pisces at the beginning of her light.\n\nSunday 25th. For Montanez, 6 bits.\nBegan to wear shoes (finished) and entertained Mr. I. Goodinelly.\nI received my watch from Mr. George Allan at Montego Bay by the hand of Mr. Barker, Lewis Warburton, and I paid him 20 shillings for coming here.\nReceived from Mr. John Munro Junior \u00a313 6 shillings 3 pence by Mr. John Wedderburn, of [sic], for Negroes' labor performed at Mount Forgah Estate last year by Mr. Haywood & Company.\n\nReceived a letter from John Tharp, Esquire, dated 11th instant.\nRode to the Bay and rowed in Mr. Hayward's gig, etc.\nReceived for bingelean wages 14 bits.\nSmoked from the Marsh, intercepted a sight of the comet this evening.\nDined at Mr. Robertson's, and in the evening rowed home.\nAt dinner: Mr. James Robertson, Mr. Lewis Robertson, Colby Lewis Robertson (Colby Robertson, Junior), Mr. Dodd, Mr. Hofedens, Mr. Thompson, Mr. Gordon, myself, etc.\nMonday 26th. Pompey, watchman. Dick, etc.\nNegroes weeding Hide Garden. For Manad, a bit.\nReceived for found Guans 5 bits. 89 bits. A found item dropped.\nMr. Hayward's Negroes began to cut logwood in Kirkys Bottom.\nDinner for 40 of them. Mr. Robertson is to feed them, and we will halve the proceeds. I breakfasted at Mr. Robertson's.\nD.M. Mr. Simpson rode over and stayed a while.",
+    "people": [
+      {
+        "name": "Thomas Thistlewood",
+        "role": "owner/diarist"
+      },
+      {
+        "name": "Mr. Wilson",
+        "role": "white overseer/owner/associate"
+      },
+      {
+        "name": "D. Cope",
+        "role": "white overseer/owner/associate"
+      },
+      {
+        "name": "Jo. Williams",
+        "role": "white overseer/owner/associate"
+      },
+      {
+        "name": "Thomas Cubitt",
+        "role": "white overseer/owner/associate"
+      },
+      {
+        "name": "John Joseph",
+        "role": "white overseer/owner/associate"
+      },
+      {
+        "name": "Montanez",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Mr. I. Goodinelly",
+        "role": "white overseer/owner/associate"
+      },
+      {
+        "name": "Mr. George Allan",
+        "role": "white overseer/owner/associate"
+      },
+      {
+        "name": "Mr. Barker",
+        "role": "white overseer/owner/associate"
+      },
+      {
+        "name": "Lewis Warburton",
+        "role": "white overseer/owner/associate"
+      },
+      {
+        "name": "Mr. John Munro Junior",
+        "role": "white overseer/owner/associate"
+      },
+      {
+        "name": "Mr. John Wedderburn",
+        "role": "white overseer/owner/associate"
+      },
+      {
+        "name": "Mr. Haywood/Hayward",
+        "role": "white overseer/owner/associate"
+      },
+      {
+        "name": "John Tharp, Esquire",
+        "role": "white overseer/owner/associate"
+      },
+      {
+        "name": "Mr. Robertson",
+        "role": "white overseer/owner/associate"
+      },
+      {
+        "name": "Mr. James Robertson",
+        "role": "white overseer/owner/associate"
+      },
+      {
+        "name": "Mr. Lewis Robertson",
+        "role": "white overseer/owner/associate"
+      },
+      {
+        "name": "Colby Lewis Robertson",
+        "role": "white overseer/owner/associate"
+      },
+      {
+        "name": "Colby Robertson, Junior",
+        "role": "white overseer/owner/associate"
+      },
+      {
+        "name": "Mr. Dodd",
+        "role": "white overseer/owner/associate"
+      },
+      {
+        "name": "Mr. Hofedens",
+        "role": "white overseer/owner/associate"
+      },
+      {
+        "name": "Mr. Thompson",
+        "role": "white overseer/owner/associate"
+      },
+      {
+        "name": "Mr. Gordon",
+        "role": "white overseer/owner/associate"
+      },
+      {
+        "name": "Pompey",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Dick",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Manad",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Mr. Simpson",
+        "role": "white overseer/owner/associate"
+      }
+    ],
+    "geography": [
+      "Montego Bay",
+      "Mount Forgah Estate",
+      "The Bay",
+      "The Marsh",
+      "Hide Garden",
+      "Kirkys Bottom"
+    ],
+    "economy": [
+      "Bought a male lamb",
+      "Paid Montanez 6 bits",
+      "Paid 20 shillings for watch delivery",
+      "Received \u00a313 6s 3d for Negroes' labor at Mount Forgah Estate",
+      "Received 14 bits for bingelean wages",
+      "Paid Manad a bit",
+      "Received 5 bits for found Guans",
+      "89 bits (transaction/total)",
+      "Negroes began to cut logwood (economic activity)",
+      "Economic arrangement to halve proceeds/costs with Mr. Robertson for logwood"
+    ],
+    "weather": [
+      "Observation of a comet coming above the moon, supposed to be in Pisces"
+    ],
+    "punishment": null,
+    "slavery": [
+      "Negroes' labor performed at Mount Forgah Estate",
+      "Pompey, Watchman (enslaved person's role)",
+      "Dick (enslaved person)",
+      "Negroes weeding Hide Garden (enslaved labor)",
+      "Mr. Hayward's Negroes began to cut logwood in Kirkys Bottom (enslaved labor)",
+      "Dinner for 40 of them (referring to enslaved people)",
+      "Montanez (enslaved person, paid 6 bits)",
+      "Manad (enslaved person, paid a bit)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_12045829.pdf_6"
+  }
+]

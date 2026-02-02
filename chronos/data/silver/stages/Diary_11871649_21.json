@@ -1,0 +1,59 @@
+[
+  {
+    "transcription_verbatim": "PM: & Nett a Cuba Fide in y. Great Pond.\nhad Come Topper, & brought home for you make\nMonday 30: Ifilling low Wine at hell, Blow in y.\nMore Nett about AM. filled 5 Times with Sugar.\n22 Cellest in Ind. house Coe Price: bM. 29.\nRid: a Letter from Mr: Wm. Mould, by Mulato Tom\nCoyhorn from Mr: by Joe Mor: & Thade\ngeentre George Child and Diddy here\nWrote to Mr: Dorrell relating getting Patten in\nStipe mill, and ground off y. Lemon Cost, grinding Sugar\nMonday 86 Potts of Sugar into y. Cistens house\nChilt River Negroes here as before, except Doshey who\nis in glorious room\nImor by Letter yt: but 80 Boles off Cocoa done: at S. River\nond am Im. I but 81 Ifilling working, how I Cant imagine\nA Cistren unplog'd or usefull. revi: home 5 Good Copper hose\nIny. round on. Thatford. Mr: Jinnison, and Colin Coys for sell\nOverfear Child on.\nConvey Crowe from Chilt River revi: by her 5 times &\n2 Puncheons. & 6 getting punch & 2 from Mr: Mould.\nTuesday May 1: 1753. exomind and Tried all y. Coe\nMore after y. Bole off Cocoa Made very little out\nWrote to Mr: Dorrell & that by her Mr: Phillips 5 times,\nSugar, and then Compleat; also wrote to Mr: Robert Morrice.",
+    "transcription_normalized": "PM: And netted a Cuba fish in the Great Pond. Had Come Topper, and brought home for you to make. Monday 30: Filling low wine at hell, blow in the more net about AM. Filled 5 times with sugar. 22 Celeste in the Indian house. Coe Price: bM. 29. Received a letter from Mr. William Mould, by Mulatto Tom. Coyhorn from Mr. by Joe Mor: and Thade. George Child and Diddy here. Wrote to Mr. Dorrell relating to getting Patten in Stripe mill, and ground off the lemon cost, grinding sugar. Monday: 86 pots of sugar into the cistern house. Chilt River Negroes here as before, except Doshey who is in glorious room. I am informed by letter that but 80 bales of cocoa are done at S. River. And I am informed that but 81 are filling/working, how I cannot imagine. A cistern unplugged or useful. Received home 5 good copper hoses. In the round on Thatford. Mr. Jinnison, and Colin Coys for sale. Overseer Child on. Conveyed Crowe from Chilt River. Received by her 5 times and 2 puncheons. And 6 getting punch and 2 from Mr. Mould. Tuesday May 1, 1753. Examined and tried all the Coe. More after the bale of cocoa. Made very little out. Wrote to Mr. Dorrell and that by her Mr. Phillips 5 times, sugar, and then complete; also wrote to Mr. Robert Morrice.",
+    "people": {
+      "enslaved": [
+        "Mulato Tom",
+        "Joe Mor",
+        "Thade",
+        "Doshey",
+        "Chilt River Negroes",
+        "Crowe"
+      ],
+      "white_overseers_owners": [
+        "Mr: Wm. Mould",
+        "George Child",
+        "Mr: Dorrell",
+        "Mr: Jinnison",
+        "Colin Coys",
+        "Mr: Phillips",
+        "Mr: Robert Morrice"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Great Pond",
+      "Ind. house",
+      "Stipe mill",
+      "Cistens house",
+      "Chilt River",
+      "S. River",
+      "Thatford"
+    ],
+    "economy": {
+      "goods": [
+        "Cuba Fide",
+        "low Wine",
+        "Sugar",
+        "Cellest",
+        "Cocoa",
+        "Copper hose",
+        "Puncheons",
+        "punch"
+      ],
+      "transactions": "Filled 5 Times with Sugar; 22 Cellest; 86 Potts of Sugar into the Cistens house; 80 Boles off Cocoa done; 81 Ifilling working (cocoa); Received home 5 Good Copper hose; Received 5 times and 2 Puncheons by Crowe; 6 getting punch and 2 from Mr: Mould.",
+      "prices": null,
+      "debts": null,
+      "wagers": null
+    },
+    "weather": null,
+    "punishment": null,
+    "slavery": "Mentions enslaved individuals Mulato Tom, Joe Mor, Thade, Doshey, Chilt River Negroes, and Crowe. Notes on labor include 'Chilt River Negroes here as before', '80 Boles off Cocoa done', and '81 Ifilling working'. Doshey is noted as 'in glorious room', which could imply illness, confinement, or a specific work assignment.",
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11871649.pdf_21"
+  }
+]

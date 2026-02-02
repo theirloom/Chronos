@@ -1,0 +1,58 @@
+[
+  {
+    "transcription_verbatim": "Sunday March 24th 1792. X Killed a young Ewe.\nA.M. Rode to Savanna, Ja. Moor, dined in Haywood, D. Sig: & afternoon.\nDined at Mr. Wilsons, with Rain & in Mitchells.\n\nFor Linen, 2 bits. X For 100 Owtmeal 12 bits, & for Ducess Fingers\na bit.\n* In the Evening find my Eyes inflamed, feel bad, & not well.\nMonday 25th. X (odie) & young Bathman. X Dick Hiffing.\nNegroes getting Wood for the Lime Kiln, &c.\n\n+ Gave Lincoln, a blue box, & Ferebee, a New Gilt.\n\nV Mr. Turner, & Negroes facing Stone, he got home from\nof his Guard to Jimmey. D.M. Morton temporary (coming)\n& attending him.\n\nV Mr. London, & 3 hands.\n\nSally Wanting this Morning, Sent Jimmey to look for her.\nMr. Jimison Come over in the Evening, & I had a good While.\nTuesday 26th. X Negroes about the Lime Kiln, & hands attending the\nMasons; Jimmey out looking Sally: Came home without her.\n57",
+    "transcription_normalized": "Sunday, March 24th, 1792. Killed a young ewe.\nIn the morning, rode to Savanna. James Moor dined in Haywood. D. Sig: and afternoon.\nDined at Mr. Wilson's, with rain, and in Mitchell's.\n\nFor linen, 2 bits. For 100 [pounds of] oatmeal, 12 bits, and for Duchess Fingers [a type of biscuit or sweet], a bit.\nIn the evening, I find my eyes inflamed, feel bad, and not well.\nMonday, 25th. (Odie) and young Bathman. Dick Hiffing.\nNegroes are getting wood for the lime kiln, etc.\n\nGave Lincoln a blue box, and Ferebee a new gilt [item].\n\nMr. Turner and Negroes facing stone. He got home from his guard to Jimmey. D.M. Morton temporarily coming and attending him.\n\nMr. London and 3 hands.\n\nSally was missing this morning. Sent Jimmey to look for her.\nMr. Jimison came over in the evening, and I had a good while [conversation/time].\nTuesday, 26th. Negroes are about the lime kiln, and hands attending the Masons. Jimmey is out looking for Sally. He came home without her.",
+    "people": {
+      "enslaved_people": [
+        "Lincoln",
+        "Ferebee",
+        "Jimmey",
+        "Sally",
+        "(odie)",
+        "young Bathman",
+        "Dick Hiffing",
+        "Negroes",
+        "hands"
+      ],
+      "white_overseers_owners": [
+        "Ja. Moor",
+        "Mr. Wilson",
+        "Mr. Turner",
+        "D.M. Morton",
+        "Mr. London",
+        "Mr. Jimison",
+        "Masons"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Savanna",
+      "Haywood",
+      "Mitchells",
+      "Lime Kiln"
+    ],
+    "economy": [
+      "Linen, 2 bits",
+      "100 Owtmeal, 12 bits",
+      "Ducess Fingers, a bit"
+    ],
+    "weather": [
+      "Rain"
+    ],
+    "punishment": null,
+    "slavery": [
+      "Enslaved people ('Negroes' and 'hands') were tasked with getting wood for the lime kiln.",
+      "Gifts were given to enslaved individuals Lincoln (a blue box) and Ferebee (a new gilt item).",
+      "Enslaved people ('Negroes') were involved in 'facing Stone' with Mr. Turner.",
+      "Mr. London was accompanied by '3 hands' (likely enslaved laborers).",
+      "Sally, an enslaved woman, was 'Wanting' (missing) and Jimmey, another enslaved person, was sent to look for her.",
+      "Enslaved people ('Negroes' and 'hands') were working at the lime kiln and attending masons.",
+      "Jimmey continued searching for Sally but returned without her, indicating her continued absence."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_12030322.pdf_19"
+  }
+]

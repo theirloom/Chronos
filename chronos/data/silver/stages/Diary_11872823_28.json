@@ -1,0 +1,71 @@
+[
+  {
+    "transcription_verbatim": "Sunday, May 1: 1774. I. Servid my Negroes, 26 billo. on\n* Sent Negroe Maria, 12 billo to assist her, & for Cattle &\nMoney for her Child for the Small Pox. Two dozen shoo'd, one\n& a half, the other half shoo'd.\nMonday 2: Stay as usual, fishing, &c. Whaber at home not\nWille. & Frank of Oli. your as before. I. Did at home long Sunday,\n+ 91. News of Cookbak yet n 13 Negroes at Newcastle State.\nI. Had Hokes & Pauly out, against Oli: Youngwins, at Oli: bottom of\nthe Hurch free ground, to hug the Cattle out if possible.\n* Write to Mr: Francis Scott, by Domfil, to give to I. Ivare of m. Dolson.\n* I. M. Com Cobatinca / Sugitut in Blue Room, & gave di: 2 billo.\nI. Had: a Hole from Mr: Alex: Worker, & Anton Old Flower Good,\n& I. billo to him for\nI. Had a Wattled Geilld. For Guard, a bill.\nI. for Lima beans, 4 billo. Sugar beans 2. I: Asparagus, 4. I: = 430 billo.\nI. Josh ne. by the Inny's Boat, on ye: 9th. of March Port.\non Account of the Voyages undertaken by Order of his Sacred Majesty,\nfor Making Discoveries in the Southern Hemisphere, &c. by John\nHawkesworth, L.L.D. in 3 Vol: Ato Illustrated with Cutts, Charts & Maps.\nLondon 1773. \u00a33:12.",
+    "transcription_normalized": "Sunday, May 1: 1774. I served my Negroes, 26 bills.\nSent Negro Maria, 12 bills to assist her, and for cattle and money for her child for the smallpox. Two dozen shod, one and a half, the other half shod.\nMonday 2: Stayed as usual, fishing, etc. Whaber at home, not Wille. And Frank of Oli. your as before. I did at home long Sunday.\nNews of Cookbak yet and 13 Negroes at Newcastle Estate.\nI had Hokes and Pauly out, against Oli. Youngwins, at Oli. bottom of the Church free ground, to hug the cattle out if possible.\nWrote to Mr. Francis Scott, by Domfil, to give to I. Ivare of Mr. Dolson.\nI. M. Com Cobatinca / Sugitut in Blue Room, and gave them 2 bills.\nI had a note from Mr. Alex. Worker, and Anton Old Flower Good, and 1 bill to him for.\nI had a wattled field. For guard, a bill.\nI for Lima beans, 4 bills. Sugar beans 2. I: Asparagus, 4. I: = 430 bills.\nI. Josh, Negro, by the Inny's Boat, on the 9th of March Port.\nOn account of \"The Voyages undertaken by Order of His Sacred Majesty, for Making Discoveries in the Southern Hemisphere, etc.\" by John Hawkesworth, L.L.D. in 3 Volumes, quarto, illustrated with cuts, charts, and maps. London 1773. \u00a33:12.",
+    "people": {
+      "enslaved": [
+        "Maria",
+        "Wille",
+        "Frank",
+        "Cookbak",
+        "Hokes",
+        "Pauly",
+        "Domfil",
+        "Josh"
+      ],
+      "white_overseers_owners": [
+        "Oli. Youngwins",
+        "Mr. Francis Scott",
+        "I. Ivare",
+        "Mr. Dolson",
+        "Mr. Alex. Worker",
+        "Anton Old Flower Good"
+      ],
+      "family": [],
+      "other": [
+        "Whaber",
+        "Inny",
+        "I. M. Com Cobatinca / Sugitut"
+      ]
+    },
+    "geography": [
+      "Newcastle Estate",
+      "Oli. bottom of the Church free ground",
+      "Blue Room",
+      "March Port"
+    ],
+    "economy": [
+      "26 bills (servicing Negroes)",
+      "12 bills (Maria's assistance)",
+      "Money for her child for the smallpox",
+      "Two dozen shod (work done)",
+      "2 bills (given to Cobatinca/Sugitut)",
+      "1 bill (given to Anton Old Flower Good)",
+      "4 bills (Lima beans)",
+      "2 bills (Sugar beans)",
+      "4 bills (Asparagus)",
+      "430 bills (total sum)",
+      "\u00a33:12 (price of book)",
+      "Cattle (mentioned in transaction)",
+      "Wattled field (property)",
+      "Guard, a bill (payment for guard duty)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Management of enslaved labor (served my Negroes)",
+      "Deployment of enslaved labor (Sent Negro Maria to assist)",
+      "Economic value of enslaved labor (12 bills for Maria's assistance)",
+      "Care for enslaved child (Money for her child for the smallpox)",
+      "Mention of enslaved population on another estate (13 Negroes at Newcastle Estate)",
+      "Deployment of enslaved labor (Hokes and Pauly out to hug cattle)",
+      "Use of enslaved person as messenger (Domfil)",
+      "Enslaved person mentioned in travel context (Josh, Negro, by the Inny's Boat)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11872823.pdf_28"
+  }
+]

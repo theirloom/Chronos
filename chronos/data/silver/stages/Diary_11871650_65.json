@@ -1,0 +1,59 @@
+[
+  {
+    "transcription_verbatim": "p. 191\n\nMr. Hristie Vorser with me. He has agreed to Stay with\nHer two years & a half longer, When he intends to leave ye. Island.\n* Plate of Coloured Birds: June 1752.\nx good Thillock a Still:\nReturned Mr. Grogg his Magazine, he lent me another, & a\nDescription of ye. gardens of Lord Hilsborough, at How.\n\nTuesday 23: Four loads of Dung Carried out. Employed Holing &c.\nJs. Mr. Cutting Cond. in ye. Pimento, Fore Cone &c: and Bad Mulch\nCorrying Cone to ye. Close we have Sold.\n\nRecd: a Letter of yesterday date from Mr: Cope, (by Mulatto Tom)\none y. Alligator. Their Horses Which I planted behind ye. Coachroom.\n\nWrote to Mr:? Gave boy Humphrey, and recd: Peach for W.C.\na Bottle of Red wine, a Bottle of Dry Mountain, 12. White Kittles\nand a Bottle of Chush. I also recd: a letter from Mr: Cope.\nMr. Price Dined with me. xx At Night Com Thillock.\n\nSaturday 24th: x Sent Negro Jenny to Cattle River, to Stay\ntill She has laid in.\nWrote to Mr. Dawson by Port Royal. and recd: Some fine\nTurtle: and 9: Eggs.\n\n191",
+    "transcription_normalized": "Mr. Hristie Vorser with me. He has agreed to stay with her two years and a half longer, when he intends to leave the island.\nPlate of Coloured Birds: June 1752.\nGood Thillock a still:\nReturned Mr. Grogg his magazine; he lent me another, and a description of the gardens of Lord Hillsborough, at How.\n\nTuesday 23: Four loads of dung carried out. Employed holing etc.\nJames Mr. Cutting conducted in the Pimento, Fore Cone etc: and Bad Mulch carrying cone to the close we have sold.\n\nReceived a letter of yesterday's date from Mr. Cope, (by Mulatto Tom) one the Alligator. Their horses which I planted behind the coachroom.\n\nWrote to Mr. [unclear name]. Gave boy Humphrey, and received Peach for W.C. a bottle of red wine, a bottle of dry Mountain, 12 white kettles, and a bottle of Chush. I also received a letter from Mr. Cope.\nMr. Price dined with me. At night, came Thillock.\n\nSaturday 24th: Sent Negro Jenny to Cattle River, to stay till she has laid in.\nWrote to Mr. Dawson by Port Royal, and received some fine turtle and 9 eggs.",
+    "people": {
+      "enslaved_people": [
+        "Thillock",
+        "Js. (James)",
+        "Mulatto Tom",
+        "Humphrey (boy)",
+        "Peach",
+        "Negro Jenny"
+      ],
+      "white_overseers_owners": [
+        "Mr. Hristie Vorser",
+        "Mr. Grogg",
+        "Mr. Cutting",
+        "Mr. Cope",
+        "Mr. Price",
+        "Mr. Dawson"
+      ],
+      "family": [],
+      "other": [
+        "Lord Hilsborough"
+      ]
+    },
+    "geography": [
+      "Island (Jamaica, implied)",
+      "How",
+      "Pimento",
+      "Fore Cone",
+      "Close",
+      "Alligator",
+      "Coachroom",
+      "Cattle River",
+      "Port Royal"
+    ],
+    "economy": [
+      "Labor agreement (Mr. Hristie Vorser to stay 2.5 years)",
+      "Sale of land (Close we have Sold)",
+      "Goods received/traded (Magazine, Plate of Coloured Birds, Still, Red wine, Dry Mountain, White Kittles, Chush, Turtle, Eggs)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Enslaved individuals mentioned by name (Thillock, James, Mulatto Tom, Humphrey, Peach, Negro Jenny)",
+      "Tasks performed by enslaved people (Holing, Corrying Cone)",
+      "Racial identification of enslaved people (Mulatto Tom, Negro Jenny)",
+      "Life events of enslaved people (Negro Jenny sent to 'lay in' - give birth/recover from childbirth)"
+    ],
+    "sex_and_sexuality": [
+      "Negro Jenny's 'laying in' implies pregnancy and childbirth."
+    ],
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11871650.pdf_65"
+  }
+]

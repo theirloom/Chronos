@@ -1,0 +1,234 @@
+[
+  {
+    "transcription_verbatim": "Saturday 20th: x gave my Physior today. Sent M. Coper Some Asparagus & Recd for Asparagus 2 bills= 6d. Took Sworn off ther M.g. (For Suard, a bill. Gave Waterford 2 bills, for finding Philobah, Phobe & Maria. M. E. Smith Curecharted billt one, & then We rode down to the other M. together. I dined with M. Hayward, in the Evening rode home. M. E. Smith Come Soon after. M. E. Saine Siatt Shoen, or Shings, Sent me by M. E. F. Filt. *A.M. M. Wright Called at my house after I was gone to the Hoy, left me Some of the Fath and D. of the Cinchona Corticina. Despately. *M. Kombye, Soup, John has Never been at Work Since She Went to D. and goes away without leave br. The o. of J. Vaste Condemned to be hanged by M. Mobley & Foro, to be unprisoned till July 8th: then Wollk to the Gallows at a Cats Fail, with the Common hangman after him, thro: Sav: to Mor & Pay as fine of \u00a350. for Stealing Stolen Timber from M. (Court not finished) Saturday 26th June 1777. Continued. X Que: a Holla Home John Wedderburn Yg: & Blue Castle Costs, brought me a Cash off Tom J. Beswicke, \u00a35:5:0 Costs. X gave Mr. Catman, & Kitty. Wrote to Mr. Wedderburn, Signed the Acct: &c? 157 3/4 Days Negroe Labour @ 1/10 1/2 .",
+    "transcription_normalized": "Saturday 20th: I gave my physician today. Sent Mr. Coper some asparagus and received for asparagus two bills, totaling sixpence. Took [someone] sworn off their morning guard. (For Suard, a bill. Gave Waterford two bills for finding Philobah, Phoebe, and Maria. Mr. E. Smith 'Curecharted' [secured/arranged] one bill, and then we rode down to the other meeting together. I dined with Mr. Hayward, in the evening rode home. Mr. E. Smith came soon after. Mr. E. Saine 'sent shoes or things', sent me by Mr. E. F. Filt. In the morning, Mr. Wright called at my house after I was gone to the Hoy, left me some of the 'fat and dregs' of the Cinchona Corticina. Desperately. Mr. Kombye, Soup, John has never been at work since she went to D. and goes away without leave, brother. One of J. Vaste's slaves was condemned to be hanged by Mr. Mobley and Foro, to be imprisoned until July 8th: then [he will] walk to the gallows at a 'cat's pace', with the common hangman after him, through Savanna-la-Mar and pay a fine of \u00a350 for stealing timber from Mr. [Court not finished]. Saturday 26th June 1777. Continued. I questioned a 'Holla Home' [person/place]. John Wedderburn, Junior, and Blue Castle Costs, brought me a cash payment from Tom J. Beswicke, \u00a35:5:0 for costs. I gave Mr. Catman and Kitty [something]. Wrote to Mr. Wedderburn, signed the account, etc. 157 and three-quarters days of Negro labor at 1 shilling, 10 and a half pence per day.",
+    "people": [
+      {
+        "name": "Physior",
+        "type": "white professional"
+      },
+      {
+        "name": "M. Coper",
+        "type": "white individual"
+      },
+      {
+        "name": "Suard",
+        "type": "white individual"
+      },
+      {
+        "name": "Waterford",
+        "type": "white individual"
+      },
+      {
+        "name": "Philobah",
+        "type": "enslaved person"
+      },
+      {
+        "name": "Phobe",
+        "type": "enslaved person"
+      },
+      {
+        "name": "Maria",
+        "type": "enslaved person"
+      },
+      {
+        "name": "M. E. Smith",
+        "type": "white individual"
+      },
+      {
+        "name": "M. Hayward",
+        "type": "white individual"
+      },
+      {
+        "name": "M. E. Saine",
+        "type": "white individual"
+      },
+      {
+        "name": "M. E. F. Filt",
+        "type": "white individual"
+      },
+      {
+        "name": "M. Wright",
+        "type": "white individual"
+      },
+      {
+        "name": "M. Kombye",
+        "type": "white individual"
+      },
+      {
+        "name": "Soup",
+        "type": "enslaved person"
+      },
+      {
+        "name": "John",
+        "type": "enslaved person"
+      },
+      {
+        "name": "J. Vaste",
+        "type": "white owner"
+      },
+      {
+        "name": "M. Mobley",
+        "type": "white official"
+      },
+      {
+        "name": "Foro",
+        "type": "white official"
+      },
+      {
+        "name": "Common hangman",
+        "type": "white professional"
+      },
+      {
+        "name": "John Wedderburn Yg:",
+        "type": "white individual"
+      },
+      {
+        "name": "Tom J. Beswicke",
+        "type": "white individual"
+      },
+      {
+        "name": "Mr. Catman",
+        "type": "white individual"
+      },
+      {
+        "name": "Kitty",
+        "type": "white individual"
+      },
+      {
+        "name": "Mr. Wedderburn",
+        "type": "white individual"
+      }
+    ],
+    "geography": [
+      "Hoy",
+      "D.",
+      "Gallows",
+      "Savanna-la-Mar",
+      "Blue Castle"
+    ],
+    "economy": [
+      "Received for Asparagus 2 bills = 6d",
+      "Bill for Suard",
+      "Gave Waterford 2 bills for finding Philobah, Phobe & Maria",
+      "Fine of \u00a350 for Stealing Stolen Timber",
+      "Cash payment from Tom J. Beswicke, \u00a35:5:0 Costs",
+      "157 3/4 Days Negroe Labour @ 1/10 1/2"
+    ],
+    "weather": null,
+    "punishment": [
+      "Condemned to be hanged",
+      "Imprisoned till July 8th",
+      "Walk to the Gallows",
+      "Pay a fine of \u00a350"
+    ],
+    "slavery": [
+      "Waterford paid for finding Philobah, Phobe & Maria (enslaved people)",
+      "Soup and John (enslaved people) absent from work and went away without leave",
+      "One of J. Vaste's slaves condemned to be hanged for stealing timber",
+      "157 3/4 Days Negroe Labour @ 1/10 1/2 (economic valuation of enslaved labor)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11872855.pdf_36"
+  },
+  {
+    "transcription_verbatim": "Thomas Thistlewood's diaries.",
+    "transcription_normalized": "Thomas Thistlewood's diaries.",
+    "people": [
+      {
+        "name": "Thomas Thistlewood",
+        "role": "owner"
+      }
+    ],
+    "geography": null,
+    "economy": null,
+    "weather": null,
+    "punishment": null,
+    "slavery": null,
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 1,
+    "entry_id": "Diary_11872855.pdf_36"
+  },
+  {
+    "transcription_verbatim": null,
+    "transcription_normalized": null,
+    "people": null,
+    "geography": null,
+    "economy": null,
+    "weather": null,
+    "punishment": null,
+    "slavery": null,
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 3,
+    "entry_id": "Diary_11872855.pdf_36"
+  },
+  {
+    "transcription_verbatim": "Belonging d. Trummond. Roll the drawing Will Hacked of the\nCinchona Coriblerena, and a state of the true Cinchona\nExamined them, & wrote bot Mr. Wright, returned them, twith\na few and Iscours. Sent one gaturday by mr. Scott, Suspect them\nto be a Species off the Erythrina. X gave the boy 2 bitts.\n\n* Shibbah & Shabe both very ill of the Fever, & gave them\n(both)\nMonday 30th * Gloria & Goggy, Joe & Pompey lame.\nShibbah & Shobe, Judith & Shibbah ill of ye Fever.\n\nNegroes employed Cleaning Pasture.\n\nFor Ground a bitt, & Glue 2 bitts. and Mr. D. Drinking for help\na Pound of Stock 32 bitts. Drownded & had a Quat. of\nUglys Calf died of a Sore Navel, &c.\n\nMr. Wells Called at 8m. (upon request to See Shibe: & buchforted\nwith one David him, Denton & Wells Gill \u00a3 5:9:6 & his own\nWill \u00a3 3:5:0 = \u00a3 12:6:6 had Quits:\n\nFranke & Jenny young Come to See Shibe: Franke went home at\nTurn out time, but Jenny young staid. give Shibe & Shobe\nhad &c.\n\nJohn not at work at ye. day.\nRecd. for Asperges 5 bitts = 64 bitts. that mr. Hayward about\n108",
+    "transcription_normalized": "Belonging to Dr. Drummond. Rolled the drawing of Will Hacked of the Cinchona Coriblerena, and a state of the true Cinchona. Examined them, and wrote to Mr. Wright, returned them, with a few and discourses. Sent one Saturday by Mr. Scott. Suspect them to be a species of the Erythrina. I gave the boy 2 bitts.\n\nMonday 30th: Shibbah and Shabe both very ill of the fever, and gave them (medicine to both). Gloria and Goggy, Joe and Pompey are lame. Shibbah and Shobe, Judith and Shibbah are ill of the fever.\n\nNegroes employed cleaning pasture.\n\nFor ground, a bitt, and glue, 2 bitts. And Mr. D. drinking for help, a pound of stock, 32 bitts. Drowned and had a quart of [something]. Ugly's calf died of a sore navel, etc.\n\nMr. Wells called at 8 AM (upon request to see Shibe) and breakfasted with one David. Him, Denton, and Wells Gill owed \u00a35:9:6, and his own Will owed \u00a33:5:0, totaling \u00a312:6:6. Accounts were settled.\n\nFranke and Jenny young came to see Shibe. Franke went home at turn-out time, but Jenny young stayed. Gave Shibe and Shobe [care/medicine] etc.\n\nJohn not at work that day.\nReceived for asparagus, 5 bitts (totaling 64 bitts). That Mr. Hayward about 108.",
+    "people": {
+      "enslaved_people": [
+        "Shibbah",
+        "Shabe",
+        "Gloria",
+        "Goggy",
+        "Joe",
+        "Pompey",
+        "Judith",
+        "Franke",
+        "Jenny young",
+        "John",
+        "Ugly"
+      ],
+      "white_overseers_owners": [
+        "Dr. Drummond",
+        "Will Hacked",
+        "Mr. Wright",
+        "Mr. Scott",
+        "Mr. D.",
+        "Mr. Wells",
+        "David",
+        "Denton",
+        "Wells Gill",
+        "Mr. Hayward"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Pasture"
+    ],
+    "economy": [
+      "gave the boy 2 bitts",
+      "For Ground a bitt",
+      "Glue 2 bitts",
+      "Mr. D. Drinking for help a Pound of Stock 32 bitts",
+      "Denton & Wells Gill \u00a3 5:9:6",
+      "his own Will \u00a3 3:5:0",
+      "\u00a3 12:6:6 had Quits",
+      "Recd. for Asperges 5 bitts = 64 bitts"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Shibbah & Shabe both very ill of the Fever",
+      "Gloria & Goggy, Joe & Pompey lame",
+      "Shibbah & Shobe, Judith & Shibbah ill of ye Fever",
+      "Negroes employed Cleaning Pasture",
+      "Uglys Calf died of a Sore Navel",
+      "Franke & Jenny young Come to See Shibe",
+      "Franke went home at Turn out time, but Jenny young staid",
+      "John not at work at ye. day"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 4,
+    "entry_id": "Diary_11872855.pdf_36"
+  }
+]

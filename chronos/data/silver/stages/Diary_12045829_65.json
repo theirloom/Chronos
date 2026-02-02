@@ -1,0 +1,78 @@
+[
+  {
+    "transcription_verbatim": null,
+    "transcription_normalized": null,
+    "people": null,
+    "geography": null,
+    "economy": null,
+    "weather": null,
+    "punishment": null,
+    "slavery": null,
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 2,
+    "entry_id": "Diary_12045829.pdf_65"
+  },
+  {
+    "transcription_verbatim": null,
+    "transcription_normalized": null,
+    "people": null,
+    "geography": null,
+    "economy": null,
+    "weather": null,
+    "punishment": null,
+    "slavery": null,
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 3,
+    "entry_id": "Diary_12045829.pdf_65"
+  },
+  {
+    "transcription_verbatim": "Sunday, December 5th: 1704. X For Provisions 2 bate\nX Corn to bits. X To after A bits.\n\nX.M. Rode to Imthwaite, and agued to give m. J. Jett\nTomlinson 20. J. for finding the Logwood\nm. Goodins home down to Comeron's, Rudroffe.\nReturned to m. Wilson & Don tone upon\nof the Matt.to mon About 11 A.M. Rode & Viewed\nafared he was in an unlawfull place, & Killed by\nhis own Defince. Jurat. Richd. Blake\nComon. m. James Johnston. m. John Thompson. m. David Turnbull.\nm. John Aype Junr. m. Henry Paddick. m. He. Wilson, &\nJurors and m. Ralph Wilson evidence.\nSaid to be a Song of Sangall Malcolms.\n\nMonday 6th X Audin & Tompson, Batelman. X Dick Juffing.\nDigging in New Gardine X Lamb totally fit, Jud.\nX gave out Cake of Hope J.H.\nPlanted Kidney Beans in the Gardin. Given me by m. Hile.\n195. X Sited & road off J.H.",
+    "transcription_normalized": "Sunday, December 5th, 1704. For provisions, two bits. Corn to bits. To after a bit. In the morning, rode to Imthwaite, and agreed to give Mr. J. Jett Tomlinson twenty pounds for finding the logwood. Mr. Goodin's home, down to Cameron's, Rudroffe. Returned to Mr. Wilson and discussed the matter until about 11 A.M. Rode and viewed. Affirmed he was in an unlawful place, and killed by his own defense. Jurors: Richard Blake, Common, Mr. James Johnston, Mr. John Thompson, Mr. David Turnbull, Mr. John Aype Junior, Mr. Henry Paddick, Mr. H. Wilson, and Mr. Ralph Wilson as evidence. Said to be a song of Sangall Malcolms. Monday 6th. Audin and Thompson, boatman. Dick Juffing. Digging in New Garden. Lamb totally fit, judged. Gave out cake of hope. Planted kidney beans in the garden. Given me by Mr. Hile. 195. Sited and rode off. J.H.",
+    "people": {
+      "enslaved_people": null,
+      "white_overseers_owners": [
+        "J. Jett Tomlinson",
+        "Goodins",
+        "Wilson",
+        "Richd. Blake",
+        "James Johnston",
+        "John Thompson",
+        "David Turnbull",
+        "John Aype Junr.",
+        "Henry Paddick",
+        "He. Wilson",
+        "Ralph Wilson",
+        "Sangall Malcolms",
+        "Audin",
+        "Tompson",
+        "Dick Juffing",
+        "Hile",
+        "J.H."
+      ],
+      "family": null
+    },
+    "geography": [
+      "Imthwaite",
+      "Comeron's",
+      "Rudroffe",
+      "New Gardine"
+    ],
+    "economy": [
+      "Provisions 2 bate",
+      "Corn to bits",
+      "Payment of 20 J. (pounds) for finding Logwood"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": null,
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 4,
+    "entry_id": "Diary_12045829.pdf_65"
+  }
+]

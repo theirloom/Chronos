@@ -1,0 +1,84 @@
+[
+  {
+    "transcription_verbatim": "In the Morning rode to the Bay, m: Tom: (ca\nFlower Seed, m: Howward and me rode to Smithfield, to m:\nJohn Foot's Burial: said to be about 32\u00bd years old. He was buried\nin the Burial ground in q.d. Savanna, and buried about 11 A.M.\nm: Hosey m: Jos: Yosher. m: Tho: Yosher. m: Daniel Morrison.\nJohn Linloch Ya: m: John Veynold, & m: Catton Smith Jun:\nAbout 50 whites at his Funeral.\nHuisher Verein 3 bills Cucumber 2 bills. Eggs, a bill. \u2014 726 bills.\n* In ye: Evening (om Franke /mea) Supp: For: by Morah Side, East of the\nRoad coming into my Land ond South off Negroes ground. & gave di: 2 bills.\n* Thursday 23: X: Negroes billing the Pasture, Cumberlund Drawing after\nthem. * having killed a Flat goose yesterday Evening, not one another.\nLincoln come home, Cat (that) (sobach. If For: Good a bill.\nFor Yunkins 3 bills. \u2014 729 bills.\nm: Tho: Yosher, m: Son: Howward, m: John Veynold & m: John Hartnide\nDaniel 2. I drank Tea bill. Shed a foot goose very fatt. Award fill.\nGibells. Herbs, & (reshcht. Wordt Worten, Ebergkhandy. Boche. Mert M.Non\nWater Miton, Oranges, Groped, &c. In ye: Evening they Went home\nDry Proof Riding Telescope. Length 39 10 Inches when that fit for Distant objects.\nLength when that up 12 10\nMagnifies about 18 \u2153 times. W.W. Montgty.\n214\n1767.",
+    "transcription_normalized": "In the morning rode to the Bay, Mr. Tom (came/called).\nFlower Seed, Mr. Howward and I rode to Smithfield, to Mr.\nJohn Foot's burial: said to be about 32\u00bd years old. He was buried\nin the burial ground in Quarter-Deck Savanna, and buried about 11 A.M.\nMr. Hosey, Mr. Jos. Yosher, Mr. Tho. Yosher, Mr. Daniel Morrison,\nJohn Linloch, Mr. John Veynold, & Mr. Catton Smith Jun.\nAbout 50 white people at his funeral.\nHuisher Verein 3 bills, Cucumber 2 bills, Eggs, a bill. \u2014 726 bills.\nIn the evening (Tom Frank /meal) Supper: For: by Morah Side, east of the\nroad coming into my land and south of Negroes' ground. & gave [him/them] 2 bills.\nThursday 23: October: Negroes billing the pasture, Cumberland drawing after\nthem. Having killed a fat goose yesterday evening, not one another.\nLincoln came home, Cat (that) (sobach).\nFor Yunkins 3 bills. \u2014 729 bills.\nMr. Tho. Yosher, Mr. Son. Howward, Mr. John Veynold & Mr. John Hartnide.\nDaniel 2. I drank tea. Bill. Shed a fat goose very fat. Award fill.\nGibells. Herbs, & (receipt/rest). Wordt Worten, Ebergkhandy. Boche. Mert M. Non.\nWater, Miton, Oranges, Groped, etc. In the evening they went home.\nDry proof riding telescope. Length 39 10 inches when fit for distant objects.\nLength when shut up 12 10 [inches].\nMagnifies about 18 \u2153 times. W.W. Montgty.\nPage 214, Year 1767.",
+    "people": {
+      "enslaved_people": [
+        "Tom",
+        "om Franke (Tom Frank)",
+        "Lincoln",
+        "Yunkins",
+        "Daniel",
+        "Cumberlund"
+      ],
+      "white_overseers_owners": [
+        "m: Howward (Mr. Howward)",
+        "John Foot",
+        "m: Hosey (Mr. Hosey)",
+        "m: Jos: Yosher (Mr. Jos. Yosher)",
+        "m: Tho: Yosher (Mr. Tho. Yosher)",
+        "m: Daniel Morrison (Mr. Daniel Morrison)",
+        "John Linloch",
+        "m: John Veynold (Mr. John Veynold)",
+        "m: Catton Smith Jun: (Mr. Catton Smith Jun.)",
+        "m: Son: Howward (Mr. Son. Howward)",
+        "m: John Hartnide (Mr. John Hartnide)",
+        "W.W. Montgty. (W.W. Montgomery)"
+      ],
+      "family": null
+    },
+    "geography": [
+      "the Bay",
+      "Smithfield",
+      "Burial ground in q.d. Savanna (Quarter-Deck Savanna)",
+      "Morah Side",
+      "my Land (Thistlewood's land)",
+      "Negroes ground",
+      "Pasture"
+    ],
+    "economy": {
+      "transactions": [
+        "Huisher Verein 3 bills",
+        "Cucumber 2 bills",
+        "Eggs, a bill",
+        "gave di: 2 bills",
+        "For Yunkins 3 bills",
+        "Tea bill"
+      ],
+      "goods": [
+        "Flower Seed",
+        "Cucumber",
+        "Eggs",
+        "Flat goose",
+        "Herbs",
+        "Water",
+        "Miton",
+        "Oranges",
+        "Groped",
+        "Dry Proof Riding Telescope"
+      ],
+      "debts": null,
+      "wagers": null,
+      "prices": {
+        "bills_total": "726 bills",
+        "bills_total_after_Yunkins": "729 bills"
+      }
+    },
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Negroes ground",
+      "Negroes billing the Pasture",
+      "Mentions of enslaved individuals: Tom, om Franke, Lincoln, Yunkins, Daniel, Cumberlund"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": [
+      "John Foot's Burial",
+      "Burial ground",
+      "Funeral"
+    ],
+    "chunk_id": 0,
+    "entry_id": "Diary_11864878.pdf_71"
+  }
+]

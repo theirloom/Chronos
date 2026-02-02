@@ -1,0 +1,106 @@
+[
+  {
+    "transcription_verbatim": "Thursday 23: August 1791. x Phabe said d. of her Jelly,\ngood her a dose of Salt.\n\nx Finishd weeding some garden. x Planted 2 Beds of Kidney\nBeans in d., South bed yellow, the other white.\n\nRec: a Note from Mr. Ind. Tomlinson\n\n+ In gt: Evening Mich Aspice & me Went over to Mr. Wilson,\nWalked upon the Hill, Went off his house, &c.\n\nKilled a young Cock. xx At Night Tom Webb:\n\nFriday 24th: x Turned up the yard, then Carrying some rubbish\nfrom Digsons indifferent time.\n\nJenny young, Come to See her Mother Today.\n\n+ About 11 A.M. Dawne Brought a Kittime he Said of\nla Disma for 10/ to fetch some Aspice, and She Sent about\nhelp Aunt S. State! & I Paid the hire of the Kittime.\n\nx Also gave her 2 Silver Tea Spoons, She begged one for half from\nthe old found Silver.\n133\n\nThe old Hand Gelsem\n\nSent to Mr. Jamison, by Franke 2 Sacks off Kidney Beans, Savoy\nBrocoli, Cabbage, Turnips, & Eggingena Seed, and Mr. Jamison\na Dozer of Jasmine Flowers.\n\nHod the Guinea Corn & Guinea Grass, in Transit Fare bottom fut.\n\nWrote to Mr. Turner, Mr. Jamison, at Mightfield, by Henry.\n\nSaturday 25th X gave away Negroes today.\n\nRode to Sovanna la Moor, and attended the Sifting, & Signed\na Letter to the Commissioners appointed for Delivering the Money\ngranted us by Parliament, Desiring they Would Purchase the\nCargo off one of the Ships, that is Loaded with Flour, & Cond\nwas intended for Pensacola: & Sent it Down here for\nour Relief.\nWent home to Dinner.\n\nPaid Lawyer Flondon for a Wealth-State, 4 bits.\n\nXX In the Morning Cometh (mea) in my Supping room Stons!\n+ Gave Do: 2 bits.\n\n134",
+    "transcription_normalized": "Thursday 23: August 1791. Phabe, daughter of Jelly, was given a dose of salt.\n\nFinished weeding some garden. Planted 2 beds of Kidney Beans in ditto, the South bed yellow, the other white.\n\nReceived a note from Mr. Ind. Tomlinson.\n\nIn the great evening, Michael Aspice and I went over to Mr. Wilson, walked upon the hill, went to his house, etc.\n\nKilled a young cock. At night, Tom Webb.\n\nFriday 24th: Turned up the yard, then carrying some rubbish from Digson's indifferent time.\n\nJenny young came to see her mother today.\n\nAbout 11 A.M. Dawne brought a ketch-time, he said, from La Disma for 10 shillings, to fetch some spice, and she sent about help for Aunt S. State! And I paid the hire of the ketch-time.\n\nAlso gave her 2 silver tea spoons. She begged one for half of the old found silver.\n\nThe old hand, Gelsem.\n\nSent to Mr. Jamison, by Franke, 2 sacks of Kidney Beans, Savoy Broccoli, Cabbage, Turnips, and Eggplant seed, and Mr. Jamison a dozen of Jasmine flowers.\n\nHoed the Guinea Corn and Guinea Grass, in Transit Fare bottom field.\n\nWrote to Mr. Turner, Mr. Jamison, at Mightfield, by Henry.\n\nSaturday 25th: Gave away Negroes today.\n\nRode to Savanna-la-Mar, and attended the sitting, and signed a letter to the Commissioners appointed for delivering the money granted us by Parliament, desiring they would purchase the cargo of one of the ships that is loaded with flour and corn, which was intended for Pensacola, and sent it down here for our relief.\nWent home to dinner.\n\nPaid Lawyer Flondon for a will-state, 4 bits.\n\nIn the morning, Cometh (meat) in my supping room. Stones! Gave Ditto 2 bits.",
+    "people": {
+      "enslaved": [
+        "Phabe",
+        "Jelly",
+        "Tom Webb",
+        "Jenny young",
+        "Jenny's Mother",
+        "Dawne",
+        "Franke",
+        "Henry",
+        "Gelsem"
+      ],
+      "white_overseers_owners": [
+        "Mr. Ind. Tomlinson",
+        "Michael Aspice",
+        "Mr. Wilson",
+        "Mr. Jamison",
+        "Mr. Turner",
+        "Lawyer Flondon"
+      ],
+      "family": [
+        "Aunt S. State"
+      ],
+      "other": [
+        "Digson",
+        "Stones"
+      ]
+    },
+    "geography": [
+      "garden",
+      "South bed",
+      "Mr. Wilson's house",
+      "the Hill",
+      "the yard",
+      "La Disma",
+      "Transit Fare bottom field",
+      "Mightfield",
+      "Savanna-la-Mar",
+      "Pensacola",
+      "supping room"
+    ],
+    "economy": {
+      "transactions": [
+        "Paid hire of the ketch-time",
+        "Gave 2 Silver Tea Spoons",
+        "Sent 2 sacks of Kidney Beans, Savoy Broccoli, Cabbage, Turnips, & Eggplant seed to Mr. Jamison",
+        "Received a dozen of Jasmine Flowers from Mr. Jamison",
+        "Paid Lawyer Flondon for a will-state",
+        "Gave 2 bits to Stones"
+      ],
+      "prices_debts_wagers": [
+        "10 shillings for ketch-time",
+        "4 bits for a will-state",
+        "2 bits given"
+      ],
+      "goods": [
+        "Jelly",
+        "Salt",
+        "Kidney Beans",
+        "young Cock",
+        "rubbish",
+        "spice",
+        "Silver Tea Spoons",
+        "old found Silver",
+        "Savoy Broccoli",
+        "Cabbage",
+        "Turnips",
+        "Eggplant seed",
+        "Jasmine Flowers",
+        "Guinea Corn",
+        "Guinea Grass",
+        "Flour",
+        "Corn",
+        "meat"
+      ],
+      "financial_relief": [
+        "Money granted us by Parliament",
+        "Purchase the Cargo off one of the Ships for our Relief"
+      ]
+    },
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Phabe (enslaved person, given medicine)",
+      "Tom Webb (enslaved person)",
+      "Jenny young (enslaved person, visiting mother)",
+      "Jenny's Mother (enslaved person)",
+      "Dawne (enslaved person, involved in a transaction)",
+      "Franke (enslaved person, sent on errand)",
+      "Henry (enslaved person, sent on errand)",
+      "Gelsem (likely enslaved or free laborer, referred to as 'old hand')",
+      "Gave away Negroes today (transfer/sale of enslaved people)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": [
+      "Aunt S. State (potential family or close acquaintance)"
+    ],
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11875008.pdf_45"
+  }
+]

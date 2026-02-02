@@ -1,0 +1,48 @@
+[
+  {
+    "transcription_verbatim": "Saturday February 25th: 1797. x Employed D: also\nBought of Some Negro, off of Father, toward olived face, up those\nlost Cattle. x gave them the afternoon.\n\nFor 15 Plantains, & 2 Callaho, 2 Bills, & another thing.\n(spikins.)\n\nSunday, March 1st: 1798. x For Provisions for Mary 3 bills.\nFor 50 Corn, 2 bills. x 1 Whilled a Cogon.\n\nMr. Wood Holed over in the Morning, brought me Some Red Cabbage\nPlants, 2 Ju: Plants, & a Mariond, While I Planted\nthem, Mr. Wood went & breakfasted with Mr. Wilson, &c.\n\nMr. Wood, Mr. Jno: Chambers, Mr. Moore, & Mr. Wilson Dined with me\n& after Dinner, Mr. Kenny, went to Mr. Wilson Who Set out for\nTown this afternoon. x I put the Wilson & Gillons Mortgage & Demands\nPower of Attorney out up the Inventory, office.\n\nMr. Moore, and me observed Justice, Gill, near 9 in the Evening.\n\nFather Oliver Smith Charles brought me 6 Hornywebs or a Insect.\n\nTheos: Johny Demonds, Mary, (usually Called Manger) Mary, is totally\nDead.",
+    "transcription_normalized": "Saturday, February 25th, 1797. Employed D. Also bought from some Negro, off of Father, toward 'Olived Face', up those lost cattle. Gave them the afternoon.\n\nFor 15 plantains and 2 callaloo, 2 bills, and another thing (spikings).\n\nSunday, March 1st, 1798. For provisions for Mary, 3 bills. For 50 corn, 2 bills. One 'whilled' a 'cogon'.\n\nMr. Wood 'holed over' in the morning, brought me some red cabbage plants, 2 'Ju:' plants, and a 'mariond'. While I planted them, Mr. Wood went and breakfasted with Mr. Wilson, etc.\n\nMr. Wood, Mr. John Chambers, Mr. Moore, and Mr. Wilson dined with me. After dinner, Mr. Kenny went to Mr. Wilson, who set out for town this afternoon. I put the Wilson and Gillons mortgage and demands Power of Attorney out, up the inventory office.\n\nMr. Moore and I observed Justice Gill near 9 in the evening.\n\nFather Oliver Smith Charles brought me 6 hornywebs or an insect.\n\nTheophilus Johny Demonds, Mary (usually called Manger), Mary, is totally dead.",
+    "people": [
+      "D (enslaved person)",
+      "Some Negro (enslaved person)",
+      "Father (Thistlewood's father, white family/owner)",
+      "Mary (enslaved person)",
+      "Mr. Wood (white acquaintance)",
+      "Mr. Wilson (white acquaintance)",
+      "Mr. John Chambers (white acquaintance)",
+      "Mr. Moore (white acquaintance)",
+      "Mr. Kenny (white acquaintance)",
+      "Justice Gill (white official)",
+      "Father Oliver Smith Charles (white acquaintance)",
+      "Theophilus Johny Demonds (enslaved person)",
+      "Mary (Manger) (enslaved person)"
+    ],
+    "geography": [
+      "Olived Face (likely a specific field or area on an estate)",
+      "Town (unspecified town, likely Savanna-la-Mar or Black River in Jamaica)",
+      "Inventory office"
+    ],
+    "economy": [
+      "Bought of Some Negro, off of Father, toward olived face, up those lost Cattle (transaction for cattle)",
+      "15 Plantains, & 2 Callaho, 2 Bills, & another thing (purchase, price in 'bills')",
+      "Provisions for Mary 3 bills (purchase, price in 'bills')",
+      "50 Corn, 2 bills (purchase, price in 'bills')",
+      "Wilson & Gillons Mortgage & Demands Power of Attorney (legal/financial documents related to debt/property)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Employed D (indicates D is an enslaved person working for Thistlewood)",
+      "Bought of Some Negro (transaction involving an enslaved person selling goods)",
+      "Provisions for Mary (Mary is likely an enslaved person receiving provisions)",
+      "Theophilus Johny Demonds, Mary (Manger), Mary, is totally Dead (death of enslaved individuals)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": [
+      "Transaction involving Thistlewood's father (\"off of Father\")"
+    ],
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11873957.pdf_12"
+  }
+]

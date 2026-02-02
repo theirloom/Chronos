@@ -1,0 +1,94 @@
+[
+  {
+    "transcription_verbatim": "In the Evening John Coming home Catched a New Negroe runaway,\non my Negroe Ground, I Brought him home, I Put him in Jy. Billson.\nhe is Masked I OE on the right Shoulder, a Congo Negroe.\n\nFriday 20: x Sohor J: & Arvin & Dally, about his huk\n14 hond oppon the Road.\n\nMr. Wilson Breakfasted With me.\n\nMy horses & Cattle all out in Goody Sotriel at 25: Shillings\nHome in Brote down.\n\nRode to good, With Jy. Negroe John Catched but Missed her,\nMade Jimmy take one Mr. Wilsons Negroes Catched, also\nI got 5 bitts coel Incle Mony, gave Jimmy 2 of them\nJohn H. & Mr. Wilsons Jack H. Jy:\n\nFor Jacob 2 bitts of Hu: for passage a bitt, Jinson ded: 1467.\n\nJy. Mr. Rode to Savanna to Mar, I bought of Ch: Huwont dow\n3 Fierkin of Walter 1666. 61 & 65 = 192-46 & 12 & 9:12:0\nPaid him & had his Accts.\n228\n\nFriday December 20th 1776. Continued\n\u00d7 Also Paid Mrs Woodbine & Smith for 6 Chickens,\n& N.B. October 14th.\n& Large Bottle of Cogen yesterday.\nhad a fish.\n\n+\nSat. Near a Couple of hours with Mr Trotter, & staid\nthe Evening, till Past 9 at Mr Hayward, Mr Dobson there also.\nthen rode home.\n\nSaturday 21st: \u00d7 gave my Nigroes today.\n\n+\nServed out 14 Bills for Joe, Phil: &c &c\n\n\u00d7\u00d7 at Night Cum Phil:\n\nSunday 22d: \u00d7 Sent Mr Wilson to seize Coco = Nutts to Plant.\n\nFor 12 Crabs, a bill.\n\n\u00d7 Mr Wilson, & a Mr Lesley (out of Employ) Dined with me.\n229",
+    "transcription_normalized": "In the evening, John, coming home, caught a new Negro runaway on my Negro ground. I brought him home and put him in [the care of] Jemmy Billson. He is marked 'I.O.E.' on the right shoulder, a Congo Negro.\n\nFriday 20th: [Task related to] Sohor John, Arvin, and Dally, concerning his hook/hogs, 14 head/hands upon the road.\n\nMr. Wilson breakfasted with me.\n\nMy horses and cattle are all out at Goody Sotriel's at 25 shillings. [They were] brought down home.\n\nRode to [some place], with Jemmy. Negro John caught [something/someone] but missed her. Made Jimmy take one of Mr. Wilson's Negroes who was caught. Also, I got 5 bits of current/incidental money; gave Jimmy 2 of them. John H. and Mr. Wilson's Jack H. [were with] Jemmy.\n\nFor Jacob, 2 bits of [rum/Hugh]; for passage, a bit. Jinson's debt/deduction: 1467 (units unspecified).\n\nJemmy and Mr. [Wilson] rode to Savanna-la-Mar. I bought from Charles Huwont [unclear 'dow'] 3 firkins of water. [Quantities/prices:] 1666, 61, and 65 [units], totaling 192 [units] 46 [sub-units], and 12 [units], and \u00a39 12s 0d. Paid him and had his accounts settled.\n\nFriday December 20th, 1776. Continued.\nAlso paid Mrs. Woodbine and Smith for 6 chickens. Note: October 14th. And a large bottle of Cognac yesterday. Had a fish.\n\nSat for a couple of hours with Mr. Trotter, and stayed the evening until past 9 at Mr. Hayward's. Mr. Dobson was there also. Then rode home.\n\nSaturday 21st: Gave my Negroes today.\n\nServed out 14 bills (or tasks/items) for Joe, Philip, etc.\n\nAt night, [came/with] Philip.\n\nSunday 22nd: Sent Mr. Wilson to seize coconuts to plant.\n\nFor 12 crabs, a bill (promissory note/payment).\n\nMr. Wilson and a Mr. Lesley (out of employment) dined with me.",
+    "people": {
+      "enslaved_people": [
+        "John (Coming)",
+        "Jy. Billson",
+        "New Negroe",
+        "Arvin",
+        "Dally",
+        "Negroe John",
+        "Jimmy",
+        "Mr. Wilsons Negroes",
+        "John H.",
+        "Mr. Wilsons Jack H.",
+        "Jacob",
+        "Jinson",
+        "Joe",
+        "Phil:"
+      ],
+      "white_overseers_owners": [
+        "Mr. Wilson"
+      ],
+      "other_white_individuals": [
+        "Goody Sotriel",
+        "Ch: Huwont",
+        "Mrs Woodbine & Smith",
+        "Mr Trotter",
+        "Mr Hayward",
+        "Mr Dobson",
+        "Mr Lesley"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Negroe Ground",
+      "the Road",
+      "Goody Sotriel",
+      "Savanna to Mar"
+    ],
+    "economy": {
+      "transactions": [
+        "Ambiguous task/transaction involving Sohor J., Arvin, and Dally, concerning 'his huk' (hook/hogs) and '14 hond' (head/hands) upon the road.",
+        "Payment for keeping horses and cattle at Goody Sotriel's: 25 shillings.",
+        "Received 5 bits of current/incidental money.",
+        "Paid Jimmy 2 bits of money.",
+        "Paid Jacob 2 bits (possibly for 'Hu:' - rum or a person).",
+        "Paid 1 bit for passage.",
+        "Jinson's debt or deduction: 1467 (units unspecified).",
+        "Purchased 3 firkins of water from Charles Huwont. Quantities/prices: 1666, 61, and 65 units, totaling 192 units 46 sub-units, and 12 units, and \u00a39 12s 0d. Account settled.",
+        "Paid Mrs Woodbine & Smith for 6 chickens.",
+        "Purchased a large bottle of Cogen (Cognac).",
+        "Purchased 12 crabs, paid with a bill (promissory note/payment)."
+      ],
+      "wagers": null,
+      "debts": [
+        "Jinson ded: 1467."
+      ],
+      "goods_and_services": [
+        "Keeping horses & cattle",
+        "Water (3 firkins)",
+        "Chickens (6)",
+        "Cogen (Cognac)",
+        "Fish",
+        "Crabs (12)",
+        "Passage"
+      ],
+      "currency": [
+        "Shillings",
+        "bits",
+        "pounds",
+        "pence"
+      ]
+    },
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Capture of a new runaway Negro on Thistlewood's ground.",
+      "Detention of the runaway Negro in the care of Jy. Billson.",
+      "Description of the runaway: 'Masked I OE on the right Shoulder, a Congo Negroe' (branded and origin noted).",
+      "Mention of 'Negroe Ground' (land worked by enslaved people).",
+      "Mention of 'Mr. Wilsons Negroes Catched' (capture of enslaved people belonging to Mr. Wilson).",
+      "Distribution of unspecified items/tasks to 'my Nigroes'.",
+      "Serving out '14 Bills' (tasks or items) for enslaved individuals Joe and Phil.",
+      "Sending Mr. Wilson to oversee enslaved labor for planting coconuts ('seize Coco = Nutts to Plant')."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11872839.pdf_77"
+  }
+]

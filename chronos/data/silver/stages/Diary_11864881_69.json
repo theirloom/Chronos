@@ -1,0 +1,115 @@
+[
+  {
+    "transcription_verbatim": "Sunday, November 22: 1792. X gave Cubbok 2 bitte for Hat Hank.\nFor Jonas, a bitte. Nie, 2 bitte. Hon, 2 bitte. & Child, a Hatt goose.\nLincoln gave me an Eel, I sent it m: Hayward, by Jimmy.\n+ a Flood again to day: but does not quite reach the top of the Causeway.\nM: Hugh Gunning, Butcher of Longford, Hatt, on M: John Hutche\nDined with me. X had 200d goose & Copock apples, Sauce, & Cider.\nGibletts. Asparagus. Baked Rice Pudding. Must Hilton forbidden\nTurnips, French, Potatoes, Cabbage, Grogg & Brandy.\n\nTurnips, Cattle Sick of ye: Whites; or else the Hogs gone her a\nMemorial Still this Evening.\n\nMonday 23: X Abbah Mending the goats. X Fronbe will eat good her\na much will at Night again.\nX Higroes finished Busking What was left of the Marsh Sue ground.\n+ In the Morning Com Abbah Mia, Jaye: he become. X gave d: 2 bitte.\n# In the Morning I What a 1/2 of Cuba Seal.\n\n205",
+    "transcription_normalized": "Sunday, November 22: 1792. I gave Cubbok 2 bittes for a hat handkerchief.\nFor Jonas, a bitte. Nie, 2 bittes. Hon, 2 bittes. & Child, a fat goose.\nLincoln gave me an Eel; I sent it to Mr. Hayward, by Jimmy.\nThere was a flood again today, but it does not quite reach the top of the Causeway.\nMr. Hugh Gunning, Butcher of Longford, had dinner with me at Mr. John Hutche's.\nI had 200 [quantity] of goose and Copock apples, sauce, and cider.\nGiblets, asparagus, baked rice pudding, Must Hilton forbidden turnips, French beans, potatoes, cabbage, grog, and brandy.\n\nRegarding turnips, cattle are sick of the Whites [a disease]; or else the hogs have gone [to eat them].\nThere was a memorial still this evening.\n\nMonday 23: Abbah was mending the goats. Fronbe will eat well tonight again.\nThe Higroes finished husking what was left of the Marsh Sue ground.\nIn the morning, Abbah came to me, saying he became [available/well]. I gave him 2 bittes.\nIn the morning, I went to a 1/2 [share/sale] of Cuba Seal.\n\n[Page] 205",
+    "people": {
+      "enslaved": [
+        "Cubbok",
+        "Jonas",
+        "Nie",
+        "Hon",
+        "Child",
+        "Lincoln",
+        "Jimmy",
+        "Abbah",
+        "Fronbe",
+        "Higroes",
+        "Mia",
+        "Jaye"
+      ],
+      "white_overseers_owners": [
+        "Mr. Hayward",
+        "Mr. Hugh Gunning",
+        "Mr. John Hutche"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Longford",
+      "Causeway",
+      "Marsh Sue ground"
+    ],
+    "economy": {
+      "transactions": [
+        "Gave Cubbok 2 bitte for Hat Hank",
+        "Gave Jonas a bitte",
+        "Gave Nie 2 bitte",
+        "Gave Hon 2 bitte",
+        "Gave Child a Hatt goose",
+        "Lincoln gave me an Eel",
+        "Sent Eel to Mr. Hayward by Jimmy",
+        "I went to a 1/2 of Cuba Seal",
+        "Gave Abbah 2 bitte"
+      ],
+      "goods_and_assets": [
+        "Hat Hank",
+        "Hatt goose",
+        "Eel",
+        "200d goose",
+        "Copock apples",
+        "Sauce",
+        "Cider",
+        "Gibletts",
+        "Asparagus",
+        "Baked Rice Pudding",
+        "Must Hilton forbidden Turnips",
+        "French",
+        "Potatoes",
+        "Cabbage",
+        "Grogg",
+        "Brandy",
+        "Turnips",
+        "Cattle",
+        "Hogs",
+        "Cuba Seal"
+      ],
+      "labor": [
+        "Mending the goats",
+        "Busking What was left of the Marsh Sue ground"
+      ]
+    },
+    "weather": [
+      "a Flood again to day",
+      "does not quite reach the top of the Causeway"
+    ],
+    "punishment": null,
+    "slavery": {
+      "enslaved_individuals_mentioned": [
+        "Cubbok",
+        "Jonas",
+        "Nie",
+        "Hon",
+        "Child",
+        "Lincoln",
+        "Jimmy",
+        "Abbah",
+        "Fronbe",
+        "Higroes",
+        "Mia",
+        "Jaye"
+      ],
+      "labor_performed": [
+        "Abbah Mending the goats",
+        "Higroes finished Busking What was left of the Marsh Sue ground"
+      ],
+      "transactions_involving_enslaved": [
+        "Gave Cubbok 2 bitte for Hat Hank",
+        "Gave Jonas a bitte",
+        "Gave Nie 2 bitte",
+        "Gave Hon 2 bitte",
+        "Gave Child a Hatt goose",
+        "Lincoln gave me an Eel",
+        "Sent Eel by Jimmy",
+        "Gave Abbah 2 bitte"
+      ],
+      "observations_or_resistance": [
+        "Fronbe will eat good her a much will at Night again"
+      ]
+    },
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11864881.pdf_69"
+  }
+]

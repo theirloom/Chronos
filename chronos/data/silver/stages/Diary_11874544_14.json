@@ -1,0 +1,75 @@
+[
+  {
+    "transcription_verbatim": "p. 40\n\nenrolled in the South front. Gate of\nEmployd Carrying Earth into Gl:\nCattle Pen, &c\n\n*I Did Make Gl: Die & took of South Come Ford inside, and out Side\nDid Send I: Iggons home our large Come, by mr: Ezer Order.\n* Memomy Continues. Josh Dofe of Fitter this Morning\na little More to Day in Gl: I: Iggons Mary Pringle gone to her\n\nMade a Sifting my Cotton\nFrom a Load 2 Hills made a little Show of little good\nthe Salt Soommer also to View Gl: Fine and best for Top Soil.\nWorthy of my Such at all Sorbings to.\n\n* All a Coming of Lignum N: 14. th Shimming. th Molasses\nN2 15. 6 G: th Gl:\n\nSunday 2: I: * Coming Continues, and Thomas a little got.\nMonday 3. Employd Carrying Pond Earth into Gl: Make Pen, Some into\nthe garden also had a little Dug in the garden\n\nThomas Sifting up Cotton. + young Negroes Dishing Cotton.\nWrote to mr: John Dickinson and Sent by Limden in Content of garden\nSeeds, Comes to 3 Donat Coming Cub: on half an hour from mr:\nClochester\nWrote to Gl: John Jones, goofe, and Sent by little Willih garden Such Comes\nto 1. 6. 3. Out in field 31: March 1761.\n\nWrote to Jn: Cope Yg: & mr:\n2. 2. 2. + th: by Joshie & little Byndings for Gl: Make Negroes\na little this 3.\n\nGot Derby in the Field and orderd Door hoe out Gl: Hodge in Derby\nhall. & the Care of the little Sines, the Grey Mule, &c\n40\nand Sint on Ofertariat of all my Sud, Gl. Comes",
+    "transcription_normalized": "Page 40\n\n[People were] enrolled in the South front Gate.\n[They were] employed carrying earth into the General Cattle Pen, etc.\n\nI did make General Die and took off [the] South Come Ford, inside and outside.\n[I] did send I. Iggons home [with] our large Come, by Mr. Ezer's order.\nMemory continues. Josh Dofe of Fitter this morning.\nA little more today in General I. Iggons. Mary Pringle gone to her [task/location].\n\n[I] made a sifting of my cotton.\nFrom a load of 2 hills, [it] made a little show of little good.\nThe salt summer also to view. [The soil was] generally fine and best for top soil.\nWorthy of my such at all sorbings too.\n\nAll a coming of Lignum, No. 14, the shimming, the molasses.\nNo. 2, 15. 6 gallons, the General.\n\nSunday 2: I: Coming continues, and Thomas a little got.\nMonday 3. Employed carrying pond earth into General Make Pen, some into\nthe garden. Also had a little dug in the garden.\n\nThomas sifting up cotton. Young Negroes dishing cotton.\nWrote to Mr. John Dickinson and sent by Limden regarding garden\nseeds. [It] comes to 3 donats, coming cubic on half an hour from Mr.\nClochester.\nWrote to General John Jones, goose, and sent by little Willih. Garden supplies come\nto 1 pound, 6 shillings, 3 pence. Out in field 31: March 1761.\n\nWrote to John Cope, Young, and Mr.\n2 pounds, 2 shillings, 2 pence by Joshie and little Byndings for General Make's Negroes\na little this 3.\n\nGot Derby in the field and ordered Door hoe out General Hodge in Derby\nHall, and the care of the little Sines, the Grey Mule, etc.\nPage 40\nand sent on offertory of all my sud, General Comes.",
+    "people": {
+      "enslaved_people": [
+        "I. Iggons",
+        "Josh Dofe",
+        "Mary Pringle",
+        "Thomas",
+        "Limden",
+        "little Willih",
+        "Joshie",
+        "little Byndings",
+        "Derby",
+        "Door hoe",
+        "little Sines"
+      ],
+      "white_overseers_owners_correspondents": [
+        "General Die",
+        "Mr. Ezer",
+        "Mr. John Dickinson",
+        "Mr. Clochester",
+        "General John Jones",
+        "John Cope, Young",
+        "General Make",
+        "General Hodge",
+        "General Comes"
+      ],
+      "family": null
+    },
+    "geography": [
+      "South front Gate",
+      "Cattle Pen",
+      "South Come Ford",
+      "Fitter",
+      "garden",
+      "Pond",
+      "Make Pen",
+      "field 31",
+      "Derby Hall"
+    ],
+    "economy": [
+      "Earth",
+      "Cotton",
+      "Lignum",
+      "Molasses",
+      "garden Seeds",
+      "3 Donat",
+      "1. 6. 3. (1 pound, 6 shillings, 3 pence)",
+      "2. 2. 2. (2 pounds, 2 shillings, 2 pence)",
+      "Grey Mule",
+      "Sud",
+      "Offertory"
+    ],
+    "weather": null,
+    "punishment": [
+      "Got Derby in the Field (Ambiguous; 'Derby' could refer to a person or a form of punishment, such as a whipping.)"
+    ],
+    "slavery": [
+      "Implied labor of enslaved people ('Employd Carrying Earth')",
+      "Specific labor of enslaved people ('young Negroes Dishing Cotton')",
+      "Explicit mention of enslaved people belonging to or associated with General Make ('Gl: Make Negroes')",
+      "Enslaved individuals performing labor or messenger tasks (I. Iggons, Josh Dofe, Mary Pringle, Thomas, Limden, little Willih, Joshie, little Byndings, Derby, Door hoe, little Sines)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": [
+      "Mention of Sunday, a day often associated with religious observance ('Sunday 2: I:')",
+      "Mention of 'Ofertariat' (offertory), which could be a religious offering or a general payment/contribution."
+    ],
+    "chunk_id": 0,
+    "entry_id": "Diary_11874544.pdf_14"
+  }
+]

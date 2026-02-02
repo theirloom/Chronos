@@ -1,0 +1,58 @@
+[
+  {
+    "transcription_verbatim": "X: Mary, Willm. & Son.\n++ J. Hening. Com 2. M. bing & Son. Let\n# J. Evening. bought at J.\nTuesday 10th. A. Duding on\nW. M. & Son. Let. J. Jones.\nJ. Hening on at J. Hope back Gigg.\nMr. Cox. of yesterdays date\nWillm. 3 guip. + Nof. 2. old one young one. Jonthe Child's\nin J. Garden. (H. from Mr. Symons selling\nWillm. & Son.\n+ J. Evening. bought at J. Hope, got 3 Toppoms, one of Which ben 20 Inches\nlong,\nCom by as to Sell at J. Hills. J. Hyover & many J. hills. a good many J. tom.\nJont. Mr. Cox. of France, Some Jakes, Returnd to Mr. Hening his 2 weamben.\nof: Hiver. + W. M. Whit: Son: Let:\nDunn in the great Deal.\n1796",
+    "transcription_normalized": "Mary, William, and Son.\nJohn Hening. Came 2. M. Bing and Son. Let.\nJohn Evening bought at J. [unspecified location/person].\nTuesday 10th. A. Duding on [unspecified activity].\nW. M. and Son. Let. John Jones.\nJohn Hening on at John Hope, back Gigg.\nMister Cox, of yesterday's date.\nWilliam [dealt with] 3 guinea pigs, plus a number of 2 old ones and one young one. John the Child's.\nIn John Garden. (Heard from Mister Symons selling.\nWilliam and Son.\nJohn Evening bought at John Hope, got 3 Toppoms, one of which being 20 inches long.\nCame by as to sell at John Hills. John Hyover and many John Hills. A good many John Tom.\nJohn [unspecified]. Mister Cox of France, some jakes. Returned to Mister Hening his 2 weamben.\nOf Hiver. W. M. White Son. Let.\nDunn in the great deal.\n1796",
+    "people": {
+      "enslaved_people": [
+        "Mary",
+        "Willm. (William)",
+        "Son (Willm.'s son)"
+      ],
+      "white_overseers_owners": [
+        "J. Hening (John Hening)",
+        "M. bing (M. Bing)",
+        "J. Evening (John Evening)",
+        "A. Duding (A. Duding)",
+        "W. M. (W. M.)",
+        "J. Jones (John Jones)",
+        "Mr. Cox (Mister Cox)",
+        "Jonthe Child's (John the Child's)",
+        "Mr. Symons (Mister Symons)",
+        "J. Hyover (John Hyover)",
+        "J. tom (John Tom)",
+        "Jont. (John)",
+        "Hiver (Hiver)",
+        "Dunn (Dunn)",
+        "W. M. Whit (W. M. White)"
+      ],
+      "family": null
+    },
+    "geography": [
+      "J. Garden (John Garden)",
+      "J. Hope (John Hope - likely an estate or establishment)",
+      "J. Hills (John Hills - likely an estate or establishment)",
+      "France"
+    ],
+    "economy": [
+      "bought at J. [unspecified]",
+      "Willm. 3 guip. + Nof. 2. old one young one (William dealt with 3 guinea pigs, plus 2 old ones and 1 young one - livestock transaction)",
+      "selling (by Mr. Symons)",
+      "bought at J. Hope",
+      "got 3 Toppoms (acquisition of goods)",
+      "one of Which ben 20 Inches long (description of goods for valuation)",
+      "Com by as to Sell at J. Hills (intent to sell goods)",
+      "Returnd to Mr. Hening his 2 weamben (return of items)",
+      "Dunn in the great Deal (significant transaction or agreement)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Mary, Willm. & Son are likely enslaved individuals, indicated by the lack of titles and common naming conventions in Thistlewood's diaries. The mention of 'Son' suggests a family unit among the enslaved."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11874544.pdf_59"
+  }
+]

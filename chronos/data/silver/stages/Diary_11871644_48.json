@@ -1,0 +1,128 @@
+[
+  {
+    "transcription_verbatim": "Great Pond, for y. alligator, but did\nProbably did not find him\nThursday 4th: Wrote to Mr. Anderson, and Sent by Jimmy\n21 Crabs, and 30 Eggs. Wrote Mr. Moon recd. a Note from Mr. John\nClothe, a Bottle of gunpowder and Some Shot\nReturned y. Gun, to y. Negroes, I took last Monday \u2013\nWrote in Robins, Shot Bags, Were Several Walk\nX\nin y. Forenoon, finished Spreading y. Dung in y. Josephs field\nDined. P.M. Walted all y. Red Peas we had on it, Vizt: about\n22 Quarts: Threw a fourth Part it got not Sprouted\ny. Evening Mr. Millen Called to see me\n* 10. Whet a Whitting Duck, Which shot at upon a field in\ny. Woods, on ly. Shotter. Since\nFriday 5th: Wrote to Mr. Goodwin and Sent out Jimmy for\nSome More Shot: at Mr. Griffin he returned last.\n#\nSent Joe to Savanna to Mr. for 48. How\n2 Ditto and for 3 yards off white Country Cloth.\n\n145\n\n\"It turn out line in\nfalling Price, toes and\nMechanicks 503 in Number. lived all in gt.\nCompose by Jack.\n3. Richardsonne, 3. cash.\nCover, flaffle, 7. Aluminate\nthe Paper Face line\nwith Prot.\n+ Robart A. P.M. Com. Vide, Sapp: that, in Caring.\n#\nin gt. March, on\nSaturday 6th The Negroes had to day, and it is a fut\nat Jamaica.\nTo Publish for Making a Wastcoat and Boucher, 8 Wilts.\n# in gt. Doong & Shott a Whistling Duck in gt. Morfs by\nLopside\nViz: 11 at Night, Thos. Wee brought me gt. Fenda Was going\nto be in Labour, immediatily Sent a Negroe and Mule\n146\nto fetch gt. Midwife, and the Grefely\nCame\n\nat Night,\nWas brought me\nately\nfind\nIsaac\nto\nand\nthe\nfor\nsome\nan\nin\nto\nTimber\nquite\nat\nfor\na\nof\nyesterdaye\nof\n2\nof\nabout\nalso\nand\nat\nto\nand",
+    "transcription_normalized": "Great Pond, for the alligator, but probably did not find him.\nThursday 4th: Wrote to Mr. Anderson, and sent by Jimmy 21 crabs and 30 eggs. Wrote Mr. Moon, received a note from Mr. John Clothe, a bottle of gunpowder and some shot. Returned the gun to the Negroes I took last Monday. Wrote in Robin's shot bags. Several walked across in the forenoon, finished spreading the dung in Joseph's field. Dined. In the afternoon, weighed all the red peas we had on it, namely about 22 quarts. Threw a fourth part, it had not sprouted. In the evening, Mr. Millen called to see me. Went to shoot a whistling duck, which I shot at upon a field in the woods, on the shooter's path, since.\nFriday 5th: Wrote to Mr. Goodwin and sent out Jimmy for some more shot at Mr. Griffin's. He returned last. Sent Joe to Savanna to Mr. [unclear] for 48 [unclear, possibly 'hogs' or 'hours'], 2 of the same, and for 3 yards of white country cloth.\n\nPage 145\n\n\"It turned out in line in falling price, toes and mechanics, 503 in number, lived all in Great [unclear]. Composed by Jack. 3 Richardson, 3 cash. Cover, waffle, 7. Aluminate the paper face line with Prot. Robert A. P.M. Com. (Commander?). See, Sapp: that, in Caring.\nIn Great March, on Saturday 6th, the Negroes had [a day off?] today, and it is a custom at Jamaica. To publish for making a waistcoat and breeches, 8 Wilts. In Great Doong, shot a whistling duck in Great Morfs by Lopside. Namely, at 11 at night, Thomas Wee brought me Great Fenda, who was going to be in labor. Immediately sent a Negro and mule to fetch the Great Midwife, and the Grefely came.\n\nPage 146\n\n[Fragmented text, largely illegible, possibly mentioning Isaac and timber.]",
+    "people": [
+      {
+        "name": "Jimmy",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Mr. Anderson",
+        "role": "white associate"
+      },
+      {
+        "name": "Mr. Moon",
+        "role": "white associate"
+      },
+      {
+        "name": "Mr. John Clothe",
+        "role": "white associate"
+      },
+      {
+        "name": "Robin",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Mr. Millen",
+        "role": "white associate"
+      },
+      {
+        "name": "Mr. Goodwin",
+        "role": "white associate"
+      },
+      {
+        "name": "Mr. Griffin",
+        "role": "white associate"
+      },
+      {
+        "name": "Joe",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Jack",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Richardsonne",
+        "role": "unclear"
+      },
+      {
+        "name": "Robart A. P.M. Com.",
+        "role": "white associate"
+      },
+      {
+        "name": "Thos. Wee",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Great Fenda",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Great Midwife",
+        "role": "free person (likely white or free black)"
+      },
+      {
+        "name": "Grefely",
+        "role": "unclear (possibly a person)"
+      },
+      {
+        "name": "Isaac",
+        "role": "enslaved person"
+      }
+    ],
+    "geography": [
+      "Great Pond",
+      "Josephs field",
+      "Savanna",
+      "Jamaica",
+      "gt. March",
+      "gt. Doong",
+      "gt. Morfs",
+      "the Woods"
+    ],
+    "economy": {
+      "transactions": [
+        "Sent 21 Crabs and 30 Eggs",
+        "Received a Bottle of gunpowder and Some Shot",
+        "Sent Joe for 48. How, 2 Ditto, and 3 yards off white Country Cloth",
+        "To Publish for Making a Wastcoat and Boucher, 8 Wilts."
+      ],
+      "prices": [
+        "8 Wilts (for Wastcoat and Boucher)"
+      ],
+      "goods": [
+        "Crabs",
+        "Eggs",
+        "gunpowder",
+        "Shot",
+        "How (unclear item)",
+        "white Country Cloth",
+        "Wastcoat",
+        "Boucher"
+      ],
+      "debts": null,
+      "wagers": null,
+      "general_notes": [
+        "falling Price (of mechanics)"
+      ]
+    },
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Returned the gun to the Negroes I took last Monday (implying control over enslaved people's possessions)",
+      "The Negroes had to day, and it is a fut at Jamaica (suggests a day off or specific event for enslaved people)",
+      "Mechanicks 503 in Number. lived all in gt. Compose by Jack (refers to a large group of enslaved or free black laborers/artisans)",
+      "Sent a Negroe and Mule to fetch gt. Midwife (use of enslaved labor for tasks)",
+      "Great Fenda Was going to be in Labour (mention of an enslaved woman's pregnancy and childbirth)"
+    ],
+    "sex_and_sexuality": [
+      "Great Fenda Was going to be in Labour (implies pregnancy and impending childbirth)"
+    ],
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11871644.pdf_48"
+  }
+]

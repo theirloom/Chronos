@@ -1,0 +1,111 @@
+[
+  {
+    "transcription_verbatim": "67\nWrote a Note from W.r. Alchor Esq.r. wrote to be before.\nand Sent Immediatily to the Old rogee Hotel to buy Colors.\nX This Morning Received That my Watter & D.r. Hood was Quite\nbefore M. Pucht don't know what is matter with her.\n\nD.M. Sowed a Bed of Parsnips & D.r. Carrol Sowed in New garden.\n\nFriday 26th X Lincoln D.r. X Young & Polly D.r. X Jimmy\nFranke D.r. X gave us for a Dose of Salts.\ngave Alchor Child Some Physick.\n\n+ Wrote to m.r. John Alchor by Franke, & me: my 2 Pieces of Anged\nMuslin & me: Them.\n\nWrote to D.r. Rich.d. Thornton: & will be home of Manna.\n\n* Find my fine India Cotton Stockings are but 3 Throads & Weigh\nfrom 3. 22. to 3. 12. Troy my Pairson Vid: Nov.r. 24th 1777.\n\nX A.M. Com. (Jolly mea) Soup: & Andw. Ander. Thd. in New garden gave Di a bitt.\n+\nRed a Note from M.r. Francis Sitts, by Joase.\n\nWrote to M.r. Thomas Wedderburn, & Sent by Polly, 2 born with 3 fine\nyoung Statmy Furs, on Them.\n\nHos.d. Found a bitt. (The differ honey 2 bitts: Water Melon a bitt & Throads di: a bitt = 8/40.\n\n68",
+    "transcription_normalized": "67\nWrote a note from William Alchor Esquire, wrote to be before.\nAnd sent immediately to the Old Rogee Hotel to buy colors.\nThis morning received that my water and Doctor Hood was quite\nbefore Mrs. Pucht, don't know what is the matter with her.\n\nD.M. sowed a bed of parsnips and Doctor Carrol sowed in New Garden.\n\nFriday 26th. Lincoln, Doctor. Young and Polly, Doctor. Jimmy\nFranke, Doctor. Gave us for a dose of salts.\nGave Alchor's child some physick.\n\nWrote to Mr. John Alchor by Franke, and me: my 2 pieces of Anged\nmuslin and me: them.\n\nWrote to Doctor Richard Thornton, and will be home of Manna.\n\nFound my fine India cotton stockings are but 3 threads and weigh\nfrom 3 pounds, 22 ounces to 3 pounds, 12 ounces Troy. My Pairson. See November 24th, 1777.\n\nA.M. Common (Jolly mea) soup: and Andrew Anderson, third, in New Garden gave Di a bit.\n\nReceived a note from Mr. Francis Sitts, by Joase.\n\nWrote to Mr. Thomas Wedderburn, and sent by Polly, 2 born with 3 fine\nyoung Statmy furs on them.\n\nHousehold. Found a bit. (The difference: honey 2 bits; water melon a bit; and threads, half a bit = 8/40.",
+    "people": [
+      {
+        "name": "W.r. Alchor Esq.r.",
+        "role": "white overseer/owner"
+      },
+      {
+        "name": "D.r. Hood",
+        "role": "white professional (Doctor)"
+      },
+      {
+        "name": "M. Pucht",
+        "role": "other white individual"
+      },
+      {
+        "name": "D.M.",
+        "role": "white professional (Doctor, or initial)"
+      },
+      {
+        "name": "D.r. Carrol",
+        "role": "white professional (Doctor)"
+      },
+      {
+        "name": "Lincoln D.r.",
+        "role": "white professional (Doctor)"
+      },
+      {
+        "name": "Young D.r.",
+        "role": "white professional (Doctor)"
+      },
+      {
+        "name": "Polly D.r.",
+        "role": "white professional (Doctor)"
+      },
+      {
+        "name": "Jimmy Franke D.r.",
+        "role": "white professional (Doctor)"
+      },
+      {
+        "name": "Alchor Child",
+        "role": "other white individual"
+      },
+      {
+        "name": "m.r. John Alchor",
+        "role": "white overseer/owner"
+      },
+      {
+        "name": "Franke",
+        "role": "enslaved person (messenger)"
+      },
+      {
+        "name": "D.r. Rich.d. Thornton",
+        "role": "white professional (Doctor)"
+      },
+      {
+        "name": "Andw. Ander. Thd.",
+        "role": "white overseer/owner"
+      },
+      {
+        "name": "Di",
+        "role": "enslaved person"
+      },
+      {
+        "name": "M.r. Francis Sitts",
+        "role": "white overseer/owner"
+      },
+      {
+        "name": "Joase",
+        "role": "enslaved person (messenger)"
+      },
+      {
+        "name": "M.r. Thomas Wedderburn",
+        "role": "white overseer/owner"
+      },
+      {
+        "name": "Polly",
+        "role": "enslaved person (messenger)"
+      }
+    ],
+    "geography": [
+      "Old rogee Hotel",
+      "New garden",
+      "Manna"
+    ],
+    "economy": [
+      "Purchase of 'Colors'",
+      "Payment for 'Dose of Salts'",
+      "Payment for 'Physick'",
+      "Mention of '2 Pieces of Anged Muslin'",
+      "Mention of 'India Cotton Stockings' with weight (3. 22. to 3. 12. Troy)",
+      "Reference to 'Pairson' (possibly a unit or item for trade/value)",
+      "Mention of '2 born with 3 fine young Statmy Furs'",
+      "Currency unit 'bitt' mentioned for honey (2 bitts), water melon (a bitt), and threads (half a bitt), totaling 8/40"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Enslaved individuals (Franke, Joase, Polly) acting as messengers for correspondence and goods.",
+      "Enslaved individual (Di) receiving 'a bitt', possibly a small payment or gift.",
+      "The general context of the diary implies the use of enslaved labor for gardening and household tasks."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11872839.pdf_23"
+  }
+]

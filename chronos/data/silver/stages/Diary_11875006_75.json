@@ -1,0 +1,32 @@
+[
+  {
+    "transcription_verbatim": "Wednesday 29th Novembr 1710. x Agreed wth Henry Archer to a Christmass\n\n[BLANK PAGE]\n\nWednesday 29th November 1710. x.\nBought of Mr Higgins 2 ounces of Saffron a 16s.",
+    "transcription_normalized": "Wednesday, 29th November 1710. Agreed with Henry Archer regarding a Christmas [arrangement/celebration].\n\n[BLANK PAGE]\n\nWednesday, 29th November 1710. Bought from Mr. Higgins 2 ounces of Saffron at 16 shillings.",
+    "people": [
+      {
+        "name": "Henry Archer",
+        "role": "white overseer/owner"
+      },
+      {
+        "name": "Mr Higgins",
+        "role": "white overseer/owner"
+      }
+    ],
+    "geography": null,
+    "economy": [
+      "Agreement made with Henry Archer concerning Christmas",
+      "Purchase of 2 ounces of Saffron",
+      "Cost of Saffron: 16 shillings"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": null,
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": [
+      "Christmas (as a holiday/observance)"
+    ],
+    "chunk_id": 0,
+    "entry_id": "Diary_11875006.pdf_75"
+  }
+]

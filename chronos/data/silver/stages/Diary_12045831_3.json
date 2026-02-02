@@ -1,0 +1,43 @@
+[
+  {
+    "transcription_verbatim": "Friday January 7th 1785. X H.groves Winding\na young Live Died! + gave Hyssi. Tom, a\nto M. Rode to Dimor.\ngave. (op. pay old Delamare. & Foot.\nTo M: you for a Hogs of Milk Ciscuit & Dollar Shild 110.\nH. dispost under Sur 5 bots = left bots. X par. Hired a bit.\n\nSaturday 8th X H.groves Do:\nSent Miss Affice Hayward, 6 Eggs. 6 Eggs from it & 6\nSweet time.\nX M. Rode to the Logwood in M: goodie and\nMary Pickney Sent me a bits of Salp.\nRecd of my for a Turkey Gallis 14 bits = 4d bits.\n\nX roto to James Jest for himson Yg: by Thoy. Recd. On balwor\nfrom M: Edward Jones M: Persicher not being at home.\n\n+ for the lining, Linder the 3 Tule & a Water hen\n+ M. C. Brown brewed all Saw: ta 1708: and 07: Jethit also.\n\nIt is time to be allowed.",
+    "transcription_normalized": "Friday, January 7th, 1785. Crossed H. groves. Winding, a young [animal/livestock] died! And gave Hyssi. Tom, a [something] to M. Rode to Dimor. Gave. Ordered to pay old Delamare and Foot. To M: [something] for a hogshead of milk, biscuit, and dollar, shilling 110. H. disposed under [something] 5 bottles, left bottles. Crossed [something]. Hired a bit.\n\nSaturday, 8th. Crossed H. groves. Ditto. Sent Miss Affice Hayward 6 eggs. 6 eggs from it and 6 sweet [limes/potatoes]. Crossed M. Rode to the Logwood in M: Goodie, and Mary Pickney sent me a bit of Salep. Received of my [something] for a Turkey. Gallis 14 bits = 4 pence bits.\n\nCrossed [something] to James Jest for his son, Young [something] by Thoy. Received on balance from Mr. Edward Jones, Mr. Persicher not being at home.\n\nAnd for the lining, [something] the 3 Tule and a water hen. And Mr. C. Brown brewed all [something]. [Something] 1708 and 1707. [Something] also.\n\nIt is time to be allowed.",
+    "people": [
+      "Hyssi. Tom",
+      "Delamare",
+      "Foot",
+      "Miss Affice Hayward",
+      "M: Goodie",
+      "Mary Pickney",
+      "James Jest",
+      "Thoy",
+      "Mr. Edward Jones",
+      "Mr. Persicher",
+      "Mr. C. Brown"
+    ],
+    "geography": [
+      "H.groves",
+      "Dimor",
+      "Logwood"
+    ],
+    "economy": [
+      "Ordered to pay old Delamare & Foot",
+      "Transaction: Hogshead of Milk, Biscuit & Dollar, Shilling 110",
+      "Hired a bit",
+      "Sent Miss Affice Hayward 6 Eggs & 6 Sweet [limes/potatoes]",
+      "Mary Pickney sent a bit of Salep",
+      "Received payment for a Turkey: 14 bits = 4 pence bits",
+      "Received payment from Mr. Edward Jones (Mr. Persicher not being at home)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Hyssi. Tom (likely an enslaved person)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_12045831.pdf_3"
+  }
+]

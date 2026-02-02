@@ -1,0 +1,34 @@
+[
+  {
+    "transcription_verbatim": "Wednesday 29th Novembr 1790. x\nHoggett. Damer. Fielder. a. (Chatham)\n[Blank page]\n[Blank page]",
+    "transcription_normalized": "Wednesday 29th November 1790. Hoggett. Damer. Fielder. a. (Chatham)",
+    "people": [
+      {
+        "name": "Hoggett",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Damer",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Fielder",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Chatham",
+        "role": "enslaved person"
+      }
+    ],
+    "geography": null,
+    "economy": null,
+    "weather": null,
+    "punishment": null,
+    "slavery": "The entry lists several individuals (Hoggett, Damer, Fielder, Chatham) who, based on the typical content of Thistlewood's diaries, are identified as enslaved people, indicating the daily presence and management of enslaved labor.",
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11875006.pdf_82"
+  }
+]

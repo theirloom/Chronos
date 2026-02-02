@@ -1,0 +1,96 @@
+[
+  {
+    "transcription_verbatim": "Sunday, April 25th: 1793. x Served my D.G: 29 bitt.\nViz: a Note from Mr: Josh: Graham, and Sent him Some\nBarbadoes. Aloes.\nx filled on tegliff. duck.\n\n#H.M. I that 3 Costy, and a Spring golding.\nMy D.G: filled when the Mill came D.G: wase foot back, and\ngot a good many Hustiff, &c.\n\nxx let Nights um Shibia:\n\nMonday 26th: x Lincola filling, &c. or before x D.G: at Muscratte.\nSent a letter D: Start to Mr: Matthew Smith.\n\nSent Mr: Allwood 3 Small red Cabbages. x frost med, a bitt.\n\nViz: Asparagus 5 bitt, x froslie, a bitt: = 326 bitts.\nFor Salt fish, a bitt.\n\nWrote to Mr: Francis Scott, at the Arrive, by Lincola\n\na Guinea Fowl died last Night in the Fowl house.\n\n#For the coming I that 2 Costy, on Morse Duck Land.\n\nthat might in the Howl house.\n11\n\n# For the Loming I State 2 Cortez in Morofe Duck Pond.\nMy Gewige Trees in the garden, Now in full Flower, but\nSuffer much, I ought dying almost every day for Want off rain.\n\n21 of Mr. I. Says Negroes at of. first. Nancy Such. Corydon Come,\n\nTuesday 27th * I. by lincoln altho' Horrell with some\nTrees in it from Mr. Scott at the Hill Amove. Plant them\nunder the Forbidden fruit tree in the garden.\n\nlincoln afterward. employd as befor.\n\nX U.M. Mr. George Williams Called, & Staid a good While,\n\n21 of Mr. I. Says Negroes at of. first. Nancy Such. Corydon Come.\n\n+ In the Loming rode to See Mr. Coffee, Whom found a\ngood Deal Better. then took a ride round the Savanna.\nand So home.\n\nX Abner Child. Nancy Such, gave it Some rhubarb.\n\n72",
+    "transcription_normalized": "Sunday, April 25th, 1793. Served my Doctor's Girl 29 times.\nNamely, a note from Mr. Josh Graham, and sent him some Barbados Aloes.\nFilled on Tegliff duck.\n\nH.M. I had 3 costly [items/animals], and a spring gelding.\nMy Doctor's Girl filled when the mill came. Doctor's Girl was afoot back, and got a good many husks, etc.\n\nLet Nights um Shibia.\n\nMonday, 26th. Lincoln filling, etc., or before. Doctor's Girl at Muskrat.\nSent a letter to Mr. Matthew Smith.\n\nSent Mr. Allwood 3 small red cabbages. Frost-made, a bit.\n\nNamely, Asparagus 5 bits, froslie, a bit: = 326 bits.\nFor salt fish, a bit.\n\nWrote to Mr. Francis Scott, at the Arrival, by Lincoln.\n\nA guinea fowl died last night in the fowl house.\n\nFor the coming, I had 2 costly [items/animals] on Morse Duck Land.\n\nThat night in the fowl house.\n\nFor the evening, I saw 2 Cortez in Morse Duck Pond.\nMy Guava trees in the garden, now in full flower, but suffer much. I observe them dying almost every day for want of rain.\n\n21 of Mr. Isaac's Negroes at the first. Nancy, Such, Corydon came.\n\nTuesday, 27th. I received by Lincoln, also Horrell, with some trees in it from Mr. Scott at the Hill above. Plant them under the forbidden fruit tree in the garden.\n\nLincoln afterward employed as before.\n\nMr. George Williams called and stayed a good while.\n\n21 of Mr. Isaac's Negroes at the first. Nancy, Such, Corydon came.\n\nIn the evening, rode to see Mr. Coffee, whom I found a good deal better. Then took a ride around the savanna and so home.\n\nAbner Child. Nancy, Such, gave it some rhubarb.",
+    "people": {
+      "enslaved_people": [
+        "D.G. (Doctor's Girl)",
+        "Lincola (Lincoln)",
+        "Nights um Shibia",
+        "Nancy",
+        "Such",
+        "Corydon"
+      ],
+      "white_overseers_owners": [
+        "Mr. Josh Graham",
+        "Mr. Matthew Smith",
+        "Mr. Allwood",
+        "Mr. Francis Scott",
+        "Horrell",
+        "Mr. George Williams",
+        "Mr. Coffee",
+        "Abner Child",
+        "Mr. I. (Isaac)"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Muscratte (Muskrat)",
+      "Arrive (Arrival)",
+      "Fowl house",
+      "Morse Duck Land",
+      "Howl house (Fowl house)",
+      "Morofe Duck Pond (Morse Duck Pond)",
+      "garden",
+      "Hill Amove (Hill above)",
+      "Savanna"
+    ],
+    "economy": {
+      "transactions": [
+        "Served",
+        "Sent",
+        "filled",
+        "got",
+        "Wrote",
+        "died",
+        "Plant",
+        "Called",
+        "rode to See"
+      ],
+      "prices": [
+        "29 bitt",
+        "5 bitt",
+        "1 bitt",
+        "326 bitts"
+      ],
+      "goods": [
+        "Barbadoes Aloes",
+        "3 Costy (costly items/animals)",
+        "Spring golding (young gelding)",
+        "Hustiff (husks)",
+        "3 Small red Cabbages",
+        "Asparagus",
+        "Salt fish",
+        "Guinea Fowl",
+        "2 Costy (costly items/animals)",
+        "2 Cortez (items/animals)",
+        "Trees",
+        "rhubarb"
+      ],
+      "debts": null,
+      "wagers": null
+    },
+    "weather": [
+      "frost med (frost-made/frost-related)",
+      "Want off rain (lack of rain)"
+    ],
+    "punishment": null,
+    "slavery": [
+      "D.G. (Doctor's Girl, likely an enslaved concubine)",
+      "Lincola (Lincoln, an enslaved person, likely a messenger/worker)",
+      "Nights um Shibia (an enslaved person)",
+      "Nancy (an enslaved person)",
+      "Such (an enslaved person)",
+      "Corydon (an enslaved person)",
+      "Mr. I. Says Negroes (Mr. Isaac's Negroes)",
+      "Tasks: D.G. filling, D.G. wase foot back, Lincola filling, lincoln employd"
+    ],
+    "sex_and_sexuality": [
+      "Served my D.G: 29 bitt (implies sexual intercourse with his enslaved concubine)"
+    ],
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11872335.pdf_25"
+  }
+]

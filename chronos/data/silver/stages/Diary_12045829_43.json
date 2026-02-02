@@ -1,0 +1,63 @@
+[
+  {
+    "transcription_verbatim": "Thursday 12th August 1784. xe good flood get\nH.M. com Aubry, Mica/ Supr: fare in pasture, by\nHinding, Micheler.\n+ gave Co. 2 bits.\nJ. Smith dined with me, &\nkilled a Coper\nwent away.\non seven & hill, and in\nof ye: richest flowers, & ye:\nTook Down What bone left\nof the old Garden Yorth, Cabb, & Wales.\nRe: for French, gave 4 bits. (Sidney, Bean, & Di: Fornager,\n2, & Cabbage\n931 bits.\nA.M. Mr. Simpson Called. Mr. Bilson Com down & staid of: Evening.\nSaturday 14th. x gave my 4 gooses today\n+ H.M. Com Abba, Mica/ Toys: &c. did in my Room. x gave d: 2 bits.\nwent Jimmy Hunt they rode to Othorton, returned on Monday\nMorning\nSunday 15th. x for 10 Martins 2 bits. x (ofor St: H. Mary A.\n\n129",
+    "transcription_normalized": "Thursday 12th August 1784. There was a good flood.\nThe House Maid came with Aubry, Mica, and the Supervisor to work in the pasture, assisted by Hinding and Micheler.\nGave Congo 2 bits.\nJ. Smith dined with me, and killed a Coper, then went away.\nOn Seven and Hill, and in of the richest flowers, and the...\nTook down what was left of the old Garden Yorth, Cabbage, and Wales.\nReceived for French, gave 4 bits. (Sidney, Bean, and Diana Forager, 2, and Cabbage)\n931 bits.\nIn the morning, Mr. Simpson called. Mr. Bilson came down and stayed the evening.\nSaturday 14th. Gave my 4 geese today.\nThe House Maid came with Abba, Mica, Toys, etc., and did work in my room. Gave them 2 bits.\nJimmy Hunt went; they rode to Othorton, and returned on Monday Morning.\nSunday 15th. For 10 Martins, 2 bits. For Saint H. Mary A.",
+    "people": {
+      "enslaved_people": [
+        "Aubry",
+        "Mica",
+        "Hinding",
+        "Micheler",
+        "Congo (Co.)",
+        "French",
+        "Sidney",
+        "Bean",
+        "Diana Forager (Di: Fornager)",
+        "Abba",
+        "Toys"
+      ],
+      "white_overseers_owners": [
+        "J. Smith",
+        "Mr. Simpson",
+        "Mr. Bilson",
+        "Jimmy Hunt",
+        "Supervisor (Supr:)"
+      ],
+      "family": null
+    },
+    "geography": [
+      "pasture",
+      "old Garden Yorth",
+      "Cabbage (Cabb)",
+      "Wales",
+      "Seven & Hill",
+      "Othorton",
+      "my Room"
+    ],
+    "economy": [
+      "gave Co. 2 bits (payment/gift)",
+      "Re: for French, gave 4 bits (payment for a person or service)",
+      "931 bits (sum of money)",
+      "gave d: 2 bits (payment/gift)",
+      "for 10 Martins 2 bits (purchase of birds)"
+    ],
+    "weather": [
+      "good flood"
+    ],
+    "punishment": null,
+    "slavery": [
+      "Enslaved people working: Aubry, Mica, Hinding, Micheler (in pasture); Abba, Mica, Toys (in Thistlewood's room).",
+      "Payments/gifts to enslaved people: 'gave Co. 2 bits', 'gave d: 2 bits'.",
+      "Mention of enslaved individuals: Aubry, Mica, Hinding, Micheler, Co. (Congo), Sidney, Bean, Di: Fornager (Diana Forager), Abba, Toys, French.",
+      "Supervisor (Supr:) mentioned in context of enslaved labor."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": [
+      "Sunday 15th (day of worship)",
+      "St: H. Mary A. (possible religious reference, e.g., a church or saint's day)"
+    ],
+    "chunk_id": 0,
+    "entry_id": "Diary_12045829.pdf_43"
+  }
+]

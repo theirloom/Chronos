@@ -1,0 +1,87 @@
+[
+  {
+    "transcription_verbatim": "Febrouary 1756. 2 Coch employd J.M. out toole.\nEmployd Cutting Comes is of. Thatch Tree Come\nJ.M. Cut no Comes \u2013 but find Lops, &c.\n\n* Mr. Jon Jucher get with his Misshelch.\n# Not a Red headed Coat of a White golding\nAlso got a White Corlus in a Hope in gh. Statt\nAbout 3 Gp M. Com Mountain Ryde, in\nthe Pond ground plonstone Wall Sop: for:\nIn gh. Morning Statt about: At Night Cold of Copper\nwith waters tabe before dorn, J. Meber So Worried\nHave made to douy 9 Both, Whole Weeks Both 48. +3.\nwillm Now of: Copper Could\nVang, Philosty Ghitects Esther, here to Night\nJ.M. had: by Jackie J. from Statt Swin 15 Sheep\nViz: th. Weed and a Hom And by Willm in gh. Coose\nfrom gh. Vang Some Pork & Flower\n\n26\nth. recope died at w! Whites in gh. Froove",
+    "transcription_normalized": "February 1756. 2 [Coch/Coachman] employed J.M. out [with tools/to work].\nEmployed cutting canes is off. Thatch tree canes [came/are coming].\nJ.M. cut no canes \u2013 but found lops, etc.\n\nMr. John Jucher was with his mistress.\nNot a red-headed coat of a white gelding.\nAlso got a white Corlus in a hope in the stable.\nAbout 3 Gp M. came Mountain Ride, in\nthe Pond Ground plantation stone wall [supported/stopped] for:\nIn the morning [started/stable] about: At night, cold of copper\nwith waters taken before dawn. J. Meber so worried.\nHave made to do 9 [bottles/bushels]. Whole week's [bottles/bushels] 48 + 3.\nWilliam now of Copper Could.\nVang, Philosty, Esther, here tonight.\nJ.M. had from Jackie J. from stable swine 15 sheep.\nViz: the weed and a [ham/home]. And by William in the [course/house]\nfrom the Vang some pork and flour.\n\n26th. [Recope/Recoup?] died at Mr. White's in the Grove.",
+    "people": [
+      {
+        "name": "J.M.",
+        "status": "enslaved"
+      },
+      {
+        "name": "Mr. Jon Jucher",
+        "status": "white owner/overseer"
+      },
+      {
+        "name": "Misshelch",
+        "status": "mistress of Jucher, likely white"
+      },
+      {
+        "name": "J. Meber",
+        "status": "worker, status unclear"
+      },
+      {
+        "name": "Willm",
+        "status": "enslaved"
+      },
+      {
+        "name": "Vang",
+        "status": "enslaved"
+      },
+      {
+        "name": "Philosty",
+        "status": "enslaved"
+      },
+      {
+        "name": "Esther",
+        "status": "enslaved"
+      },
+      {
+        "name": "Jackie J.",
+        "status": "enslaved"
+      },
+      {
+        "name": "recope",
+        "status": "unclear, possibly enslaved person or animal"
+      },
+      {
+        "name": "w! Whites",
+        "status": "white owner/overseer"
+      }
+    ],
+    "geography": [
+      "Mountain Ryde",
+      "Pond ground",
+      "gh. Statt (the stable/estate)",
+      "Copper Could",
+      "gh. Vang (the Vang, as a location)",
+      "gh. Coose (the course/house)",
+      "gh. Froove (the Grove)"
+    ],
+    "economy": [
+      "Cutting Comes (canes)",
+      "Thatch Tree Come (thatch tree work/canes)",
+      "Lops (cut branches/firewood)",
+      "15 Sheep",
+      "Some Pork & Flower (pork and flour)",
+      "Production figures (9 Both, Whole Weeks Both 48. +3.)"
+    ],
+    "weather": [
+      "Cold of Copper",
+      "waters tabe before dorn (waters taken before dawn)"
+    ],
+    "punishment": null,
+    "slavery": [
+      "Employment of J.M. for various tasks (out toole, cutting canes)",
+      "J.M. cutting no canes but finding lops",
+      "Enslaved individuals mentioned: J.M., Willm, Jackie J., Esther, Philosty, Vang",
+      "Acquisition of goods by enslaved people: J.M. receiving sheep from Jackie J., William receiving pork and flour from Vang"
+    ],
+    "sex_and_sexuality": [
+      "Mr. Jon Jucher get with his Misshelch (Mr. John Jucher was with his mistress)"
+    ],
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11873958.pdf_9"
+  }
+]

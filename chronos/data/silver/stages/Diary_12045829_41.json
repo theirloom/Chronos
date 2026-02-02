@@ -1,0 +1,55 @@
+[
+  {
+    "transcription_verbatim": "Sunday August 3: 1794. X Negroes replanting old garden fence.\nMonny Hill Paid 1/9. X 3 lambs dyed.\nW.M. Rode to Savanna, Sa Mr, returned to Dinner.\n\nHad a good mess of English Peas at Dinner. Sent that\nto Mr. W.M. to have a mess by Night.\n\nWednesday 4th: X Negroes &c. X Monny &c.\n\nThis forenoon Daniel brought to bed of a boy by Lebba.\n* Jack Lebba a dollar?\n\nK.S. for French Peas 5 bits = 89\u00bd bits.\n\nX I See that the boxes they is improved Confidentially from whence\nThe worm aground: Suppose they have Roasted him up.\n\nIn ye Evening, a Mr Called on, Foote looking Country, as\na Gardner, or Hook-Hugger. gave him Supper, and\nSet him Sleep in the Office room, in New hat house.\n\nHe used many years in Virginia, Pensilvania &c also with\nAaron Mifsall Esq. in this Island, and at Catharine Hall, Esq.\nPotentable Will behaved &c. &c. &c.",
+    "transcription_normalized": "Sunday August 3: 1794. Ten Negroes replanting the old garden fence.\nMonny Hill was paid one shilling and nine pence. Three lambs died.\nW.M. rode to Savanna-la-Mar, saw Mr. [unspecified], and returned for dinner.\n\nI had a good serving of English Peas at dinner. I sent some\nto Mr. W.M. to have a serving by night.\n\nWednesday 4th: Ten Negroes, etc. Ten Monny, etc.\n\nThis forenoon, Daniel gave birth to a boy by Lebba.\nWas Jack Lebba paid a dollar?\n\nK.S. paid 5 bits for French Peas. The total was 89 and a half bits.\n\nI see that the boxes are improved confidentially, from whence\nthe worm [is] aground. Suppose they have roasted him up.\n\nIn the evening, a Mr. Foote called. He looked like a countryman,\nas a gardener or a \"Hook-Hugger\" (a specific type of worker). I gave him supper and\nlet him sleep in the Office room, in the New Hat House.\n\nHe had worked many years in Virginia, Pennsylvania, etc., also with\nAaron Mifsall Esquire in this island, and at Catharine Hall, Esquire\nPotentable Will behaved, etc., etc., etc.",
+    "people": {
+      "enslaved": [
+        "Negroes",
+        "Monny Hill",
+        "Daniel",
+        "Lebba",
+        "Jack Lebba"
+      ],
+      "white_overseers_owners": [
+        "W.M.",
+        "Mr.",
+        "K.S.",
+        "Mr Called on, Foote",
+        "Aaron Mifsall Esq.",
+        "Esq. Potentable Will"
+      ],
+      "family": null
+    },
+    "geography": [
+      "old garden",
+      "Savanna",
+      "Virginia",
+      "Pensilvania",
+      "this Island",
+      "Catharine Hall",
+      "Office room",
+      "New hat house"
+    ],
+    "economy": [
+      "Monny Hill Paid 1/9",
+      "Jack Lebba a dollar?",
+      "K.S. for French Peas 5 bits = 89\u00bd bits",
+      "gave him Supper"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "X Negroes replanting old garden fence",
+      "Monny Hill Paid 1/9",
+      "Daniel brought to bed of a boy by Lebba",
+      "X Negroes &c. X Monny &c."
+    ],
+    "sex_and_sexuality": [
+      "Daniel brought to bed of a boy by Lebba"
+    ],
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_12045829.pdf_41"
+  }
+]

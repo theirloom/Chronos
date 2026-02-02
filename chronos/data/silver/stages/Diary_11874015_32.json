@@ -1,0 +1,34 @@
+[
+  {
+    "transcription_verbatim": "Wednesday 30th Augt: 1759. Fine Roods dung did out.",
+    "transcription_normalized": "Wednesday 30th August 1759. The weather was fine. Dung was spread out on Roods.",
+    "people": null,
+    "geography": [
+      "Roods"
+    ],
+    "economy": null,
+    "weather": "Fine",
+    "punishment": null,
+    "slavery": "The task of spreading dung implies agricultural labor, which on Thistlewood's plantation would typically be performed by enslaved people, though none are explicitly mentioned in this snippet.",
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11874015.pdf_32"
+  },
+  {
+    "transcription_verbatim": "",
+    "transcription_normalized": "",
+    "people": null,
+    "geography": null,
+    "economy": null,
+    "weather": null,
+    "punishment": null,
+    "slavery": null,
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 1,
+    "entry_id": "Diary_11874015.pdf_32"
+  }
+]

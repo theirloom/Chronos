@@ -1,0 +1,66 @@
+[
+  {
+    "transcription_verbatim": "Many Gentlemen Cold to day to See Mr. Cope\nTuesday 28th: 25 Cutters in ye. Old Voiling house Concl\novert Cabretta Bridge finished it.\n* Mr. Doman here to day with Mr. Cope. Cop: Brooks also,\nA.M. 2 Ctts employd. P.M. one Cat only\n+\nMr: a Cutter from Mr. George Wilson Col: Booby's\nCooper for. Cope, made little Jushe return his Bouchey.\nIn ye. Morning But about, ond before Midnight\ny: Mill & Coold y: Teach with Water, after we had\nStruck 2 Ships off Sugar, but Clotted none\nmy Gall\n+\nFound a Stone Spider in y: Mill house I removed it\nin Spirits\n+\nat Night Com Chilly\nWednesday 29: wrote to Mr. Gordom\nMany of ye. New Negroes given now Cloathing by Mr. Cope\nTwo Dorahuts & 2 Quails Sent Mr. Cope\n19",
+    "transcription_normalized": "Many gentlemen cold today to see Mr. Cope.\nTuesday 28th: 25 cutters in the Old Boiling House concluded.\nOvert Cabretta Bridge finished it.\nMr. Doman here today with Mr. Cope. Cooper Brooks also.\nA.M. 2 cutters employed. P.M. one cutter only.\nMr. [a] cutter from Mr. George Wilson, Colonel Booby's Cooper for Cope, made little [unclear word] returned his [unclear word].\nIn the morning, but about and before midnight, the mill and cooled the trash with water, after we had produced 2 hogsheads of sugar, but clotted none.\nMy [unclear word].\nFound a stone spider in the mill house. I removed it in spirits.\nAt night, quite chilly.\nWednesday 29: Wrote to Mr. Gordom.\nMany of the new Negroes given new clothing by Mr. Cope.\nTwo Dorahuts and 2 quails sent Mr. Cope.\n19",
+    "people": [
+      {
+        "name": "Mr. Cope",
+        "role": "white associate/owner"
+      },
+      {
+        "name": "Mr. Doman",
+        "role": "white associate"
+      },
+      {
+        "name": "Brooks",
+        "role": "Cooper, white associate"
+      },
+      {
+        "name": "Mr. George Wilson",
+        "role": "white associate"
+      },
+      {
+        "name": "Col. Booby",
+        "role": "white associate"
+      },
+      {
+        "name": "Mr. Gordom",
+        "role": "white associate"
+      },
+      {
+        "name": "New Negroes",
+        "role": "enslaved people"
+      }
+    ],
+    "geography": [
+      "Old Voiling house (Old Boiling House)",
+      "Cabretta Bridge",
+      "Mill house"
+    ],
+    "economy": [
+      "25 Cutters (labor)",
+      "2 Ctts employd (2 cutters employed)",
+      "one Cat only (one cutter employed)",
+      "Cooper for. Cope (service provided)",
+      "Struck 2 Ships off Sugar (produced 2 hogsheads of sugar)",
+      "Clotted none (issue with sugar production)",
+      "New Negroes given now Cloathing (provisioning of enslaved people)",
+      "Two Dorahuts & 2 Quails Sent Mr. Cope (goods sent)"
+    ],
+    "weather": [
+      "Cold to day",
+      "Com Chilly (quite chilly at night)"
+    ],
+    "punishment": null,
+    "slavery": [
+      "25 Cutters in ye. Old Voiling house Concl (likely enslaved labor)",
+      "A.M. 2 Ctts employd. P.M. one Cat only (likely enslaved labor)",
+      "Many of ye. New Negroes given now Cloathing by Mr. Cope (provisioning of enslaved people, indicating recent arrival or purchase)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 4,
+    "entry_id": "Diary_11873958.pdf_6"
+  }
+]

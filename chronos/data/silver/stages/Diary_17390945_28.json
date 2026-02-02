@@ -1,0 +1,89 @@
+[
+  {
+    "transcription_verbatim": "Cothd Dearly Paid by Comsel: viz: Dan Darwer.\nMr. Cope Sent me a\u017f\u017fonie Salt Tongue by Sefs. 82\nIn os. Koming took aride over to Egypt, Went was to Sophall.\nMr. Sent into os: Mutatto ground, for.\n\nThursday 19: adjoind: + Comberland os: #at Night Comblet:\n+ a great Flood from os: Contry, A.M. & bathed in os: French bay,\nthe Standing Lines Rila.\n\nCu: 12 bitts for Work done by Shibbak = 215 bitts.\nA.M. Rode to Mr. Wooliegt in the Sovonna, She not at home.\nThen to Mr. Forton, Sat a While with nan and m. Hyphant\nMr. Forton Says, the end of a Cufhoe or Oranges not the Halber\nfor I preferable in taste and flower to ge: other\nhome rode to Mr. Gilfoy, Drank Tea with Mr. Emelton for and in the\nEvening Wint home b\n\nMr. Forton Says, that the Hilly for 2 or 3 Mutatto daughten, Who\nStill live up in the garden, are very Genteel, and have had a good Education\nlive all together in great harmony: : about 8 Miles from Kingston:\nand that young Hortock is one of their Guardions.\n83",
+    "transcription_normalized": "Cost dearly paid by counsel, namely Dan Darwer. Mr. Cope sent me a fine salt tongue by Sefs. In the morning took a ride over to Egypt, went to Sophall. Mr. [Someone] sent into the Mulatto ground, for [something]. Thursday 19th: adjourned. Cumberland was at night complete. And a great flood from the country in the morning, and bathed in the French Bay. The standing lines relaxed. Cash: 12 bitts for work done by Shibbak. Total: 215 bitts. In the morning rode to Mr. Wooliegt in the Savanna. She was not at home. Then to Mr. Forton, sat a while with Nan and Mr./Mrs. Hyphant. Mr. Forton says, the end of a Cushaw or Oranges is not the Halber, for it is preferable in taste and flavour to the other. Home rode to Mr. Gilfoy, drank tea with Mr. Emelton, and in the evening went home. Mr. Forton says, that the family of 2 or 3 Mulatto daughters, who still live up in the garden, are very genteel, and have had a good education, live all together in great harmony, about 8 miles from Kingston, and that young Hortock is one of their guardians.",
+    "people": [
+      {
+        "name": "Dan Darwer",
+        "role": "white"
+      },
+      {
+        "name": "Mr. Cope",
+        "role": "white"
+      },
+      {
+        "name": "Sefs",
+        "role": "unspecified"
+      },
+      {
+        "name": "Shibbak",
+        "role": "enslaved"
+      },
+      {
+        "name": "Mr. Wooliegt",
+        "role": "white, female"
+      },
+      {
+        "name": "Mr. Forton",
+        "role": "white"
+      },
+      {
+        "name": "Nan",
+        "role": "unspecified"
+      },
+      {
+        "name": "Mr./Mrs. Hyphant",
+        "role": "white"
+      },
+      {
+        "name": "Mr. Gilfoy",
+        "role": "white"
+      },
+      {
+        "name": "Mr. Emelton",
+        "role": "white"
+      },
+      {
+        "name": "2 or 3 Mulatto daughters",
+        "role": "mixed-race, dependent, possibly free or manumitted"
+      },
+      {
+        "name": "Young Hortock",
+        "role": "white, guardian"
+      }
+    ],
+    "geography": [
+      "Egypt",
+      "Sophall",
+      "Mulatto ground",
+      "Cumberland",
+      "French Bay",
+      "Savanna",
+      "Kingston",
+      "the garden"
+    ],
+    "economy": [
+      "Cost dearly paid by counsel",
+      "Salt Tongue (commodity)",
+      "12 bitts for Work done by Shibbak (payment for labor)",
+      "215 bitts (currency total/balance)",
+      "Drank Tea (social consumption of commodity)"
+    ],
+    "weather": [
+      "a great Flood from the country"
+    ],
+    "punishment": null,
+    "slavery": [
+      "Work done by Shibbak (likely an enslaved person paid for task work or extra labor)",
+      "Mulatto ground (a specific area, possibly where mixed-race people lived or worked)",
+      "2 or 3 Mulatto daughters (their status and guardianship by a white man are indicative of the social structures of slavery and its aftermath, even if they are not explicitly enslaved)"
+    ],
+    "sex_and_sexuality": [
+      "Mention of '2 or 3 Mulatto daughters' who are 'very genteel' and 'have had a good education', living 'up in the garden' with 'young Hortock' as one of their 'guardians'. This arrangement, particularly the term 'Mulatto daughters' and 'guardian' in an 18th-century Caribbean context, strongly suggests a paternalistic relationship, likely involving a white planter and his mixed-race children, often born from relationships with enslaved or free black women, and potentially implying ongoing sexual exploitation or dependency."
+    ],
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_17390945.pdf_28"
+  }
+]

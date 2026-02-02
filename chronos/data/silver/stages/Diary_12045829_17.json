@@ -1,0 +1,60 @@
+[
+  {
+    "transcription_verbatim": "Saturday 27th: March 1794. (continued.) X In Mr. Dale, Mary, Fate\n&c a little of fall York, & I sent home for Mr. Master by Jawny.\nI sent Miss Assie grant Some Will Yeager.\n\n+ I did expect Assidon, for Miss Nancy Washer, 30th at 2. 1/6\nequally to \u00a3. 2.17.0 or 91. I did not see: X I gave Jimmy a bit.\n429+91= 520 ditto. I gave Miss Christie 2 Balls of Chocolate\nX Rather better than yesterday, but far from well yet.\n\nMrs. Wilson came over & sat this Evening.\n\nSunday 28th: X For Montaner, 6 ditto. X For of for A. ditto.\nX for 10 ditto of Apple ditto.\n\nInvited Mrs. Will Jolly 12 ditto \u2013 the Sunday April 18th:\n\nI rode to Savanna, to Mr. Wood, & Mrs. Will: & returned.\nI did not sit for Miss Washer, because Angelica should be.\n\nX I paid Mr. Hogan, the New Beatlemahers, 25, for foot Patting\nin a New manner, & in my Pocket.\n\nMr. Samuel Will gave me two rippe Mahogging Wood.\n\nIn the Evening, I after brought home Masters Mary, out.\n51",
+    "transcription_normalized": "Saturday, March 27th, 1794 (continued). I was with Mr. Dale, Mary, Fate, etc., having a little of 'fall York' (likely a drink or food), and I sent home for Mr. Master by Jawny. I sent Miss Assie a grant of some Will Yeager (likely a drink or item).\n\nI did expect Assidon, for Miss Nancy Washer, due on the 30th at 2 shillings and 1 penny and sixpence, amounting equally to \u00a32.17.0 or 91 (units, likely pence or shillings). I did not see them. I gave Jimmy a bit. 429 + 91 = 520 (units, likely pence or shillings). I gave Miss Christie two balls of chocolate. I felt rather better than yesterday, but still far from well.\n\nMrs. Wilson came over and stayed this evening.\n\nSunday, March 28th. For Montaner, 6 ditto (units/items). For A., ditto. For 10 ditto of Apple ditto.\n\nI invited Mrs. Will Jolly for 12 ditto (units/items) \u2013 for Sunday, April 18th.\n\nI rode to Savanna, to Mr. Wood and Mrs. Will, and then returned. I did not stay for Miss Washer, because Angelica should be there.\n\nI paid Mr. Hogan, the 'New Beatlemahers' (possibly a person or group associated with a new type of work or service), 25 (units of currency) for 'foot patting' in a new manner, and it was in my pocket (meaning the payment was made or the money was available).\n\nMr. Samuel Will gave me two 'rippe' (rough-hewn) mahogany wood.\n\nIn the evening, I later brought home Masters Mary, who was out.",
+    "people": {
+      "enslaved_people": [
+        "Mary",
+        "Fate",
+        "Jawny",
+        "Jimmy",
+        "Angelica"
+      ],
+      "white_overseers_or_owners": [],
+      "family": [],
+      "white_acquaintances_or_associates": [
+        "Mr. Dale",
+        "Mr. Master",
+        "Miss Assie",
+        "Miss Nancy Washer",
+        "Miss Christie",
+        "Mrs. Wilson",
+        "Mrs. Will Jolly",
+        "Mr. Wood",
+        "Mrs. Will",
+        "Mr. Hogan",
+        "Mr. Samuel Will"
+      ],
+      "ambiguous_role": [
+        "Assidon",
+        "Montaner",
+        "A."
+      ]
+    },
+    "geography": [
+      "Savanna"
+    ],
+    "economy": [
+      "Expected payment/transaction: 2 shillings 1 penny 6 pence, totaling \u00a32.17.0 or 91 units (likely pence/shillings)",
+      "Calculation: 429 + 91 = 520 ditto (units)",
+      "Gift/transaction: 2 Balls of Chocolate given to Miss Christie",
+      "Payment: 25 units of currency to Mr. Hogan for 'foot Patting'",
+      "Gift/transaction in kind: two 'rippe Mahogging Wood' from Mr. Samuel Will",
+      "Distribution/transaction: 6 ditto for Montaner",
+      "Distribution/transaction: ditto for A.",
+      "Distribution/transaction: 10 ditto of Apple ditto",
+      "Invitation/provision: 12 ditto for Mrs. Will Jolly"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Mention of individuals likely enslaved or servants: Mary, Fate, Jawny, Jimmy, Angelica.",
+      "The phrase 'Masters Mary' suggests Mary is an enslaved person or servant under Thistlewood's authority."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_12045829.pdf_17"
+  }
+]

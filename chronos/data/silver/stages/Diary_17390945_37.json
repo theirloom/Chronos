@@ -1,0 +1,79 @@
+[
+  {
+    "transcription_verbatim": "Sunday 20th: June 1768. Continued. X Paid for\nfor Vachting a bill \u2013 257. bill.\nPaid for Bread 2 bills: and for 100 Corn 4 bills.\n\nX\nno: a Note from Mr. Cory Wister on business and Cont him\nfor a Dozen # of Frodish Stonts and 3 Dozen # of Forny Tobage\n(Stonts) \u2013 X D.H. meded. Nigrom put 16 bill. Quallity of Scotch Snuff.\n\nWednesday 29th: X Nigrom billing Oyster d: X D.H. had Scotch Snuff.\nCall X Combs.\nCont Soley Maria, Fomber, Millilla, Wiggy, Judice, Chub, & John\nto Savanna for Mor with 16 Bundles of Scotch Snuff to Sell\nfor Which paid 46 bills \u2013 277 bills.\nWrote a Mite to Mr. T: I mi: Hayward by Comberland. and no:\non my business head, I Shal Send Quallity Wine Measuring 101.\nand bill them no: a Other from Mr. Andrew Howell.\n112\n\nCont Mr. Smitten Some ima Burns and Some Quallity by Sample.\nCont 11.",
+    "transcription_normalized": "Sunday 20th: June 1768. Continued. Paid for vachting a bill \u2013 257 bills.\nPaid for Bread 2 bills: and for 100 Corn 4 bills.\n\nReceived a Note from Mr. Cory Wister on business and contracted him for a Dozen pounds of Frodish Stouts and 3 Dozen pounds of Forny Tobacco (Stouts) \u2013 D.H. mediated. A Negro put 16 bills. Quality of Scotch Snuff.\n\nWednesday 29th: A Negro billing Oyster day. D.H. had Scotch Snuff.\nCalled Combs.\nContracted Soley Maria, Fomber, Millilla, Wiggy, Judice, Chub, & John to Savanna for market with 16 Bundles of Scotch Snuff to Sell for which paid 46 bills \u2013 277 bills.\nWrote a note to Mr. T. I. M. Hayward by Cumberland. And note on my business, I shall send quality Wine measuring 101. And bill them. Note another from Mr. Andrew Howell.\n\nContracted Mr. Smitten some [unclear] Burns and some quality by sample.\nContracted 11.",
+    "people": {
+      "enslaved_people": [
+        "Nigrom",
+        "Combs",
+        "Soley Maria",
+        "Fomber",
+        "Millilla",
+        "Wiggy",
+        "Judice",
+        "Chub",
+        "John",
+        "Cumberland"
+      ],
+      "white_overseers_owners": [
+        "Mr. Cory Wister",
+        "Mr. T. I. M. Hayward",
+        "Mr. Andrew Howell",
+        "Mr. Smitten"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Savanna"
+    ],
+    "economy": {
+      "transactions": [
+        "Paid for vachting a bill \u2013 257 bills.",
+        "Paid for Bread 2 bills.",
+        "Paid for 100 Corn 4 bills.",
+        "Contracted Mr. Cory Wister for 12 lbs Frodish Stouts and 36 lbs Forny Tobacco.",
+        "Nigrom put 16 bills (possibly a payment or sale related to Scotch Snuff).",
+        "Enslaved people (Soley Maria, Fomber, Millilla, Wiggy, Judice, Chub, John) sent to Savanna to sell 16 Bundles of Scotch Snuff, paid 46 bills (for the snuff or their services/expenses?).",
+        "Wrote to Mr. T. I. M. Hayward about sending 101 measures of quality Wine and billing him.",
+        "Received a note from Mr. Andrew Howell.",
+        "Contracted Mr. Smitten for some [unclear] Burns and some quality goods by sample.",
+        "Contracted 11 (unspecified quantity or transaction)."
+      ],
+      "goods_services": [
+        "Vachting",
+        "Bread",
+        "Corn",
+        "Frodish Stouts",
+        "Forny Tobacco",
+        "Scotch Snuff",
+        "Quality Wine",
+        "[unclear] Burns"
+      ],
+      "prices_debts_wagers": [
+        "257 bills (for vachting)",
+        "2 bills (for Bread)",
+        "4 bills (for 100 Corn)",
+        "16 bills (related to Nigrom and Scotch Snuff)",
+        "46 bills (for 16 Bundles of Scotch Snuff)",
+        "277 bills (running total or separate transaction)"
+      ],
+      "currency": "bills"
+    },
+    "weather": null,
+    "punishment": null,
+    "slavery": {
+      "general_notes": [
+        "Enslaved individuals (Nigrom, Combs, Soley Maria, Fomber, Millilla, Wiggy, Judice, Chub, John, Cumberland) are mentioned by name or by the term 'Nigrom'.",
+        "Enslaved people are involved in economic activities: selling goods (Scotch Snuff) at market, acting as messengers (Cumberland), and performing labor ('billing Oyster d').",
+        "Transactions involving enslaved people or their labor are noted (Nigrom put 16 bills)."
+      ],
+      "resistance": null,
+      "purchases": null
+    },
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_17390945.pdf_37"
+  }
+]

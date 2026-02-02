@@ -1,0 +1,88 @@
+[
+  {
+    "transcription_verbatim": "Friday 31st March 1795. Continued.\nobothed Dawson Wartholomiy in the Long Mons to day: And\nIt is Certain her Mons John, is Just like a Favorite, &c.\nIt is Certain her Mons John, is Just like a companion.\n\nMy Coral tree is now in full Bloom.\nMr John Hartnide Sent me Some Collions & Leeks to plant\nDirectly planted in the home garden.\n\nOn: Whatson Says, the Mans opposite Dollars, both the\nKing of Prussias head on them, Will only fitt 5/1. & to Come in\nLondon, Whareas the Dollar Dollars Will fitt 5/3. D. by.\n\n* Delivered for John his half Dozen pr of Shoes, & New hat\nred out by Mr Richardson, and for him & his Mother 40 yds of tick.\n50- yards oteram for a Gown. 0 yards of blue opper State. 6\nOpper State hand? Thread of Worsted, hots. 1000 Needles, &c.\n\n57",
+    "transcription_normalized": "Friday 31st March 1795. Continued.\nObserved Dawson Bartholomew in the Long Mountains today: And\nIt is certain her man John is just like a favorite, etc.\nIt is certain her man John is just like a companion.\n\nMy Coral tree is now in full bloom.\nMr. John Hartnide sent me some collions (cuttings/scallions) and leeks to plant.\nDirectly planted in the home garden.\n\nOne Watson says, the 'Mans opposite' Dollars, which have the\nKing of Prussia's head on them, will only fetch 5 shillings, 1 pence, and to come in\nLondon, whereas the 'Dollar' Dollars will fetch 5 shillings, 3 pence. D. by.\n\n* Delivered for John his half dozen pair of shoes, and a new hat\nordered out by Mr. Richardson, and for him and his mother 40 yards of tick (fabric).\n50 yards of oteram (fabric) for a gown. 0 yards of blue 'opper State' (fabric type). 6\n'Opper State' hand [items, possibly handkerchiefs]. Thread of worsted, hanks. 1000 needles, etc.",
+    "people": {
+      "enslaved_people": [
+        "Dawson Bartholomew",
+        "John (her man)",
+        "John (recipient of goods)",
+        "John's Mother"
+      ],
+      "white_overseers_owners": [
+        "Mr John Hartnide",
+        "On: Whatson",
+        "Mr Richardson"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Long Mons (Long Mountains)",
+      "home garden",
+      "London"
+    ],
+    "economy": {
+      "transactions": [
+        {
+          "item": "Mans opposite Dollars (King of Prussia's head)",
+          "value": "5 shillings, 1 pence"
+        },
+        {
+          "item": "Dollar Dollars",
+          "value": "5 shillings, 3 pence"
+        },
+        {
+          "item": "half dozen pair of Shoes",
+          "recipient": "John"
+        },
+        {
+          "item": "New hat",
+          "recipient": "John"
+        },
+        {
+          "item": "40 yds of tick",
+          "recipient": "John & his Mother"
+        },
+        {
+          "item": "50 yards oteram for a Gown",
+          "recipient": "John & his Mother"
+        },
+        {
+          "item": "0 yards of blue opper State",
+          "recipient": "John & his Mother",
+          "note": "Quantity is zero, possibly a note of an item not acquired or out of stock."
+        },
+        {
+          "item": "6 Opper State hand?",
+          "recipient": "John & his Mother"
+        },
+        {
+          "item": "Thread of Worsted",
+          "recipient": "John & his Mother"
+        },
+        {
+          "item": "hots (hanks)",
+          "recipient": "John & his Mother"
+        },
+        {
+          "item": "1000 Needles",
+          "recipient": "John & his Mother"
+        }
+      ],
+      "debts": null,
+      "wagers": null
+    },
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Observation/supervision of Dawson Bartholomew in the Long Mountains.",
+      "Reference to 'her man John' as a 'Favorite' and 'companion', indicating an enslaved person in a potentially favored position.",
+      "Delivery of clothing and other goods (shoes, hat, fabric, thread, needles) for John and his Mother, consistent with provisioning enslaved people."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11872825.pdf_20"
+  }
+]

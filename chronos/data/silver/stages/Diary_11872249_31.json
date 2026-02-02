@@ -1,0 +1,54 @@
+[
+  {
+    "transcription_verbatim": "June 8th 1762. Woth to Mr. James Diddesbom D. \u00a3. Minda, Bho is\nSion. (Bought Regennor's house for the) (for bread a little.\nSent on board the Hill, Captain Mr. Donogh Five Tierces Sugar.\nWoth to ye: Captain\nPr. 91. to 95. the fare.\n91: 11: 0: 0: 111\n92: 11: 0: 0: 111\n93: 8: 3: 0: 90\n94: 9: 0: 0: 90\n95: 9: 0: 0: 90\n48: 3: 0: 492\nP. Signed, Luke Martyn\n*\n*\nHior Mr. Gee has bought a house in ye: (Savonah, Blose Mr. George\nFormesly lived. (Mr. Hallo died & Mr. Hachar about my house.\n*\n*\nSett the above on Inch and half of Baters Hill last Saturday\nafternoon, yett So drying is it in this country, that I Can\nthe house rack dont for that day, before one o'Clock in ye:\nafternoon Sunday in Some expected places.\nWednesday 9th: Sent on board the Hill, Capt. Mr. Donogh 5 Tierces Sugar.\nPr. 96. to 99. the fare.\n96: 10: 3: 0: 111\n97: 11: 3: 0: 112\n98: 11: 1: 0: 111\n99: 11: 1: 0: 111\n100: 9: 2: 0: 95\n54: 2: 0:540\nCal: Signed\n5500 the the. Luke Martyn\n# Distilling Rum, and Still a Cistern. & Dago in ye: garden\n91",
+    "transcription_normalized": "June 8th, 1762. Owed to Mr. James Diddesbom, Debtor, for Minda, who is Sion. (Bought Regennor's house for the) (for bread a little.\nSent on board the ship 'Hill', Captain Mr. Donogh, five tierces of sugar.\nOwed to the Captain, prices for tierces 91 to 95, the fare.\n91: 11: 0: 0: 111\n92: 11: 0: 0: 111\n93: 8: 3: 0: 90\n94: 9: 0: 0: 90\n95: 9: 0: 0: 90\nTotal: 48: 3: 0: 492\nPer. Signed, Luke Martyn.\nHere, Mr. Gee has bought a house in the Savannah, close to where Mr. George formerly lived. Mr. Hallo died, and Mr. Hachar is about my house.\nSet the above [sugar] on an inch and a half of Batters Hill last Saturday afternoon, yet so drying is it in this country, that I can [see] the house rack dry out for that day, before one o'clock in the afternoon Sunday in some expected places.\nWednesday, 9th [June]: Sent on board the ship 'Hill', Captain Mr. Donogh, five tierces of sugar.\nPrices for tierces 96 to 99, the fare.\n96: 10: 3: 0: 111\n97: 11: 3: 0: 112\n98: 11: 1: 0: 111\n99: 11: 1: 0: 111\n100: 9: 2: 0: 95\nTotal: 54: 2: 0: 540\nCalculated. Signed, 5500. Luke Martyn.\nDistilling rum, and still a cistern. And Dago in the garden.",
+    "people": {
+      "enslaved_people": [
+        "Minda",
+        "Sion",
+        "Dago"
+      ],
+      "white_overseers_owners": [
+        "Mr. James Diddesbom",
+        "Mr. Donogh",
+        "Luke Martyn",
+        "Mr. Gee",
+        "Mr. George",
+        "Mr. Hallo",
+        "Mr. Hachar"
+      ],
+      "family": null
+    },
+    "geography": [
+      "The Hill (ship)",
+      "Savannah",
+      "Baters Hill",
+      "garden"
+    ],
+    "economy": [
+      "Debt to Mr. James Diddesbom for Minda",
+      "Bought Regennor's house",
+      "Bought bread",
+      "Sent 5 tierces sugar on board The Hill (June 8th)",
+      "Owed Captain Donogh for fare (tierces 91-95)",
+      "Records of sugar tierce weights/values (91: 11:0:0:111, 92: 11:0:0:111, 93: 8:3:0:90, 94: 9:0:0:90, 95: 9:0:0:90, Total: 48:3:0:492)",
+      "Mr. Gee bought a house in Savannah",
+      "Sent 5 tierces sugar on board The Hill (June 9th)",
+      "Records of sugar tierce weights/values (96: 10:3:0:111, 97: 11:3:0:112, 98: 11:1:0:111, 99: 11:1:0:111, 100: 9:2:0:95, Total: 54:2:0:540)",
+      "Distilling Rum"
+    ],
+    "weather": [
+      "So drying is it in this country"
+    ],
+    "punishment": null,
+    "slavery": [
+      "Minda, Sion, and Dago are mentioned, likely enslaved people.",
+      "The production and shipment of sugar and rum imply enslaved labor."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11872249.pdf_31"
+  }
+]

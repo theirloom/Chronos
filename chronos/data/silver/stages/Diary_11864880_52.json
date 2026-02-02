@@ -1,0 +1,94 @@
+[
+  {
+    "transcription_verbatim": "Sat. m: Antrobus 9 bunches of grajins.\nFor Machichte a bill. For Jacob, a bill.\n*+* In the Morning Com Abba Mea) Suzi:et: domo, & gave S: 2 bills.\nRecd. for Indian Isle & Osborne, 2 bills. = 293 bills.\nRecd: a Note from Mr: Hayward, and he sent me, the Life off\nJoner Juin, Comedian. 12mo. End: = 1766. a Copper Plate of Mr: Juin\nand an apology for the Life of Colley Sibber, Comedian, Written by himself\nWith on account of the write and progress of the English Stage, a dialogue on ott\nPlays and old Players, & a list off Dramatic Authors and their Works.\nH:D: Cont: 1756. 2 Vol: 12mo. a Copper Plate of Mr: Sibber.\n\nThursday 29: x Money 9: *+* Mounted the York Post, hole 100: go:\nWith Harbury Wheat and Junia Corn.\n+H.M. Grounding Abbas ground.\nx Killed a Chicken.\nSent Mr: Hughes, a fine dish of Asparagus, and Mr: Jurnett 9: and\n10 bunches of Groper, by Jimmy.\n+Mr: Jobson, Taylor, dined, and staid the afternoon With me.\nHeary. Mare, Mr. Taylor, Did at the site to May, a day, or two, ago.",
+    "transcription_normalized": "Saturday morning: Antrobus [received/provided] 9 bunches of grains.\n[Issued] a bill for Machichte. [Issued] a bill for Jacob.\nIn the morning, Abba Mea came from home and gave [me] 2 bills.\nReceived 2 bills for Indian Isle and Osborne, totaling 293 bills.\nReceived a note from Mr. Hayward, and he sent me \"The Life of Joner Juin, Comedian,\" 12mo, [published] 1766, including a copper plate of Mr. Juin.\nAnd \"An Apology for the Life of Colley Cibber, Comedian, Written by Himself,\" with an account of the rise and progress of the English Stage, a dialogue on old plays and old players, and a list of dramatic authors and their works.\n[Published] H.D. Cont. 1756. 2 Volumes, 12mo, including a copper plate of Mr. Cibber.\n\nThursday 29th: Money 9. Mounted the York Post, [travelled] a whole 100 [miles?].\nWith Harbury Wheat and Junia Corn.\nH.M. Grounding Abba's ground.\nKilled a chicken.\nSent Mr. Hughes a fine dish of asparagus, and Mr. Jurnett 9 and 10 bunches of groper, delivered by Jimmy.\nMr. Jobson, the tailor, dined and stayed the afternoon with me.\nHeavy Mare, Mr. Taylor, died at the site two days ago.",
+    "people": [
+      {
+        "name": "Antrobus",
+        "role": "associate/neighbor"
+      },
+      {
+        "name": "Machichte",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Jacob",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Abba Mea",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Indian Isle",
+        "role": "person"
+      },
+      {
+        "name": "Osborne",
+        "role": "person"
+      },
+      {
+        "name": "Mr. Hayward",
+        "role": "associate"
+      },
+      {
+        "name": "Joner Juin",
+        "role": "comedian/author"
+      },
+      {
+        "name": "Colley Sibber",
+        "role": "comedian/author"
+      },
+      {
+        "name": "Mr. Hughes",
+        "role": "associate"
+      },
+      {
+        "name": "Mr. Jurnett",
+        "role": "associate"
+      },
+      {
+        "name": "Jimmy",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Mr. Jobson",
+        "role": "tailor/associate"
+      },
+      {
+        "name": "Mr. Taylor",
+        "role": "tailor/associate"
+      }
+    ],
+    "geography": [
+      "York Post",
+      "Abbas ground"
+    ],
+    "economy": [
+      "9 bunches of grajins (transaction)",
+      "a bill for Machichte",
+      "a bill for Jacob",
+      "2 bills from Abba Mea",
+      "Received 2 bills for Indian Isle & Osborne",
+      "Total of 293 bills",
+      "Money 9 (amount)",
+      "hole 100: go: (quantity/distance related to travel)",
+      "Sent Mr. Hughes a fine dish of Asparagus (gift/transaction)",
+      "Sent Mr. Jurnett 9 and 10 bunches of Groper (gift/transaction)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Machichte (likely enslaved, associated with a bill)",
+      "Jacob (likely enslaved, associated with a bill)",
+      "Abba Mea (likely enslaved, came from home, gave bills)",
+      "Jimmy (likely enslaved, delivered items)",
+      "H.M. Grounding Abbas ground (implies labor on land, possibly by enslaved people)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11864880.pdf_52"
+  }
+]

@@ -1,0 +1,134 @@
+[
+  {
+    "transcription_verbatim": "Wednesday July 12th. 1769. x Cumberlands dix: x Sompy\ndix: x Nigroes dix: x gave Tubey abends and Will.\nncoln and\ngave Chibi: a dose of Asphilt. Had a Chicken killed to make broth.\nJ.M. Had the Vine Supplyed, in the garden.\nThursday 13: x Cumberlands dix: x Sompy: dix: x Nigroes dix:\nncoln and dix: finished cutting the fence, then went to work with the rest.\nJ.M. planted out 2 beds of Indian Pale in the garden, also Some\nSunflowers, dried Indian (Corn and Hatton Seed.\n\nFriday 14th: x Cumberlands dix: x Nigroes dix: x Sompy:\nWrote to Mr. Samuel Sanford, viz: 2 letters from him.\n\nSaturday 15th: gave the Negroes Toddy. x Cumberlands dix: x Sompy:\nJ.M. planted out in the garden, Sage, Costemary and Marjoram Plenty.\nand in the Provision ground, Tree Colletor and Eshrove at Several Sots.\n\nSunday 16th: x Cant m: planted Indian Pale roots to plant.\nMr. Jas: bertate dined with me. x Had a roast Capon, &c. x Sompy:\n123\n\nMonday 17th: X: Cumberband making Yew Yester: X: For Afred a bilt.\nComing Hilling, I has her fligged yesterday, X: m:s: Hortude to day.\na M:m: finished Wuding Provision ground. M:m: began to fill down the\nLogwood South X: of the Ground, Such y:m:\nDonft at Whincottle in y:e: Hothouse, Trimble lime, Chub & X:\nM:m: Rode to m:r: Yommells, and staid a good while, rode into y:e: Savanna\nin Company with th:e: Wedderburn. got home before dinner.\nD:r: Wedderburn Says, that y:e: people who have been long in this Island, he looks\nupon it as 5:ths: the die of the Venereal Distemp:r, are Wory or other Confirmed by it.\nThe also Says 4 Boys were killed, and 3 Wounded, at Mud found living in Houses\ntook back by the lightning, and one off Buckford Willdeches, much to his Surprize.\nM:r: Drummond had the fever with the same effect.\nSunday 18th: X: Cumberband X: Coming Six of Negroes X:\nSent Dompel 2 bitts: by Jummy: Wrote to D:r: Jams Wedderburn Esq:r: and are:\n2 Joungues.\nIn y:e: Coming m:r: Tom: C: Hoston came and stat 2 or 3 hours with me.\nFlogged Sakey and Coobat-for being 3 hours flitting a Mail of Water.\nfrom Worleys River and Colon for being 3 hours getting a Bundle of grass for Mule.\nWrote to m:r: Hozeward and Sent him a M:r: Stuffe by Sakey.\n124",
+    "transcription_normalized": "Wednesday July 12th, 1769. Cumberland's gang worked. Sompy's gang worked. Negroes worked. Gave Tubey and Will Lincoln a dose of Asafetida. Had a chicken killed to make broth. J.M. had the vine supported in the garden.\nThursday 13th. Cumberland's gang worked. Sompy's gang worked. Negroes worked. Lincoln and [unclear] finished cutting the fence, then went to work with the rest. J.M. planted out 2 beds of Indian Kale in the garden, also some sunflowers, dried Indian corn and cotton seed.\n\nFriday 14th. Cumberland's gang worked. Negroes worked. Sompy's gang worked. Wrote to Mr. Samuel Sanford; received 2 letters from him.\n\nSaturday 15th. Gave the Negroes toddy. Cumberland's gang worked. Sompy's gang worked. J.M. planted out in the garden: sage, costmary, and marjoram in plenty. And in the provision ground: tree collards and escarole at several spots.\n\nSunday 16th. Can't remember: planted Indian Kale roots to plant. Mr. James Bertate dined with me. Had a roast capon, etc. Sompy's gang worked.\n\nMonday 17th. Cumberland's gang making new [unclear task]. For Alfred, a bill. Coming Hilling, I had her flogged yesterday. Miss Hortude today. A man finished weeding the provision ground. Men began to fell down the logwood south side of the ground, such [unclear]. Dined at Whincottle in the hothouse, [ate] Trimble lime, chub, and [unclear]. Men rode to Mr. Yommells, and stayed a good while, rode into the Savanna in company with Dr. Wedderburn. Got home before dinner. Dr. Wedderburn says that the people who have been long in this island, he looks upon it as five-eighths of those who die of venereal distemper are [unclear] or otherwise confirmed by it. He also says 4 boys were killed, and 3 wounded, at Mud [unclear] found living in houses, struck by lightning, and one of Buckford's wild creatures, much to his surprise. Mr. Drummond had the fever with the same effect.\nTuesday 18th. Cumberland's gang. Coming, six Negroes. Sent Dompel 2 bitts (coins) by Jummy. Wrote to Dr. James Wedderburn Esquire, and [unclear]: 2 [unclear]. In the evening, Mr. Tom C. Hoston came and stayed 2 or 3 hours with me. Flogged Sakey and Coobat for being 3 hours fetching a pail of water from Worley's River, and Colon for being 3 hours getting a bundle of grass for a mule. Wrote to Mr. Hozeward and sent him some material by Sakey.",
+    "people": [
+      {
+        "name": "Tubey",
+        "status": "enslaved"
+      },
+      {
+        "name": "Will Lincoln",
+        "status": "enslaved"
+      },
+      {
+        "name": "Chibi",
+        "status": "enslaved"
+      },
+      {
+        "name": "J.M.",
+        "status": "white overseer/manager"
+      },
+      {
+        "name": "Mr. Samuel Sanford",
+        "status": "white correspondent"
+      },
+      {
+        "name": "Mr. Jas: Bertate",
+        "status": "white visitor"
+      },
+      {
+        "name": "Cumberland",
+        "status": "enslaved, gang leader"
+      },
+      {
+        "name": "Sompy",
+        "status": "enslaved, gang leader"
+      },
+      {
+        "name": "Alfred",
+        "status": "enslaved"
+      },
+      {
+        "name": "Coming Hilling",
+        "status": "enslaved woman"
+      },
+      {
+        "name": "Miss Hortude",
+        "status": "enslaved woman"
+      },
+      {
+        "name": "Mr. Yommells",
+        "status": "white acquaintance"
+      },
+      {
+        "name": "Dr. Wedderburn",
+        "status": "white physician/acquaintance"
+      },
+      {
+        "name": "Mr. Drummond",
+        "status": "white acquaintance"
+      },
+      {
+        "name": "Dompel",
+        "status": "enslaved"
+      },
+      {
+        "name": "Jummy",
+        "status": "enslaved"
+      },
+      {
+        "name": "Mr. Tom C. Hoston",
+        "status": "white visitor"
+      },
+      {
+        "name": "Sakey",
+        "status": "enslaved"
+      },
+      {
+        "name": "Coobat",
+        "status": "enslaved"
+      },
+      {
+        "name": "Colon",
+        "status": "enslaved"
+      },
+      {
+        "name": "Mr. Hozeward",
+        "status": "white correspondent"
+      },
+      {
+        "name": "Buckford",
+        "status": "white, owner of property/animals"
+      }
+    ],
+    "geography": [
+      "garden",
+      "Provision ground",
+      "Whincottle",
+      "Savanna",
+      "Island (Jamaica)",
+      "Mud",
+      "Worleys River"
+    ],
+    "economy": [
+      "2 bitts (currency)",
+      "a bilt (bill for Alfred)"
+    ],
+    "weather": [
+      "lightning"
+    ],
+    "punishment": [
+      "flogged Coming Hilling",
+      "flogged Sakey",
+      "flogged Coobat",
+      "flogged Colon"
+    ],
+    "slavery": [
+      "daily work of enslaved gangs (Cumberland's, Sompy's, Negroes dix)",
+      "medical care for enslaved people (Tubey, Will Lincoln, Chibi given medicine)",
+      "provision of toddy to Negroes",
+      "enslaved people performing tasks (cutting fence, planting, weeding, felling logwood)",
+      "punishment for perceived slowness (Sakey, Coobat, Colon flogged)",
+      "mention of enslaved women (Coming Hilling, Miss Hortude)",
+      "enslaved people sent on errands (Jummy, Sakey)"
+    ],
+    "sex_and_sexuality": [
+      "Venereal Distemper (mentioned as a cause of death)"
+    ],
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11864878.pdf_41"
+  }
+]

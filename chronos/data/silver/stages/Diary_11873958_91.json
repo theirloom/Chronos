@@ -1,0 +1,102 @@
+[
+  {
+    "transcription_verbatim": "This year Mr. Veeble, Joe, David 163\u00be days\nand Essex 152\u00be\nat 2 Shill. p. day each and 2 Dick, each besides at 10 Shill. p.\neach with & got Mr. Cope feed them that 2 Weeks\nThey begon monday 5th May\nMr. Froggart George 168 days. Quamina 170 = 338\nMr. Jon Dasher 166 days. Mittler 213\u00bd\nRet of Mr. Monde Negroes 1411\u00bd + 461 = 1872\u00bd days\nMr. Foste Duacoo, Coffee & Mimbeh 345\u00bd days\nMr. Domster Henry, (Coffee, Casor, Hutton, Ireland, Harry)\nFilley, 624 days. and 424 days of 5 included over Works in\n3 Months according to agreement\nMr. Watts Jefson & Orson 10 days\nMr. Coggins, (Clerisia, Siepio, Tomptton, Quamina, Prospect,\nYork, Duacoo, Charles, Sago, Achilles, Jonah, Betty, Patty, Filley\n& Molly 465\u00bd days. All together equally 3797\u00bd days\n270\n\n270\namt 3/9/2",
+    "transcription_normalized": "This year, Mr. Veeble, Joe, David worked 163 and three-quarter days,\nand Essex worked 152 and three-quarter days,\nat 2 Shillings per day each, and two individuals named Dick, each besides, at 10 Shillings per\neach, with and got Mr. Cope to feed them for two weeks.\nThey began on Monday, May 5th.\nMr. Froggart's George worked 168 days. Quamina worked 170 days, totaling 338 days.\nMr. John Dasher worked 166 days. Mittler worked 213 and a half days.\nReceived from Mr. Monde's Negroes: 1411 and a half days plus 461 days, totaling 1872 and a half days.\nMr. Foste's Duacoo, Coffee, and Mimbeh worked 345 and a half days.\nMr. Domster's Henry, (Coffee, Casor, Hutton, Ireland, Harry),\nFilley, worked 624 days. And 424 days of five included over works in\nthree months according to agreement.\nMr. Watts' Jefson and Orson worked 10 days.\nMr. Coggins' (Clerisia, Siepio, Tomptton, Quamina, Prospect,\nYork, Duacoo, Charles, Sago, Achilles, Jonah, Betty, Patty, Filley,\nand Molly) worked 465 and a half days. All together equally 3797 and a half days.\n[Page number] 270.\n\n[Page number] 270.\nAmount: 3 pounds, 9 shillings, 2 pence.",
+    "people": {
+      "enslaved_people": [
+        "Joe",
+        "David",
+        "Essex",
+        "Dick",
+        "Dick",
+        "George",
+        "Quamina",
+        "Mittler",
+        "Duacoo",
+        "Coffee",
+        "Mimbeh",
+        "Henry",
+        "Coffee",
+        "Casor",
+        "Hutton",
+        "Ireland",
+        "Harry",
+        "Filley",
+        "Jefson",
+        "Orson",
+        "Clerisia",
+        "Siepio",
+        "Tomptton",
+        "Quamina",
+        "Prospect",
+        "York",
+        "Duacoo",
+        "Charles",
+        "Sago",
+        "Achilles",
+        "Jonah",
+        "Betty",
+        "Patty",
+        "Filley",
+        "Molly"
+      ],
+      "white_overseers_owners": [
+        "Mr. Veeble",
+        "Mr. Cope",
+        "Mr. Froggart",
+        "Mr. Jon Dasher",
+        "Mr. Monde",
+        "Mr. Foste",
+        "Mr. Domster",
+        "Mr. Watts",
+        "Mr. Coggins"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Works (general term for a place of labor)"
+    ],
+    "economy": {
+      "transactions": [
+        "2 Shill. p. day each",
+        "10 Shill. p. each",
+        "Mr. Cope feed them that 2 Weeks",
+        "amt 3/9/2 (3 pounds, 9 shillings, 2 pence)"
+      ],
+      "labor_records": [
+        "163\u00be days (Joe, David)",
+        "152\u00be days (Essex)",
+        "168 days (George)",
+        "170 days (Quamina)",
+        "338 days (George and Quamina combined)",
+        "166 days (Mr. Jon Dasher)",
+        "213\u00bd days (Mittler)",
+        "1411\u00bd days (Mr. Monde Negroes)",
+        "461 days (Mr. Monde Negroes)",
+        "1872\u00bd days (Mr. Monde Negroes total)",
+        "345\u00bd days (Duacoo, Coffee & Mimbeh)",
+        "624 days (Filley)",
+        "424 days (of 5 included over Works)",
+        "10 days (Jefson & Orson)",
+        "465\u00bd days (Clerisia, Siepio, Tomptton, Quamina, Prospect, York, Duacoo, Charles, Sago, Achilles, Jonah, Betty, Patty, Filley & Molly)",
+        "3797\u00bd days (All together equally)"
+      ],
+      "agreements": [
+        "3 Months according to agreement"
+      ]
+    },
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Detailed accounting of days worked by numerous enslaved individuals, often leased or hired out by their owners (e.g., 'Mr. Froggart George', 'Mr. Monde Negroes').",
+      "Explicit mention of 'Mr. Monde Negroes' indicating ownership and labor.",
+      "Arrangements for feeding enslaved people ('got Mr. Cope feed them that 2 Weeks').",
+      "Formal agreements for labor duration ('3 Months according to agreement')."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11873958.pdf_91"
+  }
+]

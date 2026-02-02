@@ -1,0 +1,44 @@
+[
+  {
+    "transcription_verbatim": "Saturday May 17th: 1797. x gave my Pigeons to-day.\nMr. Whistler says that a few Drops of aqua Fortis in Case of extreme\nWant of Buds, Digest into a Bowl of Punch, Will increase its Acidity\nAbundantly Without any bad effect: aqua fortis being only a highly\nConcentrated Acid.\n\nMr. Wilson came over, & I spent the Evening With me.\nHe: a Note from Mr. Cox, Wrote in Answer, by Jones.\nx x Set off at Night on Whib:\n\nSunday 18th: x For Provisions for Joe & Whib: to 10 bitter.\nAbout Noon rode With Mr. Wilson to Egypt to Dinner, Thistle\nNear 10 O'Clock at Night, then Went home. Mr. Wilson Worthy\nMary in Egypt, Joan there also.\n\nMonday 19th: x Dompey, Maria, & Diggy, laid up some, Lincoln Fiffing.\n* had an exceeding bad Night, & on Thursday, & much not Well.\n\nJohn at Home, has the Fever, having got Wet on Saturday, going\nto Muster at Nigill. x he had Dined & a Lamb.\n81",
+    "transcription_normalized": "Saturday May 17th: 1797. I gave my pigeons today.\nMr. Whistler says that a few drops of aqua fortis, in case of extreme want of buds, digested into a bowl of punch, will increase its acidity abundantly without any bad effect: aqua fortis being only a highly concentrated acid.\n\nMr. Wilson came over, and I spent the evening with him.\nHe [mentioned] a note from Mr. Cox, wrote in answer, by Jones.\nI set off at night on Whib.\n\nSunday 18th: I [provided] provisions for Joe and Whib, to 10 bitter.\nAbout noon, I rode with Mr. Wilson to Egypt for dinner. [I stayed there] near 10 o'clock at night, then went home. Mr. Wilson [was] worthy.\nMary [was] in Egypt, Joan there also.\n\nMonday 19th: Dompey, Maria, and Diggy, laid up some. Lincoln Fiffing.\nI had an exceedingly bad night, and on Thursday, and [was] much not well.\n\nJohn at home, has the fever, having got wet on Saturday, going to muster at Nigill. He had dined and [eaten] a lamb.",
+    "people": [
+      "Mr. Whistler (acquaintance)",
+      "Mr. Wilson (acquaintance)",
+      "Mr. Cox (acquaintance)",
+      "Jones (messenger/clerk)",
+      "Whib (enslaved person)",
+      "Joe (enslaved person)",
+      "Mary (enslaved person)",
+      "Joan (enslaved person)",
+      "Dompey (enslaved person)",
+      "Maria (enslaved person)",
+      "Diggy (enslaved person)",
+      "Lincoln (enslaved person)",
+      "John (enslaved person)"
+    ],
+    "geography": [
+      "Egypt (estate/location)",
+      "Nigill (location for muster)"
+    ],
+    "economy": [
+      "Provisions for Joe & Whib: to 10 bitter (allocation of resources)"
+    ],
+    "weather": [
+      "John got wet on Saturday (implies rain or damp conditions)"
+    ],
+    "punishment": null,
+    "slavery": [
+      "Provisioning of enslaved people (Joe & Whib)",
+      "Presence of enslaved people at Egypt (Mary, Joan)",
+      "Enslaved people 'laid up' (Dompey, Maria, Diggy) indicating illness or inability to work",
+      "Enslaved person 'Lincoln Fiffing' (performing a task)",
+      "Enslaved person 'John' having a fever after getting wet going to 'Muster at Nigill' (health and duty)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11872855.pdf_27"
+  }
+]

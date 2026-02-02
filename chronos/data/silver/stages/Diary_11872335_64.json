@@ -1,0 +1,70 @@
+[
+  {
+    "transcription_verbatim": "(ooop Jub. &\n189\nZASM. Com Shabe mea Sup: for: in Yorch fine Provision ground.\n+ gave D: 2 bill.\nFor Snad, a bill. X\n+ J.M. J. that 5 Cuba Teal. Sent M. Chamber at D: off them\nRec: for Cucumber, a bill = 947 bill.\nSunday 13: X Lincoln D: X Shabe D: X cobah Still.\nWaste to John Coper Yof: Viz John and Sent M. Cope a\nMark Gilson, Some behide & H Potatoes.\nRec: for Asparagus, 3 bill = 950 bill.\nX Rec: a letter from D: Jette, Wishing, Dated Sep: br: 24th: 1798.\nContaining a List of Trees & toebe.\nIn the Evening M: Yarker rode over, & staid a While.\n\n190",
+    "transcription_normalized": "(Page 189)\nZASM. Commenced Shabe made supper for [us] in York's fine provision ground.\nAnd gave [an enslaved person] 2 bills.\nFor Snad, a bill.\nAnd J.M. J. [had] 5 Cuba Teal. Sent Mr. Chamber at [the estate] off them.\nReceived for Cucumber, a bill, totaling 947 bills.\nSunday 13th: [Noted] Lincoln, [Noted] Shabe, [Noted] Cobah Still.\nGave waste to John Cooper of York, namely John, and sent Mr. Cope and Mark Gilson some beef hide & hundredweight of Potatoes.\nReceived for Asparagus, 3 bills, totaling 950 bills.\nReceived a letter from D[octor] Jette, [from] Wishing [Estate], dated September 24th, 1798.\nContaining a list of trees & to be [ordered/planted].\nIn the evening, Mr. Yarker rode over, & stayed a while.\n(Page 190)",
+    "people": {
+      "enslaved_people": [
+        "Shabe",
+        "Snad",
+        "Lincoln",
+        "Cobah"
+      ],
+      "white_overseers_owners": [
+        "J.M. J.",
+        "M. Chamber",
+        "John Coper",
+        "M. Cope",
+        "Mark Gilson",
+        "D. Jette",
+        "M. Yarker"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Yorch (York)",
+      "Cuba",
+      "Wishing"
+    ],
+    "economy": {
+      "transactions": [
+        "gave D: 2 bill",
+        "For Snad, a bill",
+        "Rec: for Cucumber, a bill",
+        "Waste to John Coper Yof: Viz John and Sent M. Cope a Mark Gilson, Some behide & H Potatoes",
+        "Rec: for Asparagus, 3 bill"
+      ],
+      "goods": [
+        "Cuba Teal",
+        "Cucumber",
+        "behide (beef hide)",
+        "H Potatoes (hundredweight of Potatoes)",
+        "Asparagus",
+        "Trees"
+      ],
+      "prices": null,
+      "debts": null,
+      "wagers": null,
+      "currency": [
+        "bill"
+      ],
+      "running_totals": [
+        "947 bill",
+        "950 bill"
+      ]
+    },
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Shabe made supper (domestic labor)",
+      "Provision ground (allotment for enslaved people to grow food)",
+      "Mentions of enslaved individuals: Shabe, Snad, Lincoln, Cobah"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": [
+      "Sunday 13:"
+    ],
+    "chunk_id": 0,
+    "entry_id": "Diary_11872335.pdf_64"
+  }
+]

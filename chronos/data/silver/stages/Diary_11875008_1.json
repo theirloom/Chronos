@@ -1,0 +1,65 @@
+[
+  {
+    "transcription_verbatim": "Monday Jany y. 1791. x First Ticket this year 5563 ( 60 given out in 1790.\nLast year 5503\nCudzin & Domzey Watchmen. x Lincoln shilling. x Mary Boesking in Abbot Head.\nFranke ill, gave her a dose off Salts.\n\nEmployed Cutting Stones for a house, &c.\nLincoln Shilling & Tide. x Heiffer 3 off them, 4 bits = 4 bits.\n\nFord Stallion, a bit. Wented them in the Stallion Bed, in I. I. gardens.\nRecd: a Letter from Mr. Mr. Tho: Tomlinson.\n\nMr. Wilson & me exchanged Yarns, but they von back.\n\n* I am after from Welle, that odly, a Nicotent Hicking\nand just above the Shoe Shop: had bele frequently, &c.\n\nTuesday 2: x Employed as yesterday. x Frenshe Still ill.\nSent Mr. Megler, by Wichtel, a fine wagon Druck Melon.\n\nJa Money just given Fred at different times towards Night, in the\nAffair, of Sosonna to give, towards Sheffield, &c.\n\n+ gave Mr. Witschel, 2 Drams of Magnesia Alba: he having a pain\nat his Stomach.\nx at Night come Fred:?\n\nMiss Selly Come home today, to Mr. Wilsons again.\n\n3",
+    "transcription_normalized": "Monday, January 1st, 1791. First Ticket this year 5563 (60 given out in 1790.\nLast year 5503.\nCudzin and Domzey, Watchmen. Lincoln shilling. Mary Boesking in Abbot Head.\nFranke is ill; gave her a dose of Salts.\n\nEmployed cutting stones for a house, etc.\nLincoln Shilling and Tide. Heifer: 3 of them, 4 bits = 4 bits.\n\nFord Stallion, a bit. Placed them in the Stallion Bed, in I. I. gardens.\nReceived a letter from Mr. Thomas Tomlinson.\n\nMr. Wilson and I exchanged stories, but they won back.\n\n*I am after from Welle, that oddly, a Nicotent Hicking\nand just above the Shoe Shop: had been frequently, etc.\n\nTuesday 2nd: Employed as yesterday. Frenshe is still ill.\nSent Mr. Megler, by Wichtel, a fine wagon Druck Melon.\n\nYes, money just given Fred at different times towards night, in the\naffair of Sosonna to give, towards Sheffield, etc.\n\nGave Mr. Witschel 2 drams of Magnesia Alba; he having a pain\nat his stomach.\nAt night, did Fred come?\n\nMiss Selly came home today, to Mr. Wilson's again.",
+    "people": {
+      "enslaved_people": [
+        "Cudzin",
+        "Domzey",
+        "Franke",
+        "Frenshe",
+        "Sosonna"
+      ],
+      "white_overseers_owners": [
+        "Mr. Tho: Tomlinson",
+        "Mr. Wilson",
+        "Mr. Megler",
+        "Wichtel",
+        "Mr. Witschel",
+        "Fred",
+        "Miss Selly"
+      ],
+      "family": null,
+      "other": [
+        "Mary Boesking",
+        "Nicotent Hicking"
+      ]
+    },
+    "geography": [
+      "Abbot Head",
+      "I. I. gardens",
+      "Welle",
+      "Shoe Shop",
+      "Sheffield"
+    ],
+    "economy": {
+      "transactions": [
+        "First Ticket this year 5563",
+        "Last year 5503",
+        "60 tickets given out in 1790",
+        "Heiffer 3 off them, 4 bits = 4 bits",
+        "Ford Stallion, a bit",
+        "Money given Fred in the affair of Sosonna"
+      ],
+      "prices": [
+        "Lincoln shilling",
+        "4 bits (for heifers)",
+        "a bit (for stallion)"
+      ],
+      "debts": null,
+      "wagers": null,
+      "currency_units": [
+        "shilling",
+        "bit"
+      ]
+    },
+    "weather": null,
+    "punishment": null,
+    "slavery": "Cudzin and Domzey are mentioned as Watchmen, likely enslaved people assigned specific duties. Franke and Frenshe are noted as ill, implying Thistlewood's medical care for enslaved individuals. Sosonna is involved in an 'affair' for which money is given, suggesting a matter concerning an enslaved person.",
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11875008.pdf_1"
+  }
+]

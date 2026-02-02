@@ -1,0 +1,32 @@
+[
+  {
+    "transcription_verbatim": "17011 Jany 4th Ind 2 Starts off fies.\nJany 30th found both Starts Defected.\n\nOctober 25th Mr John Brown gave me a Start.\n\n221\n\n.1.\n\nInensife of Stage in 1701\nJany 9th. Tod 2 Ewes. 42 Ewes. of the Combe Near bar (Coyt. 2 le lambs\nCatto this Evening, both ban Coyt. 15 Didem, I suppose them good\n12th a he Comb Droget\nx14th Killed a Wedder\n19th Found all they Dead almost all to say, I know not how by Ignor.\n20th a he Comb Droget.\n25th a young Wedder\nand such brother which I supposed to be Stole.\n\nFeby. 3d: a he Comb Droget\nx4th Killed a Wedder\n5th The last Droget I only Did\n14th: a She Comb Droget\nx23d: Killed a She Lamb\n26th a She Comb Droget\n\nMarch x10th: Killed a young Ewe\n22d: I sold the Arrodes Catto for a ton, & 2 Ewes, bad of the Evening\n27th a She Comb Droget\n\nApril 4th a he Comb Droget\n13th 3 more Combs Droget\n17th 1 Comb. 1 Ewe. 45. She lambs. 4. Wedders 13. First of them good. he lambs\n22d: a he & a She Comb Droget\n23d: a he Comb Droget\n24th: a he Comb Catto, but only one ton took away\n27th: a Comb Fatley Cold Did\nx29th: Killed a Catto Ewe\n\nMay 2d: Killed a She Catto\n223",
+    "transcription_normalized": "January 4th, 1701: Indeed, two starts [young animals/plants] off [unclear].\nJanuary 30th: Found both starts [young animals/plants] defective.\n\nOctober 25th: Mr. John Brown gave me a start [young animal/plant].\n\nInventory of Stock in 1701:\nJanuary 9th: Took two ewes. 42 ewes of the Combe near Bar (Coit). Two male lambs.\nCatto this evening, both [unclear] Coit. 15 [animals], I suppose them good.\n12th: A male comb droget.\n14th: Killed a wether.\n19th: Found all of them dead, almost all, to say, I know not how, by ignorance.\n20th: A male comb droget.\n25th: A young wether.\nAnd another [animal] which I supposed to be stolen.\n\nFebruary 3rd: A male comb droget.\n4th: Killed a wether.\n5th: The last droget I only handled/processed.\n14th: A female comb droget.\n23rd: Killed a female lamb.\n26th: A female comb droget.\n\nMarch 10th: Killed a young ewe.\n22nd: I sold the Arrodes Catto for a ton [of weight/value], and two ewes, in bad condition by the evening.\n27th: A female comb droget.\n\nApril 4th: A male comb droget.\n13th: Three more comb drogets.\n17th: One comb, one ewe, 45 female lambs, four wethers, 13 [unspecified animals]. The first of them were good male lambs.\n22nd: A male and a female comb droget.\n23rd: A male comb droget.\n24th: A male comb catto, but only one [animal/unit] was taken away.\n27th: A comb [animal] died from cold.\n29th: Killed a Catto ewe.\n\nMay 2nd: Killed a female Catto.",
+    "people": [
+      {
+        "name": "Mr John Brown",
+        "role": "acquaintance/donor"
+      }
+    ],
+    "geography": [
+      {
+        "name": "Combe Near bar (Coyt)",
+        "type": "estate/location"
+      }
+    ],
+    "economy": [
+      "Mr. John Brown gave me a start (likely an animal or plant)",
+      "Sold the Arrodes Catto for a ton (of weight/value) and 2 Ewes"
+    ],
+    "weather": [
+      "A comb [animal] died from cold (implying cold weather)"
+    ],
+    "punishment": null,
+    "slavery": null,
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11875008.pdf_74"
+  }
+]

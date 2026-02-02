@@ -1,0 +1,42 @@
+[
+  {
+    "transcription_verbatim": "3.3. Postards Called in ye Morning: and again in the Evening.\n* Sun excessive and uncommonly hot and with y.t.\nof y.t. Weather, &c. exceeding troublesome. 128.\n\nMonday 25. X. Migroes\nnear the Morch Such Pond.\non Garland &c. &c.\n\nin ye Morning, rode over to Egypt. Went to Forhill\nnice young Hares.\n\nTuesday 26. X. Migroes\nin ye Morning rode over into y.t. Ground in ye Night.\n24. Yeast Stone. I brought 25. July 1769.\nSat with m.r. Migher, While in y.t. Garden & m.r. Migher\nM.r. Migher invited me to Thy hall as\nto live there. rode thence to\ngave him Some Flower Seed; then rode home.\n\nWednesday 27. X. Migroes d: X. Had Found a bill. Contd\nWider to m.r. Hayward as: is bn. insolvent: had Mocking\nX m.r. Cope sent me by Nyton Some grope Cutting, of the Hogondy\nMarty Madeira, and White Muscadine: 12.eq.t. which I stented.",
+    "transcription_normalized": "On the 3rd, Postards called in the morning and again in the evening. The sun was excessively and uncommonly hot, and with that weather, etc., it was exceedingly troublesome. (Page 128).\n\nMonday 25. Ten Negroes [were working] near the Morch Such Pond, on Garland, etc.\n\nIn the morning, I rode over to Egypt. I went to Forhill [and saw] nice young hares.\n\nTuesday 26. Ten Negroes [were working]. In the morning, I rode over into that ground in the night. 24 Yeast Stone. I brought 25. July 1769. I sat with Mr. Migher while in that garden, and Mr. Migher invited me to Thy Hall to live there. I rode thence to [somewhere] and gave him some flower seed; then rode home.\n\nWednesday 27. Ten Negroes [were working]. I had found a bill. Continued [to send] a reminder to Mr. Hayward, as he is insolvent. Mr. Cope sent me by Nyton some grape cuttings of the Hogondy, Madeira, and White Muscadine [grapes/wine]: 12 equivalent [units], which I stented.",
+    "people": [
+      "Postards",
+      "Mr. Migher",
+      "Mr. Hayward",
+      "Mr. Cope",
+      "Nyton"
+    ],
+    "geography": [
+      "Morch Such Pond",
+      "Garland",
+      "Egypt",
+      "Forhill",
+      "Garden",
+      "Thy hall",
+      "Ground"
+    ],
+    "economy": [
+      "Found a bill",
+      "Mr. Hayward is insolvent",
+      "Flower Seed",
+      "grape Cutting (Hogondy)",
+      "Madeira (wine/grapes)",
+      "White Muscadine (wine/grapes)",
+      "12.eq.t. (12 equivalent units)",
+      "stented (action related to goods)",
+      "24. Yeast Stone",
+      "brought 25 (related to Yeast Stone)"
+    ],
+    "weather": "Sun excessive and uncommonly hot",
+    "punishment": null,
+    "slavery": "X. Migroes (Ten Negroes) mentioned on three separate days, indicating enslaved labor.",
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_17390945.pdf_43"
+  }
+]

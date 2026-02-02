@@ -1,0 +1,67 @@
+[
+  {
+    "transcription_verbatim": "Thursday May 1st: 1779. x Maria & Diggy laid\nHiggens in the New Garden, Straightning the Side off the State, &\nbegan to Dig Trenches for the yams.\n\nFriday 2: x Maria & Diggy D: (Cesar ill off a Cold.)\nHiggens trenching for yams as yesterday.\n\nToday, Eat Some ripe Custard Apple grow in the Garden, very good:\nthis is the first.\n\nFor Thread, a little & Silk a little & Shoe for Asparagus 2 little & Cocoa Hatts 1.0=552.\n\nx In the Evening, I flogged Lincoln for Disobedience, in not staying for me\nas I ordered him, When the Higgens went to Work at Mr. Inglesfield:\nGat him in the bilboes, on Then flogged, Deck for not bringing him\nto me, but Permitting him to Stay with them allthough I had\ntold him, that Lincoln was not to go.\n\nalso flogged Thorp for going with Griff to the Way to Sell without\ncoming for a Ticket Several Times; Hoping in old broe into of Impudence\n& other Impudent tricks.)\n(fine Bottom,\n\nSaturday 3: x gave the Higgens today. x I sent Lincoln, in J. Bilboes.\nA.M. In: Sun: Waite Came to my House, & brought in his Tea against\n71",
+    "transcription_normalized": "Thursday, May 1st, 1779. Maria and Diggy laid Higgens in the New Garden, straightening the side of the estate, and began to dig trenches for the yams.\n\nFriday, 2nd. Maria and Diggy did the same. (Cesar is ill with a cold.) Higgens was trenching for yams as yesterday.\n\nToday, I ate some ripe Custard Apple grown in the Garden, very good: this is the first.\n\nFor Thread, a little; and Silk, a little; and Shoe for Asparagus, 2 small items; and Cocoa Hats, valued at 1 pound, 11 shillings, and 6 pence (552 farthings).\n\nIn the Evening, I flogged Lincoln for disobedience, in not staying for me as I ordered him, when Higgens went to work at Mr. Inglesfield. I got him in the bilboes, and then flogged Deck for not bringing him to me, but permitting him to stay with them, although I had told him that Lincoln was not to go.\n\nAlso flogged Thorp for going with Griff to sell without coming for a ticket several times; hoping in old [brogue/braw] into [a state] of impudence and other impudent tricks. (fine bottom).\n\nSaturday, 3rd. I gave Higgens [a task/something] today. I sent Lincoln to the jail bilboes. In the morning, Mr. Sun Waite came to my house and brought in his tea against [page] 71.",
+    "people": {
+      "enslaved_people": [
+        "Maria",
+        "Diggy",
+        "Higgens",
+        "Cesar",
+        "Lincoln",
+        "Deck",
+        "Thorp",
+        "Griff"
+      ],
+      "white_overseers_owners": [
+        "Thomas Thistlewood",
+        "Mr. Inglesfield",
+        "Sun: Waite"
+      ],
+      "family": null
+    },
+    "geography": [
+      "New Garden",
+      "the State",
+      "Mr. Inglesfield",
+      "the Garden",
+      "my House"
+    ],
+    "economy": {
+      "transactions": [
+        "Thread, a little",
+        "Silk, a little",
+        "Shoe for Asparagus 2 little",
+        "Cocoa Hatts 1.0=552 (1 pound, 11 shillings, 6 pence)"
+      ],
+      "debts": null,
+      "wagers": null,
+      "notes": "Thorp and Griff attempting to 'Sell without coming for a Ticket' implies unauthorized trade or peddling."
+    },
+    "weather": null,
+    "punishment": [
+      "flogged Lincoln for Disobedience",
+      "Gat him in the bilboes",
+      "flogged Deck for not bringing him to me",
+      "flogged Thorp for going with Griff to the Way to Sell without coming for a Ticket",
+      "sent Lincoln, in J. Bilboes",
+      "fine Bottom"
+    ],
+    "slavery": [
+      "Maria & Diggy laid Higgens in the New Garden",
+      "Higgens trenching for yams",
+      "Cesar ill off a Cold",
+      "I flogged Lincoln for Disobedience",
+      "Gat him in the bilboes",
+      "flogged Deck for not bringing him to me, but Permitting him to Stay with them",
+      "flogged Thorp for going with Griff to the Way to Sell without coming for a Ticket",
+      "gave the Higgens today",
+      "I sent Lincoln, in J. Bilboes"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11872855.pdf_24"
+  }
+]

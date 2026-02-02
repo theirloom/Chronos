@@ -1,0 +1,60 @@
+[
+  {
+    "transcription_verbatim": "Saturday 13. July 1791. Contained. X gave Phabi and Casar, with\na dose of Salts.\nTo Egypt Daniel, for a Cond Joelle, 3 Bills.\nI gave my Negroes some about 4. O.M.\nSunday 14th: X For Vine 2 Bills, for J. Chibbah, who is ill.\nFor Mentoring for John 2 Bills. X Killed a young Cock.\nXX In the Morning. (on Webba Bua) Josp: setts: Domo. X gave Di: 2 Bills.\nIn: Day Walked over, and breakfasted with me; gave him some\nHarbury Wheat.\nSent in: Shorter some Mint Store.\nX Chibbah Went to See Miss Betsy Murray.\nIn: Francis Scott Come and Dined with me and Haid till\nthe Evening. X Egypt Flonders, made me a present of some Silk.\nMonday 15: X Tompey Minding the goods, X Negroes Weeding the\ngarden. X Cow Black Hose, Dower and Dragged, a Red and White Bull Calf.\nAnd Mochitor Philt Befend, or it is dull.\nO.M. Mr. Woden Todd over; gave him the age of Saml: Redman.",
+    "transcription_normalized": "Saturday 13. July 1791. Remained confined. Gave Phabi and Caesar a dose of Salts.\nTo Egypt Daniel, concerning Joelle, 3 notes/records.\nI gave my enslaved people something around 4 o'clock in the afternoon.\nSunday 14th: For Vine, 2 notes/records; for J. Chibbah, who is ill.\nFor Mentoring for John, 2 notes/records. Killed a young cock.\nIn the morning, (on Webba Bua) Joseph settled [something/someone] at Domo. Gave Di 2 notes/records.\nMr. Day walked over and breakfasted with me; gave him some Harbury Wheat.\nSent Mr. Shorter some mint from the store.\nChibbah went to see Miss Betsy Murray.\nMr. Francis Scott came and dined with me and stayed until the evening. Egypt Flonders made me a present of some silk.\nMonday 15: Tompey was minding the goods. Enslaved people were weeding the garden. A black cow (possibly 'Black Heifer'), which was in labor and assisted (dragged), [produced] a red and white bull calf.\nAnd Mochitor Philt Befend, or it is dull.\nAfternoon. Mr. Woden Todd came over; gave him the age of Samuel Redman.",
+    "people": {
+      "enslaved_people": [
+        "Phabi",
+        "Casar",
+        "Egypt Daniel",
+        "Joelle",
+        "Vine",
+        "J. Chibbah",
+        "John",
+        "Mentoring",
+        "Joseph (Josp:)",
+        "Di",
+        "Chibbah",
+        "Egypt Flonders",
+        "Tompey"
+      ],
+      "white_overseers_owners": [],
+      "family": [],
+      "other_free_individuals": [
+        "Mr. Day",
+        "Mr. Shorter",
+        "Miss Betsy Murray",
+        "Francis Scott",
+        "Mr. Woden Todd",
+        "Samuel Redman"
+      ]
+    },
+    "geography": [
+      "Webba Bua",
+      "garden",
+      "Domo"
+    ],
+    "economy": [
+      "3 Bills (notes/records of transactions/labor/debt)",
+      "2 Bills (notes/records of transactions/labor/debt)",
+      "Harbury Wheat (commodity, given as gift)",
+      "Mint Store (commodity, sent)",
+      "Silk (commodity, received as gift)",
+      "Cow Black Hose (livestock, asset)",
+      "Red and White Bull Calf (livestock, asset)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Medical treatment given to enslaved people (Phabi and Casar)",
+      "Accounting/records ('Bills') associated with enslaved individuals (Egypt Daniel, Joelle, Vine, J. Chibbah, John, Di)",
+      "Enslaved people performing labor ('Negroes Weeding the garden', 'Tompey Minding the goods')",
+      "Mentions of specific enslaved individuals by name (Phabi, Casar, Egypt Daniel, Joelle, Vine, J. Chibbah, John, Joseph, Di, Chibbah, Egypt Flonders, Tompey)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11864880.pdf_42"
+  }
+]

@@ -1,0 +1,85 @@
+[
+  {
+    "transcription_verbatim": "An Essay on (verses &c) &c improvements, my M. Canon off Clee Jans Temple Esq;\nElliot's (Cook's) Voyage, & Well: dvo. R.D's: and: 1703.\nHalyburton, George, Dinburgh 1712. dvo.\nTravels in Europe, Asia & Africa, In Martin Scht; / 2 Well: dvo. Lond: 1712.\nWarner, Richard, on Mackintosh's Travels. dvo. Lond: 1792.\nMr. Hewitt also sent me first your Morning Chronicle &c.\nSent to Mr. Robert Shaw Esq: by Post.\n\nWednesday 28th: X Negroes D: Finished New garden, then began ye old one.\nMr. Bell Esq: as before: & Mr. W. I went to them.\nMr. W. killed a fat wether: & the old Ewe died, said first.\nRecd: for 2 of Dalmahoy's Smelling bottles, 6 bits each. 12 bits.\nFor thread a bit, & Salt fish, a bit.\nRecd: for French Beans a bit & Kidney Beans 7 bits = 9 bits.\nThursday 29th: X Negroes D: X Mr. D: as before.\nMr. Sabfon rode over & Breakfasted with me; then returned.\nTommy (or now) Nancy Washn the Mutton, sent tonight to the D: 10th:\nne: & 3 for it = 193 bits. She also sent me 3 fats &c\n+ and I sent her 6 muffets, & some Cray fish.\n20",
+    "transcription_normalized": "An Essay on (verses etc.) etc. improvements, by M. Canon of Clee Jans Temple, Esquire;\nElliot's (Cook's) Voyage, and well-bound octavo. R.D.'s: and: 1703.\nHalyburton, George, Edinburgh 1712. octavo.\nTravels in Europe, Asia & Africa, In Martin Scht; / 2 well-bound octavo. London: 1712.\nWarner, Richard, on Mackintosh's Travels. octavo. London: 1792.\nMr. Hewitt also sent me first your Morning Chronicle etc.\nSent to Mr. Robert Shaw, Esquire, by Post.\n\nWednesday 28th: A group of Negroes worked: Finished the New garden, then began the old one.\nMr. Bell, Esquire, as before: and Mr. W. I went to them.\nMr. W. killed a fat wether: and the old Ewe died, as said first.\nReceived for 2 of Dalmahoy's Smelling bottles, 6 bits each. 12 bits total.\nFor thread, one bit, and Salt fish, one bit.\nReceived for French Beans, one bit, and Kidney Beans, 7 bits = 9 bits total.\nThursday 29th: A group of Negroes worked: X Mr. D: as before.\nMr. Sabfon rode over and Breakfasted with me; then returned.\nTommy (or now) Nancy washed the Mutton, sent tonight to the D: 10th:\nne: and 3 for it = 193 bits. She also sent me 3 fats etc.\nand I sent her 6 muffets, and some Cray fish.",
+    "people": {
+      "enslaved_people": [
+        "X Negroes D:",
+        "Tommy",
+        "Nancy"
+      ],
+      "white_overseers_owners": [
+        "Mr. Bell Esq:",
+        "Mr. W.",
+        "Mr. D:",
+        "Mr. Sabfon",
+        "I"
+      ],
+      "family": null,
+      "other_individuals": [
+        "M. Canon off Clee Jans Temple Esq;",
+        "George Halyburton",
+        "Martin Scht;",
+        "Richard Warner",
+        "Mackintosh",
+        "Mr. Hewitt",
+        "Mr. Robert Shaw Esq:",
+        "Dalmahoy"
+      ]
+    },
+    "geography": {
+      "estates_fields": [
+        "New garden",
+        "ye old one"
+      ],
+      "towns_regions": [
+        "Dinburgh",
+        "Europe",
+        "Asia",
+        "Africa",
+        "Lond"
+      ],
+      "other_locations": [
+        "Clee Jans Temple"
+      ]
+    },
+    "economy": {
+      "transactions": [
+        "Recd: for 2 of Dalmahoy's Smelling bottles, 6 bits each. 12 bits.",
+        "For thread a bit, & Salt fish, a bit.",
+        "Recd: for French Beans a bit & Kidney Beans 7 bits = 9 bits.",
+        "ne: & 3 for it = 193 bits.",
+        "She also sent me 3 fats &c",
+        "I sent her 6 muffets, & some Cray fish."
+      ],
+      "goods": [
+        "Smelling bottles",
+        "thread",
+        "Salt fish",
+        "French Beans",
+        "Kidney Beans",
+        "mutton",
+        "fats",
+        "muffets",
+        "Cray fish"
+      ],
+      "currency": [
+        "bits"
+      ],
+      "debts": null,
+      "wagers": null
+    },
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "X Negroes D: Finished New garden, then began ye old one.",
+      "X Negroes D: X Mr. D: as before.",
+      "Tommy (or now) Nancy Washn the Mutton"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_12045829.pdf_7"
+  }
+]

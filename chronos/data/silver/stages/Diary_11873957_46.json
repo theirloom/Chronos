@@ -1,0 +1,116 @@
+[
+  {
+    "transcription_verbatim": "Saturday, August 15th 1778. x Employed Binding the Customs\nHouse time over. X Also boart of the Measure off Logwood loggings.\nX my Indigo Which At or Yet in Stay, about half Sorts to be\nyesterday Morning, Drew off at half Sorts by this Morning, & I think\nSufficiently beat by 8 O'Clock.\n\n* Early this Morning recd: by Invitation from Mr. Jn: Chamber\nto attend the Funeral off Mr. Jn: Hostede, at the Chapel, this\nFornnoon at 10 O'Clock.\n\n+ W.M. Rode into the Savanna and Attended Mr. John Hostede's\nFuneral at the Chapel abot 11 A.M. (his grave in the\nChapel yard) & I was one off his Bearers.\nDined at Mr. Chamber's, & did also Mr. Anthony Gesson, Mr.\nJohn Tomlinson, & Mr. Gesson. in ye: Evening rode home.\n\nMr. Cope, Mr. Chamber, Mr. Jn: Chamber, Mr. & Mr. Dobson, Mr. Dickie\nMr. Wilson Granger. Mr. Wilson Mottes, Mr. Tho: Tomlinson,\nMr. Jn: Tomlinson, Mr. Charles Gagne, Mr. Anthony Morris, Mr. Smith\nMottes, Mr. Saml. Delage, &c &c attended his Funeral.",
+    "transcription_normalized": "Saturday, August 15th, 1778. Employed binding the Customs House time over. Also bought of the measure of Logwood loggings. My Indigo, which is at or yet in stay, about half sorts to be yesterday morning, drew off at half sorts by this morning, and I think sufficiently beat by 8 o'clock.\n\nEarly this morning received by invitation from Mr. John Chamber to attend the funeral of Mr. John Hostede, at the Chapel, this forenoon at 10 o'clock.\n\nW.M. rode into the Savanna and attended Mr. John Hostede's funeral at the Chapel about 11 A.M. (his grave in the Chapel yard) and I was one of his bearers. Dined at Mr. Chamber's, and did also Mr. Anthony Gesson, Mr. John Tomlinson, and Mr. Gesson. In the evening rode home.\n\nMr. Cope, Mr. Chamber, Mr. John Chamber, Mr. and Mr. Dobson, Mr. Dickie, Mr. Wilson Granger, Mr. Wilson Mottes, Mr. Thomas Tomlinson, Mr. John Tomlinson, Mr. Charles Gagne, Mr. Anthony Morris, Mr. Smith Mottes, Mr. Samuel Delage, etc., attended his funeral.",
+    "people": [
+      {
+        "name": "Thomas Thistlewood",
+        "role": "diarist",
+        "type": "white_owner_overseer"
+      },
+      {
+        "name": "Mr. John Chamber",
+        "role": "acquaintance",
+        "type": "white_owner_overseer"
+      },
+      {
+        "name": "Mr. John Hostede",
+        "role": "deceased",
+        "type": "white_owner_overseer"
+      },
+      {
+        "name": "W.M.",
+        "role": "acquaintance",
+        "type": "white_owner_overseer"
+      },
+      {
+        "name": "Mr. Anthony Gesson",
+        "role": "acquaintance",
+        "type": "white_owner_overseer"
+      },
+      {
+        "name": "Mr. John Tomlinson",
+        "role": "acquaintance",
+        "type": "white_owner_overseer"
+      },
+      {
+        "name": "Mr. Gesson",
+        "role": "acquaintance",
+        "type": "white_owner_overseer"
+      },
+      {
+        "name": "Mr. Cope",
+        "role": "acquaintance",
+        "type": "white_owner_overseer"
+      },
+      {
+        "name": "Mr. Dobson",
+        "role": "acquaintance",
+        "type": "white_owner_overseer"
+      },
+      {
+        "name": "Mr. Dickie",
+        "role": "acquaintance",
+        "type": "white_owner_overseer"
+      },
+      {
+        "name": "Mr. Wilson Granger",
+        "role": "acquaintance",
+        "type": "white_owner_overseer"
+      },
+      {
+        "name": "Mr. Wilson Mottes",
+        "role": "acquaintance",
+        "type": "white_owner_overseer"
+      },
+      {
+        "name": "Mr. Thomas Tomlinson",
+        "role": "acquaintance",
+        "type": "white_owner_overseer"
+      },
+      {
+        "name": "Mr. Charles Gagne",
+        "role": "acquaintance",
+        "type": "white_owner_overseer"
+      },
+      {
+        "name": "Mr. Anthony Morris",
+        "role": "acquaintance",
+        "type": "white_owner_overseer"
+      },
+      {
+        "name": "Mr. Smith Mottes",
+        "role": "acquaintance",
+        "type": "white_owner_overseer"
+      },
+      {
+        "name": "Mr. Samuel Delage",
+        "role": "acquaintance",
+        "type": "white_owner_overseer"
+      }
+    ],
+    "geography": [
+      "Customs House",
+      "Savanna",
+      "Chapel",
+      "Chapel yard"
+    ],
+    "economy": [
+      "Binding the Customs House time over",
+      "Boart of the Measure off Logwood loggings",
+      "Indigo production"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": null,
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": [
+      "Attended Mr. John Hostede's Funeral",
+      "Grave in the Chapel yard",
+      "Was one of his Bearers"
+    ],
+    "chunk_id": 0,
+    "entry_id": "Diary_11873957.pdf_46"
+  }
+]

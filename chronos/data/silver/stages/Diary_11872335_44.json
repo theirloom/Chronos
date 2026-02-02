@@ -1,0 +1,118 @@
+[
+  {
+    "transcription_verbatim": "+ Broke To Mr. Somuel Matthiss, and & Some Tower Branges. are a few 159 + About Noon took at a Swarm off Bees that Were the garden, but by beating on a ten Kettle, they settled upon a Tomarinth Tree and I rived them. + Maria ill gave in a dolo. Cathebill ill off a Main in In Tomach. * Fat Night Iingrole nor bun over meg garden settled Walionder. + Saturday 19th: X gave my Negroes to Day. * Fat Night Tom Shebin. Cabbet ill gave him a dolo off & Yough. * Id of ent. I. N. adown. I. Jonisa ill. + Went to Mr. Jo: Bartnole by John & Jummer and Sint O. run 2 Holonias, but and Some Asparagus: rec: Some Tower Branges & a little from Mr. Tom: Testt. For fund a bit. * rec: for Asparagus 3 Bitte = 599 Bitte + Mr. Washer sent Some bad Sugar to make the Sonto off Engl. Susannah, Who Says there is told by Phill Kiner, Who nor been looking nor nog that a Negroe Mon has honged himself by &c. & one Quiel Sider: I has a rowe frother Said by Some, to be the gett. I went to Jimmy New Oli: Negroes. + Mr. I. Womack Mr. Washer rode over, and We made the Sonto in a 35 gall: Pott. 5 gall: Wnt. Mar. 30th bad Molasses Sugar. 9 Quarts off Tower Orange Juice, and of Juice off 6 Limons. Will & White of 12 Eggs but cap. 2 Sheets of bunting Sugar. Stirrd & bongd up. 128",
+    "transcription_normalized": "Broke to Mr. Samuel Matthiss, and some sour oranges. (Page 159) About noon, I took a swarm of bees that were in the garden, but by beating on a tin kettle, they settled upon a Tamarind tree and I hived them. Maria is ill; I gave her a dose. Cathebill is ill with a pain in her stomach. That night, Iingrole, who had run over my garden, settled with Walionder. Saturday 19th: I gave my Negroes today. That night, Tom Shebin. Cabbet is ill; I gave him a dose of physic. I. N. is down. Jonisa is ill. Went to Mr. Joseph Bartnole by John and Jummer, and sent O. I ran two Holonias, and some asparagus. Received some sour oranges and a little from Mr. Thomas Testt. For a small amount. Received for asparagus 3 Bitts = 599 Bitts. Mr. Washer sent some bad sugar to make the Sonto for English Susannah, who says she was told by Phill Kiner, who has not been looking, that a Negro man has hanged himself, etc., and one Quiel Sider. I have a row with another, said by some to be the 'gett'. I went to Jimmy New Oli's Negroes. Mr. I. Womack and Mr. Washer rode over, and we made the Sonto in a 35-gallon pot. 5 gallons of water. March 30th, bad molasses sugar. 9 quarts of sour orange juice, and the juice of 6 lemons. The whites of 12 eggs, but capped with 2 sheets of brown sugar. Stirred and boiled up. (Page 128)",
+    "people": [
+      {
+        "name": "Mr. Somuel Matthiss",
+        "status": "white"
+      },
+      {
+        "name": "Maria",
+        "status": "enslaved"
+      },
+      {
+        "name": "Cathebill",
+        "status": "enslaved"
+      },
+      {
+        "name": "Iingrole",
+        "status": "enslaved"
+      },
+      {
+        "name": "Walionder",
+        "status": "unclear"
+      },
+      {
+        "name": "Tom Shebin",
+        "status": "unclear"
+      },
+      {
+        "name": "Cabbet",
+        "status": "enslaved"
+      },
+      {
+        "name": "I. N.",
+        "status": "unclear"
+      },
+      {
+        "name": "Jonisa",
+        "status": "enslaved"
+      },
+      {
+        "name": "Mr. Jo: Bartnole",
+        "status": "white"
+      },
+      {
+        "name": "John",
+        "status": "unclear"
+      },
+      {
+        "name": "Jummer",
+        "status": "unclear"
+      },
+      {
+        "name": "Mr. Tom: Testt",
+        "status": "white"
+      },
+      {
+        "name": "Mr. Washer",
+        "status": "white"
+      },
+      {
+        "name": "Engl. Susannah",
+        "status": "white"
+      },
+      {
+        "name": "Phill Kiner",
+        "status": "unclear"
+      },
+      {
+        "name": "Negroe Mon",
+        "status": "enslaved"
+      },
+      {
+        "name": "Quiel Sider",
+        "status": "unclear"
+      },
+      {
+        "name": "Jimmy New Oli",
+        "status": "white"
+      },
+      {
+        "name": "Mr. I. Womack",
+        "status": "white"
+      },
+      {
+        "name": "Thistlewood",
+        "status": "white owner"
+      }
+    ],
+    "geography": [
+      "the garden",
+      "Tomarinth Tree",
+      "Mr. Jo: Bartnole's place",
+      "Jimmy New Oli's Negroes (implied estate/location)"
+    ],
+    "economy": [
+      "Transaction with Mr. Somuel Matthiss for Tower Branges (sour oranges)",
+      "Receipt for Asparagus: 3 Bitte = 599 Bitte (Bitts, currency)",
+      "Mr. Washer sent bad Sugar",
+      "Ingredients for Sonto: bad Molasses Sugar, Tower Orange Juice, Limons, Eggs, bunting Sugar"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Thistlewood gave something to his Negroes",
+      "Mentions of enslaved people's health: Maria ill, Cathebill ill, Cabbet ill, I. N. adown, Jonisa ill",
+      "Incident involving Iingrole running over the garden and settling with Walionder",
+      "Report of a Negro man having hanged himself",
+      "Reference to 'Jimmy New Oli: Negroes' indicating ownership of enslaved people"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11872335.pdf_44"
+  }
+]

@@ -1,0 +1,150 @@
+[
+  {
+    "transcription_verbatim": "Wednesday July 16th: 1777. X Such & Some D:; except Shabepho\nis gone to Work.\nNegroes Binding Fartons. X Sent in: Hayward Sidney Beams.\nFor hair Cotting & 2 bills for going a little.\nDined at Mr: Hayward (Sufons Should have Said) Mr: In: Hartnolls\nwith Mr: Hayward then rode home.\n\nMr: Hospley & me Act today on Justices, in Golohon. Mr: Hartnolls\nServant of Mr: Nofolls, a Cooper Smith, brought by Mr: Coddington\nto be tried for Drunkenness, refusing to Work &c. opposer bluer\nbeen Sickly, it was &c. Determination put of till the next Monday\nand then White Man put to be took Care of at his Day, by a\nMr: Froggier till then.\nCochranbah, alias Sufons, a free Negro, Complaind of a beating\nCutting of his body, by Mr: Philip, and Mr: Offord also.\n\nA Wefly Man Charges today, in Mr: Vanjans room.\nRecd. for Offord, 2 bills, & Sidney Beams Dr: = 700r bills.\n\nat Wethy man Choyes today, in Mr. Benjamins room\n119\nRecd. For Asparagus, 3 bitts, & Kidney beans, 4 Do: = 700th bitts.\nFor Ground a bitt. Give 2 bitts. Recd. of John at Round hiding from me.\n\nThursday 17: X Diet in D. Field again, Negroes imployed, Cleaning Tortue\nDung of ye: old garden, which was two bitts Efford, & Do: Do:\n\nMaria, Cesar, Yancy, Tomfil & Joe laid up. Fat Mutton Chibing\n\nHad Maria Hogg, for Guarding last Night\n\nFriday 18th: X Diet & Come Do: (Negroes imployed Do:\n\nFor Ground, a bitt. X Recd. for Asparagus, 3 bitts, & Kidney beans, 9 Do: = 720.\n\nHaving a Sprouted Cocoa Nutt, Started it in the New garden before\na young John oil Tree grew, & Moved the John oil Tree into ye: old garden.\n\nD.M. Mr. Ballantine rode over & staid a while.\n\nSaturday 19: X Diet & Come Do: X Negroes finished old garden, give them Do:\nAfternoon X D. Hill Uncorked to till me.\n\nFor Ground a bitt. X Recd. for Asparagus 2 bitts. Kidney beans, 4 bitt. Indian hole\n& Cohorn 2 bitts = 332 bitts. X For a worked knife 2 bitts.\n\nInt Mr. Hayward Some of sponges.\n120",
+    "transcription_normalized": "Wednesday, July 16th, 1777. Such and some dinner/diet; except Shabepho is gone to work.\nNegroes binding fathoms. Sent in: Hayward, Sidney Beams.\nFor hair cutting and two bills for going a little.\nDined at Mr. Hayward's (I should have said Mr. In. Hartnolls') with Mr. Hayward, then rode home.\n\nMr. Hospley and I acted today as Justices in Golohon. Mr. Hartnolls' servant, belonging to Mr. Nofolls, a cooper-smith, was brought by Mr. Coddington to be tried for drunkenness, refusing to work, etc. The opposing party having been sickly, the determination was put off until the next Monday, and then the white man was put to be taken care of until his trial day by a Mr. Froggier.\nCochranbah, also known as Sufons, a free Negro, complained of a beating and cutting of his body by Mr. Philip and Mr. Offord.\n\nA weekly man's charges today, in Mr. Vanjans' room.\nReceived for Offord, two bills, and Sidney Beams debtor = 700 bills.\n\nAt the weekly man's choice today, in Mr. Benjamin's room.\nReceived for asparagus, three bitts, and kidney beans, four ditto = 700 bitts.\nFor ground, one bitt. Gave two bitts. Received from John, who was at Round, hiding from me.\n\nThursday 17th: Diet [rations were distributed] in D. Field again. Negroes employed cleaning turtle dung from the old garden, which was two bitts' worth of effort, and so on.\n\nMaria, Cesar, Yancy, Tomfil, and Joe were laid up [incapacitated]. Fat mutton was being chewed/prepared.\n\nMaria received a hog for guarding last night.\n\nFriday 18th: Diet [rations were distributed] and [they] came [to work] ditto. Negroes employed ditto.\n\nFor ground, one bitt. Received for asparagus, three bitts, and kidney beans, nine ditto = 720 [bitts].\n\nHaving a sprouted cocoa nut, planted it in the new garden before a young John-oil tree grew, and moved the John-oil tree into the old garden.\n\nDaytime/Morning: Mr. Ballantine rode over and stayed a while.\n\nSaturday 19th: Diet [rations were distributed] and [they] came [to work] ditto. Negroes finished the old garden; gave them ditto [rations/food].\nAfternoon: D. Hill uncorked [something] to till for me.\n\nFor ground, one bitt. Received for asparagus, two bitts; kidney beans, four bitts; Indian corn and cohorn, two bitts = 332 bitts. For a worked knife, two bitts.\n\nSent Mr. Hayward some sponges.",
+    "people": [
+      {
+        "name": "Shabepho",
+        "type": "enslaved"
+      },
+      {
+        "name": "Hayward",
+        "type": "white_acquaintance"
+      },
+      {
+        "name": "Sidney Beams",
+        "type": "economic_associate"
+      },
+      {
+        "name": "Mr: Hayward",
+        "type": "white_acquaintance"
+      },
+      {
+        "name": "Mr: In: Hartnolls",
+        "type": "white_acquaintance"
+      },
+      {
+        "name": "Mr: Hospley",
+        "type": "white_justice"
+      },
+      {
+        "name": "Mr: Hartnolls Servant of Mr: Nofolls, a Cooper Smith",
+        "type": "white_servant_accused"
+      },
+      {
+        "name": "Mr: Coddington",
+        "type": "white_acquaintance"
+      },
+      {
+        "name": "Mr: Froggier",
+        "type": "white_acquaintance"
+      },
+      {
+        "name": "Cochranbah, alias Sufons",
+        "type": "free_negro"
+      },
+      {
+        "name": "Mr: Philip",
+        "type": "white_accused_of_beating"
+      },
+      {
+        "name": "Mr: Offord",
+        "type": "white_accused_of_beating_economic_associate"
+      },
+      {
+        "name": "Mr: Vanjans",
+        "type": "white_acquaintance"
+      },
+      {
+        "name": "Mr. Benjamin",
+        "type": "white_acquaintance"
+      },
+      {
+        "name": "John",
+        "type": "enslaved"
+      },
+      {
+        "name": "Maria",
+        "type": "enslaved"
+      },
+      {
+        "name": "Cesar",
+        "type": "enslaved"
+      },
+      {
+        "name": "Yancy",
+        "type": "enslaved"
+      },
+      {
+        "name": "Tomfil",
+        "type": "enslaved"
+      },
+      {
+        "name": "Joe",
+        "type": "enslaved"
+      },
+      {
+        "name": "Mr. Ballantine",
+        "type": "white_visitor"
+      },
+      {
+        "name": "D. Hill",
+        "type": "enslaved"
+      },
+      {
+        "name": "Negroes",
+        "type": "enslaved_group"
+      },
+      {
+        "name": "White Man",
+        "type": "white_accused"
+      }
+    ],
+    "geography": [
+      "Golohon",
+      "D. Field",
+      "old garden",
+      "New garden",
+      "Round"
+    ],
+    "economy": [
+      "2 bills for going a little",
+      "Recd. for Offord, 2 bills",
+      "Sidney Beams Dr: = 700r bills",
+      "Recd. For Asparagus, 3 bitts",
+      "Kidney beans, 4 Do: = 700th bitts",
+      "For Ground a bitt",
+      "Give 2 bitts",
+      "Recd. of John at Round hiding from me",
+      "two bitts Efford (worth of effort)",
+      "Maria Hogg, for Guarding last Night (payment/ration)",
+      "Recd. for Asparagus, 3 bitts",
+      "Kidney beans, 9 Do: = 720 (bitts)",
+      "Recd. for Asparagus 2 bitts",
+      "Kidney beans, 4 bitt",
+      "Indian hole & Cohorn 2 bitts = 332 bitts",
+      "For a worked knife 2 bitts",
+      "Int Mr. Hayward Some of sponges (sent sponges, implies transaction)"
+    ],
+    "weather": null,
+    "punishment": [
+      "Cochranbah, alias Sufons, Complaind of a beating Cutting of his body, by Mr: Philip, and Mr: Offord also."
+    ],
+    "slavery": [
+      "Shabepho is gone to Work.",
+      "Negroes Binding Fartons.",
+      "Negroes imployed, Cleaning Tortue Dung of ye: old garden",
+      "Maria, Cesar, Yancy, Tomfil & Joe laid up (incapacitated enslaved people)",
+      "Had Maria Hogg, for Guarding last Night (enslaved labor and reward)",
+      "Negroes imployed Do: (enslaved labor)",
+      "Negroes finished old garden, give them Do: (enslaved labor and rations)",
+      "D. Hill Uncorked to till me (enslaved labor)",
+      "Cochranbah, alias Sufons, a free Negro (distinction from enslaved status)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11872855.pdf_40"
+  }
+]

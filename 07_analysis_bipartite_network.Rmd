@@ -1,0 +1,40 @@
+---
+title: "Analysis 6: Bipartite Network"
+---
+```{r bipartite-network-code}
+# --- Analysis 6: The Social Fabric of Jamaica ---
+tryCatch({
+  library(dplyr)
+  library(tidyr)
+  library(stringr)
+  library(igraph)
+  library(ggraph)
+  
+  edge_list <- master_df_harmonized %>%
+    select(entry_id, people_final, geography_final) %>%
+    mutate(person = strsplit(as.character(people_final), ";\\s*"), place = strsplit(as.character(geography_final), ";\\s*")) %>%
+    unnest(person) %>%
+    unnest(place) %>%
+    filter(!is.na(person) & !is.na(place) & nchar(person) > 2 & nchar(place) > 2) %>%
+    mutate(person = str_remove(person, "Mr\\. |Mrs\\. |Miss ")) %>%
+    select(person, place)
+
+  if(nrow(edge_list) == 0) stop("No person-place links found to build a bipartite network.")
+
+  bipartite_graph <- graph_from_data_frame(edge_list, directed = FALSE)
+  
+  V(bipartite_graph)$type <- V(bipartite_graph)$name %in% edge_list$person
+
+  set.seed(1234)
+  p <- ggraph(bipartite_graph, layout = 'fr') + 
+    geom_edge_fan(aes(alpha = ..index..), show.legend = FALSE) +
+    geom_node_point(aes(color = type), size = 3) +
+    geom_node_text(aes(label = name), repel = TRUE, size = 2.5) +
+    scale_color_manual(values = c("skyblue", "tomato"), name = "Node Type", labels = c("Place", "Person")) +
+    theme_graph() +
+    labs(title = "Bipartite Network of People and Places")
+  print(p)
+
+}, error = function(e) {cat("ERROR in Bipartite Network Analysis:", e$message, "\n")})
+```
+

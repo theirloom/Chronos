@@ -1,0 +1,62 @@
+[
+  {
+    "transcription_verbatim": "Xm morrow.\n93\nBroadbine gave me & Cotton, said from which:\n(Grand) that he wd off me M. young in Town. Planted them in ye garden.\n\nX\nX\nX\nX\nat Night om White: A to have some in today.\n\nSunday 13: X For Provisions, 2 bits. X To Cash & M. Mary H.\nFor bo on to Do: X For 2 Mumbo Cane, & helpd to water, 2 bits.\n\nThis morning Come off in Mr. Cotton, Ma rode over, and Picked the\nCorn (up) board Door Lock, and locked it up, & gave it to nights,\ngave him a dollar.\n\nW.M. Rode to the Hay, Saved Mr. Hayward, Sigd: & returned,\nRode, Angleton, Bought 14 bits, X gave Miss H. spice a State.\n\nKilled a fine Land Turtle.\n\nMosquitos on the Jacket, I saw none of them.\n\nMonday 14th: X Negroes, Cleaning New garden fence, Digging in New\ngarden, &c.\n\nMr. & Mrs. Migrant at New Castle.\n\nWompey & Colvin, Porteth as before.\n\n94\nX some coming to you &c.\n96",
+    "transcription_normalized": "Tomorrow morning. Broadbine gave me and Cotton, saying that he would offer me M. young in Town. Planted them in the garden. At night, from White: A to have some in today. Sunday 13: For provisions, 2 bits. To Cash and Mistress Mary H. For bought on to Do: For 2 Mumbo Cane, and helped to water, 2 bits. This morning, [I] came off in Mr. Cotton's [company]. Ma rode over, and picked the corn, [then] boarded [up] the door lock, and locked it up, and gave it to [the] night watch, gave him a dollar. W.M. rode to the Hay, saved Mr. Hayward, signed, and returned. Rode to Angleton, bought 14 bits, gave Miss H. spice a state. Killed a fine land turtle. Mosquitos on the jacket, I saw none of them. Monday 14th: Negroes cleaning new garden fence, digging in new garden, etc. Mr. and Mrs. Migrant at New Castle. Wompey and Colvin, performed as before. Some coming to you, etc.",
+    "people": {
+      "enslaved_people": [
+        "M. young",
+        "nights",
+        "Negroes",
+        "Wompey",
+        "Colvin"
+      ],
+      "white_overseers_owners": [
+        "Broadbine",
+        "Cotton",
+        "White",
+        "M. Mary H.",
+        "Mr. Cotton",
+        "Mr. Hayward",
+        "Miss H.",
+        "W.M.",
+        "Mr. Migrant",
+        "Mrs. Migrant"
+      ],
+      "family": [
+        "Ma"
+      ]
+    },
+    "geography": [
+      "Town",
+      "garden",
+      "Hay",
+      "Angleton",
+      "New garden",
+      "New Castle"
+    ],
+    "economy": [
+      "Provisions, 2 bits",
+      "2 Mumbo Cane, 2 bits",
+      "a dollar (given to nights)",
+      "Bought 14 bits (at Angleton)",
+      "spice a State (given to Miss H.)"
+    ],
+    "weather": [
+      "Mosquitos on the Jacket"
+    ],
+    "punishment": null,
+    "slavery": [
+      "Broadbine offered to sell or transfer M. young to Thistlewood and Cotton.",
+      "Enslaved people ('Negroes') engaged in cleaning and digging in the new garden.",
+      "Wompey and Colvin (likely enslaved people) performed tasks 'as before'.",
+      "A dollar was given to 'nights', likely an enslaved person on night watch duty."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": [
+      "Ma rode over"
+    ],
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_12045829.pdf_32"
+  }
+]

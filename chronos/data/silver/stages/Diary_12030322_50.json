@@ -1,0 +1,99 @@
+[
+  {
+    "transcription_verbatim": "the 20th: of June last. Paid to G.C.S. 3.7. Hayward.\nDo. Tom. G. Hall rode over, Shod & wind, & in the lamich\nWent assay.\n\nhad Prince, hope Shorn, removed.\n\nWednesday 14th: X Higgin Do:\nV. Mr. Dawson & 6. hours.\n\nD.M. Sent Thoy, hope, by Jimmy Howards Hoy for him\nto gentle & brock button.\n\nThursday 15th: X Higgin Do: & fetching home Timber for ye Carpenter.\n\nV. Mr. Dawson & 6. hours.\n\nKilled a She Lamb.\nXX at Night Tom Whiter.\n\nIn ye Morning roder to Egypt, breakfasted with Mr. Kenyon\nhad Thorn rode over the Hill & Show will him, returned home to Dinner.\n\nX Paid Capes. Williams the Cooper 3 Dollars, in part.\n\n148",
+    "transcription_normalized": "On the 20th of June last, [I] paid G.C.S. three pounds, seven shillings. Hayward.\nAlso, Tom. G. Hall rode over, [the horse was] shod and wound, and in its lameness went to assay.\n\nHad Prince, [and] Hope Shorn, removed.\n\nWednesday 14th: [Worked with] Higgin. Also:\nVisited Mr. Dawson for six hours.\n\nD.M. Sent Thoy, [and] Hope, by Jimmy Howard's hoy for him\nto gentle and break a button.\n\nThursday 15th: [Worked with] Higgin. Also: and fetching home timber for the carpenter.\n\nVisited Mr. Dawson for six hours.\n\nKilled a ewe lamb.\n[Worked with] Tom Whiter at night.\n\nIn the morning, [I] rode to Egypt, breakfasted with Mr. Kenyon.\nHad Thorn ride over the hill and show [something] with him, returned home to dinner.\n\n[I] paid Captain Williams the Cooper three Dollars, in part.",
+    "people": [
+      {
+        "name": "G.C.S.",
+        "type": "white, recipient of payment"
+      },
+      {
+        "name": "Hayward",
+        "type": "white"
+      },
+      {
+        "name": "Tom",
+        "type": "enslaved"
+      },
+      {
+        "name": "G. Hall",
+        "type": "white"
+      },
+      {
+        "name": "Prince",
+        "type": "enslaved"
+      },
+      {
+        "name": "Hope Shorn",
+        "type": "enslaved"
+      },
+      {
+        "name": "Higgin",
+        "type": "enslaved"
+      },
+      {
+        "name": "Mr. Dawson",
+        "type": "white"
+      },
+      {
+        "name": "Thoy",
+        "type": "enslaved"
+      },
+      {
+        "name": "Hope",
+        "type": "enslaved"
+      },
+      {
+        "name": "Jimmy Howard",
+        "type": "white, owner of hoy"
+      },
+      {
+        "name": "Carpenter",
+        "type": "white, profession"
+      },
+      {
+        "name": "Tom Whiter",
+        "type": "enslaved"
+      },
+      {
+        "name": "Mr. Kenyon",
+        "type": "white"
+      },
+      {
+        "name": "Thorn",
+        "type": "enslaved"
+      },
+      {
+        "name": "Captain Williams",
+        "type": "white, cooper"
+      }
+    ],
+    "geography": [
+      "Egypt",
+      "The Hill"
+    ],
+    "economy": [
+      "Paid G.C.S. 3 pounds, 7 shillings",
+      "Paid Captain Williams the Cooper 3 Dollars, in part",
+      "Killed a ewe lamb (livestock management)",
+      "Fetching home timber for the carpenter (resource management)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Tom (enslaved) worked with G. Hall, involved in shoeing and winding a horse",
+      "Prince (enslaved) removed",
+      "Hope Shorn (enslaved) removed",
+      "Higgin (enslaved) worked with, and fetched timber",
+      "Thoy (enslaved) sent by hoy",
+      "Hope (enslaved) sent by hoy",
+      "Tom Whiter (enslaved) worked with at night",
+      "Thorn (enslaved) rode over the hill"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_12030322.pdf_50"
+  }
+]

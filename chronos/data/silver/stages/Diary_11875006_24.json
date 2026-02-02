@@ -1,0 +1,58 @@
+[
+  {
+    "transcription_verbatim": "returned to Linnen.\n\n73\nSettled with Mr Cope, & Paid him White Wages to 16: Novr: 1790.\nI am to have from Home, yet, Cock off from Strong & ought to get it.\nHandell of Sugar 216th.\n2 Juggs of Indifer, & one of Rum.\nGashion off Rum, & a Grindstone.\nSide Seat & Settlement.\n\nD.M. Wrote to Capt. Yother, & by Joe, and did an Order\nto Mr. Notte, & Wrote to Wether, to deliver one a Hand of\nWrote to Mr. Wether, & Sent it, & the order, to\ngo by Egypt boat, to Morrow.\n\nD.M. Sent Dick & Jimmy to Egypt, & recd: 2 Juggs of Indifer\nto Mr. Settlement above.\n\nMr. Cope Sent one a Holm Estell in a Fox, by Joe.\n\nFriday 12th: X Solon: X Crabs von Estinity, but Highle.\n\nX got Ho. May, but Highle, which attribute to Drinking Coffee\nyesterday Morning at Egypt.\n\nSunday Employd Jonging, & Working over, Oranges Cord, in some good order.\n\nFrom 26 (robes, 2 fili Sent them 9.9. I suppose by Joe.\n& She Sent one a bason of Coffee that day.\n\nFollllior Gude, Called to See White: today, have not Seen him for\nsome time past. Lives at Tripoli, & this Afternoon!\n\nD.M. Dorill Cope rode away, & Staid a While: then returned.\n74",
+    "transcription_normalized": "returned to Linnen.\n\nSettled with Mr. Cope, and paid him White's wages up to November 16, 1790.\nI am to have from home, yet, [something] off from Strong and ought to get it.\nA quantity (handle) of sugar, 216 pounds.\nTwo jugs of indigo, and one of rum.\nA quantity (gashion) of rum, and a grindstone.\nSide seat and settlement.\n\nD.M. (Diary Memo) Wrote to Captain Yother, and sent by Joe, and made an order to Mr. Notte, and wrote to Wether, to deliver one a hand of [goods/produce].\nWrote to Mr. Wether, and sent it, and the order, to go by the Egypt boat tomorrow.\n\nD.M. Sent Dick and Jimmy to Egypt, and received two jugs of indigo for Mr. Settlement above.\n\nMr. Cope sent one a Holm Estell in a 'Fox' (possibly a container or boat type), by Joe.\n\nFriday, 12th: [Unclear notation, possibly related to observations or events]: Solon: [Unclear notation]: Crabs from Estinity, but highly [unclear].\n\n[Unclear notation] got Ho. May, but highly [unclear], which I attribute to drinking coffee yesterday morning at Egypt.\n\nSunday: Employed 'jonging' (an obscure task) and working over orange cords, putting them in some good order.\n\nFrom 26 [unclear items, possibly 'robes' or 'boxes'], 2 [unclear items, possibly 'fillets' or 'files']. Sent them 9.9. (possibly a quantity or amount) I suppose by Joe. And she sent one a basin of coffee that day.\n\nFollior Gude called to see White today. I have not seen him for some time past. He lives at Tripoli, and this afternoon [unclear, possibly 'he left' or 'I saw him'].\n\nD.M. Dorill Cope rode away, and stayed a while, then returned.",
+    "people": [
+      "Mr Cope",
+      "White",
+      "Strong",
+      "Capt. Yother",
+      "Joe",
+      "Mr. Notte",
+      "Wether",
+      "Dick",
+      "Jimmy",
+      "Holm Estell",
+      "Solon",
+      "Ho. May",
+      "Follior Gude",
+      "Dorill Cope",
+      "She"
+    ],
+    "geography": [
+      "Linnen",
+      "Home",
+      "Egypt",
+      "Mr. Settlement",
+      "Tripoli",
+      "Estinity"
+    ],
+    "economy": [
+      "Paid Mr Cope White Wages to 16: Novr: 1790",
+      "Cock off from Strong",
+      "Handell of Sugar 216th",
+      "2 Juggs of Indifer",
+      "one of Rum",
+      "Gashion off Rum",
+      "a Grindstone",
+      "Order to Mr. Notte",
+      "Order to Wether to deliver",
+      "recd: 2 Juggs of Indifer",
+      "Sent them 9.9."
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Joe (enslaved person, used for errands and delivery)",
+      "Dick (enslaved person, sent on errand)",
+      "Jimmy (enslaved person, sent on errand)",
+      "She (unnamed enslaved woman, serving coffee)",
+      "The mention of 'White Wages' implies a distinction from unpaid enslaved labor."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11875006.pdf_24"
+  }
+]

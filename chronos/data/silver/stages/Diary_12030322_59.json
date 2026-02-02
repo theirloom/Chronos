@@ -1,0 +1,45 @@
+[
+  {
+    "transcription_verbatim": "(Courfultor pockson, Nicknamel\nKuts for M\u00e4tten 36 bith-\nMr. John Momo Jun. & Mr. John Hunt,\nme & Stand Site the Courch.\n\nSaturday 20th: X gave the Nigroes. Today.\n* about 3 oClock in the Morning Was Colled up, being told\nthe Jenny, Gilly was in a Fit & Speechless, I found her\nbad, but braught her to Reiseth, by Hecht bis Berthten.\n\nX J. St. Morich (or the twins Sten Verts in New Storeroom.\n+ gave 2 Hts.\nV Mr. Saunders & 3 Hond.\n\nHad: a letter from Mr. Campbell Confer at the House,\nreturned ben before.\n\n+ Mr. Wilson Come over, & Sit the Evening.\n\n* I was Singly unwell: I felt very much have boils on my right\nHip, very Chanchfull, and a Swelling in my right groin, Chanchfull also.\nGuelfinward meat, &c. I have never Been well Since Monday.\n1776",
+    "transcription_normalized": "Courfult or Pockson, Nickname. Cuts for Mutton 36 lbs. Mr. John Momo Junior and Mr. John Hunt, I and [we] stood at the Church site. Saturday 20th: I gave [something to] the Negroes today. About 3 o'clock in the morning I was called up, being told that Jenny Gilly was in a fit and speechless. I found her bad, but brought her to rest, by some means/treatment. I [did something with/for] J. St. Morich (or the twins Sten Verts) in the new storeroom. I gave 2 Hogsheads/Hats/etc. I [met/dealt with] Mr. Saunders and 3 Hogsheads/Hundred/Hands. I had a letter from Mr. Campbell. He conferred at the house, having returned before. Mr. Wilson came over and sat the evening. I was singularly unwell: I felt very much that I have boils on my right hip, very changeful, and a swelling in my right groin, changeful also. [Possibly related to] inward flesh/meat, etc. I have never been well since Monday. 1776.",
+    "people": {
+      "enslaved_people": [
+        "Jenny Gilly"
+      ],
+      "white_overseers_owners": [
+        "Thomas Thistlewood (diarist)",
+        "Mr. John Momo Jun.",
+        "Mr. John Hunt",
+        "Mr. Saunders",
+        "Mr. Campbell",
+        "Mr. Wilson"
+      ],
+      "family": null,
+      "other_individuals": [
+        "J. St. Morich",
+        "Sten Verts (twins)"
+      ]
+    },
+    "geography": [
+      "Church site",
+      "New Storeroom",
+      "The House"
+    ],
+    "economy": [
+      "Cuts for Mutton 36 lbs. (transaction/inventory)",
+      "gave 2 Hts. (ambiguous, possibly Hogsheads, Hats, or other units)",
+      "V Mr. Saunders & 3 Hond. (ambiguous, possibly 3 Hogsheads, 3 Hundredweight, or 3 enslaved people)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Thistlewood gave something to the 'Nigroes' (Negroes)",
+      "Enslaved person Jenny Gilly suffered a fit and speechlessness, requiring Thistlewood's attention"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_12030322.pdf_59"
+  }
+]

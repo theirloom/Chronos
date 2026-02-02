@@ -1,0 +1,71 @@
+[
+  {
+    "transcription_verbatim": "20 China Dish. 21 Stript Brancht Larkspur. 22 Coccorbs. 23 Melongena.\n24 Stript Wall Flower. 25 Mignionitt. 26 Holm op gilded. 27 Cottindia.\n28 Myrtle. 29 double indian Pink. 30 Hoff Cocorbs. 31 M. Toyna. 32 Stript\n2 Country\n\nMrs Colly Sent me Some Peas, & I Sent her a Cocoa Nutt\nD. M. Wanted Vanilla Seed, m. q. was among rotten Wood & Both\ny hite dage Ine upon ye Peddle of the hill, going to Harding Lime Kiln\nD: 2 Hand Stilt Trees. D: Inoho right hand Side, & another Ine left\nhand Side of Stilt going to Ii Wild Cleve.\n\nFriday 5: x: Noton d: x: Negroes d: x: Sent Mr: Hayward & Jessapar.\nHues for Honey & bille, & by paragon 3 d: = 536 bille.\n\nHu: a Note from Mr: Hogward, with the loan off Observations on the\nNature of Civil liberty, the Principles of government and the Justice of Policy\nof the War with America, to which is added an Appendix containing a State\nof ye: National Debt, & Mr: Pitt's Scheme d.d. F.L.S. 2.98: Avo Mitted. Lond: 1796. 2.\n\nMr: Nistill, Come to See me, Szit & Stat here?\nHe brought & Sent me, a Treatise of Agriculture & D: 58: Avo. My adame\nDickson M. A. & F.R.S. And have been Miefte at dorse. Dinburgh 1765.\n\n** to Mr: Pitt Com Whit: P.M. John, Come home ill off d: fever.\n* M: hayward Varindah Dich.",
+    "transcription_normalized": "20 China Dish. 21 Striped Branched Larkspur. 22 Coccocarps. 23 Melongena.\n24 Striped Wallflower. 25 Mignonette. 26 Holm (Oak) gilded. 27 Cottindia.\n28 Myrtle. 29 Double Indian Pink. 30 Half Coccocarps. 31 M. Toyna. 32 Striped, 2nd Country.\n\nMrs. Colly sent me some peas, and I sent her a coconut.\nD. M. wanted vanilla seed, much of which was among rotten wood. And both the white dahlia vine upon the foot of the hill, going to Harding Lime Kiln.\nTwo hand-stilt trees. One on the right-hand side, and another on the left-hand side of Stilt going to Wild Cleve.\n\nFriday, 5th [month unknown]: Noted. Negroes noted. Sent Mr. Hayward and Jessapar.\nHues for honey and bills, and by Paragon 3 pence = 536 bills.\n\nReceived a note from Mr. Hogward, with the loan of 'Observations on the Nature of Civil Liberty, the Principles of Government, and the Justice of Policy of the War with America,' to which is added an Appendix containing a State of the National Debt, and Mr. Pitt's Scheme. Dated F.L.S. 2.98: Avo Mitted. London: 1796. 2.\n\nMr. Nistill came to see me, sat and stayed here.\nHe brought and sent me 'A Treatise of Agriculture,' D: 58: Avo. By Adam Dickson, M.A. & F.R.S. And has been Master at Dorse. Edinburgh 1765.\n\nTo Mr. Pitt. Come with P.M. John came home ill with a fever.\nMr. Hayward's verandah ditch.",
+    "people": [
+      {
+        "name": "Mrs Colly",
+        "type": "white acquaintance"
+      },
+      {
+        "name": "Mr: Hayward",
+        "type": "white acquaintance/neighbor"
+      },
+      {
+        "name": "Jessapar",
+        "type": "enslaved person"
+      },
+      {
+        "name": "Paragon",
+        "type": "enslaved person"
+      },
+      {
+        "name": "Mr: Hogward",
+        "type": "white acquaintance/neighbor"
+      },
+      {
+        "name": "Mr: Nistill",
+        "type": "white acquaintance/visitor"
+      },
+      {
+        "name": "Adam Dickson",
+        "type": "author"
+      },
+      {
+        "name": "Mr: Pitt",
+        "type": "statesman"
+      },
+      {
+        "name": "John",
+        "type": "enslaved person"
+      }
+    ],
+    "geography": [
+      "Harding Lime Kiln",
+      "Stilt",
+      "Ii Wild Cleve",
+      "America",
+      "Lond: (London)",
+      "Dinburgh (Edinburgh)"
+    ],
+    "economy": [
+      "Exchange of peas and a coconut",
+      "Transaction involving honey and 'bille' (bills/items) for 3 pence, totaling 536 'bille'",
+      "Loan of a book ('Observations on the Nature of Civil Liberty...')",
+      "Gift/exchange of a book ('A Treatise of Agriculture')",
+      "Mention of 'National Debt' and 'Mr: Pitt's Scheme' (economic/political concepts in a book title)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Direct mention of 'Negroes'",
+      "Enslaved people (Jessapar, Paragon) sent on errands/tasks",
+      "Enslaved person (John) reported ill with a fever"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11872839.pdf_39"
+  }
+]

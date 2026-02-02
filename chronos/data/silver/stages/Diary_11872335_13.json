@@ -1,0 +1,67 @@
+[
+  {
+    "transcription_verbatim": "Sunday, February 20th. 1779. X Servd my Field Negroes, 2d. Ditto\nkilld a Squab Morossia Duck.\nMr. George Williams, Esqr: Called to See me & Staid a while.\nWrote to Mr. Jones, round by Strogg.\nWrote to Mr. Coll: Cookson.\nX. Gave a Haming, yellow with Since yesterday Morning.\ntm worthy suspicions.\n\nMonday, March 4th: 1793. X 14 Negroes at Shucastle,\nLincoln & Cubbah, Cleaning the Garden &c.\nWrote to Mr. Matthew Smith, by the Post.\nFor Sund, a bill & Felt Fish, 2 bills.\nHad Several Times holler, by Lincoln in Mr. Joys Card, that\nStole my Wine. X Mr. Joys Negroes, both Sold: Cookson.\n35\nIn the Evening rode to Egypt, & Staid a while.\n\nHight may Vime. X In. Sonj. Higroes bith Sol: Cookson.\nIn the Evening rode to Egypt & Staid \u00e0 While.\n\nX To makin Mulatto or fine Higroes flog cach other. Viz the\nBack, if thir left hand and Wichte together, then give cach a\nBlow on his right hand and if they do not begin Willingly flog\none till he begins, and the other Will not be long behind, but\nWill flog cach other With great Joy. X Chabr. g.n.m.\n\nSunday 2d: X Lincoln & Cubbolk 6: X In: Sonj. Higrou D:\n\n+ A little after Sunrise this Morning, Some hundred of the\nSwallow kind, flying about the Home at the top of the\nLookout. I suppose it is a Sign of Rain Soon.\n\nXX Com In: S: A: Solly, Grow Vines, Solly, Sim, Ma. Pat:\nin Viner. Gave D: 2. Will.\nabout Noon.\n\n36",
+    "transcription_normalized": "Sunday, February 20th, 1779. Served my Field Negroes, second [serving/ration]. Killed a squab Morossia duck. Mr. George Williams, Esquire, called to see me and stayed a while. Wrote to Mr. Jones, [sent] round by Strogg. Wrote to Mr. Colonel Cookson. Gave a Haming [possibly a type of fish or a person's name], yellow, with [symptoms] since yesterday morning. [It seemed to me] worthy of suspicions. Monday, March 4th, 1793. 14 Negroes at Shucastle, Lincoln and Cubbah, cleaning the garden, etc. Wrote to Mr. Matthew Smith by the post. For Sunday, a bill and Felt Fish, two bills. Had several times hollered by Lincoln in Mr. Joy's yard, that stole my wine. Mr. Joy's Negroes, both sold to Cookson. In the evening rode to Egypt and stayed a while. Hight may Vime. His [or In] Sunday Negroes, both sold to Cookson. In the evening rode to Egypt and stayed a while. To making Mulatto or fine Negroes flog each other. Namely, the back, if their left hand and right [hand] together, then give each a blow on his right hand and if they do not begin willingly, flog one until he begins, and the other will not be long behind, but will flog each other with great joy. Chabr. g.n.m. Sunday 2nd: Lincoln and Cubbolk [were] 6 [shillings/pence/hours?]. His [or In] Sunday Negroes D: A little after sunrise this morning, some hundreds of the swallow kind, flying about the home at the top of the Lookout. I suppose it is a sign of rain soon. Come in: S. A. Solly, Grow Vines. Solly, Sim, Ma. Pat. in [the] vineyard. Gave D. 2. Will. about noon.",
+    "people": {
+      "enslaved_people": [
+        "Field Negroes",
+        "Lincoln",
+        "Cubbah",
+        "Mr. Joys Negroes",
+        "Mulatto or fine Higroes",
+        "Cubbolk",
+        "Solly",
+        "Sim",
+        "Ma. Pat.",
+        "Will"
+      ],
+      "white_overseers_owners": [
+        "Mr. George Williams",
+        "Mr. Jones",
+        "Mr. Coll: Cookson",
+        "Mr. Matthew Smith",
+        "Mr. Joys",
+        "S. A. Solly"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Strogg",
+      "Shucastle",
+      "Garden",
+      "Egypt",
+      "Home",
+      "Lookout",
+      "Viner"
+    ],
+    "economy": [
+      "Servd my Field Negroes, 2d. Ditto",
+      "For Sund, a bill & Felt Fish, 2 bills",
+      "Mr. Joys Negroes, both Sold: Cookson",
+      "Gave D: 2. Will."
+    ],
+    "weather": [
+      "A little after Sunrise this Morning, Some hundred of the Swallow kind, flying about the Home at the top of the Lookout. I suppose it is a Sign of Rain Soon."
+    ],
+    "punishment": [
+      "To makin Mulatto or fine Higroes flog cach other. Viz the Back, if thir left hand and Wichte together, then give cach a Blow on his right hand and if they do not begin Willingly flog one till he begins, and the other Will not be long behind, but Will flog cach other With great Joy."
+    ],
+    "slavery": [
+      "Servd my Field Negroes",
+      "14 Negroes at Shucastle, Lincoln & Cubbah, Cleaning the Garden &c.",
+      "Mr. Joys Negroes, both Sold: Cookson",
+      "To makin Mulatto or fine Higroes flog cach other",
+      "Lincoln & Cubbolk 6",
+      "In: Sonj. Higrou D:",
+      "Solly, Sim, Ma. Pat: in Viner."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": [
+      "Sunday, February 20th. 1779.",
+      "Sunday 2d:"
+    ],
+    "chunk_id": 0,
+    "entry_id": "Diary_11872335.pdf_13"
+  }
+]

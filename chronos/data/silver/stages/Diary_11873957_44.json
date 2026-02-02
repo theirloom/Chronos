@@ -1,0 +1,40 @@
+[
+  {
+    "transcription_verbatim": "In the Morning rode to Savanna to Mary (\nChambers, in ye Evening rode home.\n\nRecd of Mr. Ander Jackson \u00a3.51 in Part Payment of my Order\non him: Wrote it off the Book. Dids: Inftr:\n\nSent a Letter off this days Date, to Mr. & Sons, with a\nfor \u00a3.150 Sterling, by the Glasgow Man off the War. Paid Mr. Usher\na Bill with it. Who Sent a Letter off this Days Date to\nMr. Henry Perrett & a Small Parcel of Inftitive Seed, with\nMr. Doods, of Lima Beans, & I wrote off to Book: Sutherly of\nthe Prince\u017fs Royal.\n\nXa Granid from Cuba, is arrived at Montego Bay, Who brings\non Account of 5 or 7 Ships & our Joan Fleet being both\n& Carried into ye: Havannah, but that they Would not admit\nthem there. I suppose this is a false Assertion.\n\nIn ye Evening Mr. Ws. Come home, it seems in a Bad Humour, &\nbut Miss Polly, She run over her: Sent Wills: with her home.",
+    "transcription_normalized": "In the morning, rode to Savanna to Mary Chambers. In the evening, rode home.\n\nReceived from Mr. Andrew Jackson \u00a351 in part payment of my order on him. Wrote it off the book. Did's Instrument.\n\nSent a letter of this day's date to [unnamed Mr.] & Sons, with a [document] for \u00a3150 Sterling, by the Glasgow Man-of-War. Paid Mr. Usher a bill with it. [Mr. Usher] sent a letter of this day's date to Mr. Henry Perrett and a small parcel of instructive seed, specifically Lima Beans, with Mr. Doods. And I wrote off to the book: Southerly of the Princess Royal.\n\nXavier Granid from Cuba, is arrived at Montego Bay, who brings an account of 5 or 7 ships and our Joan Fleet being both [damaged or captured] and carried into the Havana, but that they would not admit them there. I suppose this is a false assertion.\n\nIn the evening, Mr. W. came home, it seems in a bad humor, and [missing text], but Miss Polly, she ran over her. Sent Wills with her home.",
+    "people": [
+      "Mary Chambers",
+      "Mr. Ander Jackson",
+      "Mr. & Sons",
+      "Mr. Usher",
+      "Mr. Henry Perrett",
+      "Mr. Doods",
+      "Southerly",
+      "Xa Granid",
+      "Mr. Ws.",
+      "Miss Polly",
+      "Wills"
+    ],
+    "geography": [
+      "Savanna",
+      "Cuba",
+      "Montego Bay",
+      "Havannah"
+    ],
+    "economy": [
+      "Recd of Mr. Ander Jackson \u00a3.51 in Part Payment of my Order on him",
+      "Wrote it off the Book",
+      "\u00a3.150 Sterling",
+      "Paid Mr. Usher a Bill",
+      "wrote off to Book"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": null,
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11873957.pdf_44"
+  }
+]

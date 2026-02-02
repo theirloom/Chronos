@@ -1,0 +1,71 @@
+[
+  {
+    "transcription_verbatim": "Sent Mr. Tritton for 12 Turnips & a large Mess of Kidney beans.\n\n+\nSent a letter of July 12th Date, with 2.s. 6d. to be: which for\n\u00a3300 Aug. 11th 71.19.3. To Mr. Henry Hewitt by the Post,\nPaid a bill of Postage to Town. To go by the Queen Charlotte Packet.\n\nDick brought at Snook Weighing upwards of 13 st. Six tit\nto the bay to Sell, are 12 bits for it. = 1022 bits.\n\nWednesday 3d. X Mygroes D: X Forlorn, a bit.\nDrew off the Two Quarter Hogsheads of New Rum, Intirely new.\nfrom Winchester & put it in the Punchion, Bishop aside.\nDiameter is 33\u00bd Inches. The Head Dige 21\u00be Inches.\n\nTook bought 254. To Specific goodly old Ground\nQuarter bond old Willm. Inside Dimr. 23 4/10. Round Dige 17.9/10 Inches. to 1272. old Willm. 41.45.6.7.3\n\n* The Squall last Monday. New Down Owrel Stanton\nTurn in the Garden, and a large limb from off the Stor\n= apple tree. In New Garden, New a Morango Tree my by\nthe Roots & killed it intirely. & hurt many other Trees besides.\n\nRecd. for Turnips 3 bits. Ground Turnips, 7 bits, & Kidney beans, to do: = 1030 bits.\nX L.G.T. Fryday or Come to live with Mr. Wilson.\n\n122\n\nThursday August 4th: 1705. x V.groen arrying in dung\nand Digging in New Garden. x at Night am Chib:\na Sheep Died in Trumpet face ground remains 3.\nto Lamb & a young Ewe Died in the pasture.\n+ Sent miss Sophie ground the grant on Cel: 2 Musketts & 2 rayths,\nby Jenny.\nX B: Coulson come over & Staid y/e: Evening: his Cattle are\nin my y/e: side ground very flight.\n\n+ Found my Water Cannel broke out the old Dam broke\nto my Hill & Set a Shorter Cannel by Thoms, for\nto mend the blow of: which he Did, gave him 2 bits:\nHe: a State from Mr: Dill.\n\nFriday 5th x V.groen, cutting New Garden Walk.\nWheeler Ill gave him for a Dose of Salts.\n\nx Planted in New garden, Solid Ellery, Beet, Endive, Station\nEllery, yellow, fish, fornips, & Cabbage & Kidney beans. Mr: Cotter\nDear. Jima Beans.\n\n123",
+    "transcription_normalized": "Sent Mr. Tritton for 12 turnips and a large mess of kidney beans.\n\nSent a letter dated July 12th, with 2 shillings, 6 pence to be [sent/paid]: which, for a sum of \u00a3300 on August 11th, amounted to 71 pounds, 19 shillings, 3 pence. To Mr. Henry Hewitt by the Post.\nPaid a bill of postage to Town. To go by the Queen Charlotte Packet.\n\nDick brought a Snook weighing upwards of 13 stone. Six [fish/pieces] to the bay to sell, are 12 bits for it. = 1022 bits.\n\nWednesday 3rd. My Negroes. Debit: Forlorn, a bit.\nDrew off the two quarter hogsheads of new rum, entirely new, from Winchester and put it in the puncheon, with Bishop attending/aside.\nDiameter is 33\u00bd inches. The head diameter is 21\u00be inches.\n\nTook bought 254. To specific goodly old ground.\nQuarter bond old William. Inside diameter 23 4/10. Round diameter 17 9/10 inches. To 1272. Old William [numbers/code] 41.45.6.7.3\n\nThe squall last Monday. New Down Owrel Stanton.\n[It] turned in the Garden, and a large limb from off the sour apple tree. In New Garden, [it] tore a Morango tree by the roots and killed it entirely, and hurt many other trees besides.\n\nReceived for turnips 3 bits. Ground turnips, 7 bits, and kidney beans, total: = 1030 bits.\nL.G.T. Friday or come to live with Mr. Wilson.\n\nThursday August 4th, 1705. Negroes carrying in dung and digging in New Garden. At night, I am [unclear, possibly 'chilled' or a personal note].\nA sheep died in Trumpet Face ground; 3 remain.\nA lamb and a young ewe died in the pasture.\nSent Miss Sophie [unclear, possibly 'regarding the grant on Celery' or 'ground for the grant on Celery']: 2 muskets and 2 wreaths, by Jenny.\nB. Coulson came over and stayed the evening: his cattle are in my side ground, very flighty.\n\nFound my water channel broken out; the old dam broke to my hill and set a shorter channel by Thomas, for to mend the break: which he did, gave him 2 bits.\nHe: a statement from Mr. Dill.\n\nFriday 5th. Negroes cutting New Garden Walk.\nWheeler is ill; gave him a dose of salts.\n\nPlanted in New Garden: Solid Celery, Beet, Endive, Station Celery, yellow [unclear, possibly a plant variety], parsnips, cabbage, and kidney beans. Mr. Cotter.\nDear. Jima Beans.",
+    "people": {
+      "enslaved_people": [
+        "Dick",
+        "Forlorn",
+        "Bishop",
+        "old Willm.",
+        "Jenny",
+        "Thoms",
+        "Wheeler"
+      ],
+      "white_overseers_owners": [
+        "Mr. Tritton",
+        "Mr. Henry Hewitt",
+        "Mr. Wilson",
+        "miss Sophie",
+        "B: Coulson",
+        "Mr: Dill",
+        "Mr: Cotter"
+      ],
+      "family": []
+    },
+    "geography": [
+      "Town",
+      "the bay",
+      "Winchester",
+      "New Garden",
+      "Trumpet face ground",
+      "the pasture",
+      "my y/e: side ground",
+      "my Hill",
+      "New Garden Walk"
+    ],
+    "economy": [
+      "2.s. 6d.",
+      "\u00a3300",
+      "71.19.3.",
+      "bill of Postage",
+      "12 bits",
+      "1022 bits",
+      "a bit",
+      "3 bits (for Turnips)",
+      "7 bits (for Ground Turnips)",
+      "1030 bits",
+      "2 bits (payment to Thoms)"
+    ],
+    "weather": [
+      "The Squall last Monday"
+    ],
+    "punishment": null,
+    "slavery": [
+      "Dick brought at Snook Weighing upwards of 13 st.",
+      "Mygroes D: X Forlorn, a bit.",
+      "Bishop aside (in context of rum storage)",
+      "old Willm. (mentioned with measurements, likely related to labor/property)",
+      "V.groen arrying in dung and Digging in New Garden.",
+      "Sent miss Sophie ... by Jenny.",
+      "Thoms, for to mend the blow of: which he Did, gave him 2 bits:",
+      "V.groen, cutting New Garden Walk.",
+      "Wheeler Ill gave him for a Dose of Salts."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_12045831.pdf_42"
+  }
+]

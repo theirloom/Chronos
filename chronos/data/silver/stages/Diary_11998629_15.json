@@ -1,0 +1,104 @@
+[
+  {
+    "transcription_verbatim": "Here is the JSON request that you asked for. I hope it is useful.",
+    "transcription_normalized": "Here is the JSON request that you asked for. I hope it is useful.",
+    "people": null,
+    "geography": null,
+    "economy": null,
+    "weather": null,
+    "punishment": null,
+    "slavery": null,
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 1,
+    "entry_id": "Diary_11998629.pdf_15"
+  },
+  {
+    "transcription_verbatim": "Monday 13th Febry 1764. X a little after Midnight\nSat about, and about 3 this Morning, Dover, about\nto reape the Side Killer Judgious at top, Which he being about to do\nWhen the Mill was about, Some how or other, the Coggs took of\nhis left Thumb: I immediately Wrote to Dr. Biddlesbom, and Sent\nhim to Marshmore by Humphrey: & D.M. Sent Jago with a Mule\n& after beat home. Wrote to Dr. Biddlesbom, recd. an Answer from Dr. Sturgous.\nabout 24 Cutter in pl. Road Side piece, hymns, Lord.\n\nLondon and Humphrey as before, & 2 Coats as usual.\n\nWth Chopping Cone toyer. * Shton, Nunez, Flint, Slate, &c.\nCitam of Liquor: J.B. & Simon in the Still house.\n\nhired Negroes Buding in the Old Negro ground\nin Mr. Dover, Coffee but only sold in Tomlinson, Flondon, Tom & Maria\nMr. Hayward, 14 here as last Week.\n\nJohn for last Nights Work, Justified for leaving\nthe yard and London for being of the State.\n\nDr. John Nash or Stone. Dr. Will use again\n\n45\n\nMended Tho. Mackies, P.D. with a good 1/2 of Oynabrigs,\nfrom 71% 82, 10t",
+    "transcription_normalized": "Monday 13th February 1764. Clear a little after Midnight.\nSat about, and about 3 this morning, Dover, about to reap the Side Killer Judicious at top. While he was about to do this when the mill was running, somehow or other, the cogs took off his left thumb. I immediately wrote to Dr. Biddlesbom, and sent him to Marshmore by Humphrey. And D.M. sent Jago with a mule and afterwards beat home. Wrote to Dr. Biddlesbom, received an answer from Dr. Sturgous.\nAbout 24 cutters in the plantation Road Side piece, [with] hymns, Lord.\n\nLondon and Humphrey as before, and 2 coats as usual.\n\nWith chopping [activity related to] Cone toyer. Shton, Nunez, Flint, Slate, etc.\nItem of Liquor: J.B. and Simon in the Still house.\n\nHired Negroes budding in the Old Negro ground. Mr. Dover [had some]. Coffee was sold only by Tomlinson, Flondon, Tom, and Maria. Mr. Hayward had 14 here as last week.\n\nJohn [was held accountable] for last night's work, and [his punishment was] justified for leaving the yard. And London [was held accountable] for being of the state.\n\nDr. John Nash or Stone. [I] will use [this] doctor again.\n\nMended Thomas Mackie's P.D. with a good half of Osnaburgs, from 71% to 82, 10t.",
+    "people": {
+      "enslaved_people": [
+        "Dover",
+        "Humphrey",
+        "Jago",
+        "London",
+        "John",
+        "Buding",
+        "Tom",
+        "Maria",
+        "Simon",
+        "Shton",
+        "Nunez",
+        "Flint",
+        "Slate"
+      ],
+      "white_overseers_owners": [
+        "Mr. Dover",
+        "Tomlinson",
+        "Flondon",
+        "Mr. Hayward"
+      ],
+      "doctors": [
+        "Dr. Biddlesbom",
+        "Dr. Sturgous",
+        "Dr. John Nash",
+        "Stone"
+      ],
+      "family": null,
+      "other_individuals": [
+        "J.B.",
+        "Tho. Mackies"
+      ]
+    },
+    "geography": [
+      "Marshmore",
+      "Road Side piece",
+      "Old Negro ground",
+      "Still house",
+      "yard"
+    ],
+    "economy": {
+      "transactions": [
+        "Coffee sold by Tomlinson, Flondon, Tom, & Maria",
+        "Hired Negroes (Buding, 14 from Mr. Hayward)",
+        "Mended Tho. Mackies' P.D. with 1/2 of Oynabrigs"
+      ],
+      "goods_and_materials": [
+        "Coffee",
+        "Oynabrigs (Osnaburgs)",
+        "Coats",
+        "Liquor"
+      ],
+      "labor": [
+        "last Nights Work (John)",
+        "hired Negroes Buding in the Old Negro ground",
+        "14 hired Negroes from Mr. Hayward"
+      ],
+      "debts_wagers": null
+    },
+    "weather": [
+      "X a little after Midnight (Clear a little after Midnight)"
+    ],
+    "punishment": [
+      "John held accountable for last night's work and for leaving the yard (punishment justified)",
+      "London held accountable for being of the State"
+    ],
+    "slavery": [
+      "Enslaved person Dover injured in mill accident (lost thumb)",
+      "Enslaved people (Humphrey, Jago) sent on errands",
+      "Hiring of enslaved people (Buding, Tom, Maria, 14 from Mr. Hayward)",
+      "Enslaved people (John, London) disciplined/punished",
+      "Enslaved people (Simon, J.B.) working in Still house",
+      "Enslaved people (Shton, Nunez, Flint, Slate) involved in chopping activity",
+      "Old Negro ground (area for enslaved people)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": [
+      "hymns, Lord."
+    ],
+    "chunk_id": 3,
+    "entry_id": "Diary_11998629.pdf_15"
+  }
+]

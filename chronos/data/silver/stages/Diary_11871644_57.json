@@ -1,0 +1,61 @@
+[
+  {
+    "transcription_verbatim": "Thursday 9th V. dispe Negroes finished y. fence Mentioned\nyesterday, then employd making a Trench along by y. broad\nInterval Side (North Side) Salt River Negroes Much as before.\n\nNote always many leper Jobber in hand\nWas at Paradife &c AM and PM\nFriday 10: Paradife Negroes Trenching as before\nSalt River Negroes Winding Corn, after Breakfast Witt to\nWed peas on Paradife Estate.\n\n* In ye Morning rode to Egypt, Was there about half an hour\nBest Poriche: Knock'd out 2 tierces Sugar, which is all\nexcept about a Rice tierce shall not will Cond.\nand y. 15 Potts of Clayd Sugar.\n\nWild down ye Winding house Oftern Corn\nIn ye Evening Went home, both Robert along with me.\n\nPhi: Christy in a Manner Stupid.\n1774\nSalt River Negroes Winding ye Corn at Paradife.",
+    "transcription_normalized": "Thursday 9th. Various enslaved people finished the fence mentioned yesterday, then employed making a trench along by the broad Interval Side (North Side). Salt River enslaved people were much as before.\n\nNote: always many 'leper' jobbers in hand.\n[I] was at Paradise, etc., in the morning and afternoon.\nFriday 10th. Paradise enslaved people were trenching as before.\nSalt River enslaved people were winding corn. After breakfast, [I] went to weed peas on Paradise Estate.\n\nIn the morning, [I] rode to Egypt. Was there about half an hour.\nBest Poriche: Knocked out 2 tierces of sugar, which is all except about a 'Rice tierce' that shall not be condemned, and the 15 pots of clayed sugar.\n\n[I] pulled down the winding house, often used for corn.\nIn the evening, went home, both Robert along with me.\n\nPhi: Christy in a manner stupid.\n1774\nSalt River enslaved people were winding the corn at Paradise.",
+    "people": [
+      {
+        "name": "Negroes",
+        "type": "enslaved people"
+      },
+      {
+        "name": "Salt River Negroes",
+        "type": "enslaved people"
+      },
+      {
+        "name": "Paradife Negroes",
+        "type": "enslaved people"
+      },
+      {
+        "name": "Robert",
+        "type": "white individual"
+      },
+      {
+        "name": "Phi: Christy",
+        "type": "white individual"
+      },
+      {
+        "name": "Thistlewood",
+        "type": "implied narrator/owner"
+      }
+    ],
+    "geography": [
+      "Interval Side (North Side)",
+      "Salt River",
+      "Paradife Estate",
+      "Egypt",
+      "Winding house"
+    ],
+    "economy": [
+      "Knock'd out 2 tierces Sugar",
+      "15 Potts of Clayd Sugar",
+      "Rice tierce shall not will Cond."
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Enslaved people used for fence construction",
+      "Enslaved people employed making a trench",
+      "Salt River enslaved people engaged in ongoing labor",
+      "Mention of 'leper Jobber' (likely a type of labor, possibly enslaved or indentured)",
+      "Paradise enslaved people engaged in trenching",
+      "Salt River enslaved people winding corn",
+      "Thistlewood overseeing/directing enslaved labor to weed peas",
+      "Salt River enslaved people winding corn at Paradise"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11871644.pdf_57"
+  }
+]

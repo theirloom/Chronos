@@ -1,0 +1,72 @@
+[
+  {
+    "transcription_verbatim": "Wednesday 29th November 1790. x Higgons's, & Harry, & Hillier, in\nSunday 24th December 1790. x Killed a young Ewe.\nSent Mr: Wilson a ffor 2/6 and Mr: Hayward a hind 2/6.\n\nAssisted Sally, & Diggy, both 2 bits each.\nx Lincoln Shot a Teal.\n# Fall Night (Whiting)\nMr: Wilson Sent one of limes.\nx Mr: Wilson & Mr: Mittell Came over & Supp'd with me on Fowling Party, (Cope's, &c\n* Taking Hark, Still very Unwell.\n\nMonday, 25th Christmas Day. x Served my Nigroes 2\u00bd \u214d\noff Fall Fists, each.\nx gave Lincoln, Dick, & Abba, each a Bottle of Gin.\nCochin & Solon. (Cope & Youngy, Jimmy & Harry. (Sampsel & Wife. a bottle\nbetween each two. Horton Harry half a bottle. rest of the Women &c.\nBottles among them. x gave Phillis the rum &c.\n\nMiss Upshire Sent me a Rice Pudding.\nRode to Mr: Chamber's, & Din'd there. Had Jimmy with me in the Evening.\nWent home: at Dinner, Mr: & Mrs: Chambers. Mr: Cope. Mr: & Mrs: Usher.\nMr: Wm: Foot. Mr: Wm: Hodgskin. x my self &c. 203\n* Taking Hark, very indifferent.",
+    "transcription_normalized": "Wednesday, 29th November 1790. Higgons, Harry, and Hillier were in.\nSunday, 24th December 1790. Killed a young ewe.\nSent Mr. Wilson a forequarter for 2 shillings and 6 pence, and Mr. Hayward a hindquarter for 2 shillings and 6 pence.\n\nAssisted Sally and Diggy, both received 2 bits each.\nLincoln shot a teal.\nFall Night (Whiting).\nMr. Wilson sent one of limes.\nMr. Wilson and Mr. Mittell came over and supped with me on a fowling party, (Cope's, etc.).\nHark is still very unwell.\n\nMonday, 25th Christmas Day. Served my Negroes 2\u00bd shillings off Fall Fists, each.\nGave Lincoln, Dick, and Abba, each a bottle of gin.\nCochin and Solon, Cope and Youngy, Jimmy and Harry, Sampsel and Wife received a bottle between each two. Horton Harry received half a bottle. The rest of the women, etc., received bottles among them. Gave Phillis the rum, etc.\n\nMiss Upshire sent me a rice pudding.\nRode to Mr. Chambers's, and dined there. Had Jimmy with me in the evening.\nWent home: at dinner, Mr. and Mrs. Chambers, Mr. Cope, Mr. and Mrs. Usher, Mr. William Foot, Mr. William Hodgskin, and myself, etc.\nHark is very indifferent.",
+    "people": {
+      "enslaved_people": [
+        "Higgons",
+        "Harry",
+        "Hillier",
+        "Sally",
+        "Diggy",
+        "Lincoln",
+        "Hark",
+        "Dick",
+        "Abba",
+        "Cochin",
+        "Solon",
+        "Youngy",
+        "Jimmy",
+        "Sampsel",
+        "Sampsel's Wife",
+        "Horton Harry",
+        "Phillis"
+      ],
+      "white_overseers_owners": [
+        "Mr. Wilson",
+        "Mr. Hayward",
+        "Mr. Mittell",
+        "Mr. Chambers",
+        "Mrs. Chambers",
+        "Mr. Cope",
+        "Mr. Usher",
+        "Mrs. Usher",
+        "Mr. William Foot",
+        "Mr. William Hodgskin",
+        "Miss Upshire",
+        "Thistlewood"
+      ],
+      "family": null
+    },
+    "geography": [
+      "home"
+    ],
+    "economy": [
+      "ffor 2/6",
+      "hind 2/6",
+      "2 bits each",
+      "2\u00bd \u214d off Fall Fists, each"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Higgons, Harry, and Hillier were in",
+      "Assisted Sally and Diggy, both 2 bits each (payment for work)",
+      "Lincoln shot a Teal (enslaved person performing a task)",
+      "Served my Nigroes 2\u00bd shillings off Fall Fists, each (distribution of goods/money to enslaved people)",
+      "Gave Lincoln, Dick, and Abba, each a Bottle of Gin (distribution of alcohol to enslaved people)",
+      "Cochin & Solon, Cope & Youngy, Jimmy & Harry, Sampsel & Wife received a bottle between each two (distribution of alcohol to enslaved people)",
+      "Horton Harry half a bottle (distribution of alcohol to an enslaved person)",
+      "rest of the Women &c. Bottles among them (distribution of alcohol to enslaved women)",
+      "gave Phillis the rum &c. (distribution of rum to an enslaved person)",
+      "Taking Hark, Still very Unwell (monitoring the health of an enslaved person)",
+      "Taking Hark, very indifferent (monitoring the health of an enslaved person)",
+      "Had Jimmy with me in the Evening (enslaved person accompanying Thistlewood)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11875006.pdf_67"
+  }
+]

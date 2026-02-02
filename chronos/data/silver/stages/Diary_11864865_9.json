@@ -1,0 +1,71 @@
+[
+  {
+    "transcription_verbatim": "M? Soy's Vine, walked to De Wien Fasoz.\n\nWednesday 21. X Wrote to M? Hayward by Neptune & Sent him a foo Mesfith.\nand on Joseph Justilly & Horses to Iron & Leather.\n\n+ about 24 (atten in the Field & one (at imployd) & Chamber Spull to Right.\n\nFlondon, & M? Chamber Junny. & * For 2 tt of Cofe, & 4 bitts.\n\nMy Digging at gl. Wien d: & Cumbertond, & Aston d:\n\nThis Morning bung out of One Hight Mill could Von Foach with Water.\n& Sut the Band, in the Field to fat Come: at 6 P.M. Hutabout\n(again)\n\n+\nN.M. Rode to De Wien #: Com Seaking, Soy's Fere in time Skin\nGangway. + gave d: 2 bitts.\n\n*\nM? Chamber the Lawyer and M? Shepherd the Morrison\nDined here, & Afraid yhe afternoon.\n\n+\nHad 2 Cocoa Stult Com, & 12 empty bally Carried to De Wien.\nRec: from De Wien, 6 bitts, of Porter.\n\nM? Shepherd Soy's, a Wine glup of Honey & Lemon Juice, equall Quantity, South\nbeffore on Ague fit, will Cornite de Summerow. 26",
+    "transcription_normalized": "Mr. Soy's Vine, walked to De Wien Fasoz.\n\nWednesday 21. Wrote to Mr. Hayward by Neptune and sent him a few messages.\nAnd sent Joseph Justilly and horses to get iron and leather.\n\nAbout 24 hands in the field and one employed, and Chamber Spill to the right.\n\nFlondon, and Mr. Chamber Junior. For 2 pounds of coffee, and 4 bits.\n\nMy digging at Great Wien and Cumberland, and Aston.\n\nThis morning pumped out of One High Mill, could run full with water.\nAnd set the band in the field to cut cane: at 6 P.M. shut about (again).\n\nNoon. Rode to De Wien. Come seeking, Soy's fair in fine skin gangway. Gave them 2 bits.\n\nMr. Chamber the lawyer and Mr. Shepherd the physician\nDined here, and stayed the afternoon.\n\nHad 2 cocoa stalks and 12 empty barrels carried to De Wien.\nReceived from De Wien, 6 bits, of porter.\n\nMr. Shepherd says, a wine glass of honey and lemon juice, equal quantity, should\nbefore an ague fit, will terminate the fever. 26",
+    "people": [
+      {
+        "name": "Mr. Soy",
+        "role": "white owner/neighbor"
+      },
+      {
+        "name": "Mr. Hayward",
+        "role": "white acquaintance"
+      },
+      {
+        "name": "Neptune",
+        "role": "enslaved person, messenger"
+      },
+      {
+        "name": "Joseph Justilly",
+        "role": "enslaved person/worker"
+      },
+      {
+        "name": "Mr. Chamber Junior",
+        "role": "white acquaintance"
+      },
+      {
+        "name": "Mr. Chamber the Lawyer",
+        "role": "white professional"
+      },
+      {
+        "name": "Mr. Shepherd the Physician",
+        "role": "white professional"
+      }
+    ],
+    "geography": [
+      "De Wien Fasoz",
+      "Field",
+      "Flondon",
+      "Great Wien",
+      "Cumberland",
+      "Aston",
+      "Gangway"
+    ],
+    "economy": [
+      "2 pounds of Coffee",
+      "4 bitts (currency)",
+      "Iron",
+      "Leather",
+      "2 bitts (currency, given)",
+      "6 bitts (currency, received)",
+      "Porter (goods received)",
+      "2 Cocoa Stult Com (cocoa stalks/plants)",
+      "12 empty bally (barrels)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Neptune sent as a messenger (enslaved labor)",
+      "Joseph Justilly sent with horses for supplies (enslaved labor)",
+      "About 24 hands in the field and one employed (referring to enslaved laborers)",
+      "Digging at Great Wien, Cumberland, and Aston (work performed by enslaved people)",
+      "Setting the band in the field to cut cane (work performed by enslaved people)",
+      "12 empty barrels carried to De Wien (work performed by enslaved people)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11864865.pdf_9"
+  }
+]

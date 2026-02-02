@@ -1,0 +1,51 @@
+[
+  {
+    "transcription_verbatim": "By 500 woe (ander the m?t hummble Maker\n14th By 300 feet of Scantling to m? Jacks\n15th By 300 feet of latts & 10 feet for y to m? Jacks\n16th By 16.88 of Wood (ander my best Wishes to m? Globe\nBy 700 feet of latts & 10 feet for y to m? J?s & Given for fut\n1701 June 11th By 2635 feet of board, D? 10. J? Thompson \u00a347.0.7\nAug: 10th By 1773 feet of board, D? 12.\nBetti: 14. By 1306 feet of Scantling & 36/JtRat: 29.0.0\nWementte Estate - \u00a365.15.9. Steling Zul\n1701 July 3d: By 8. Dins of Scantling Inforing 220 feet & 36/JtRat:\nBy 10 D? of D? Inforing . 202 feet.\nBy 1200 Feet of latts & 10 feet for y\nM? James Robertson house at y. Elroy.\n230\n\n1331\n\n231\n\n24\n1\n0\n0\n0\n0\n10\n10\n12\n232",
+    "transcription_normalized": "By 500 wood (under the most humble Maker)\n14th By 300 feet of scantling to my Jacks\n15th By 300 feet of laths & 10 feet for the to my Jacks\n16th By 16.88 of wood (under my best wishes to my Globe)\nBy 700 feet of laths & 10 feet for the to my Jacks & given for further [or foot]\n1701 June 11th By 2635 feet of board, Ditto 10. Mr. Thompson \u00a347.0.7\nAugust 10th By 1773 feet of board, Ditto 12.\n[September/October] 14th By 1306 feet of scantling & 36 per foot rate: \u00a329.0.0\nWementte Estate - \u00a365.15.9. Sterling [Total/Value]\n1701 July 3rd: By 8 deals [or dozens] of scantling containing 220 feet & 36 per foot rate:\nBy 10 Ditto of Ditto containing 202 feet.\nBy 1200 feet of laths & 10 feet for the\nMr. James Robertson's house at the Elroy.\n[These numbers appear to be accounting totals or page numbers: 230, 1331, 231, 24, 1, 0, 0, 0, 0, 10, 10, 12, 232]",
+    "people": {
+      "enslaved_people": [
+        "Jacks"
+      ],
+      "white_overseers_owners": [
+        "J? Thompson",
+        "James Robertson"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Wementte Estate",
+      "Elroy"
+    ],
+    "economy": {
+      "transactions": [
+        "500 woe (wood)",
+        "300 feet of Scantling",
+        "300 feet of latts (laths) & 10 feet",
+        "16.88 of Wood",
+        "700 feet of latts (laths) & 10 feet",
+        "2635 feet of board",
+        "1773 feet of board",
+        "1306 feet of Scantling",
+        "8 Dins (deals/dozens) of Scantling (220 feet)",
+        "10 D? (Ditto) of D? (Ditto) (202 feet)",
+        "1200 Feet of latts (laths) & 10 feet"
+      ],
+      "prices": [
+        "\u00a347.0.7 (for 2635 feet of board)",
+        "\u00a329.0.0 (for 1306 feet of Scantling at 36/JtRat)",
+        "\u00a365.15.9 (Wementte Estate value/debt)",
+        "36/JtRat (36 per foot rate)"
+      ],
+      "debts": null,
+      "wagers": null
+    },
+    "weather": null,
+    "punishment": null,
+    "slavery": "The repeated mention of 'm? Jacks' ('my Jacks') in the context of labor (moving wood, scantling, laths) strongly indicates the presence and ownership of enslaved people, who were likely involved in construction or timber work.",
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": "The phrase '(ander the m?t hummble Maker)' or '(under the most humble Maker)' is a religious sentiment, likely referring to God's providence or blessing.",
+    "chunk_id": 0,
+    "entry_id": "Diary_11875008.pdf_77"
+  }
+]

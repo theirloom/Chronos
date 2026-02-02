@@ -1,0 +1,62 @@
+[
+  {
+    "transcription_verbatim": "May 19th 1784. Finishe Brewing the upper\nVatt Twice & Copied Tree Quince. J.T. Spirit sold in Albi. hall\nDistilling Rum \u2013 & Sett a Cistem. X Gave Big soll a New hoe.\nCooper as usual. X Hoggd. Quinces & Bottle him: made Cabberna, Quinces.\nMr. T. Tomlinson, 3 Negroes here, equally 18 Doz: this Bush, \u00a3 507 in all.\nVintner of Mr. Hayward, 3 Negroes here, equally 118\u00bd this Bush\nBottle to Mr. Hayward and Tomlinson.\nCa: on order from Doctor Anthony Clinton (of S: th: Intimate Date / to\nEl. Vint: Chales Osborne have his horse, Which Complied with.\nBottle to Mr. Jones Wedderbom by Stephen: he now lives at Cap: Gath.\nMedicine for the Negroes and a Hole from d: Glasgow.\nPlanted a Date Tree in d: N: E: Corner of d: Garden.\nSunday 20th A.M. Com: bygge Japonah in the Cornghough, Hom: Hocks.\nMr. Est. Gilbraith & Called to Shutter from d: Main.\n\nMonday 21st: Now of a Cistem. (Cooper as usual.\nCaga digging in the Garden: Myrtane carrying dung & Found d: Differe.\n\n135\n+ Mr. J. Gilchrist, Et: Mary. Marzine. Lottie &c. &c.",
+    "transcription_normalized": "May 19th, 1784. Finished brewing the upper vat twice and copied Tree Quince. J.T. Spirit sold in Albion Hall. Distilling rum and set a cistern. Gave Big Soll a new hoe. Cooper as usual. Hogged quinces and bottled them; made Cabernet quinces. Mr. T. Tomlinson, 3 Negroes here, equally 18 dozen this bushel, \u00a3507 in all. Vintner of Mr. Hayward, 3 Negroes here, equally 118\u00bd this bushel. Bottled to Mr. Hayward and Tomlinson. Called on order from Doctor Anthony Clinton (of South Intimate Date) to Eleventh Instant. Charles Osborne to have his horse, which was complied with. Bottled to Mr. Jones Wedderbom by Stephen; he now lives at Captain Gath's. Medicine for the Negroes and a Hole from the Glasgow. Planted a date tree in the North East corner of the garden. Sunday 20th A.M. Commenced digging Japonah in the corn ground, Home Hogs. Mr. Estate Gilbraith and called to Shutter from the Main. Monday 21st: Now of a cistern. Cooper as usual. Caga digging in the garden; Myrtane carrying dung and found the difference. Mr. J. Gilchrist, Estate Mary. Marzine. Lottie etc.",
+    "people": {
+      "enslaved_people": [
+        "Big Soll",
+        "Japonah",
+        "Caga",
+        "Myrtane",
+        "Marzine",
+        "Lottie",
+        "Stephen"
+      ],
+      "white_overseers_owners": [
+        "J.T.",
+        "Mr. T. Tomlinson",
+        "Mr. Hayward",
+        "Doctor Anthony Clinton",
+        "Charles Osborne",
+        "Mr. Jones Wedderbom",
+        "Captain Gath",
+        "Mr. Est. Gilbraith",
+        "Shutter",
+        "Mr. J. Gilchrist"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Albion Hall",
+      "Corn Ground",
+      "Main",
+      "Garden",
+      "Estate Mary",
+      "Glasgow"
+    ],
+    "economy": [
+      "Spirit sold",
+      "Distilling Rum",
+      "Sale/valuation of 3 Negroes to Mr. T. Tomlinson for \u00a3507",
+      "Sale/valuation of 3 Negroes to Vintner of Mr. Hayward",
+      "Bottling and making Quinces and Cabernet Quinces",
+      "Cost of medicine for Negroes",
+      "Horse transaction (Charles Osborne to have his horse)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Mention of 'Negroes'",
+      "Enslaved individuals mentioned by name: Big Soll, Japonah, Caga, Myrtane, Marzine, Lottie, Stephen",
+      "Provision of tools to enslaved people: 'Gave Big Soll a New hoe'",
+      "Labor performed by enslaved people: 'Japonah in the Cornghough', 'Caga digging in the Garden', 'Myrtane carrying dung'",
+      "Transactions/valuations involving enslaved people: '3 Negroes here, equally 18 Doz: this Bush, \u00a3 507 in all', '3 Negroes here, equally 118\u00bd this Bush'",
+      "Provision of care for enslaved people: 'Medicine for the Negroes'"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11998629.pdf_45"
+  }
+]

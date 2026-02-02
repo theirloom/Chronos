@@ -1,0 +1,105 @@
+[
+  {
+    "transcription_verbatim": "Sunday 21st January 1777. X Mr Wilson Came over & Set the\nComing With me.\n\nMy eyes, &c as yesterday.\n\n* Pulling the Scab from of the Sores, on my Jaw, this Evening,\nit Bled very much, & I Would not Stop, readily.\n\nFrom Sand, I find State Hyground Downing is Dead totally, attributed\nto ill usage from the Overseer, & many of the Hyground Runaways &c.\n\nMonday 22d it for the Morning Shot y Teal.\n\nRecd: a Note from Mr Cope, Sent by Balfour, & Some Turnip Roots.\n\nFor Sand, a bit of Salt Mr Haywood Some Kidney beans.\n\nRecd: for 2 Pair of Fowls, 6 bitts. 2 bottles of Honey &c 2: (Cocoa Shatts 2 d:\nAsparagus, 1 d: Pigeon Peas, 2 d: & Kidney beans, 1 d: = 52 bitts.\n\nThursday 25: In the Morning rode to Mr Drummonds, found\nhim at home. Breakfasted With him, & then rode home.",
+    "transcription_normalized": "Sunday, 21st January 1777. Mr. Wilson came over and stayed with me.\n\nMy eyes, etc., are as they were yesterday.\n\nPulling the scab from the sores on my jaw this evening, it bled very much, and I would not stop readily.\n\nFrom Sand, I find that the enslaved person Hyground Downing is totally dead, attributed to ill usage from the overseer, and many of the Hyground enslaved people are runaways, etc.\n\nMonday, 22nd. In the morning, I shot a teal.\n\nReceived a note from Mr. Cope, sent by Balfour, and some turnip roots.\n\nFor Sand, a bit of salt. Mr. Haywood [sent] some kidney beans.\n\nReceived for 2 pair of fowls, 6 bitts. Also, for 2 bottles of honey and other items (including cocoa shoots at 2 pence, asparagus at 1 pence, pigeon peas at 2 pence, and kidney beans at 1 pence), totaling 52 bitts.\n\nThursday, 25th. In the morning, I rode to Mr. Drummond's, found him at home. Breakfasted with him, and then rode home.",
+    "people": [
+      {
+        "name": "Mr Wilson",
+        "role": "visitor",
+        "status": "white"
+      },
+      {
+        "name": "Sand",
+        "role": "informant",
+        "status": "enslaved person"
+      },
+      {
+        "name": "Hyground Downing",
+        "role": "deceased",
+        "status": "enslaved person"
+      },
+      {
+        "name": "Overseer",
+        "role": "perpetrator of abuse",
+        "status": "white"
+      },
+      {
+        "name": "Hyground Runaways",
+        "role": "runaways",
+        "status": "enslaved people"
+      },
+      {
+        "name": "Mr Cope",
+        "role": "correspondent",
+        "status": "white"
+      },
+      {
+        "name": "Balfour",
+        "role": "messenger",
+        "status": "likely enslaved person or servant"
+      },
+      {
+        "name": "Mr Haywood",
+        "role": "provider of goods",
+        "status": "white"
+      },
+      {
+        "name": "Mr Drummond",
+        "role": "host",
+        "status": "white"
+      }
+    ],
+    "geography": [
+      {
+        "name": "Hyground",
+        "type": "estate/plantation"
+      }
+    ],
+    "economy": [
+      {
+        "transaction": "sale",
+        "item": "2 Pair of Fowls",
+        "price": "6 bitts"
+      },
+      {
+        "transaction": "sale",
+        "item": "2 bottles of Honey &c (Cocoa Shatts, Asparagus, Pigeon Peas, Kidney beans)",
+        "price": "52 bitts"
+      },
+      {
+        "transaction": "receipt",
+        "item": "Turnip Roots",
+        "from": "Mr Cope"
+      },
+      {
+        "transaction": "provision",
+        "item": "Salt",
+        "for": "Sand"
+      },
+      {
+        "transaction": "receipt",
+        "item": "Kidney beans",
+        "from": "Mr Haywood"
+      }
+    ],
+    "weather": null,
+    "punishment": [
+      {
+        "victim": "Hyground Downing",
+        "perpetrator": "Overseer",
+        "details": "ill usage leading to death"
+      }
+    ],
+    "slavery": [
+      "Death of enslaved person Hyground Downing due to 'ill usage from the Overseer'.",
+      "Mention of 'Hyground Runaways', indicating resistance and escape.",
+      "Sand, an enslaved person, serves as a source of information.",
+      "Balfour, likely an enslaved person or servant, delivers a note."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11872855.pdf_6"
+  }
+]

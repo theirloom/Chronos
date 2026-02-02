@@ -1,0 +1,76 @@
+[
+  {
+    "transcription_verbatim": "# for the Morning I that a Pair of Grey Ducks, and a White Willy\nSwarm of Her JS. 64\nThursday 10: X Solon Six Fronke, Kenny & Lincoln D:\nGove Mr Homes Jack a Fittle bad Sat him away, With a D:\nof Grey ducks and a White Helly. Took Swarm of Her JS. 65.\nIn: White Sent me bon byside Gye, in a State, for a Present.\n+ Iny: Morning I that a Caba Seal. And in the Morning, a Pair of\nGrey ducks, then a White Helly. Duck & a Seal.\nx Took up Stock of Her JS: A5. half of Comb, took Little Honey.\nFriday 11: X Solon Six Fronke, Kenny, & Lincoln D:\n+ In the Morning I that a Pair of Grey ducks, and a Pidgeon,\nthen 5 Clover. And in ye Evening, I that a Seal.\nSent m: White a P: of Grey ducks. x For Hand, a Ditto.\nD: for 3 Ditto Suits & 5: Marns 10 Ditto, by mgar 2, Ditto.\nIn hole for, both and Cabbage Sprouts, for 3 Ditto. \u2014 1504 Ditto.\nx Planted in New garden beginning at the Dour. Viz: Strawmoor Paddock\nViz: Fortune 3: Dandife forbidden Fruit.\n+ Viz: Sweet line & the tora. 2: Bergamot from Mr: Dunbar. 3: Iny forbidden fruit.",
+    "transcription_normalized": "For the morning, I shot a pair of grey ducks and a white widgeon. Swarm of Hogsheads 64.\nThursday 10: Solon, Six Fronke, Kenny, and Lincoln, Ditto. Gave Mr. Homes's Jack a little bad, sent him away with a Ditto of grey ducks and a white teal. Took Swarm of Hogsheads 65. Mr. White sent me a plant by Gye, in a pot, for a present. In the morning, I shot a Cabbage Teal. And in the morning, a pair of grey ducks, then a white teal. Duck and a teal. Took up stock of Hogsheads A5. Half of comb, took little honey.\nFriday 11: Solon, Six Fronke, Kenny, and Lincoln, Ditto. In the morning, I shot a pair of grey ducks and a pigeon, then 5 clover. And in the evening, I shot a teal. Sent Mr. White a pair of grey ducks. For Hand, a Ditto. Ditto for 3 suits and 5 Marns, 10 Ditto, by manager, 2 Ditto. Planted in holes for both and cabbage sprouts, for 3 Ditto. \u2014 1504 Ditto. Planted in New Garden, beginning at the door. Namely: Strawmoor Paddock. Namely: Fortune 3: Dandelion, forbidden fruit. Namely: Sweet lime and the tora. 2: Bergamot from Mr. Dunbar. 3: Indian forbidden fruit.",
+    "people": [
+      {
+        "name": "Solon",
+        "type": "enslaved_person"
+      },
+      {
+        "name": "Six Fronke",
+        "type": "enslaved_person"
+      },
+      {
+        "name": "Kenny",
+        "type": "enslaved_person"
+      },
+      {
+        "name": "Lincoln",
+        "type": "enslaved_person"
+      },
+      {
+        "name": "Mr. Homes",
+        "type": "white_owner"
+      },
+      {
+        "name": "Jack",
+        "type": "enslaved_person"
+      },
+      {
+        "name": "Mr. White",
+        "type": "white_individual"
+      },
+      {
+        "name": "Gye",
+        "type": "unknown"
+      },
+      {
+        "name": "Hand",
+        "type": "enslaved_person"
+      },
+      {
+        "name": "manager",
+        "type": "white_overseer"
+      },
+      {
+        "name": "Mr. Dunbar",
+        "type": "white_individual"
+      }
+    ],
+    "geography": [
+      "New Garden",
+      "Strawmoor Paddock"
+    ],
+    "economy": [
+      "Swarm of Hogsheads 64 (inventory)",
+      "Swarm of Hogsheads 65 (inventory)",
+      "stock of Hogsheads A5 (inventory)",
+      "half of comb, took little honey (produce)",
+      "Ditto for 3 suits and 5 Marns, 10 Ditto, by manager, 2 Ditto (transaction/inventory)",
+      "1504 Ditto (quantity)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Solon, Six Fronke, Kenny, & Lincoln are listed, likely for tasks.",
+      "Jack, an enslaved person belonging to Mr. Homes, was given 'a little bad' and sent away.",
+      "Hand is mentioned in the context of receiving items, likely an enslaved person."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11872823.pdf_73"
+  }
+]

@@ -1,0 +1,84 @@
+[
+  {
+    "transcription_verbatim": "Wednesday 19th: Decr: 1790. Dommy Dick & I followed a little.\nNegroes upon the Road D: A.M. Mr. Leslie there sometime.\n\nWrote to Mr. Hayward by Tompl: and returned his Five Cattle,\nJhad the Anchovies in. (one: a Note from him.\n\nAttended the Road & A.M. and P.M.\n\nMr. John Rutnold Sent me a loin of Fresh Pork.\n\nWrote to Mr. Jurnett, & Sent for by Monimia, Cucumber, Mock\nMelon, Cabbage, Lettuce, Impatiens, Hatchellor, Hutton, French & Jefferson's\nMarigold, Single & Double Indian Pink Seed &c.\n\nP.M. Mr. John Rutnold Come to us upon the Road.\n\nThursday 20th: x Dommy Dick & I: x Fat Night from Phil.\n\nAttended the Road again, and did also Mr. Walker, only boyght 32.\nmy I and Mr. Hays & Negroes at Work: Mended the Causeway, or\nWell as we Could to Cabaritta Bridge. Mr. Jurnett Mr. Leslie\n\nhas Sent his to Three Mile Gwine to Work.\n225\nSo his Negroes, only Worked 3 Days, upon the Road: It was said\n54 with us, 30 and a fort mending the hole against Kirkpatrick.",
+    "transcription_normalized": "Wednesday, December 19th, 1790. Dommy Dick and I followed a little.\nNegroes upon the Road during the morning. Mr. Leslie was there sometime.\n\nWrote to Mr. Hayward by Tompl: and returned his five cattle.\nI had the anchovies in. (Received a note from him.)\n\nAttended the Road in the morning and afternoon.\n\nMr. John Rutnold sent me a loin of fresh pork.\n\nWrote to Mr. Jurnett, and sent for by Monimia: Cucumber, Mock\nMelon, Cabbage, Lettuce, Impatiens, Hatchellor, Hutton, French and Jefferson's\nMarigold, Single and Double Indian Pink Seed, etc.\n\nIn the afternoon, Mr. John Rutnold came to us upon the Road.\n\nThursday, 20th: Dommy Dick and I. Fat Night from Phil.\n\nAttended the Road again, and Mr. Walker also attended, only bought 32.\nMy I and Mr. Hays and Negroes at work: Mended the causeway, or\nwell as we could, to Cabaritta Bridge. Mr. Jurnett and Mr. Leslie\n\nhave sent his [Negroes] to Three Mile Gully to work.\nSo his Negroes only worked 3 days upon the Road. It was said\n54 with us, 30 and a party mending the hole against Kirkpatrick.",
+    "people": [
+      {
+        "name": "Thistlewood",
+        "role": "white owner/diarist"
+      },
+      {
+        "name": "Dommy Dick",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Mr. Leslie",
+        "role": "white overseer/owner"
+      },
+      {
+        "name": "Mr. Hayward",
+        "role": "white individual"
+      },
+      {
+        "name": "Tompl:",
+        "role": "messenger (likely enslaved or free person of color)"
+      },
+      {
+        "name": "Mr. John Rutnold",
+        "role": "white individual"
+      },
+      {
+        "name": "Mr. Jurnett",
+        "role": "white overseer/owner"
+      },
+      {
+        "name": "Monimia",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Mr. Walker",
+        "role": "white individual"
+      },
+      {
+        "name": "Mr. Hays",
+        "role": "white overseer/owner"
+      },
+      {
+        "name": "Phil",
+        "role": "white individual"
+      },
+      {
+        "name": "Kirkpatrick",
+        "role": "white individual"
+      }
+    ],
+    "geography": [
+      "The Road",
+      "Cabaritta Bridge",
+      "Three Mile Gwine",
+      "Kirkpatrick"
+    ],
+    "economy": [
+      "Returned Five Cattle",
+      "Sent a loin of Fresh Pork",
+      "Sent for Cucumber, Mock Melon, Cabbage, Lettuce, Impatiens, Hatchellor, Hutton, French & Jefferson's Marigold, Single & Double Indian Pink Seed &c.",
+      "boyght 32 (bought 32, unspecified items)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Dommy Dick, an enslaved person, working alongside Thistlewood.",
+      "Enslaved people ('Negroes') working on the road under Thistlewood's supervision.",
+      "Mr. Leslie's enslaved people working on the road for 3 days.",
+      "Mr. Hays's enslaved people working to mend the causeway.",
+      "Mr. Jurnett and Mr. Leslie sending their enslaved people to 'Three Mile Gwine' for work.",
+      "Monimia, an enslaved person, acting as a messenger for seeds.",
+      "Numbers of enslaved people mentioned for road work: '54 with us, 30 and a fort mending the hole'."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11864879.pdf_75"
+  }
+]

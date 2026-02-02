@@ -1,0 +1,81 @@
+[
+  {
+    "transcription_verbatim": "Thursday June 29th 1786. \u00d7 Carried 40 Bundles op Guinea\nGosh Down to Mrong Jenkings.\n\nWent off: day Binding Venter, &c.\n\nWent to George Murray Esqr. & returned Spearman;\nMr. Murray returned Gwinburne.\n\nSent Mrs. Murray Jasmin flower & Sweet Briar.\n\nMr. Wilson Sent me a fine 2\u00bd lb of Mutton & Sent him Cabbage\nSprouts Barbadoes Cherries & Jasmine flower.\n\nSent Mrs. Jenkings Mudgesh & Barbadoes Cherries.\n\nHogged John D:R: about the Guinea grass for Night.\n\nRecd: for a Turkey Cash 24 bits = 1215 bits.\n\nRecd: for Mager Hams & Pattels, 14 bits = 1229 bits.\nfor 196 Corn 14 bits, at 14 for the bit only.\n\nGave Abba one dollar to assist her Family, this hard times.\n\nMr. Sowell Sent Seed, Convolvulus Umbellata, Syrian\nWheat, & Unknown Seed, in Vacant places where the Sun\nWon't allow of the Drought in the New Garden.\n110\nFriday June 30th. \u00d7 Carried Down 40 Bundles op Guinea",
+    "transcription_normalized": "Thursday June 29th, 1786. Carried 40 bundles of Guinea grass down to Mr. Jenkings.\n\nWent off: day binding Venter, etc.\n\nWent to George Murray, Esquire, and returned Spearman; Mr. Murray returned Gwinburne.\n\nSent Mrs. Murray jasmine flower and sweet briar.\n\nMr. Wilson sent me a fine two and a half pounds of mutton and I sent him cabbage sprouts, Barbados cherries, and jasmine flower.\n\nSent Mrs. Jenkings Mudgesh and Barbados cherries.\n\nHogged John D.R. about the Guinea grass for the night.\n\nReceived cash for a turkey: 24 bits (running total 1215 bits).\n\nReceived for major hams and patties: 14 bits (running total 1229 bits).\nFor 196 [units of] corn: 14 bits, at 14 [units] for the bit only.\n\nGave Abba one dollar to assist her family, these hard times.\n\nMr. Sowell sent seed: Convolvulus Umbellata, Syrian Wheat, and unknown seed, for vacant places in the New Garden where the sun won't allow for the drought.\n\nFriday June 30th. Carried down 40 bundles of Guinea.",
+    "people": [
+      {
+        "name": "Mrong Jenkings",
+        "role": "white overseer/owner/neighbor"
+      },
+      {
+        "name": "Venter",
+        "role": "enslaved person"
+      },
+      {
+        "name": "George Murray Esqr.",
+        "role": "white overseer/owner/neighbor"
+      },
+      {
+        "name": "Spearman",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Gwinburne",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Mrs. Murray",
+        "role": "white family/neighbor"
+      },
+      {
+        "name": "Mr. Wilson",
+        "role": "white neighbor/contact"
+      },
+      {
+        "name": "Mrs. Jenkings",
+        "role": "white family/neighbor"
+      },
+      {
+        "name": "John D:R:",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Abba",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Mr. Sowell",
+        "role": "white neighbor/contact"
+      }
+    ],
+    "geography": [
+      "New Garden"
+    ],
+    "economy": [
+      "Carried 40 Bundles op Guinea Gosh Down",
+      "Recd: for a Turkey Cash 24 bits",
+      "Recd: for Mager Hams & Pattels, 14 bits",
+      "Recd: for 196 Corn 14 bits, at 14 for the bit only",
+      "Gave Abba one dollar"
+    ],
+    "weather": [
+      "concern about drought conditions in the New Garden"
+    ],
+    "punishment": [
+      "Hogged John D:R: about the Guinea grass for Night"
+    ],
+    "slavery": [
+      "Binding Venter",
+      "returned Spearman",
+      "Mr. Murray returned Gwinburne",
+      "Hogged John D:R: about the Guinea grass for Night",
+      "Gave Abba one dollar to assist her Family",
+      "cultivation of Guinea grass"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_12045832.pdf_37"
+  }
+]

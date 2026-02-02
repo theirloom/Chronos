@@ -1,0 +1,109 @@
+[
+  {
+    "transcription_verbatim": "Chufs del. Homm M. Las. Awut times.\nlicery Hats. flimon Hats.\nMadura Wine. Gaster. Grandy Gin.\nx Mr. Campbell bronftet some a dozer 11: brauche ichgen, 22 Tea sowass\u00dftaht\nSunday 28th x Major Do: on 3 a mile\nto fincoln that 3 Tel.\n\nMr. Hugh Jones, Sent him a of feel\na Woman Mr. Son & a small one of brothers fort. by Sulley.\nx he was weltal hare.\nFor French Conusol Wine, 4 bits \u2014 1590 bits.\n\nx a great Flood, and has been for above a week start.\n\nx Het Nighte on Wils.\n\nSaturday 29th x Provision uny Serve, Gove the Pigeon\nto-day. to fincoln that a White hellyd Duck, & a Teal.\n\nFor 100 orn to bits.\n\nMr. Grydone came over, & Maid the Summing.\n\n176\n\nSunday 30th October 1785. X For Shellhead, 2 bitts. Sent\nHome in D. Mary, by Jelly. She Sent me Some Bricks.\n\n+ Sincoln Shot 3 Teal. 2 White Jelly Duck, & a\nShovel bill. X gave Sincoln 2 bitts, for him to buy\nSent m. Wilson a Shovel bill, & a Teal.\n\nX for a 1/2 Teal, & 1/2 White Jelly, bitts = 1598.\nX for French Yron, 2 bitts = 1600 bitts.\n\nWent over & Dinid bitts m. Wilson, & m. Grayson, &\nthe Cropin.\n\nMonday 31st X Yonge & Cadin bitts Nigroes ground\nDish fitting.\n\nX Nigroes Pulling up Wine groff, &c. in Pasture.\n+ Sincoln Shot 5 Teal: & D.M. 3 Teal.\n\nX for 2 1/2 Teal, 6 bitts. French Yron 10 bitts, &\nSidney beam, 3 bitts = 1619 bitts.\n\n177",
+    "transcription_normalized": "Chefs de l'Homme M. Las. About times.\nLicorice Hats. Lemon Hats.\nMadeira Wine. Gaster. Brandy Gin.\nMr. Campbell brought some a dozen 11: I need [something], 22 Tea, such as that.\nSunday 28th Major Douglas: on 3 a mile to Lincoln that 3 Teal.\n\nMr. Hugh Jones, Sent him a [quantity] of [something], a Woman Mr. Son & a small one of brother's fort. by Sulley.\nHe was well settled here.\nFor French Consul Wine, 4 bits \u2014 1590 bits.\n\nA great Flood, and has been for above a week past.\n\nAt Night on Wils.\n\nSaturday 29th Provision [unclear] served, Gave the pigeon today, and Lincoln shot a white-bellied duck and a teal.\n\nFor 100 [unclear item] to bits.\n\nMr. Grydone came over, & Made the Summing.\n\n176\n\nSunday 30th October 1785. For Shellhead, 2 bits. Sent Home in Doll Mary, by Jelly. She Sent me Some Bricks.\n\nLincoln Shot 3 Teal. 2 White-bellied Duck, & a Shovel-bill. Gave Lincoln 2 bits, for him to buy.\nSent Mr. Wilson a Shovel-bill, & a Teal.\n\nFor a 1/2 Teal, & 1/2 White-bellied [Duck], bits = 1598.\nFor French Iron, 2 bits = 1600 bits.\n\nWent over & Dined with Mr. Wilson, & Mr. Grayson, & the Cropin.\n\nMonday 31st Yonge & Cadin, enslaved people, ground [something] for dish fitting.\n\nEnslaved people Pulling up Vine growth, &c. in Pasture.\nLincoln Shot 5 Teal: & Doll Mary 3 Teal.\n\nFor 2 1/2 Teal, 6 bits. French Iron 10 bits, & Sidney beam, 3 bits = 1619 bits.\n\n177",
+    "people": [
+      {
+        "name": "Mr. Campbell",
+        "type": "white overseer/owner"
+      },
+      {
+        "name": "Major Do:",
+        "normalized_name": "Major Douglas",
+        "type": "white overseer/owner"
+      },
+      {
+        "name": "Mr. Hugh Jones",
+        "type": "white overseer/owner"
+      },
+      {
+        "name": "Sulley",
+        "type": "enslaved people"
+      },
+      {
+        "name": "Mr. Son",
+        "type": "enslaved people"
+      },
+      {
+        "name": "brothers fort",
+        "type": "enslaved people"
+      },
+      {
+        "name": "fincoln",
+        "normalized_name": "Lincoln",
+        "type": "enslaved people"
+      },
+      {
+        "name": "Mr. Grydone",
+        "type": "white overseer/owner"
+      },
+      {
+        "name": "D. Mary",
+        "normalized_name": "Doll Mary",
+        "type": "enslaved people"
+      },
+      {
+        "name": "Jelly",
+        "type": "enslaved people"
+      },
+      {
+        "name": "m. Wilson",
+        "normalized_name": "Mr. Wilson",
+        "type": "white overseer/owner"
+      },
+      {
+        "name": "m. Grayson",
+        "normalized_name": "Mr. Grayson",
+        "type": "white overseer/owner"
+      },
+      {
+        "name": "Cropin",
+        "type": "enslaved people"
+      },
+      {
+        "name": "Yonge",
+        "type": "enslaved people"
+      },
+      {
+        "name": "Cadin",
+        "type": "enslaved people"
+      },
+      {
+        "name": "Sidney",
+        "type": "enslaved people"
+      }
+    ],
+    "geography": [
+      "Pasture",
+      "Wils"
+    ],
+    "economy": [
+      "French Conusol Wine, 4 bits \u2014 1590 bits (running total)",
+      "100 orn to bits (incomplete transaction)",
+      "Shellhead, 2 bitts",
+      "Gave Sincoln 2 bitts (payment/allowance)",
+      "1/2 Teal, & 1/2 White Jelly, bitts = 1598 (running total)",
+      "French Yron, 2 bitts = 1600 bitts (running total)",
+      "2 1/2 Teal, 6 bitts",
+      "French Yron 10 bitts",
+      "Sidney beam, 3 bitts = 1619 bitts (running total)"
+    ],
+    "weather": [
+      "a great Flood, and has been for above a week start"
+    ],
+    "punishment": null,
+    "slavery": [
+      "Transfer of enslaved people: Mr. Hugh Jones, Sent him a [quantity] of [something], a Woman Mr. Son & a small one of brother's fort. by Sulley.",
+      "Enslaved labor: Yonge & Cadin, enslaved people, ground [something] for dish fitting.",
+      "Enslaved labor: Enslaved people Pulling up Vine growth, &c. in Pasture.",
+      "Enslaved people delivering goods: Doll Mary, by Jelly. She Sent me Some Bricks.",
+      "Enslaved person hunting for Thistlewood, receiving payment/allowance: Lincoln Shot 3 Teal. 2 White-bellied Duck, & a Shovel-bill. Gave Lincoln 2 bits, for him to buy.",
+      "Enslaved person hunting: Doll Mary 3 Teal."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_12045831.pdf_60"
+  }
+]

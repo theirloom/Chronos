@@ -1,0 +1,71 @@
+[
+  {
+    "transcription_verbatim": "X Linia Will in Nyllon, & Mi\nFerdine Voohe ver Serena La Mar Cart Horhe ag In dilimning noch home.\nThursday 19: X Sick & Jane D: & finishd Coming old Gordon\nX at Night (am Thub: ) & One of Mr: Wilson on Westfend\nCompt: to day\n& Lost of his hose & Did\nFriday 20th X gave my Negroes leave to go See the Race once\nto day or Jamely happyd all to day with Dalton, one of Mr: Wilson's &\nalmost killed him\nJohn, Junay young & her husband Phillishe. & went to Mr: Cason's\nMr: Wilson Sent me a J: of Lamb, or Imdle Mutton\nFor Herbtnes, 2 bills. Spent in Punch a bill or\n\"Recd: for passage, 2 bills = 635 bills.\nWode to the Race Course & Saw Mr: Case, & 4 horse Started,\nall English, Night Sir Simon, Baker, & Mr: Coggin, Mason, Mr: Somedily,\n& Mr: Watts: Westfend, horse. Mr: Cosen, Mason, Won\nThe Thimble Sir Simon, Baker, Masoni, Moll did really Win\none treat bing decided a dead heat, when Jardly thinks She Was\nMr: Edmund Black, Meet to See to day, & & Mr: Howard & Westfend\nMr: Watts rode with me home to dinner, & Staid all Night.\nMr: Watts Tucker, Gone of Mr: George, Doughty, Watts, his wife, & in Costing, Daniel Vanjoin\nin Westfend. Goodall, with his wife, & Mr: Jones, Mother, Watts, & Mr: Josi, Many.\nin Mr: Richard Watts. John & Tho: Foster, & Thomas Rivers, &c.\n100",
+    "transcription_normalized": "Unintelligible text, likely OCR error or corrupted data.\nThursday 19: [I was] sick, and Jane D. finished attending to old Gordon.\nAt night (I am [?] Thub: ) and one of Mr. Wilson's [people] on Westfend complained today and lost his hose.\nFriday 20th: I gave my Negroes leave to go see the race today. I narrowly escaped all day with Dalton, one of Mr. Wilson's [men], and almost killed him.\nJohn, Junay (young), and her husband Phillishe went to Mr. Cason's.\nMr. Wilson sent me a joint of lamb or middle mutton.\nFor [?] Herbtnes, 2 bills. Spent in punch a bill. Received for passage, 2 bills, totaling 635 bills.\nI rode to the Race Course and saw Mr. Case. Four horses started, all English: Night Sir Simon (owned by Baker), Mr. Coggin's horse Mason, Mr. Somedily's horse, and Mr. Watts's Westfend horse. Mr. Cosen's horse Mason won 'The Thimble'. Sir Simon (owned by Baker, Masoni, Moll) did really win one heat, being decided a dead heat, when I hardly think she was.\nMr. Edmund Black met [us] to see [the race] today, and Mr. Howard and [someone from] Westfend.\nMr. Watts rode with me home to dinner and stayed all night.\nMr. Watts, Tucker, one of Mr. George Doughty's [people], Watts, his wife, and in Costing, Daniel Vanjoin in Westfend. Goodall with his wife, and Mr. Jones's mother, Watts, and Mr. Josi Many, in Mr. Richard Watts's [company]. John and Thomas Foster, and Thomas Rivers, etc.",
+    "people": [
+      "Jane D.",
+      "Gordon",
+      "John",
+      "Junay",
+      "Phillishe",
+      "Thomas Thistlewood",
+      "Mr. Wilson",
+      "Dalton",
+      "Mr. Cason",
+      "Mr. Case",
+      "Baker",
+      "Mr. Coggin",
+      "Mr. Somedily",
+      "Mr. Watts",
+      "Mr. Cosen",
+      "Mr. Edmund Black",
+      "Mr. Howard",
+      "Tucker",
+      "Mr. George Doughty",
+      "Mrs. Watts",
+      "Daniel Vanjoin",
+      "Goodall",
+      "Mrs. Goodall",
+      "Mr. Jones's Mother",
+      "Mr. Josi Many",
+      "Mr. Richard Watts",
+      "John Foster",
+      "Thomas Foster",
+      "Thomas Rivers",
+      "one of Mr. Wilson's people on Westfend",
+      "one of Mr. George Doughty's people"
+    ],
+    "geography": [
+      "Westfend",
+      "Race Course",
+      "Mr. Cason's",
+      "Costing",
+      "Mr. Richard Watts's"
+    ],
+    "economy": [
+      "2 bills for [?] Herbtnes",
+      "a bill spent in punch",
+      "2 bills for passage",
+      "total of 635 bills",
+      "receipt of a joint of lamb or middle mutton",
+      "horse racing (implied wagers/prizes)"
+    ],
+    "weather": null,
+    "punishment": [
+      "physical altercation with Dalton, almost killed him"
+    ],
+    "slavery": [
+      "granting leave to Negroes to attend a race",
+      "mention of enslaved individuals (Jane D., Gordon, John, Junay, Phillishe)",
+      "mention of Mr. Wilson's people on Westfend (likely enslaved or employee)",
+      "mention of Mr. George Doughty's people (likely enslaved or employee)"
+    ],
+    "sex_and_sexuality": [
+      "sexual activity implied with Jane D. and old Gordon ('finishd Coming old Gordon')"
+    ],
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11872855.pdf_34"
+  }
+]

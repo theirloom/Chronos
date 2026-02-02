@@ -1,0 +1,69 @@
+[
+  {
+    "transcription_verbatim": "Wednesday 6th: December 1758. Mr. Coor, White & Prentice & 5 Negroes.\nDiro. & Regat. Attend.ng Mr. Jon. Luoshe. Silvia, doll & Clara as usual.\nEmployed about y Lime Kiln: Finishd, in ye. Evening Put Fire to it.\n+\nD.M. had y. New Negroe gotts, & Cutting up Wood in y. Pasture.\na Cribbidge Board & Fitted my New gun Stock.\nto y. Top off aur Lime Kiln, about 12:9 to y. Top\nhighest. Thidd (15 Pair) gave himbo a Bottle off Rum, and\nto Coffee, White & comma\n+\n+\nD.M. Cum Luosheba, Jagi. Junr: in y. Rosahba\nat Night Carried Home to y. Mill house\nThursday 7th: The Millwrights, & Matatto doved, gone upon y. M.\nto get Some Timber. (+ a.M. Past a White filles ducking in y. Dom\nDid y. Marbegitt, and Anohba Come Diner. at Night Carried Home.\nPero and Regat with Luoshe. (Silvia, doll & Clara Willing, Rather\nMr. Copeland and Mr. John Cunningham, eat Suone Jonathan's house.\nD.M. Juons & Jackie, gott a Cover load of witts & Carried to hell.\nAnd Some hog Olam for Roots got. D.M. Rode to y. Bay\nD.M. Cl. Woosley Called about his Nigers Hi\u017ftermen",
+    "transcription_normalized": "Wednesday 6th: December 1758. Mr. Coor, White, and Prentice, and five Negroes.\nDiro and Regat attending Mr. Jonathan Luoshe. Silvia, Doll, and Clara as usual.\n[They were] employed about the lime kiln; finished, in the evening put fire to it.\nI (Thistlewood) had the new Negro Gotts, and [he was] cutting up wood in the pasture.\n[I made] a cribbage board and fitted my new gun stock.\n[I worked] to the top of our lime kiln, about 12:9 to the top highest. Thidd (15 pair) gave Himbo a bottle of rum, and\nto Coffee, White, and [an unclear word, possibly 'comma' or a name].\nI (Thistlewood) came with Luosheba, Jagi Junior, in the Rosahba.\nAt night [we] carried home to the mill house.\nThursday 7th: The millwrights, and Matatto Doved, gone upon the mountain/mill.\nto get some timber. (+ In the morning, [I] passed a white female ducking in the pond/river.)\nDid the Marbegitt, and Anohba come to dinner. At night [we] carried home.\nPero and Regat with Luoshe. (Silvia, Doll, and Clara willing, rather [than unwilling]).\nMr. Copeland and Mr. John Cunningham ate supper at Jonathan's house.\nI (Thistlewood), Juons, and Jackie got a cartload of wood and carried it to the kiln.\nAnd some hog food for roots got. I (Thistlewood) rode to the Bay.\nI (Thistlewood) [and] Colonel Woosley called about his Negroes, Histermen.",
+    "people": {
+      "enslaved_people": [
+        "5 Negroes",
+        "Diro",
+        "Regat",
+        "Silvia",
+        "doll",
+        "Clara",
+        "gotts (New Negroe)",
+        "himbo",
+        "Pero",
+        "Juons",
+        "Jackie",
+        "Nigers Hi\u017ftermen (Histermen)"
+      ],
+      "white_overseers_owners": [
+        "Mr. Coor",
+        "White",
+        "Prentice",
+        "Mr. Jon. Luoshe (Jonathan, Luosheba, Luoshe)",
+        "D.M. (Thomas Thistlewood)",
+        "Thidd",
+        "Coffee",
+        "Jagi. Junr",
+        "Matatto doved",
+        "Marbegitt",
+        "Anohba",
+        "Mr. Copeland",
+        "Mr. John Cunningham",
+        "Cl. Woosley (Colonel Woosley)"
+      ],
+      "family": []
+    },
+    "geography": [
+      "Lime Kiln",
+      "Pasture",
+      "Mill house",
+      "Rosahba",
+      "M. (mountain/mill)",
+      "Dom (pond/river)",
+      "Jonathan's house",
+      "Bay"
+    ],
+    "economy": [
+      "Bottle off Rum (given)",
+      "Cover load of witts (wood, implies labor/resource)",
+      "hog Olam for Roots (hog food, implies agricultural provisioning)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Mention of '5 Negroes' and 'New Negroe gotts' indicates ownership and acquisition of enslaved people.",
+      "Tasks performed by enslaved people: 'Cutting up Wood in y. Pasture', carrying wood to the kiln.",
+      "Descriptions of enslaved people's duties and disposition: 'Diro. & Regat. Attend.ng Mr. Jon. Luoshe.', 'Silvia, doll & Clara as usual.', 'Silvia, doll & Clara Willing, Rather'.",
+      "Reference to 'Cl. Woosley Called about his Nigers Hi\u017ftermen' indicates ownership and management of enslaved people."
+    ],
+    "sex_and_sexuality": [
+      "Observation of 'a White filles ducking in y. Dom' (a white female bathing in a pond/river)."
+    ],
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11874015.pdf_49"
+  }
+]

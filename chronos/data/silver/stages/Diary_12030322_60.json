@@ -1,0 +1,105 @@
+[
+  {
+    "transcription_verbatim": "+ Mr John Somervelle, good. and John Somervelle, very\n1774\n+ Sent Mr Wilson on a Join of Veal. Wife brought\ngave her a guinea & put in a little Spice. Might enough for ale. and\nSold it it's Worth = 991 bits.\n+ Jimmy Howat brought home. I hope Will Goode but\nvery low: gave him \u00a31.6.3. Wife Did Well & paid her trouble.\n\nSaturday 5th. x Mignow D: Mr Scott Will me.\n+ Lincoln Shot a Teal.\nUp Hill very ill. Maria & Jolly lay up.\n* Soils Still troublesome & very unwell.\nV Mr Saunders & H. paid.\nA.M. Mr Donald Called. Called. brought up 2: Hhives.\n\nSunday 6th x Mr Scott Shot 2 Teal. Sent them Mr Wilson.\nMr Wilson Sent me a fine 2: of Mutton.\nIn ye Morning Mr. Forner Called, & staid a While.\nRode to the Long. Served Mr Hayward & Mignow & others.\nFor H. Provided giving in Popon & bits. 180",
+    "transcription_normalized": "1774\nMr. John Somervelle, good. And John Somervelle, very [well/good].\nSent Mr. Wilson a joint of veal. [My] wife brought [it/him?].\nGave her a guinea and put in a little spice. [There was] malt enough for ale.\nSold it; its worth = 991 bits.\nJimmy Howat brought [someone/something] home. I hope [he] will do good, but [he is]\nvery low: gave him \u00a31.6.3. Wife did well and paid her for her trouble.\n\nSaturday 5th. Mignow D[ined/Drank/Day?]. Mr. Scott [visited] me.\nLincoln shot a teal.\nUp Hill [is] very ill. Maria and Jolly lay up.\nSoils [is] still troublesome and very unwell.\nMr. Saunders and H. paid.\nA.M. Mr. Donald called. [He] brought up 2 beehives.\n\nSunday 6th. Mr. Scott shot 2 teal. Sent them to Mr. Wilson.\nMr. Wilson sent me a fine [joint] of mutton.\nIn the morning Mr. Forner called and stayed a while.\nRode to the Long [Estate/Place]. Served Mr. Hayward and Mignow and others.\nFor H. provided, giving in Popon and bits. 180",
+    "people": [
+      {
+        "name": "Mr John Somervelle",
+        "type": "white acquaintance"
+      },
+      {
+        "name": "Mr Wilson",
+        "type": "white acquaintance"
+      },
+      {
+        "name": "Wife",
+        "type": "family"
+      },
+      {
+        "name": "Jimmy Howat",
+        "type": "white acquaintance/employee"
+      },
+      {
+        "name": "Mr Scott",
+        "type": "white acquaintance"
+      },
+      {
+        "name": "Lincoln",
+        "type": "enslaved person"
+      },
+      {
+        "name": "Up Hill",
+        "type": "enslaved person"
+      },
+      {
+        "name": "Maria",
+        "type": "enslaved person"
+      },
+      {
+        "name": "Jolly",
+        "type": "enslaved person"
+      },
+      {
+        "name": "Soils",
+        "type": "enslaved person"
+      },
+      {
+        "name": "Mr Saunders",
+        "type": "white acquaintance"
+      },
+      {
+        "name": "H.",
+        "type": "white acquaintance/employee"
+      },
+      {
+        "name": "Mr Donald",
+        "type": "white acquaintance"
+      },
+      {
+        "name": "Mr Forner",
+        "type": "white acquaintance"
+      },
+      {
+        "name": "Mr Hayward",
+        "type": "white acquaintance"
+      },
+      {
+        "name": "Mignow",
+        "type": "enslaved person"
+      }
+    ],
+    "geography": [
+      "The Long"
+    ],
+    "economy": [
+      "Sold it it's Worth = 991 bits",
+      "gave him \u00a31.6.3",
+      "Wife Did Well & paid her trouble",
+      "V Mr Saunders & H. paid",
+      "For H. Provided giving in Popon & bits. 180",
+      "guinea (currency)",
+      "bits (currency)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Lincoln (enslaved person, hunting for master)",
+      "Up Hill (enslaved person, ill)",
+      "Maria (enslaved person, ill)",
+      "Jolly (enslaved person, ill)",
+      "Soils (enslaved person, ill and troublesome)",
+      "Mignow (enslaved person, served)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": [
+      "Wife brought",
+      "gave her a guinea",
+      "Wife Did Well & paid her trouble"
+    ],
+    "religion": [
+      "Sunday 6th (mention of the day)"
+    ],
+    "chunk_id": 0,
+    "entry_id": "Diary_12030322.pdf_60"
+  }
+]

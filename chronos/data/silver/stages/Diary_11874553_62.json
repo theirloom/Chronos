@@ -1,0 +1,50 @@
+[
+  {
+    "transcription_verbatim": "Wednesday 22: Twelve Hother of Wine Sent to Goody's at\nWorfoe.\n\nFinished Wading of: Millwood Free Piece, and Bizan upon\nthe old Sheep Pen Piece.\n\nHage finished Shearing y: Garden time.\nand 4: Voods of Dung led out. + Flonders as before.\n\nIn y: Morning rode to Goody's Hote. and had a good\ndeal of Discourse with mr: Cox, rode thence to mr:\nSaml: Haywards at Hatfield, Din'd, and Sat y: Evening\nwith him, Lawyer Honetly Come there in y: Evening also,\nat Night rode home to Sapper.\n\nRecd: from mr: Richard Hungerford, a Bill of Gondition\nfor 3 New Negroes, Cesar, Nanny & Olon, in my Home\nwith a Receipt in full, Which is a good Title for me.\n\n185",
+    "transcription_normalized": "Wednesday 22: Twelve hogsheads of wine sent to Goody's at Worfoe.\n\nFinished weeding of: Millwood Free Piece, and Bizan upon the old Sheep Pen Piece.\n\nHage finished shearing the garden.\nAnd four loads of dung led out. Flonders as before.\n\nIn the morning rode to Goody's house. And had a good deal of discourse with Mr. Cox. Rode thence to Mr. Samuel Haywards at Hatfield. Dined, and sat the evening with him. Lawyer Honetly came there in the evening also. At night rode home to Sapper.\n\nReceived from Mr. Richard Hungerford a bill of condition for three new Negroes, Cesar, Nanny, and Olon, in my home with a receipt in full, which is a good title for me.",
+    "people": {
+      "enslaved": [
+        "Cesar",
+        "Nanny",
+        "Olon",
+        "Hage",
+        "Flonders"
+      ],
+      "white_overseers_owners": [
+        "Mr. Cox",
+        "Mr. Saml: Haywards",
+        "Lawyer Honetly",
+        "Mr. Richard Hungerford"
+      ],
+      "family": [],
+      "other": [
+        "Goody"
+      ]
+    },
+    "geography": [
+      "Worfoe",
+      "Millwood Free Piece",
+      "Bizan upon the old Sheep Pen Piece",
+      "Garden",
+      "Goody's Hote",
+      "Hatfield",
+      "Sapper"
+    ],
+    "economy": [
+      "Twelve Hother of Wine Sent to Goody's at Worfoe",
+      "Recd: from mr: Richard Hungerford, a Bill of Gondition for 3 New Negroes, Cesar, Nanny & Olon, in my Home with a Receipt in full, Which is a good Title for me"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Hage finished Shearing y: Garden time.",
+      "Flonders as before.",
+      "Recd: from mr: Richard Hungerford, a Bill of Gondition for 3 New Negroes, Cesar, Nanny & Olon, in my Home with a Receipt in full, Which is a good Title for me."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11874553.pdf_62"
+  }
+]

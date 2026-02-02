@@ -1,0 +1,38 @@
+[
+  {
+    "transcription_verbatim": "Thursday June 18th 1779. x Employed Clearing New Garden\n+ gave Whittington the hot-bed or Scaffe, given me yesterday.\n\nSent Mr. Wilson 2 balls off Chocolate on a 1/2 pt. (at 1/10)\n* Sent Mr. Henry Hewett, by Coz: Richordson for a little Sorrel,\nContaining 3 sorts off Sentitive Seed. Some Conella alba Seed.\nDouble White Stramonium Seed, & a Species off Seed from Cuba.\n\nPlanted in New Garden, the bolbs, given me by Mr. Weatherford,\nalso Sowed China Aster. Short July flower. Sweet Scented Pea;\nDouble Candy tuft. Short July flower. Mignionet. Larkspur.\n\nWm. Hedges to Savanna la Mar, & Paid Mr. Wm. Tomlinson\nmy Taxes \u00a314.10.2 had his Rect: rode home to dinner.\n\nFriday 19th: x Employed Weeding Garden.\nFor Seed 2 bills. of Seed for Honey, 2 bills Kidney Beans 1 d: = 400.\n\nRec: for Asparagus, 5 bills = 405 bills.\n\nSowed Seed off Seed for Asparagus Seed, in home Garden, also Planted\nSun flower Seed, and Short July Stocks, &c.\n\n107",
+    "transcription_normalized": "Thursday, June 18th, 1779. Employed clearing the New Garden.\nGave Whittington the hot-bed or 'scaffe' (a type of frame or bed), which was given to me yesterday.\n\nSent Mr. Wilson two balls of chocolate, weighing half a pound (priced at one shilling and ten pence).\nSent Mr. Henry Hewett, by my cousin Richardson, for a little sorrel.\n[The sorrel contained] three sorts of Sensitive Seed, some Canella alba Seed, Double White Stramonium Seed, and a species of seed from Cuba.\n\nPlanted in the New Garden the bulbs given to me by Mr. Weatherford.\nAlso sowed China Aster, Short July Flower, Sweet Scented Pea, Double Candy Tuft, Short July Flower, Mignonette, and Larkspur.\n\nWilliam Hedges went to Savanna-la-Mar and paid Mr. William Tomlinson my taxes, which amounted to \u00a314, 10 shillings, and 2 pence. I received his receipt and rode home to dinner.\n\nFriday, 19th: Employed weeding the garden.\nFor seed: two packets of seed for honey, two packets of kidney beans, one unit (perhaps a dozen) totaling 400 [seeds/beans].\nReceived for asparagus: five packets [of seeds/plants], totaling 405 [individual asparagus spears/plants].\n\nSowed seed for asparagus in the home garden. Also planted sunflower seed and Short July Stocks, etc.",
+    "people": [
+      "Whittington",
+      "Mr. Wilson",
+      "Mr. Henry Hewett",
+      "Coz: Richordson",
+      "Mr. Weatherford",
+      "Wm. Hedges",
+      "Mr. Wm. Tomlinson"
+    ],
+    "geography": [
+      "New Garden",
+      "Cuba",
+      "Savanna la Mar",
+      "home Garden"
+    ],
+    "economy": [
+      "Sent Mr. Wilson 2 balls off Chocolate on a 1/2 pt. (at 1/10)",
+      "Paid Mr. Wm. Tomlinson my Taxes \u00a314.10.2",
+      "Rec: for Asparagus, 5 bills = 405 bills"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Whittington"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": [
+      "Coz: Richordson"
+    ],
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11873957.pdf_35"
+  }
+]

@@ -1,0 +1,78 @@
+[
+  {
+    "transcription_verbatim": "Friday 24th In of Morning Walkd in of long fields.\nTo mr. Greenough for brocader Crops 3.\nTo mr. Joseph Beddington, Stationer at the Angel & Bible,\nin Minchursh Street facing Wood Street, London for 3 papers\nIf the Merchants Ink powder. 2\nWas at of. Royal Exchange, Jamaica Coffee House, &c \u2013\nWas in Covent garden &c. for Wortd 2.\nSpent and lost at Cards, 9\u00bd.\n\nWas Shown by a Lodger in our house, 2 Mandrakes,\nMale, and female, in a Box, with a glass before them\nat Cave-Hauton, in Surrey, it is Said is a grotto exceeding\nproper.\nat New Georgia (or Georges) Met for\nfrom y. Spaniards on Sunday next, one many odd Stories.\nMr. Linnet proposes to purchase a Sheep which has a\nHorn growing out of y. Middle off y. forehead\nabove a foot long, he has two other horns, which\nhe intends to have took off. I advise him to call him\nthe English Unicorn, others advise to give him Indian Home.\n262\n&c.\nSunday 27: The: Ashlin lent me a Book Entitled,\nThe Unfortunate Englishman: or a faithfull Narrative\nof ye. Distresses and Adventures of John Cockburn,\nand of those other English Mariners, Containing a Journey\nover Land from off Gulph of Honduras to ye. great South\nSea, &c. Quod. 1740.129.10.2.20:0 return'd it.\n\nlittle we are Now not 30 Degrees from y. Line, get y. Air?\nis So Cool and temperate, but y. Most part Cloudy with\nSome refreshing Showers. At this time of first Joy, I have\nlost of any of my Approach, which I word in y. English Climate.\nabt: Vice, Contreprimande, Expiation for threatning of folly\ndifference between Du prie and y. Cost as usnall!\nMr. Du prie, desires Suskin to swear what passes, as he\nMay have Occasion thos him as a Witness.\nabt: Given, Now top Mast, Dispos'd to be sprung, abt:\n30 Inches above y. Cap, and above it again.\nSupported by Stanchions y. Backstays, taking in all yf.\nMast when She'd roll to Leeward.\nOwing to y. Captains Ignorance.\n263\nBrink about 24 gallons of Water y. Day.\nand House, 18 or 10 gallons More yf. Dimin",
+    "transcription_normalized": "Friday 24th. In the morning, walked in the long fields.\nTo Mr. Greenough for brocaded crops: 3.\nTo Mr. Joseph Beddington, Stationer at the Angel & Bible,\nin Mincing Lane Street, facing Wood Street, London, for 3 papers\nof the Merchants' Ink powder: 2.\nWas at the Royal Exchange, Jamaica Coffee House, etc.\nWas in Covent Garden, etc., for [something, possibly 'worth'] 2.\nSpent and lost at cards: 9\u00bd.\n\nWas shown by a lodger in our house, 2 mandrakes,\nmale and female, in a box, with a glass before them.\nAt Cave-Hauton, in Surrey, it is said there is a grotto exceeding\nproper.\nAt New Georgia (or Georges), met for [news/information]\nfrom the Spaniards on Sunday next, [and heard] many odd stories.\nMr. Linnet proposes to purchase a sheep which has a\nhorn growing out of the middle of its forehead,\nabove a foot long. It has two other horns, which\nhe intends to have taken off. I advise him to call him\nthe English Unicorn; others advise to give him \"Indian Horn\".\n[Page] 262\netc.\nSunday 27th. Thomas Ashlin lent me a book entitled,\n\"The Unfortunate Englishman: or a faithful Narrative\nof the Distresses and Adventures of John Cockburn,\nand of those other English Mariners, Containing a Journey\nover Land from the Gulf of Honduras to the great South\nSea,\" etc. Quarto. 1740. [Returned it on] 129.10.2.20:0.\n\n[It is a] little [strange that] we are now not 30 degrees from the Line, yet the air\nis so cool and temperate, but mostly cloudy with\nsome refreshing showers. At this time of first joy, I have\nlost any of my approach [to the heat], which I want in the English climate.\nAbout vice, contreprimande, expiation for threatening of folly,\ndifference between Du Prie and the cost as usual!\nMr. Du Prie desires Suskin to swear what passes, as he\nmay have occasion to use him as a witness.\nAbout: Given, now top mast, disposed to be sprung, about\n30 inches above the cap, and above it again.\nSupported by stanchions, the backstays, taking in all the\nmast when she would roll to leeward.\nOwing to the Captain's ignorance.\n[Page] 263\n[They] drink about 24 gallons of water a day.\nAnd [for the] house, 18 or 10 gallons more, the diminution [of water].",
+    "people": [
+      {
+        "name": "Mr. Greenough",
+        "type": "white overseer/owner"
+      },
+      {
+        "name": "Mr. Joseph Beddington",
+        "type": "white merchant/stationer"
+      },
+      {
+        "name": "Mr. Linnet",
+        "type": "white individual"
+      },
+      {
+        "name": "The: Ashlin",
+        "type": "white individual"
+      },
+      {
+        "name": "John Cockburn",
+        "type": "white mariner"
+      },
+      {
+        "name": "Mr. Du prie",
+        "type": "white individual"
+      },
+      {
+        "name": "Suskin",
+        "type": "individual, possibly enslaved or servant"
+      },
+      {
+        "name": "Captain",
+        "type": "white individual"
+      }
+    ],
+    "geography": [
+      "long fields",
+      "Minchursh Street",
+      "Wood Street",
+      "London",
+      "Royal Exchange",
+      "Jamaica Coffee House",
+      "Covent Garden",
+      "Cave-Hauton",
+      "Surrey",
+      "New Georgia (or Georges)",
+      "Gulph of Honduras",
+      "great South Sea",
+      "the Line"
+    ],
+    "economy": [
+      "brocader Crops 3",
+      "If the Merchants Ink powder. 2",
+      "Wortd 2",
+      "Spent and lost at Cards, 9\u00bd",
+      "proposes to purchase a Sheep",
+      "Cost as usnall"
+    ],
+    "weather": [
+      "Air is So Cool and temperate",
+      "Most part Cloudy",
+      "Some refreshing Showers"
+    ],
+    "punishment": null,
+    "slavery": [
+      "New Georgia (or Georges)",
+      "Suskin to swear what passes, as he May have Occasion thos him as a Witness"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_10187094.pdf_43"
+  }
+]

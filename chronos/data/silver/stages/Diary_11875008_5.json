@@ -1,0 +1,49 @@
+[
+  {
+    "transcription_verbatim": "Thursday January 30th: 1791. X Negroes Employed a bowl of Limekiln\nNong, & Gihabe Site Paid 4/.\n\nHoond Both my Hoate of Star Departed, So How have home left.\nExcept for rather Mouldy Lewis, Died this Morning.\nIn the Evening, Joel Shot, a White Ally, & Duck, a Shovel bill,\nand File at Once.\n\nStill Continue Frowish & not well.\n\nWednesday 31: X Money Still her 4/.\nEmployed about the Lime kiln.\nRode to Mr: Robertson: (Kirkpatrick) Breakfasted there & Home\nreturned.\n\nJoel Shot a Pair of Feel, Sent them 9/6: Hayward.\nX very unwell & have restless Nights.\n\nMonday February 4th: 1791. X Alden Still 12/.",
+    "transcription_normalized": "Thursday January 30th, 1791. Ten Negroes were employed about a bowl of limekiln. Nong and Gihabe Site paid 4 shillings.\n\nFound both my goats named 'Star' departed, so I have none left.\nExcept for rather Mouldy Lewis, who died this morning.\nIn the evening, Joel shot a white ally, a duck (a shoveler), and a teal at once.\n\nI still continue unwell and not well.\n\nWednesday 31st: Still owed her 4 shillings.\nEmployed about the limekiln.\nRode to Mr. Robertson (Kirkpatrick), breakfasted there, and returned home.\n\nJoel shot a pair of fowl, which were sent to Hayward for 9 shillings 6 pence.\nI am very unwell and have restless nights.\n\nMonday February 4th, 1791. Alden still owes 12 shillings.",
+    "people": {
+      "enslaved_people": [
+        "Nong",
+        "Gihabe Site",
+        "Joel"
+      ],
+      "white_overseers_owners": [
+        "Mr. Robertson (Kirkpatrick)",
+        "Hayward",
+        "Alden"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Limekiln",
+      "Mr. Robertson's (Kirkpatrick)"
+    ],
+    "economy": {
+      "transactions": [
+        "Nong & Gihabe Site Paid 4 shillings",
+        "Joel shot a pair of fowl, sent them to Hayward for 9 shillings 6 pence"
+      ],
+      "debts": [
+        "4 shillings owed to 'her'",
+        "Alden still owes 12 shillings"
+      ],
+      "goods": [
+        "limekiln",
+        "goats",
+        "white ally (bird)",
+        "duck (shoveler)",
+        "teal",
+        "fowl"
+      ]
+    },
+    "weather": null,
+    "punishment": null,
+    "slavery": "Ten Negroes employed about a limekiln; Nong and Gihabe Site (likely enslaved individuals) involved in payment; Joel (likely enslaved individual) engaged in hunting.",
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11875008.pdf_5"
+  }
+]

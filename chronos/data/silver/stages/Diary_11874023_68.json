@@ -1,0 +1,54 @@
+[
+  {
+    "transcription_verbatim": "ills.\nA. Wills.\nA. Wills.\nA. Wills.\nA. Wills.\nA. Wills.\nA. Wills\n\nDismising th: binght Inding on yesterday\nDittle Lurther and\nFornold Junior Ihf: and Mr. Robert Campbell, Come and\nfind with me. Mr. D. of Smith, Come and\nFode and Fofield made.\nthere are Forpoons.\nMr. Iracy Day, 13thry\na Small Day. of Compton,\nD. Smith did In-deed\nfind a Small billd and\nThursday November 8th: 1759. Employ'd Illing on before.\nDittle Lurther & Young Corry, if: Tost, I, and if: that\nas they Could not get it through.\nMany of our Negroes Sick\nMany Worthing, Sint out Daniel after some\nhe Sint to Dorah.\nSmith Antilles\nSmith\nA little before he died, bequathed\nof: Carter Ferguson, Negro\n35 Negroes ne. died\nthe Tima all? if: Thor: Should\nfor a Goda, that gave him the\nof: my opinion, I say that me:\nLisse, Lord among\n206\nBecky, Mr. Will drood Cockroaches away.",
+    "transcription_normalized": "ills.\nA. Wills.\nA. Wills.\nA. Wills.\nA. Wills.\nA. Wills.\nA. Wills.\n\nDismissing the business pending from yesterday.\nLittle Luther and Arnold Junior, I.H.F., and Mr. Robert Campbell, came and dined with me. Mr. D. of Smith, came and food and coffee made.\nThere are forenoons.\nMr. Tracy Day, thirteenth, a small day. Of Compton,\nD. Smith did indeed find a small bill and\nThursday, November 8th, 1759. Employed tilling on before.\nLittle Luther & Young Corry, J. Tost, J., and J. [unnamed person] as they could not get it through.\nMany of our Negroes sick.\nMany working, sent out Daniel after some [task]; he sent to Dorah.\nSmith Antilles Smith.\nA little before he died, bequeathed [something] to Carter Ferguson, a Negro.\n35 Negroes recently died.\nThe time all? Mr. Thor should for a good [cause], that gave him the [benefit] of my opinion. I say that Mr. Lisse, Lord among [them].\nBecky, Mr. Will drove cockroaches away.",
+    "people": {
+      "enslaved_people": [
+        "Little Luther",
+        "Young Corry",
+        "Daniel",
+        "Dorah",
+        "Carter Ferguson",
+        "Becky",
+        "our Negroes"
+      ],
+      "white_overseers_owners": [
+        "A. Wills",
+        "Arnold Junior",
+        "Mr. Robert Campbell",
+        "Mr. D. of Smith",
+        "Mr. Tracy Day",
+        "D. Smith",
+        "J. Tost",
+        "Mr. Thor",
+        "Mr. Lisse",
+        "Mr. Will"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Compton",
+      "Antilles"
+    ],
+    "economy": [
+      "Wills (legal documents/bequests)",
+      "Small bill (financial)",
+      "bequeathed"
+    ],
+    "weather": [
+      "a Small Day"
+    ],
+    "punishment": null,
+    "slavery": [
+      "Many of our Negroes Sick",
+      "Sent out Daniel after some [task]; he sent to Dorah",
+      "Carter Ferguson, Negro",
+      "35 Negroes recently died"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 6,
+    "entry_id": "Diary_11874023.pdf_68"
+  }
+]

@@ -1,0 +1,34 @@
+---
+title: "Analysis 5: Religion STM"
+---
+```{r religion-stm-code}
+# --- Analysis 5: The "Grammar of God" ---
+tryCatch({
+  if (!require("stm")) install.packages("stm")
+  if (!require("stringr")) install.packages("stringr")
+  library(stm)
+  library(quanteda)
+  library(stringr)
+
+  religious_keywords <- c("god", "church", "sunday", "christ", "easter", "bible", "sermon", "parson", "prayer", "lord")
+  corpus_sentences <- corpus_reshape(thistlewood_corpus, to = "sentences")
+  
+  religious_sentences_corpus <- corpus_subset(corpus_sentences, str_detect(texts(corpus_sentences), paste(religious_keywords, collapse = "|"), negate = FALSE))
+  
+  if(ndoc(religious_sentences_corpus) < 10) stop("Not enough religious sentences for STM analysis.")
+
+  processed_stm <- textProcessor(documents = texts(religious_sentences_corpus), metadata = docvars(religious_sentences_corpus))
+  out <- prepDocuments(processed_stm$documents, processed_stm$vocab, processed_stm$meta)
+
+  stm_fit <- stm(documents = out$documents, vocab = out$vocab, K = 5, prevalence = ~ s(year), data = out$meta, init.type = "Spectral")
+
+  plot(stm_fit, type = "summary", n = 5, main = "Top Words for each Religious Topic")
+  
+  effect_of_year <- estimateEffect(1:5 ~ s(year), stm_fit, meta = out$meta)
+  
+  plot(effect_of_year, "year", model = stm_fit, topics = 1:5, method = "continuous", xaxt = "n", xlab = "Year", main = "Topic Prevalence Over Time")
+  axis(1, at = pretty(out$meta$year))
+
+}, error = function(e) {cat("ERROR in Religion STM Analysis:", e$message, "\n")})
+```
+

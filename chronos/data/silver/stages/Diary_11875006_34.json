@@ -1,0 +1,48 @@
+[
+  {
+    "transcription_verbatim": "In the Country in y rou.\nwith my young Wife having lost her. her Soap, her Father\n101\nLives at Chester, and was formerly a Doctor: the himself lived some\nyears with Mr. Doctor Holme at Liverpoole, (and hath compleated)\nJos: for Improved a Sifter in Law of his, &c.\nMr. Marshall Says, he always lays Down a little before Dinning, Jones\nat 2 o Clock: then is fresh all the afternoon.\nFor Musheen boiling, Says, Now I know it, but Clossifies & Knows it\n3 or 4 times over.\n\nSaturday July 1st: 1790. Peggy White Says up.\nAston, and Dicky, as before. (Rogers Throws for Coffey out of Peggy, took and\nI am Stayed in New garden. (and him to stay at Ledgerwood. and Dicky Down again.\nThis Morning, Turned my Things into Greatcoat, went from home garden.\nJohn Come Home, & went to Moston. (when he got them & Day)\n\nA. M. Mr. Sott & Mr. Cannon, Come & Din'd with me, &\nand Stand all Night. Killed a Copper\nIn the Evening, Mr. Wilson, Mr. Comby, & Mr. Thompson, Come own\nand Stand a while.\n\nSunday 2d: Mr. Sott, Mr. Cannon, also Mr. Wilson, Mr. Comby,\n& Mr. Thompson Breakfasted with me: I Stand a while after.\nthen Mr. Sott & Mr. Cannon Set out for home, and the rest\nwent to Mr. Wilsons.\n102",
+    "transcription_normalized": "In the country, in the room, with my young wife, having lost her soap. Her father lives at Chester and was formerly a doctor. He himself lived some years with Mr. Doctor Holme at Liverpool, and has completed [or improved] a sister-in-law of his, etc. Mr. Marshall says he always lies down a little before dining, [with] Jones at 2 o'clock; then is fresh all the afternoon. For machine boiling, [he] says, 'Now I know it,' but classifies and knows it three or four times over.\n\nSaturday, July 1st, 1790. Peggy White stays up. Aston and Dicky, as before. Rogers throws for coffee out of Peggy, took [it], and I stayed in New Garden. And him to stay at Ledgerwood. And Dicky down again. This morning, I turned my things into [my] greatcoat, [and] went from Home Garden. John came home and went to Moston (when he got them and [the] day).\n\nA.M. Mr. Sott and Mr. Cannon came and dined with me, and stayed all night. [They] killed a copper. In the evening, Mr. Wilson, Mr. Comby, and Mr. Thompson came over and stayed a while.\n\nSunday, 2nd. Mr. Sott, Mr. Cannon, also Mr. Wilson, Mr. Comby, and Mr. Thompson breakfasted with me. I stayed a while after. Then Mr. Sott and Mr. Cannon set out for home, and the rest went to Mr. Wilson's.",
+    "people": [
+      "Thistlewood (diarist, implied owner/overseer)",
+      "My young Wife (family)",
+      "Wife's Father (family, unnamed doctor)",
+      "Mr. Doctor Holme (acquaintance)",
+      "Jos: (acquaintance, or part of a phrase)",
+      "Sister in Law (of Jos: or the unnamed doctor, family/acquaintance)",
+      "Mr. Marshall (acquaintance)",
+      "Jones (acquaintance)",
+      "Peggy White (likely enslaved person)",
+      "Aston (likely enslaved person)",
+      "Dicky (likely enslaved person)",
+      "Rogers (status ambiguous)",
+      "John (status ambiguous)",
+      "Mr. Sott (acquaintance/visitor)",
+      "Mr. Cannon (acquaintance/visitor)",
+      "Mr. Wilson (acquaintance/visitor)",
+      "Mr. Comby (acquaintance/visitor)",
+      "Mr. Thompson (acquaintance/visitor)"
+    ],
+    "geography": [
+      "Chester",
+      "Liverpoole (Liverpool)",
+      "New garden (New Garden)",
+      "Ledgerwood",
+      "home garden (Home Garden)",
+      "Moston"
+    ],
+    "economy": [
+      "Rogers Throws for Coffey out of Peggy (suggests a transaction or wager involving coffee, possibly with Peggy as a participant or source)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": "The presence of individuals like Peggy White, Aston, and Dicky, whose actions are noted briefly and without explicit agency, is consistent with the status of enslaved people in Thistlewood's diaries. The phrase 'Rogers Throws for Coffey out of Peggy' might imply a transaction or interaction involving Peggy in a subordinate role.",
+    "sex_and_sexuality": "The phrase 'Improved a Sifter in Law of his' is ambiguous. While it could refer to education or general betterment, in the context of 18th-century diaries and power dynamics, it could also carry a sexual connotation or imply a relationship, though there is no explicit evidence in this snippet.",
+    "family_matters": [
+      "My young Wife",
+      "Wife's Father (unnamed doctor)"
+    ],
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11875006.pdf_34"
+  }
+]

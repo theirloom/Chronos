@@ -1,0 +1,55 @@
+[
+  {
+    "transcription_verbatim": "Sunday 25th: X Horsed\na bit. & to Baldone, after 6 bit.\nA.M. Mr. Jemmison Called to See me: & Mr. Mr. Hitchins\n* Atte very Newell, griging, Soofense, &c.\nTo Metalter Davie for mending Glove, & bit.\n\nMonday 26th: X Ludine & Dansey Catchman, & Nicola, fishing.\nNegroes getting out Mangroves, for Mr. Joite &c.\nMr. Dolson rode over, & Breakfasted with me.\nMr. Wilson, also Realhed over. Mr. Capel Sent me at Shaddock, &c.\nRecd: a Letter from Martin Cullimore Esqr. of the 14th Inst: date\nby Greenwich. Wrote to Mr. John Grovening at Esqr. Old hopes.\n\nWrote to Mr. Noy, and recd: half a dozen Bottles, of Port\nWine, for Mr. Chich. Paid \u00a31.2.6. God a Cat.\n\n* Atte very Much & Newell, griging, Soofense. I am about\nfor Much of my Goods & Furniture, &c. being unsafe, & followed\nby a restless Night, frequently felt what in Cold Blood, in\nmy Trifles, seems & Just as if a Blow, or Some Such thing, Ben\nrunning under the Skin: God I am attend, &c.\n28",
+    "transcription_normalized": "Sunday 25th: Exercised a bit, and went to Baldone after 6 AM. Mr. Jemmison called to see me, and Mr. Hitchins. At very much [distress concerning] Newell, [experiencing] grinding [anxiety], [and] suffering, etc. Paid Metalworker Davie for mending a glove, etc.\n\nMonday 26th: Ludine, Dansey Catchman, and Nicola were fishing. Enslaved people were getting out mangroves for Mr. Joite, etc. Mr. Dolson rode over and breakfasted with me. Mr. Wilson also rode over. Mr. Capel sent me a shaddock, etc. Received a letter from Martin Cullimore Esquire, dated the 14th instant, by way of Greenwich. Wrote to Mr. John Grovening, Esquire, at Old Hopes. Wrote to Mr. Noy, and received half a dozen bottles of Port wine for Mr. Chich. Paid \u00a31 2s 6d. Got a cat.\n\nAt very much [distress concerning] Newell, [experiencing] grinding [anxiety], [and] suffering. I am concerned about much of my goods and furniture, etc., being unsafe, and followed by a restless night, frequently felt what, in cold blood, in my private thoughts, seems just as if a blow, or some such thing, had been running under the skin. God, I am attentive [to these sensations], etc.",
+    "people": {
+      "enslaved_people": [
+        "Ludine",
+        "Dansey Catchman",
+        "Nicola"
+      ],
+      "white_overseers_owners_associates": [
+        "Mr. Jemmison",
+        "Mr. Hitchins",
+        "Metalter Davie",
+        "Mr. Joite",
+        "Mr. Dolson",
+        "Mr. Wilson",
+        "Mr. Capel",
+        "Martin Cullimore",
+        "Mr. John Grovening",
+        "Mr. Noy",
+        "Mr. Chich"
+      ],
+      "family": [],
+      "other_people_of_note": [
+        "Newell"
+      ]
+    },
+    "geography": [
+      "Baldone",
+      "Greenwich",
+      "Old Hopes"
+    ],
+    "economy": [
+      "mending Glove",
+      "Paid \u00a31.2.6",
+      "Port Wine",
+      "Shaddock",
+      "Mangroves"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Negroes getting out Mangroves",
+      "Ludine fishing",
+      "Dansey Catchman fishing",
+      "Nicola fishing"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11875008.pdf_10"
+  }
+]

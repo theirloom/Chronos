@@ -1,0 +1,73 @@
+[
+  {
+    "transcription_verbatim": "Sunday, October 7th: 1791. For Limes, a bit.\nFor a Muck Miler, 2 bits, and for a buom, a bit.\nRode to J: Schon, Sawed M. Hayward, Nigroe, then returnd.\n& Jos, Shot a Seal.\n\nMonday 8th: the Ladies & Company, Wathman, & Jack fishing.\n\nSent Lincoln, Sehor & Jenny, in M. Wilson's Canoe to fetch Crickets,\nalso Frenche, Jenny, Fanny & Maria, to the Hay to Carry them Down to\nthe Sea Side. and 260 = 1505 in all. They also brought a Hone Trough.\nThe Negroes by Land, brought the Store room door.\n\nJohn Carried Candle Ground, Down to M. Hayward, & Cotton Wick, &c.\nNegroes Cutting the garden Walks. M. Wilson, but Miss Sally this Evening.\nMary Weaving this Morning, gave Harry a Jacket & Sent him to took her.\n\nFor 2 White Justified Eggs, 4 bits.\n\nPaid for Sidney, Beans, 4 bits, and Ginger, 1 D: = 618 bits.\n\nRode to the Hay, Paid M. Jos. Hunt & 1.5.0 for a Barrel\nof Flour, Which he gave me an Order for. & that 18/4 Hogshead at home?\nand wife to be detained in Jamaica (tert)\nat 2 1/4 Gibbs.\n\n159\n\nat M. Robertson's request, Sent M. Gibbs to M. Robertson's to",
+    "transcription_normalized": "Sunday, October 7th, 1791. For Limes, one bit.\nFor a Muck Miler, two bits, and for a boom, one bit.\nRode to Mr. Schon's, saw Mr. Hayward and a Negro, then returned.\nAnd Joseph shot a seal.\n\nMonday 8th: The Ladies and Company, Watchman, and Jack were fishing.\n\nSent Lincoln, Seahorse, and Jenny in Mr. Wilson's canoe to fetch crickets,\nalso Frenchie, Jenny, Fanny, and Maria to the quay to carry them down to\nthe seaside. And 260, totaling 1505 in all. They also brought a hone trough.\nThe Negroes by land brought the storeroom door.\n\nJohn carried candle ground down to Mr. Hayward, and cotton wick, etc.\nNegroes were cutting the garden walks. Mr. Wilson, but Miss Sally this evening.\nMary was weaving this morning; gave Harry a jacket and sent him to attend to her.\n\nFor two white justified eggs, four bits.\n\nPaid for Sidney, beans, four bits, and ginger, one dollar (also noted as 618 bits, which is anomalous).\n\nRode to the quay, paid Mr. Joseph Hunt 1 pound, 5 shillings for a barrel\nof flour, for which he gave me an order. And that 18 shillings, 4 pence for a hogshead at home?\nAnd my wife is to be detained in Jamaica (for the third time).\nAt 2 and a quarter Gibbs.\n\n159\n\nAt Mr. Robertson's request, sent Mr. Gibbs to Mr. Robertson's to",
+    "people": {
+      "enslaved": [
+        "Jack",
+        "Lincoln",
+        "Sehor",
+        "Jenny",
+        "Frenche",
+        "Fanny",
+        "Maria",
+        "John",
+        "Mary",
+        "Harry",
+        "Sidney"
+      ],
+      "white_overseers_owners": [
+        "J: Schon",
+        "M. Hayward",
+        "Jos",
+        "Wathman",
+        "M. Wilson",
+        "Miss Sally",
+        "M. Jos. Hunt",
+        "M. Robertson",
+        "M. Gibbs"
+      ],
+      "family": [
+        "wife"
+      ]
+    },
+    "geography": [
+      "J: Schon",
+      "The Hay",
+      "Sea Side",
+      "Jamaica",
+      "M. Robertson's"
+    ],
+    "economy": [
+      "Limes: 1 bit",
+      "Muck Miler: 2 bits",
+      "buom: 1 bit",
+      "2 White Justified Eggs: 4 bits",
+      "Beans (for Sidney): 4 bits",
+      "Ginger: 1 D: (= 618 bits)",
+      "Barrel of Flour: 1.5.0",
+      "Hogshead: 18/4",
+      "Payment: 2 1/4 Gibbs"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Reference to 'Nigroe' (a Negro)",
+      "Enslaved people (Lincoln, Sehor, Jenny, Frenche, Fanny, Maria) tasked with fetching crickets and carrying items to the seaside.",
+      "Enslaved people ('The Negroes') tasked with transporting a storeroom door.",
+      "Enslaved person (John) tasked with carrying candle ground and cotton wick.",
+      "Enslaved people ('Negroes') tasked with cutting garden walks.",
+      "Enslaved person (Mary) weaving.",
+      "Provision of clothing to an enslaved person (Harry given a jacket).",
+      "Enslaved person (Harry) sent to attend to Mary.",
+      "Purchase of provisions (beans) for an enslaved person (Sidney)."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": [
+      "Thistlewood's wife to be detained in Jamaica (tert)"
+    ],
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11875008.pdf_53"
+  }
+]

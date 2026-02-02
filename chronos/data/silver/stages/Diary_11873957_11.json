@@ -1,0 +1,55 @@
+[
+  {
+    "transcription_verbatim": "Wednesday 25th February 1778. \u00d7 Employed Do: Began to Wear 6 Do: New Ribbed Thread Stockings, Bespinally. For Jarod, 2 bills, & 25 Com a bill. My Pocket Book Stopt to day Recd for 4 Letter of Honey, 8 bills. To Mr. Rombye (the Watchmaker) for 15 lb of Sarsaparilla 2 of bills, \u00a3 1.17.6. Paid him the Cash. Rode to Savanna In Mar. Paid to Mr. Dobson, or Did also to Mr. Wilson. Liffy Dyson, or Mr. Dunking, Assisted Mr. Lyth? Dann & Mr. Mowatt to Inspect Some Mr. off Mr. Gordons. Sugar That Was Considerably Washed With laying Time Part year at Mr. Gaskins Wharf. Recd: a Note from Mr. Dunking, In the Sum of 1000. Six Wido. opuk 2.0.0. Bought at Vendue, a Negroe Wench, Named Ivory, formerly belonging to Mr. Saml: Burton, Sold by Mr. Marshall at \u00a339:10:0. Thursday 26th \u00d7 Employed Do: In the Morning rode to the Goal-Wharf, in the Savanna. Recd. from my Willtimey, 2 Recd: the Wench Ivory, that I bought.",
+    "transcription_normalized": "Wednesday, 25th February 1778. Employed as usual. Began to wear 6 new ribbed thread stockings, bespinally. For Jarod, 2 bills, and 25 'Com' a bill. My pocket book stopped today. Received for 4 letters of honey, 8 bills. To Mr. Rombye (the watchmaker) for 15 pounds of sarsaparilla, 2 bills, \u00a31.17.6. Paid him the cash. Rode to Savanna-la-Mar. Paid to Mr. Dobson, or did also to Mr. Wilson. Liffy Dyson, or Mr. Dunking, assisted Mr. Lyth, Dann, and Mr. Mowatt to inspect some sugar from Mr. Gordon's. Sugar that was considerably washed with laying time part year at Mr. Gaskins' Wharf. Received a note from Mr. Dunking, in the sum of 1000. Six 'Wido. opuk' 2.0.0. Bought at vendue (auction), a Negro wench named Ivory, formerly belonging to Mr. Samuel Burton, sold by Mr. Marshall at \u00a339.10.0. Thursday, 26th. Employed as usual. In the morning, rode to the Gaol-Wharf, in the Savanna. Received from my Willtimey, 2. Received the wench Ivory that I bought.",
+    "people": [
+      "Jarod",
+      "Mr. Rombye (watchmaker)",
+      "Mr. Dobson",
+      "Mr. Wilson",
+      "Liffy Dyson",
+      "Mr. Dunking",
+      "Mr. Lyth",
+      "Dann",
+      "Mr. Mowatt",
+      "Mr. Gordon",
+      "Mr. Gaskin",
+      "Ivory (enslaved woman)",
+      "Mr. Saml: Burton",
+      "Mr. Marshall",
+      "Willtimey"
+    ],
+    "geography": [
+      "Savanna In Mar (Savanna-la-Mar)",
+      "Mr. Gaskins Wharf",
+      "Goal-Wharf (Gaol-Wharf)",
+      "the Savanna"
+    ],
+    "economy": [
+      "2 bills & 25 Com a bill for Jarod",
+      "Pocket Book Stopt to day",
+      "Received 8 bills for 4 Letter of Honey",
+      "Paid Mr. Rombye 2 bills, \u00a31.17.6 for 15 lb of Sarsaparilla (paid cash)",
+      "Paid Mr. Dobson",
+      "Paid Mr. Wilson",
+      "Received a Note from Mr. Dunking for 1000",
+      "Six Wido. opuk 2.0.0.",
+      "Bought a Negroe Wench, Named Ivory, at Vendue for \u00a339:10:0"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Bought at Vendue, a Negroe Wench, Named Ivory",
+      "Ivory formerly belonging to Mr. Saml: Burton",
+      "Ivory sold by Mr. Marshall at \u00a339:10:0",
+      "Received the Wench Ivory, that I bought",
+      "Mention of Jarod (likely enslaved or worker)",
+      "Mention of Willtimey (likely enslaved or worker)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11873957.pdf_11"
+  }
+]

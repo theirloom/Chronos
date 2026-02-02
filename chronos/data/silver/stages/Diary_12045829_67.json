@@ -1,0 +1,55 @@
+[
+  {
+    "transcription_verbatim": "en got home weighed but 8th. lb. Surfeit Billfrage.\n\nWednesday 15th: X Sent Mr: Wilson 14th. lb. of Potatoes, as a\nSurfeit and Mr: Simpson 14th. lb. likewise.\n\nX In the Morning an Ash tree / Sugar, that died, in Mr. B. room.\n+ gave D. 2 bits.\n\nFilling & repairing the hotte, in Mr. Gooding, & gr.\nRobertson's Minates, for Mr. Tomlinson's Costs, to supply\nwith the Logwood.\n\nWrote to Mr: B: on Cannon, recd: in Answer.\n\n201",
+    "transcription_normalized": "Then got home, weighed but 8 pounds. Surfeit Billfrage.\n\nWednesday 15th: Sent Mr. Wilson 14 pounds of Potatoes, as a Surfeit, and Mr. Simpson 14 pounds likewise.\n\nIn the Morning, an Ash tree / Sugar, that died, in Mr. B.'s room.\nGave D. 2 bits.\n\nFilling and repairing the hotte, in Mr. Gooding, and Governor Robertson's Minutes, for Mr. Tomlinson's Costs, to supply with the Logwood.\n\nWrote to Mr. B. on Cannon, received in Answer.",
+    "people": [
+      {
+        "name": "Mr: Wilson",
+        "role": "white acquaintance"
+      },
+      {
+        "name": "Mr: Simpson",
+        "role": "white acquaintance"
+      },
+      {
+        "name": "Mr. B.",
+        "role": "white acquaintance"
+      },
+      {
+        "name": "D.",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Mr. Gooding",
+        "role": "white acquaintance"
+      },
+      {
+        "name": "gr. Robertson",
+        "role": "white official/acquaintance (Governor Robertson)"
+      },
+      {
+        "name": "Mr. Tomlinson",
+        "role": "white acquaintance"
+      }
+    ],
+    "geography": null,
+    "economy": [
+      "weighed but 8th. lb. (8 pounds)",
+      "Sent Mr: Wilson 14th. lb. of Potatoes, as a Surfeit (14 pounds of potatoes as a surplus/gift)",
+      "Mr: Simpson 14th. lb. likewise (14 pounds of potatoes as a surplus/gift)",
+      "gave D. 2 bits (payment/tip to D.)",
+      "Mr. Tomlinson's Costs, to supply with the Logwood (expenses related to logwood supply)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "D. is likely an enslaved person, receiving 2 bits, a common practice for small payments or tips to enslaved individuals.",
+      "The mention of 'Ash tree / Sugar, that died' could relate to plantation resources, often managed by enslaved labor."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 5,
+    "entry_id": "Diary_12045829.pdf_67"
+  }
+]

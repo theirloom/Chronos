@@ -1,0 +1,165 @@
+[
+  {
+    "transcription_verbatim": "Mr. Smith going from Inace hill, to Comp Savonna, Mr. Stornhoch leaving Comp Savonna, Mr. Nesbat ys Mountam ~ Mr. Choles young son left delager. Sunday 21: For 100 plantons for my Negroes & Hitts. * Much as Soffer, Take ys. Fobeline: goms Begin to be Sore. Mr. Samuel hogward Come ond Dind with me, had a Roast Squab, &c. Monday 22: Planting in hywell Lond as Before: 2 Mule Men Carrying Corn, with 4 Mules, but Cory enough in ys. Forenoon to Serve ys day. Sheldon & Yers Splitting Staves, ys. Joseph, Davie & Hachus about the House. =house, Kimmis attending them. Johnie & gong Duding the Yopol Free Ditch. * In ys: Sothough, Ellin, Bath, Minor, Darby, Will, Dido, Rint, &c. + The Sore on my Cotor buttle Seems to be ys. yours, Therefore made him go in the Field. * have a Manning yet, which Stains yellowish, Urine also Scotts, and on my goms are Sore, with Some little white Yimples on them, & my Face broke out with white Yastules, Take no Solution last Night, nor to=day. Sat 33 eggs to Goodife Mr. Hacher. + Made Mr. Sharper and Morris, Build a Wall back in ys. Hummeter at Sell, to lodge in, treat ys. Germinds Should Supprise them. 206 Wed. 9th. 12th: 1762. \u2021 In the Morning (14th. 2. 4.4.7. AM) 207 207 I called on Mr. Chute; he was not at home. I then went to Mr. Pitt's, & he was not at home neither. I then went to Mr. Pelham's, & he was at home. I staid there about an hour, & then went to Mr. Chute's again, & he was at home. I staid there about an hour, & then went to Mr. Pitt's again, & he was at home. I staid there about an hour, & then went home. I drank tea, & then went to bed. 208",
+    "transcription_normalized": "Mr. Smith going from Ince Hill to Content Savannah, Mr. Stornhoch leaving Content Savannah, Mr. Nesbat is at Mountain. Mr. Choles' young son left the camp. Sunday 21: For 100 plantains for my Negroes and Hitts. Much as before, take this Fobeline: gums begin to be sore. Mr. Samuel Hogward came and dined with me, had a roast squab, etc. Monday 22: Planting in Highwell Land as before: 2 mule men carrying corn, with 4 mules, but carried enough in the forenoon to serve this day. Sheldon and Yers splitting staves, Joseph, Davie, and Hachus about the house. Kimmis attending them. Johnie and Gong digging the Yopol Free Ditch. In this group: Sothough, Ellin, Bath, Minor, Darby, Will, Dido, Rint, etc. The sore on my Cotor's buttock seems to be his, therefore I made him go in the field. I have a discharge yet, which stains yellowish, urine also scalds, and on my gums are sore, with some little white pimples on them, and my face broke out with white pustules. I took no solution last night, nor today. Set 33 eggs to Goodwife Hacher. Made Mr. Sharper and Morris build a wall back in this hummock at Cell, to lodge in, lest the Germans should surprise them. Wednesday, December 9th, 1762. In the Morning (14th. 2. 4.4.7. AM) I called on Mr. Chute; he was not at home. I then went to Mr. Pitt's, and he was not at home either. I then went to Mr. Pelham's, and he was at home. I stayed there about an hour, and then went to Mr. Chute's again, and he was at home. I stayed there about an hour, and then went to Mr. Pitt's again, and he was at home. I stayed there about an hour, and then went home. I drank tea, and then went to bed.",
+    "people": [
+      {
+        "name": "Mr. Smith",
+        "type": "white overseer/owner"
+      },
+      {
+        "name": "Mr. Stornhoch",
+        "type": "white overseer/owner"
+      },
+      {
+        "name": "Mr. Nesbat",
+        "type": "white overseer/owner"
+      },
+      {
+        "name": "Mr. Choles",
+        "type": "white overseer/owner"
+      },
+      {
+        "name": "Mr. Choles' young son",
+        "type": "white"
+      },
+      {
+        "name": "Hitts",
+        "type": "enslaved person/group"
+      },
+      {
+        "name": "Mr. Samuel Hogward",
+        "type": "white overseer/owner"
+      },
+      {
+        "name": "Sheldon",
+        "type": "enslaved person"
+      },
+      {
+        "name": "Yers",
+        "type": "enslaved person"
+      },
+      {
+        "name": "Joseph",
+        "type": "enslaved person"
+      },
+      {
+        "name": "Davie",
+        "type": "enslaved person"
+      },
+      {
+        "name": "Hachus",
+        "type": "enslaved person"
+      },
+      {
+        "name": "Kimmis",
+        "type": "enslaved person"
+      },
+      {
+        "name": "Johnie",
+        "type": "enslaved person"
+      },
+      {
+        "name": "Gong",
+        "type": "enslaved person"
+      },
+      {
+        "name": "Sothough",
+        "type": "enslaved person"
+      },
+      {
+        "name": "Ellin",
+        "type": "enslaved person"
+      },
+      {
+        "name": "Bath",
+        "type": "enslaved person"
+      },
+      {
+        "name": "Minor",
+        "type": "enslaved person"
+      },
+      {
+        "name": "Darby",
+        "type": "enslaved person"
+      },
+      {
+        "name": "Will",
+        "type": "enslaved person"
+      },
+      {
+        "name": "Dido",
+        "type": "enslaved person"
+      },
+      {
+        "name": "Rint",
+        "type": "enslaved person"
+      },
+      {
+        "name": "Cotor",
+        "type": "enslaved person"
+      },
+      {
+        "name": "Goodwife Hacher",
+        "type": "white"
+      },
+      {
+        "name": "Mr. Sharper",
+        "type": "white overseer/owner"
+      },
+      {
+        "name": "Morris",
+        "type": "white overseer/owner"
+      },
+      {
+        "name": "Germinds (Germans)",
+        "type": "other"
+      },
+      {
+        "name": "Mr. Chute",
+        "type": "white overseer/owner"
+      },
+      {
+        "name": "Mr. Pitt",
+        "type": "white overseer/owner"
+      },
+      {
+        "name": "Mr. Pelham",
+        "type": "white overseer/owner"
+      }
+    ],
+    "geography": [
+      "Inace hill (Ince Hill)",
+      "Comp Savonna (Content Savannah)",
+      "Mountam (Mountain)",
+      "hywell Lond (Highwell Land)",
+      "the House",
+      "Yopol Free Ditch",
+      "Hummeter at Sell (Hummock at Cell)"
+    ],
+    "economy": [
+      "Provisioning 100 plantains for Negroes and Hitts.",
+      "Labor of 2 mule men with 4 mules carrying corn.",
+      "Labor of Sheldon and Yers splitting staves.",
+      "Labor of Joseph, Davie, and Hachus about the house.",
+      "Labor of Kimmis attending others.",
+      "Labor of Johnie and Gong digging the Yopol Free Ditch.",
+      "Transaction: Set 33 eggs to Goodwife Hacher."
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Provisioning of enslaved people ('Negroes & Hitts') with plantains.",
+      "Assignment of labor tasks to enslaved people: '2 Mule Men Carrying Corn', 'Sheldon & Yers Splitting Staves', 'Joseph, Davie & Hachus about the House', 'Kimmis attending them', 'Johnie & gong Duding the Yopol Free Ditch'.",
+      "Listing of enslaved individuals: Sothough, Ellin, Bath, Minor, Darby, Will, Dido, Rint, Cotor.",
+      "Forced labor: Cotor, despite having a sore buttock, was 'made him go in the Field', indicating a disregard for his injury and a demand for continued work."
+    ],
+    "sex_and_sexuality": [
+      "Thistlewood describes symptoms consistent with a sexually transmitted infection: 'have a Manning yet, which Stains yellowish, Urine also Scotts, and on my goms are Sore, with Some little white Yimples on them, & my Face broke out with white Yastules'."
+    ],
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11872249.pdf_70"
+  }
+]

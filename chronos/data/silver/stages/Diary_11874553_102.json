@@ -1,0 +1,98 @@
+[
+  {
+    "transcription_verbatim": "Monday 7th. December 1767. gave my Abbe & Wintechistian\nSent Dago to Voradise, to be Cook there.\n\nRode to Mr. Hoy. Spent at Mr. Emottens a little\nDinner & little. * Flondon and Buss Sawing heading &c.\n*Recd: from the Shoppe at Savanna la Mar, a\nBale of Cynabrigs, Said to Contain 992 yards.\nI.C. No. 1.\nWent aboard the Ship King of Prussia Capt: Dooling\nand the Snow generous Friend Capt: Dunn, recd: nothing\nSent the Canoe home. Pts. to Abb. Linda, Philip & Plato to her.\n+ Dago Come back from Voradise, brought a Fishin\nof Hutter, mr: Cope bought of Mr. Moffat, 62. #\nat 15. = 3:17: 6.\n\nCutting Copper Wood in gl: Morfs by the Cherry Tree.\nJohne and Jong Buding the old Scotch graft Piece.\n+\nBought of Mr. John Buck a New Mahogany Desk\nEnglish made, 10 Pistoles.\n306\n* Bought of Mr. John Buck\nTwo Negroe Men\n112\n\nH. London as before.\nMy Johnie staid at home, and had his yams.\n\n* Bought of mr. John Butt\nTwo Negro Men\nOne Boy and 3 girls at 50 each\ngave him on order on mr. John Coper, and had mr.\nJohn Butt rec: in full.\n\n* Thrift and much not till.\n\nTuesday I Employed as yesterday Johnie & young finished\nBinding the little grass piece. H. London and I here as before.\nJago in the garden, planted the little Bed with (with enough)\nSent Lincoln in ye Marsh both of the Pasture to look\nDid Howl, with the gun I enrich Willet, In both the\nMain Spring of the Lock, and lost one of the Screws.\n\nBoth to Col: John Que & Domine, and Sent home\nIndian Hale, othere, Gothy, Cuchler enough Peas, 2 Cabbage,\nand 10 Crab. * I also had home & took Copper Wood.\n*\nBoth to Dr: James Widdoburn Woodlife & Dr. Irvine.\nfrom Dr: James Smort pill Sandry, and 6 Gurger for my Negroes.\n309",
+    "transcription_normalized": "Monday, December 7th, 1767. Gave my Abbe and Wintechistian.\nSent Dago to Voradise, to be cook there.\n\nRode to Mr. Hoy. Spent a little at Mr. Emottens for dinner and a little more. Flondon and Buss were sawing heading, etc.\nReceived from the shop at Savanna la Mar, a bale of Cynabrigs, said to contain 992 yards.\nI.C. No. 1.\nWent aboard the ship King of Prussia, Captain Dooling, and the snow Generous Friend, Captain Dunn. Received nothing.\nSent the canoe home. Provisions to Abbe, Linda, Philip, and Plato to her.\nDago came back from Voradise, brought a fishing of Hutter. Mr. Cope bought from Mr. Moffat, 62 [units, possibly pounds] at 15 [shillings/pence per unit] = \u00a33:17:6.\n\nCutting Copper Wood in the general Morass by the Cherry Tree.\nJohne and Young Budding the old Scotch graft piece.\n\nBought from Mr. John Buck a new Mahogany Desk, English made, for 10 Pistoles.\nBought from Mr. John Buck two Negro Men for 112 [currency unit, likely pounds or pistoles].\n\nH. London as before.\nMy Johnie stayed at home and had his yams.\n\nBought from Mr. John Butt two Negro Men, one Boy, and three girls at 50 [currency unit, likely pounds or pistoles] each.\nGave him an order on Mr. John Coper, and Mr. John Butt received payment in full.\n\nThrift and much not till.\n\nTuesday. I employed Johnie and young [Budding] as yesterday. They finished binding the little grass piece. H. London and I were here as before.\nJago in the garden, planted the little bed with (with enough).\nSent Lincoln into the Marsh, both of the pasture, to look.\nDid Howl, with the gun. I repaired Willet, in both the main spring of the lock, and lost one of the screws.\n\nBoth to Colonel John Que and Domine, and sent home Indian Hale, other [items], Gothy, Cuchler, enough Peas, 2 Cabbage, and 10 Crab. I also had home and took Copper Wood.\nBoth to Dr. James Widdoburn Woodlife and Dr. Irvine.\nFrom Dr. James Smort, pills, sundry items, and 6 Gurger for my Negroes.",
+    "people": {
+      "enslaved_people": [
+        "Abbe",
+        "Wintechistian",
+        "Dago",
+        "Flondon",
+        "Buss",
+        "Linda",
+        "Philip",
+        "Plato",
+        "Johne",
+        "Jong Buding",
+        "H. London",
+        "Johnie",
+        "Jago",
+        "Lincoln",
+        "Indian Hale",
+        "Gothy",
+        "Cuchler"
+      ],
+      "white_overseers_owners": [
+        "Mr. Hoy",
+        "Mr. Emottens",
+        "Capt: Dooling",
+        "Capt: Dunn",
+        "Mr. Cope",
+        "Mr. Moffat",
+        "Mr. John Buck",
+        "Mr. John Butt",
+        "Mr. John Coper",
+        "Col: John Que",
+        "Domine",
+        "Dr: James Widdoburn Woodlife",
+        "Dr. Irvine",
+        "Dr: James Smort"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Voradise",
+      "Savanna la Mar",
+      "gl: Morfs",
+      "Cherry Tree",
+      "Marsh",
+      "Pasture"
+    ],
+    "economy": {
+      "transactions": [
+        "Received a Bale of Cynabrigs, Said to Contain 992 yards, from the Shoppe at Savanna la Mar.",
+        "Mr. Cope bought a Fishin of Hutter from Mr. Moffat, 62 units at 15 [currency unit] = 3:17:6.",
+        "Bought a New Mahogany Desk, English made, for 10 Pistoles from Mr. John Buck.",
+        "Bought Two Negroe Men for 112 [currency unit] from Mr. John Buck.",
+        "Bought Two Negro Men, One Boy and 3 girls at 50 [currency unit] each from Mr. John Butt.",
+        "Payment to Mr. John Butt via an order on Mr. John Coper, received in full.",
+        "Sent home Peas, 2 Cabbage, and 10 Crab.",
+        "Received pills, sundry, and 6 Gurger for Negroes from Dr: James Smort."
+      ],
+      "prices": {
+        "Fishin_of_Hutter_per_unit": "15",
+        "Mahogany_Desk": "10 Pistoles",
+        "Negroe_Men_from_Buck": "112",
+        "Negro_Men_from_Butt_each": "50",
+        "Negro_Boy_from_Butt": "50",
+        "Negro_Girls_from_Butt_each": "50"
+      },
+      "debts": null,
+      "wagers": null
+    },
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Gave provisions/items to Abbe & Wintechistian.",
+      "Sent Dago to Voradise to work as a Cook.",
+      "Flondon and Buss were engaged in sawing tasks.",
+      "Provisions ('Pts.') given to Abbe, Linda, Philip & Plato.",
+      "Dago returned from Voradise.",
+      "Enslaved people (Johne and Jong Buding) were working on a 'Scotch graft Piece'.",
+      "Purchase of two 'Negroe Men' from Mr. John Buck for 112 [currency unit].",
+      "H. London performing tasks 'as before'.",
+      "Johnie stayed at home and was provided with yams.",
+      "Purchase of two 'Negro Men', one 'Boy' and three 'girls' from Mr. John Butt at 50 [currency unit] each.",
+      "Johnie & young (Budding) finished 'Binding the little grass piece'.",
+      "H. London performing tasks 'as before'.",
+      "Jago planted a bed in the garden.",
+      "Lincoln was sent to the Marsh/Pasture to look for something.",
+      "Provisions ('6 Gurger') were obtained for 'my Negroes'."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11874553.pdf_102"
+  }
+]

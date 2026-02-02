@@ -1,0 +1,62 @@
+[
+  {
+    "transcription_verbatim": "Sunday Nov. 19th 1777. Continued. X In gl: Evening When I\ngett home, Found Mrs. Dolly at my house they\nStay'd in the Blue Room: a Candle burning all Night in gl: Holl.\n\nMr. Wermelle Vente me Wichtete ne-lione: From his Letters Somethin\nand Foreign, by John Howell, Esqr: 9: Edition. Cond: 1726. 8vo.\nChifly wrote from 1625 to 1654!\n\nWednesday 9: X Solon, X: Frombe, Fanny, & Lincoln, Jr:\nMr. Love and Mrs. Dolly, I sent & I.a with me, & then Went away.\nMr. Love is very Much not well, having bin very Wett off her\nthat yesterday in the Canoe &c. gave her 16 forbidden fruit.\non Mr. Tutet times, and Mrs. Dolly Flower.\n\nX Mr. Wm. Jomsel Ima Jagi: Just over ye: Marsh Duck, Fond, hot\nfor from ye: Causeway and. gave Dish bitti.\n\nFor Shend, a bitt, and a Bottle of Rum 2 bitts.\n\nX Mr. for Asparagus, 3 bitts. Indian hale & Ochron, 3 Do: = 1565 bitts.\n\nIn ye: Evening Mr. Gorder Called and Staid a While.\n\n# In the Evening I Shot a Pair of Grey Ducks and a White belly.\nThen he Could land a Diver. 215 X Jack Swarm of them 90: &c. &c.",
+    "transcription_normalized": "Sunday, November 19th, 1777. Continued. In the evening, when I got home, I found Mrs. Dolly at my house. They stayed in the Blue Room, a candle burning all night in the hall.\n\nMr. Wermelle lent me 'Wichtete ne-lione: From his Letters, Something and Foreign,' by John Howell, Esquire, 9th Edition, London, 1726, octavo. Chiefly wrote from 1625 to 1654!\n\nWednesday 9th: Solon, Frombe, Fanny, and Lincoln, Junior. Mr. Love and Mrs. Dolly, I sent and I.a with me, and then went away.\nMr. Love is very much unwell, having been very wet yesterday in the canoe, etc. I gave her [likely Mrs. Dolly] 16 'forbidden fruit' on Mr. Tutet's times, and Mrs. Dolly Flower.\n\nMr. William Jomsel Ima Jagi: Just over the Marsh Duck, pond, hot for from the causeway, and gave a dish of 'bitti'.\n\nFor Shend, one bit, and a bottle of rum, two bits.\n\nMr. [unnamed] for asparagus, three bits. Indian kale and ochro, three ditto. Total: 1565 bits.\n\nIn the evening, Mr. Gorder called and stayed a while.\n\nIn the evening, I shot a pair of grey ducks and a white-bellied [bird]. Then he could land a diver. 215. Jack. A swarm of them, 90, etc., etc.",
+    "people": {
+      "enslaved_people": [
+        "Solon",
+        "Frombe",
+        "Fanny",
+        "Lincoln, Jr.",
+        "I.a (possibly enslaved)",
+        "Shend",
+        "Jack"
+      ],
+      "white_overseers_owners": [
+        "Thomas Thistlewood (diarist)",
+        "Mrs. Dolly",
+        "Mr. Wermelle",
+        "John Howell, Esqr.",
+        "Mr. Love",
+        "Mr. Tutet",
+        "Mr. Wm. Jomsel",
+        "Mr. Gorder",
+        "Unnamed Mr."
+      ],
+      "family": null
+    },
+    "geography": [
+      "my house",
+      "Blue Room",
+      "Holl (Hall)",
+      "Canoe (implies water body)",
+      "Marsh Duck",
+      "Causeway"
+    ],
+    "economy": [
+      "Lending of a book (Mr. Wermelle to Thistlewood)",
+      "gave Dish bitti (small payment/item)",
+      "For Shend, a bitt (payment/item)",
+      "Bottle of Rum 2 bitts (price)",
+      "Asparagus, 3 bitts (price)",
+      "Indian hale & Ochron, 3 Do: (price)",
+      "1565 bitts (large sum, possibly a running total or significant transaction)",
+      "Hunting (Grey Ducks, White belly, Diver) for food/resources"
+    ],
+    "weather": [
+      "having bin very Wett off her that yesterday in the Canoe &c. (implies exposure to water/rain)"
+    ],
+    "punishment": null,
+    "slavery": [
+      "Mention of enslaved individuals: Solon, Frombe, Fanny, Lincoln, Jr., I.a, Shend, Jack",
+      "Thistlewood 'sent' enslaved people with others"
+    ],
+    "sex_and_sexuality": [
+      "Sexual encounter implied with a woman (likely Mrs. Dolly) via the euphemism 'gave her 16 forbidden fruit'."
+    ],
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11872823.pdf_72"
+  }
+]

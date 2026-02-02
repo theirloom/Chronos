@@ -1,0 +1,138 @@
+[
+  {
+    "transcription_verbatim": "Friday, Jany 3d: 1777. X Cash 5d: X 15 Negros upon Gilford S:\nSent M? Little Note: 1: of Longs History of Jamaica; by Domple.\nRecd: a Note from John Wedderburn Esqr: & Waste on Answer.\n\nFor Bread, 2 bitts, & Flower, a bitt.\nRecd: for Asperagus, a bitt. & Pigeon Din 2 Do: = 4 bitts in all.\nRecd Jimmy Will flogged for last Nights Work.\n\nSaturday 4th: X gave my Negros Today.\nFor Provisions for Joe, Phill: 8 & 12 bitts.\n\nM? North Sent me 2 Salt fish, gave the Hog a bitt.\n+ In the Evening Stat 3 Sprigginge, a White gilling and a Coat:\nthen Another Coat. X Another Draught to Zombo.\n\nSunday 5th: X For 100 Corn, 4 bitts. X Killd a Capon.\nIn the Morning rode to Smithfield, to See if M? B: on Foot, Wanted\nto hire Negros, for the Crop, but he does not get home before 11 A.M.\n\nRecd: a Note from M? Cone by Franke.\n\nto Nine Negroes, for the Crop, but he does not. q. Home before 11 A.M.\n\nRecd: a Note from Mr: Cope, by Franke.\nMr. Mr. Valentine rode over, & staid a While.\n+ In the Evening Shot 6 Whitleys things, & Sung did a Cost alone.\n\nMonday 6: x (for at home some Podries.)\n15 Ronde upon the High Road. X the Judge Court not near finished yet.\nX In the Morning rode to Mr. Meglars in the Savanna, &\nunderstood there also promised my Negroes to look at their\nEstate. Note: Mr. Her has purchased the Roofe he lives in at \u00a3600.\nthere is 3 Acres off Pond to it. rode home to Dinner.\n\n+ R.M. Shot 5 White gellings. + for Quard a bitt & Josh a bitt.\nRecd: for Assenger, a bitt, & Pigeon Year, a bitt \u2013 6 bitt.\nSent Mr. Cope by Cesar, 2 Cocoa Nutts, 2 Shaddock, & 6 Oranges.\n& She Sent me some Olives of Hallom, young Melongena, & Tomato Plants.\n+ In the Evening rode over to Coopes & staid a While.\n++ at Night came Mr.\n\n8",
+    "transcription_normalized": "Friday, January 3rd, 1777. Paid cash 5 pence. Fifteen enslaved people were working upon Gilford Estate.\nSent Mr. Little a note: Volume 1 of Long's History of Jamaica; delivered by Domple.\nReceived a note from John Wedderburn Esquire and wasted time on an answer.\n\nPaid for bread, 2 bitts, and flour, 1 bitt.\nReceived for asparagus, 1 bitt, and for pigeon dinner, 2 bitts, totaling 4 bitts.\nReceived Jimmy. Will was flogged for last night's work.\n\nSaturday 4th: Gave my enslaved people today.\nPaid for provisions for Joe, Phill: 8 bitts and 12 bitts.\n\nMr. North sent me 2 salt fish. Gave the hog 1 bitt.\nIn the evening, shot 3 sprigging birds, a white gilling, and a coat (type of game).\nThen another coat (type of game). Another draught (dose of medicine/drink) to Zombo.\n\nSunday 5th: Paid for 100 ears of corn, 4 bitts. Killed a capon.\nIn the morning, rode to Smithfield, to see if Mr. B. on foot wanted to hire enslaved people for the crop, but he does not get home before 11 A.M.\n\nReceived a note from Mr. Cone by Franke.\n\n(Rephrasing of previous thought) To hire nine enslaved people for the crop, but he does not get home before 11 A.M.\n\nReceived a note from Mr. Cope, by Franke.\nMr. Valentine rode over and stayed a while.\nIn the evening, shot 6 Whitleys things (unclear type of game), and Sung did a cost (unclear action) alone.\n\nMonday 6th: (for at home some podries - unclear, possibly 'poultries' or 'potteries').\n15 [people] rode upon the High Road. The Judge's Court is not near finished yet.\nIn the morning, rode to Mr. Meglars in the Savanna, and\nunderstood there also promised my enslaved people to look at their\nestate. Note: Mr. Her has purchased the house he lives in at \u00a3600.\nThere are 3 acres of pond to it. Rode home to dinner.\n\nR.M. (unclear initial/time) shot 5 white gellings (type of game). Paid for Quard 1 bitt and Josh 1 bitt.\nReceived for Assenger, 1 bitt, and Pigeon Year, 1 bitt \u2013 6 bitts (calculation error in original, 1+1=2, not 6).\nSent Mr. Cope by Cesar, 2 cocoa nuts, 2 shaddocks, and 6 oranges.\nAnd she sent me some olives of Hallom, young melongena (eggplant), and tomato plants.\nIn the evening, rode over to Cope's and stayed a while.\nAt night, Mr. [unnamed] came.\n\nPage 8.",
+    "people": [
+      {
+        "name": "Domple",
+        "status": "enslaved person"
+      },
+      {
+        "name": "Jimmy",
+        "status": "enslaved person"
+      },
+      {
+        "name": "Will",
+        "status": "enslaved person"
+      },
+      {
+        "name": "Joe",
+        "status": "enslaved person"
+      },
+      {
+        "name": "Phill",
+        "status": "enslaved person"
+      },
+      {
+        "name": "Zombo",
+        "status": "enslaved person"
+      },
+      {
+        "name": "Franke",
+        "status": "enslaved person"
+      },
+      {
+        "name": "Cesar",
+        "status": "enslaved person"
+      },
+      {
+        "name": "Quard",
+        "status": "enslaved person"
+      },
+      {
+        "name": "Josh",
+        "status": "enslaved person"
+      },
+      {
+        "name": "M? Little",
+        "status": "white acquaintance/correspondent"
+      },
+      {
+        "name": "John Wedderburn Esqr",
+        "status": "white acquaintance/correspondent"
+      },
+      {
+        "name": "M? North",
+        "status": "white acquaintance/correspondent"
+      },
+      {
+        "name": "M? B:",
+        "status": "white acquaintance/potential employer of enslaved labor"
+      },
+      {
+        "name": "M? Cone",
+        "status": "white acquaintance/correspondent"
+      },
+      {
+        "name": "Mr: Cope",
+        "status": "white acquaintance/correspondent"
+      },
+      {
+        "name": "Mr. Valentine",
+        "status": "white acquaintance/visitor"
+      },
+      {
+        "name": "Mr. Meglars",
+        "status": "white acquaintance/landowner"
+      },
+      {
+        "name": "Mr. Her",
+        "status": "white acquaintance/landowner"
+      },
+      {
+        "name": "Mr. (unnamed)",
+        "status": "white visitor"
+      }
+    ],
+    "geography": [
+      "Gilford S: (Gilford Estate/Settlement)",
+      "Jamaica",
+      "Smithfield",
+      "Savanna",
+      "High Road",
+      "Coopes (Mr. Cope's residence/estate)"
+    ],
+    "economy": [
+      "Cash 5d: (5 pence)",
+      "Bread, 2 bitts",
+      "Flower, a bitt",
+      "Asperagus, a bitt",
+      "Pigeon Din 2 Do: (2 bitts for pigeon dinner)",
+      "Total 4 bitts (for asparagus and pigeon dinner)",
+      "Provisions for Joe, Phill: 8 & 12 bitts",
+      "Gave the Hog a bitt (payment for hog's feed/care)",
+      "100 Corn, 4 bitts",
+      "Mr. Her purchased the Roofe he lives in at \u00a3600",
+      "Quard a bitt",
+      "Josh a bitt",
+      "Assenger, a bitt",
+      "Pigeon Year, a bitt",
+      "Total 6 bitt (for Assenger and Pigeon Year, calculation error in original)",
+      "Sent Mr. Cope: 2 Cocoa Nutts, 2 Shaddock, 6 Oranges",
+      "Received: Olives of Hallom, young Melongena, Tomato Plants"
+    ],
+    "weather": null,
+    "punishment": [
+      "Will flogged for last Nights Work"
+    ],
+    "slavery": [
+      "15 Negros upon Gilford S: (15 enslaved people working on Gilford Estate)",
+      "Domple (enslaved person delivering a book)",
+      "Will (enslaved person, flogged)",
+      "gave my Negros Today (Thistlewood provided for his enslaved people)",
+      "Provisions for Joe, Phill: (enslaved people receiving provisions)",
+      "Another Draught to Zombo (enslaved person receiving medicine/drink)",
+      "Wanted to hire Negros, for the Crop (discussion of hiring enslaved labor)",
+      "to Nine Negroes, for the Crop (discussion of hiring enslaved labor)",
+      "Franke (enslaved person delivering notes)",
+      "promised my Negroes to look at their Estate (Thistlewood's enslaved people, implying his ownership and responsibility)",
+      "Cesar (enslaved person delivering goods)",
+      "Quard a bitt & Josh a bitt (payments to or for enslaved people)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11872855.pdf_3"
+  }
+]

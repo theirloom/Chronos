@@ -1,0 +1,89 @@
+[
+  {
+    "transcription_verbatim": "Sunday June 16th: 1776. x For Wine, a bit. x Paid for Diggy 3.\nTo Mr. Nevins, for ye. first half year 10 bits.\n\nPhed: a Note from Mr. Thos: Robertson, with 10/ young\nMountain Cabbage Plants, to set ye. first, Wrote to him\nagain, & Sent the young Ladies Hlower. gave the boy 2 bits.\nMr. Mr. Drysdone Came over, & took a little Blood from Thabe.\n\nIn ye. Evening Mr. Wilson Came home from Town, brought me\n2 Vine Cuttings. Mr. Wilson excused Thist.\n\nTwo Alleys Wanting, out or Hole, I know not.\n\nMonday 19th: x Cugine & Young, Watch Negroes ground.\nCutting of Thist. Thabe laid up, ill, Massa laid up a Home.\nbrought her first, and Diggy of her Home yet.\n\nNegroes, Rinsing in the From.\n\nThis Morning I Planted the 2 Vine Cuttings in Mr. Wilson brought\nagain\u017ft the Neighbours in New Garden, Next ye. Walk.\nx also, Planted Mountain Cabbage Plants, in New garden 10. to\nGarden &c &c.\n\nTo Mr. Mr. Wilson in Cold Garden, set the Hope Vine.",
+    "transcription_normalized": "Sunday, June 16th, 1776. For wine, a bit. Paid for Diggy 3.\nTo Mr. Nevins, for the first half year, 10 bits.\n\nReceived a note from Mr. Thomas Robertson, with 10 shillings worth of young\nMountain Cabbage Plants, to set the first. Wrote to him\nagain, and sent the young ladies a flower. Gave the boy 2 bits.\nMr. Drysdone came over, and took a little blood from Thabe.\n\nIn the evening, Mr. Wilson came home from town, brought me\n2 vine cuttings. Mr. Wilson excused Thistlewood.\n\nTwo alleys wanting, out or hole, I know not.\n\nMonday, June 19th. Cugine and Young, watch Negroes ground.\nThistlewood was unwell/injured. Thabe laid up, ill. Massa (Thistlewood) laid up at home.\nBrought her first, and Diggy is still at her home.\n\nNegroes rinsing in the farm.\n\nThis morning I planted the 2 vine cuttings Mr. Wilson brought\nagainst the neighbors in New Garden, next the walk.\nAlso, planted 10 Mountain Cabbage Plants in New Garden, to\ngarden, etc., etc.\n\nTo Mr. Wilson in Cold Garden, set the Hope Vine.",
+    "people": [
+      {
+        "name": "Diggy",
+        "type": "enslaved_person"
+      },
+      {
+        "name": "Mr. Nevins",
+        "type": "white_person"
+      },
+      {
+        "name": "Mr. Thos: Robertson",
+        "type": "white_person"
+      },
+      {
+        "name": "young Ladies",
+        "type": "unspecified"
+      },
+      {
+        "name": "the boy",
+        "type": "enslaved_person"
+      },
+      {
+        "name": "Mr. Drysdone",
+        "type": "white_person"
+      },
+      {
+        "name": "Thabe",
+        "type": "enslaved_person"
+      },
+      {
+        "name": "Mr. Wilson",
+        "type": "white_person"
+      },
+      {
+        "name": "Thist",
+        "type": "white_owner"
+      },
+      {
+        "name": "Cugine",
+        "type": "enslaved_person"
+      },
+      {
+        "name": "Young",
+        "type": "enslaved_person"
+      },
+      {
+        "name": "Massa",
+        "type": "white_owner"
+      },
+      {
+        "name": "Negroes",
+        "type": "enslaved_people"
+      }
+    ],
+    "geography": [
+      "Town",
+      "New Garden",
+      "the Walk",
+      "Cold Garden",
+      "the From (farm)"
+    ],
+    "economy": [
+      "Payment for Wine: a bit",
+      "Payment for Diggy: 3 [bits/shillings]",
+      "Payment to Mr. Nevins for half year: 10 bits",
+      "Value of Mountain Cabbage Plants: 10 shillings",
+      "Payment to the boy: 2 bits"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Payment for Diggy (possibly purchase or service related to an enslaved person)",
+      "Medical treatment for enslaved person Thabe ('took a little Blood from Thabe')",
+      "Enslaved person Thabe laid up, ill",
+      "Enslaved people Cugine and Young watching 'Negroes ground' (supervising other enslaved people's work)",
+      "Enslaved people 'Rinsing in the From' (performing domestic or agricultural tasks)",
+      "Mention of 'Negroes' as a group performing labor"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_12045832.pdf_35"
+  }
+]

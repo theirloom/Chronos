@@ -1,0 +1,63 @@
+[
+  {
+    "transcription_verbatim": "Sunday Witth. Foir 10.0. It. Intoner, A. Witth. & Witth gave me a Roasting pig for dinner, Dromilled, Banto, omiel, Jago, Calbunna, & Witth Luethe, and Joachie, to go Witth sd. Witth. Laving, got 20. Logwood, about Witthball, mile, Witth to more softe, & to mr. Buich Witth Gibbot. D.M. the Negroes got 2. Mokes In. Laving Joachie & Calbunna rond me, and John up to g",
+    "transcription_normalized": "Sunday With. For 10.0. Item Intoner, A. With. & With gave me a roasting pig for dinner. Dromilled, Banto, Omiel, Jago, Calbunna, & With Luethe, and Joachie, to go. With said With. Laving, got 20. logwood, about Withball, mile. With to more soft, & to Mr. Buich. With Gibbot. D.M. the Negroes got 2. Mokes. In. Laving Joachie & Calbunna around me, and John up to go.",
+    "people": {
+      "enslaved_people": [
+        "Dromilled",
+        "Banto",
+        "Omiel",
+        "Jago",
+        "Calbunna",
+        "Joachie",
+        "John"
+      ],
+      "white_overseers_owners": [
+        "Intoner",
+        "A. Witth.",
+        "Witth",
+        "Witth Luethe",
+        "Witth Laving",
+        "Mr. Buich",
+        "Witth Gibbot"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Witthball"
+    ],
+    "economy": [
+      "Roasting pig for dinner",
+      "20. Logwood",
+      "2. Mokes"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Mention of 'Negroes'",
+      "Enslaved individuals (Dromilled, Banto, Omiel, Jago, Calbunna, Joachie, John) being directed or present."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": [
+      "Sunday"
+    ],
+    "chunk_id": 2,
+    "entry_id": "Diary_11874544.pdf_28"
+  },
+  {
+    "transcription_verbatim": "Witth\nWitth\nWitth\nWitth\nWitth\nWitth\nWitth\nWitth\nWitth\nWitth\nWitth\nWitth\nWitth\nWitth\nWitth\nWitth\nWitth\nWitth\nWitth\nWitth\nWitth\nWitth\nWitth\nWitth\nWitth\nWitth\nWitth\nWitth\nWitth\nWitth\nWitth\nWitth\nWitth\nWitth\nWitth\nWitth\nWitth\nWitth\nWitth\nWitth\nWitth\nWitth\nWitth\nWitth\nWitth\nWitth\nWitth\nWitth\nWitth\nWitth\nWitth\nWitth\nWitth\nWitth\nWitth\nWitth\nWitth\nWitth\nWitth\nWitth\nWitth\nWitth\nWitth\nWitth\nWitth\nWitth\nWitth\nWitth\nWitth\nWitth\nWitth\nWitth\nWitth\nWitth\nWitth\nWitth\nWitth\nWitth\nWitth",
+    "transcription_normalized": "With\nWith\nWith\nWith\nWith\nWith\nWith\nWith\nWith\nWith\nWith\nWith\nWith\nWith\nWith\nWith\nWith\nWith\nWith\nWith\nWith\nWith\nWith\nWith\nWith\nWith\nWith\nWith\nWith\nWith\nWith\nWith\nWith\nWith\nWith\nWith\nWith\nWith\nWith\nWith\nWith\nWith\nWith\nWith\nWith\nWith\nWith\nWith\nWith\nWith\nWith\nWith\nWith\nWith\nWith\nWith\nWith\nWith\nWith\nWith\nWith\nWith\nWith\nWith\nWith\nWith\nWith\nWith\nWith\nWith\nWith\nWith\nWith\nWith\nWith\nWith\nWith\nWith\nWith",
+    "people": null,
+    "geography": null,
+    "economy": null,
+    "weather": null,
+    "punishment": null,
+    "slavery": null,
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 9,
+    "entry_id": "Diary_11874544.pdf_28"
+  }
+]

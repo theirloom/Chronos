@@ -1,0 +1,76 @@
+[
+  {
+    "transcription_verbatim": "Wednesday, December 14: 1785. Continued. X Mr. Old\nLove Died.\nGave a Foot Travellers, refreshment. Says he is a Jordman\n& Newman from North Romford in medlesexhire.\nHe Died in the Back Passage.\n\nX Killed a Stuttle. XX at Night (on Visiting)\nX Henny Small (Joe) was now come out & the Nataral\nWay. He was inocculated twice & Missed.\n\nThursday 15th: X Dick Gone out to mis-stealing again.\n+ Lincoln Shot 3 Whistling Ducks, & a Teal.\n\nNegroes Digging Jakes in New Garden to be acody for\nthe English Vines expected out.\n\nX Henny Yourself, Jimmy, Joe, Old Swats, & Gregory, & Some\nugly Symptoms: Waste to d. Smith, by Grande, due: bn. Rosson.\n\na Lamb Bought. X She for a Wild Duck, 5 bits \u2013 1946 bits.\n\n207\n\nGot a little Drink with me.\n\nSmith Dined with me.\nSaturday 16th. Migroes Coming & Turning up a bout y.\n+ Lincoln that, 2. shillings Duchy & a feal.\nFor yarn, 4 bits; and thread 2 bits.\nSmith dined with me.\nSaturday 17th. Gave the Migroes today\n+ Lincoln that a Whistling Duch & a feal. + Stole lincoln\nthat Himes Comes last Night & the Night before, & only brought\n3 Whistling Duchy & 2 feal. which Cant believe to be all.\nSent Mr. Westleys Jenny, by Sophy, a large piece of honey\nfor children in that shall goe. In the turning filled a fat leather.\nTo Dougs Moria for a narrow, 14 bits.\nMiss Westlye Baguard Sent me Some Irish Potatoes, by Westly.\nTo Mr. Dr. Smith Called, also Mr. Grydone. X Do: forny young Come.\nJenny young brought me Some Nails & locked hog.\n208",
+    "transcription_normalized": "Wednesday, December 14: 1785. Continued. Mr. Old Love died.\nGave a foot traveller refreshment. He says he is a Journeyman\nand Newman from North Romford in Middlesex.\nHe died in the Back Passage.\n\nKilled a Stuttle (a type of bird or small animal). At night (on visiting)\nHenny Small (Joe) was now born in the natural way. He (the child) was inoculated twice and missed (the inoculation did not take).\n\nThursday 15th: Dick has gone out to mis-stealing again.\nLincoln shot 3 whistling ducks and a teal.\n\nNegroes digging jakes (privies/latrines) in New Garden to be ready for\nthe English vines expected.\n\nHenny Yourself, Jimmy, Joe, Old Swats, and Gregory, showed some\nugly symptoms: Waste (debt) to Dr. Smith, by Grande, due: Benjamin Rosson.\n\nA lamb bought. She (perhaps a specific transaction or person) for a wild duck, 5 bits \u2013 1946 bits (running total or calculation).\n\nGot a little drink with me.\n\nSmith dined with me.\nSaturday 16th. Negroes coming and turning up about (the land).\nLincoln (brought) 2 shillings worth of ducks and a teal.\nFor yarn, 4 bits; and thread 2 bits.\nSmith dined with me.\nSaturday 17th. Gave the Negroes today.\nLincoln (reports) that Himes came last night and the night before, and only brought\n3 whistling ducks and 2 teal, which (I) cannot believe to be all.\nSent Mr. Westley's Jenny, by Sophy, a large piece of honey\nfor children that shall go. In the turning (of the land), filled a fat leather (bag/bottle).\nTo Doug's Moria for a narrow (item), 14 bits.\nMiss Westlye Baguard sent me some Irish potatoes, by Westly.\nMr. Dr. Smith called, also Mr. Grydone. Mr. Forny Young came.\nJenny Young brought me some nails and a locked hog (a hog that was secured, or a specific cut of pork).\n",
+    "people": {
+      "enslaved_people": [
+        "Henny Small (Joe)",
+        "Henny Small's child",
+        "Dick",
+        "Lincoln",
+        "Henny Yourself",
+        "Jimmy",
+        "Joe",
+        "Old Swats",
+        "Gregory",
+        "Himes",
+        "Mr. Westleys Jenny",
+        "Sophy",
+        "Dougs Moria",
+        "Jenny young"
+      ],
+      "white_overseers_owners_acquaintances": [
+        "Mr. Old Love",
+        "Jordman",
+        "Newman",
+        "d. Smith (Dr. Smith)",
+        "Grande",
+        "bn. Rosson (Benjamin Rosson)",
+        "Smith",
+        "Mr. Westley",
+        "Miss Westlye Baguard",
+        "Westly",
+        "Mr. Grydone",
+        "Do: forny young (Mr. Forny Young)"
+      ],
+      "family": null
+    },
+    "geography": [
+      "North Romford",
+      "medlesexhire (Middlesex)",
+      "Back Passage",
+      "New Garden"
+    ],
+    "economy": [
+      "Debt: Waste to d. Smith, by Grande, due: bn. Rosson.",
+      "A Lamb Bought.",
+      "Transaction: She for a Wild Duck, 5 bits \u2013 1946 bits.",
+      "Lincoln (brought) 2. shillings Duchy & a feal.",
+      "For yarn, 4 bits.",
+      "For thread, 2 bits.",
+      "Payment: To Dougs Moria for a narrow, 14 bits.",
+      "Items received: Some Irish Potatoes.",
+      "Items received: Some Nails & locked hog."
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Enslaved people ('Negroes') digging jakes (latrines) in New Garden.",
+      "Dick, an enslaved person, gone out to 'mis-stealing again'.",
+      "Birth of an enslaved child to Henny Small (Joe).",
+      "Enslaved people ('Migroes') coming & turning up land.",
+      "Lincoln, an enslaved person, shot ducks and a teal for Thistlewood.",
+      "Himes, an enslaved person, suspected of underreporting game brought in ('Cant believe to be all').",
+      "Mr. Westley's enslaved woman, Jenny, sent by Sophy, another enslaved woman, with honey.",
+      "Doug's enslaved woman, Moria, received 14 bits for an item.",
+      "Jenny young, an enslaved woman, brought nails and a hog."
+    ],
+    "sex_and_sexuality": [
+      "Birth of a child: Henny Small (Joe) was now come out & the Nataral Way."
+    ],
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_12045831.pdf_70"
+  }
+]

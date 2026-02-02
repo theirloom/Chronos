@@ -1,0 +1,48 @@
+[
+  {
+    "transcription_verbatim": "Finishe'd of ye. Finis att: ye. Prices by Moon\n1114\nW: Pitt Tembo, and Cudjoe, to att yt. Quick Silver there\nthey begun by ye. Morfs Side, in ye. Coffee Tree Price\nPM. Respond.d ye. Time toward, Fatt Soisonne\nOther Carrying Forth into ye. Cattle Penne\nye. Knock'd out Sugar, fills 4 Pieces\n* Bought Some Middle Siz'd Potts of Sugar, found them\nabt: 100 Pound Weight, and their Potts above 20 D:\nyt. there may be 76 or 78 Pound, of Sugar in each\nNow allowing us to make 30 BBt: at 16 each: No. of Potts\nmust Weigh 76 or 77 Pound Weight one\nwith another (exclusive of ye. Potts) or we Shoul'd reach yt.\nQuantity, but Some of our Potts we Very large\nI Weigh ye. one thing.\nThe Cattle Carryed out 10 Loads of Dung\n\n115-",
+    "transcription_normalized": "Finished off the Finis at the prices by moon.\n1114\nW. Pitt, Tembo, and Cudjoe, to attend that quicksilver there.\nThey began by the Morass Side, in the Coffee Tree Piece.\nPM. Responded the time toward, Fat Season.\nOthers carrying forth into the Cattle Pen.\nThe knocked-out sugar fills 4 pieces.\nBought some middle-sized pots of sugar, found them about 100 pounds weight, and their pots above 20 [pence/shillings].\nThat there may be 76 or 78 pounds of sugar in each.\nNow allowing us to make 30 barrels at 16 each: the number of pots must weigh 76 or 77 pounds weight one with another (exclusive of the pots) or we should reach that quantity, but some of our pots were very large.\nI weigh the one thing.\nThe cattle carried out 10 loads of dung.\n115-",
+    "people": [
+      {
+        "name": "W. Pitt",
+        "role": "white overseer/owner"
+      },
+      {
+        "name": "Tembo",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Cudjoe",
+        "role": "enslaved person"
+      }
+    ],
+    "geography": [
+      "Morass Side",
+      "Coffee Tree Piece",
+      "Cattle Pen"
+    ],
+    "economy": [
+      "Prices by Moon (pricing reference)",
+      "Bought Some Middle Siz'd Potts of Sugar (purchase)",
+      "abt: 100 Pound Weight (weight of sugar pots)",
+      "their Potts above 20 D: (cost/value of pots, 'D' likely pence or shillings)",
+      "76 or 78 Pound, of Sugar in each (sugar weight per pot)",
+      "30 BBt: at 16 each (sugar production target/calculation, 'BBt' likely barrels)",
+      "76 or 77 Pound Weight (target weight for sugar in pots)",
+      "10 Loads of Dung (agricultural output)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Enslaved individuals Tembo and Cudjoe are assigned tasks.",
+      "Enslaved labor is involved in attending to 'Quick Silver' and working in the 'Morass Side' and 'Coffee Tree Piece'.",
+      "Enslaved labor is involved in carrying goods to the 'Cattle Pen'.",
+      "The text details aspects of sugar production ('Knock'd out Sugar', 'Potts of Sugar', 'make 30 BBt:') which relied heavily on enslaved labor."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11871644.pdf_38"
+  }
+]

@@ -1,0 +1,41 @@
+[
+  {
+    "transcription_verbatim": "Yue & Foll\n241\non the boch Side\nA. Old\nJo\nCong Fill\nJorgwood\nLib 8:\n(St: Catherine\nSunday 18th September 1794. Continued +:d Negroas as yesterday.\n+: T: That 3 grey Colourt at twice in ye Fildt Free & Morphs.\n* on Thursday had lech, Sore throat, &c: fit Night (on this\n+ Int m: Richard nangiford a few Kidney Stone for Sud, & 8 Madfish.\nX\nhear m: C: Ivey is very ill of Sore Eyes, for D.M.J. &c:\n(at off hoges too\nAbout 3 O.M. it Thundered in 3 Oplour at once Several times.\nS.B: South, and West.\n+ m: ye Evening baught at ye Styx, got 10 Torpons = 29.\n* Sunday 19: This Morning Some Teal in gt: Pond, the first\nI have Seen this Season.\n+ A.M. Hasted the Fufford Juice with Corn.\nWasting Corn in ye Haradutt Free Juice. Make min as usual.\n242",
+    "transcription_normalized": "Page header/index entry: Yue & Foll. Page 241. Marginal note: on the back side. Marginal notes/index entries: A. Old Jo, Cong Fill, Jorgwood, Liber 8. (St. Catherine Parish). Sunday, 18th September 1794. Continued the Negroes as yesterday. Processed three grey-coloured [items/animals] twice in the fields named Free and Morphs. On Thursday, I had an ache, sore throat, etc.; a fitful night (on this day). I entertained Mr. Richard Mangiford; [he had] a few kidney stones for supper, and 8 madfish. Heard Mr. C. Ivey is very ill of sore eyes, for D.M.J. etc. (Also noted: at off-hogs too). About 3 P.M. it thundered in three peals at once several times. Squalls from the South and West. In the evening, bought at the Styx; got 10 tarpons for 29 [currency units]. Sunday, 19th: This morning, some teal in the great pond, the first I have seen this season. In the morning, processed the Fufford Juice with corn. Using corn in the Haradutt Free juice. Made rum as usual. Page 242.",
+    "people": [
+      "A. Old Jo (possibly enslaved person or local worker)",
+      "Richard Mangiford (white individual)",
+      "C. Ivey (white individual)",
+      "Negroes (enslaved people, collective)"
+    ],
+    "geography": [
+      "St. Catherine (Parish)",
+      "Cong Fill (field)",
+      "Jorgwood (place/estate)",
+      "Free (field)",
+      "Morphs (field)",
+      "Styx (location, possibly estate or river)",
+      "Great Pond (specific pond)",
+      "Haradutt Free (area/field)"
+    ],
+    "economy": [
+      "Bought 10 tarpons for 29 [currency units] at the Styx",
+      "Using corn (for processing/feeding)",
+      "Made rum as usual"
+    ],
+    "weather": [
+      "Thundered in three peals at once several times (around 3 P.M.)",
+      "Squalls from the South and West"
+    ],
+    "punishment": null,
+    "slavery": [
+      "Continued the Negroes as yesterday (daily management of enslaved labor)",
+      "A. Old Jo (possibly enslaved person)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11998629.pdf_81"
+  }
+]

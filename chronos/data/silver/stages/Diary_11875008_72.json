@@ -1,0 +1,71 @@
+[
+  {
+    "transcription_verbatim": "Osturn 16 & 36. Osturn 36 & 60\nyears of age. years of age.\n\nWhittell, Ashford.\nFred: People\nof Ashford.\nNow 32. Inn A 13 Inn 3\nKomm G. Komm A.\n\nXm. Hayward 20. Whittell. Fine People of Choor, after this thatt.\nBrown Hayward, Osturn 16 & 36.\nNow 54. Inn A4. Inn 2\nKomm A of dd, Osturn 16 & 36. Komm 3/5, Osturn 36 & 60. Fred: Whittell.\n\nMr. Cope is got Down from Town, & attended D. Jiffrey.\nI rode home to Dinner.\n\n*Paid Mr. Fielding Jones, for the 100 Futt of 5 Inch ty\nI had from him. \u00a323. had his Note.\n\nEmploy frequently the Such Loud Seats, that live near him.\nI Plain & Loud to my house & Cookroom, Osturn 130 & 140 yard.\nfrom his hutt.\n\nX Attended Mr. Phil: Gother, honai: bringments, also Sent him Some Dry\nLime Cester, & Ring-worm buffe & Seed.\n214\n\nSunday December 30th 1711. & For Times 2 bits.\nR.M. Rode to Savonna in Mrn. Served Mr. Hayward, Mr. & return'd.\nAt Noon, bathed, 900 the Standing Time & Jane Rela\nreturned before.\nMonday 31st & Cadine & Yongey Watchman. Drink shilling.\n\n+ Higives making Mortar &c.\nAbout half Post 7 A.M. Mr. Turner Come: & 3 Negroes with\nhim between 8 & 9 A.M. Mr. Landon Come: & 2 Negroes with\nhim. About half Post 11 A.M. having Searched for the\nFoundation, laid the R.E. Come: Stone of the Rethouse.\n* My mistake, laid out its breadth higher up then intended, but it's no signification.\n* Put up a bed in the Post upon the hill Mr. Turner\nApt in it. Mr. Sondas Went into the Savonna\n+ Lincoln Shot a Brittle Hilged Duck.\n+ Aurat Star 65 = 2145 Corat in all.\n215",
+    "transcription_normalized": "Osturn, 16 and 36 years of age. Osturn, 36 and 60 years of age.\n\nWhittell, Ashford. Fred: People of Ashford. Now 32. Inn A 13 Inn 3 Komm G. Komm A.\n\nXm. Hayward 20. Whittell. Fine People of Choor, after this that.\nBrown Hayward, Osturn 16 and 36. Now 54. Inn A4. Inn 2 Komm A of dd, Osturn 16 and 36. Komm 3/5, Osturn 36 and 60. Fred: Whittell.\n\nMr. Cope has come down from Town, and attended Dr. Jiffrey.\nI rode home to dinner.\n\nPaid Mr. Fielding Jones for the 100 feet of 5-inch timber I had from him. \u00a323. Had his note.\n\nFrequently employ the such [unclear, possibly 'local residents' or 'laborers'] that live near him.\nI [unclear, possibly 'cleared' or 'leveled'] a path to my house and cookroom, Osturn 130 and 140 yards from his hut.\n\nAttended Mr. Philip Gother, [unclear, possibly 'on his engagements' or 'on his business'], also sent him some dry lime cistern, and ring-worm [unclear, possibly 'balm' or 'stuff'] and seed.\n\nSunday, December 30th, 1711. And for times, 2 bits.\nR.M. Rode to Savanna in the morning. Served Mr. Hayward, Mr. [unclear] and returned.\nAt noon, bathed. 900 [unclear, possibly a time or a count] the standing time, and Jane Rela returned before.\nMonday, 31st. Cadine and Yongey, watchman. Drink shilling.\n\nHigives making mortar, etc.\nAbout half past 7 A.M., Mr. Turner came with 3 Negroes. Between 8 and 9 A.M., Mr. Landon came with 2 Negroes.\nAbout half past 11 A.M., having searched for the foundation, laid the [unclear, possibly 'Right East Corner'] Stone of the Rethouse.\nMy mistake, laid out its breadth higher up than intended, but it's of no significance.\nPut up a bed in the post upon the hill. Mr. Turner [unclear, possibly 'slept' or 'appointed'] in it. Mr. Sondas went into the Savanna.\nLincoln shot a brittle-winged duck.\nAurat Star 65 = 2145 carats in all.",
+    "people": {
+      "enslaved_people": [
+        "Osturn",
+        "Cadine",
+        "Yongey (Watchman)",
+        "Higives",
+        "Jane Rela",
+        "Lincoln",
+        "3 Negroes",
+        "2 Negroes",
+        "People of Ashford",
+        "People of Choor"
+      ],
+      "white_overseers_owners": [
+        "Whittell",
+        "Fred",
+        "Hayward",
+        "Brown Hayward",
+        "Mr. Cope",
+        "D. Jiffrey",
+        "Mr. Fielding Jones",
+        "Mr. Phil: Gother",
+        "Mr. Turner",
+        "Mr. Landon",
+        "Mr. Sondas"
+      ],
+      "family": null,
+      "thistlewood": "I"
+    },
+    "geography": [
+      "Ashford",
+      "Choor",
+      "Town",
+      "my house",
+      "Cookroom",
+      "his hutt",
+      "Savonna (Savanna-la-Mar)",
+      "Rethouse",
+      "Post upon the hill"
+    ],
+    "economy": [
+      "Payment of \u00a323 for 100 feet of 5-inch timber to Mr. Fielding Jones",
+      "Note (receipt) from Mr. Fielding Jones",
+      "2 bits (currency)",
+      "Drink shilling (expense/payment)",
+      "Aurat Star 65 = 2145 Corat in all (record of precious item/value)",
+      "Sending Dry Lime Cester, & Ring-worm buffe & Seed to Mr. Phil: Gother"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Mentions of enslaved individuals with ages (Osturn 16, 36, 60)",
+      "References to groups of enslaved people ('People of Ashford', 'People of Choor', '3 Negroes', '2 Negroes')",
+      "Specific enslaved individuals performing labor (Yongey as Watchman, Higives making Mortar)",
+      "Enslaved people accompanying white individuals for work ('3 Negroes with him', '2 Negroes with him')",
+      "Mention of 'his hutt', likely an enslaved person's dwelling",
+      "Record-keeping codes (Inn A, Komm A, etc.) often associated with enslaved people in Thistlewood's diaries"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": [
+      "Sunday December 30th 1711"
+    ],
+    "chunk_id": 0,
+    "entry_id": "Diary_11875008.pdf_72"
+  }
+]

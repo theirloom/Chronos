@@ -1,0 +1,93 @@
+[
+  {
+    "transcription_verbatim": "MONSON\n31/27\n\nJanuary 1st. 1776.\n\nIn Milled Dollors. - - - \u00a3 100:0:0\nIn D: & half D: - - - 6:15:0\nReady Money In 2 bill & 2 bill Dines - - - 17:0:0\nIn 20 Young Milled Dines - - - 11:0:0\nIn 5 Young D: & D: Dines - - - 3:15:10\nIn Ceder - - - 1:10:0\n- - - \u00a3 140:0:10\n\nNegroes. 1 London. 2 Dick. 3 Slon. 4 Odia. 5 Cefar. 6 Shoy. 7 Jimmy.\n8 Joe. 9 Seboy. 10 Franke. 11 Phobe. 12 Mona. 13 Honny.\n14 Mistilla. 15 Silly. 16 Diggy. 17 Honny. 18 Jimmy. 19 Alba.\n20 Jefs. 21 Damsel. 22 May. 23 Lucy. 24 Wicht. 25 Silly. 26 Jenny.\n27. Tony. 28 Lushey.\n\nHorses 2 light. Mockey & Seine. Ceder 5 Hot wine in all 4/3 d.\n\nHound Cattle. 22 Ceder 5 Hot wine, in all 27/3 d.\n\nMay 30. 8 light. Town 2 The Combs 25. Mary 2. The Combs 2. Beddas 9 = 30 m\n\nHogs. H.",
+    "transcription_normalized": "MONSON\n31/27\n\nJanuary 1st, 1776.\n\nIn Milled Dollars. - - - \u00a3 100:0:0\nIn Dollars & half Dollars - - - 6:15:0\nReady Money In 2 bills & 2 bill Dimes - - - 17:0:0\nIn 20 Young Milled Dimes - - - 11:0:0\nIn 5 Young Dollars & Dimes - - - 3:15:10\nIn Cedar - - - 1:10:0\n- - - \u00a3 140:0:10\n\nNegroes. 1 London. 2 Dick. 3 Slon. 4 Odia. 5 Caesar. 6 Shoy. 7 Jimmy.\n8 Joe. 9 Seboy. 10 Frank. 11 Phoebe. 12 Mona. 13 Honey.\n14 Mistilla. 15 Silly. 16 Diggy. 17 Honey. 18 Jimmy. 19 Alba.\n20 Jess. 21 Damsel. 22 May. 23 Lucy. 24 Witch. 25 Silly. 26 Jenny.\n27. Tony. 28 Lushey.\n\nHorses 2 light. Mockey & Seine. Cedar 5. Hot wine, in all 4 shillings 3 pence.\n\nHound Cattle. 22. Cedar 5. Hot wine, in all 27 shillings 3 pence.\n\nMay 30. 8 light. Town 2. The Combs 25. Mary 2. The Combs 2. Beddas 9 = 30 minutes.\n\nHogs. H.",
+    "people": {
+      "enslaved_people": [
+        "London",
+        "Dick",
+        "Slon",
+        "Odia",
+        "Cefar",
+        "Shoy",
+        "Jimmy",
+        "Joe",
+        "Seboy",
+        "Franke",
+        "Phobe",
+        "Mona",
+        "Honny",
+        "Mistilla",
+        "Silly",
+        "Diggy",
+        "Honny",
+        "Jimmy",
+        "Alba",
+        "Jefs",
+        "Damsel",
+        "May",
+        "Lucy",
+        "Wicht",
+        "Silly",
+        "Jenny",
+        "Tony",
+        "Lushey"
+      ],
+      "white_overseers_owners": null,
+      "family": null
+    },
+    "geography": [
+      "MONSON",
+      "Town",
+      "The Combs",
+      "Mary",
+      "Beddas"
+    ],
+    "economy": {
+      "currency_on_hand": {
+        "Milled Dollors": "\u00a3 100:0:0",
+        "D: & half D:": "\u00a3 6:15:0",
+        "Ready Money In 2 bill & 2 bill Dines": "\u00a3 17:0:0",
+        "20 Young Milled Dines": "\u00a3 11:0:0",
+        "5 Young D: & D: Dines": "\u00a3 3:15:10",
+        "Ceder": "\u00a3 1:10:0",
+        "total": "\u00a3 140:0:10"
+      },
+      "assets": {
+        "Negroes": 28,
+        "Horses": {
+          "count": 2,
+          "names": [
+            "Mockey",
+            "Seine"
+          ]
+        },
+        "Hound Cattle": {
+          "count": 22
+        },
+        "Hogs": "H."
+      },
+      "transactions_or_valuations": [
+        {
+          "item": "Horses (Mockey & Seine)",
+          "details": "Ceder 5 Hot wine",
+          "cost_or_value": "4/3 d."
+        },
+        {
+          "item": "Hound Cattle",
+          "details": "Ceder 5 Hot wine",
+          "cost_or_value": "27/3 d."
+        }
+      ],
+      "tally_record_may_30": "8 light. Town 2 The Combs 25. Mary 2. The Combs 2. Beddas 9 = 30 m"
+    },
+    "weather": null,
+    "punishment": null,
+    "slavery": "Record of 28 enslaved individuals listed by name as property.",
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11872839.pdf_1"
+  }
+]

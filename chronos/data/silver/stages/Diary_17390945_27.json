@@ -1,0 +1,68 @@
+[
+  {
+    "transcription_verbatim": "Monday May 16th 1768. X or ground fort Howell of Jurninge.\nS.M. Wrote to mr: Stout Sander and mr: Th: Limetter and au:\nSome Flour, Copper, But only one that Mentioned my Friend J. Silk.\nTuesday 17th X or on business on before India Soroh Come here to the\ntime: I gave her a little of Rum.\nX or I found a bill. For Que 3 bills.\n\nHad: by Cyren, and Neptune, in Egypt fort: a flower Handle of\nMonosada Sugar, Weighing 290 lb. 11. a\nAnd a Cork of thing Droop from, 25 gold: 9ths at 2/9.",
+    "transcription_normalized": "Monday, May 16th, 1768. On ground for Howell's journeying.\nSame Morning. Wrote to Mr. Stout Sander and Mr. Th. Limetter and also:\nSome Flour, Copper, but only one that mentioned my friend J. Silk.\nTuesday, 17th. On business before India Soroh came here at the\ntime: I gave her a little of Rum.\nI found a bill. For three bills.\n\nHad: by Cyren and Neptune, in Egypt fort: a barrel of fine Muscovado Sugar, weighing 290 pounds, 11 ounces.\nAnd a cask of things dropped from, 25 gold ninths at 2 shillings 9 pence.",
+    "people": {
+      "enslaved_people": [
+        "India Soroh",
+        "Cyren",
+        "Neptune"
+      ],
+      "white_overseers_owners": [
+        "Howell",
+        "Mr. Stout Sander",
+        "Mr. Th. Limetter",
+        "J. Silk"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Fort Howell",
+      "Egypt fort"
+    ],
+    "economy": {
+      "goods": [
+        "Flour",
+        "Copper",
+        "Muscovado Sugar",
+        "Rum",
+        "things dropped from (miscellaneous goods)"
+      ],
+      "prices_and_values": [
+        "25 gold ninths at 2 shillings 9 pence"
+      ],
+      "transactions": [
+        "Found a bill",
+        "Received a barrel of Muscovado Sugar",
+        "Received a cask of miscellaneous goods"
+      ],
+      "debts_and_wagers": null
+    },
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "India Soroh, an enslaved person, received rum.",
+      "Cyren and Neptune, enslaved people, were involved in handling goods (Muscovado Sugar, miscellaneous items)."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_17390945.pdf_27"
+  },
+  {
+    "transcription_verbatim": "",
+    "transcription_normalized": "",
+    "people": [],
+    "geography": [],
+    "economy": [],
+    "weather": [],
+    "punishment": [],
+    "slavery": [],
+    "sex_and_sexuality": [],
+    "family_matters": [],
+    "religion": [],
+    "chunk_id": 2,
+    "entry_id": "Diary_17390945.pdf_27"
+  }
+]

@@ -1,0 +1,66 @@
+[
+  {
+    "transcription_verbatim": "Sent m. Annatt Some Shrimps by the hop. (killed y. hog Catchd yesterday.\n23 of m. Says M. at Work.\n* to Night I'm Phil:\nWednesday 12th. Lincoln Do: & Maria a Wiffort from James Richardson Esqr.\nFloyd Lincoln Will for going last Night & Setting old Candle\nabout his hoggs &c.\nSent m. Unknown Some Muffins, and Cut & Shaving by Jimmy.\nRode to Savanna la Mor, Din'd at m. Dobson's, or Didaho.\nIn Hayward and m. Ja: Saunders.\n\n21 of m. Says M. at Work. Jaba & Amelia Smith.\n* Near Miss Comming from is Moved to Back River, Missie\non office in the Army of a very So So, Character, the worst\nSavanna la Mor Some 8 or 10 years ago; but is the Misson\nwho took Miss Meade for the Ignorote, at Sheffield.\nRecd of Mr. James Tomlinson \u00a3 10 in full for the goods.\nRecd of Mr. John Tomlinson my test: \u00a3 D: 13:1 in full, had a\nRecd of Mr. Drummond on Macworth \u00a3 2:1:10\u00bd in full I had his Acct.\n\n80",
+    "transcription_normalized": "Sent Mr. Annatt some shrimps by the hog. (Killed the hog caught yesterday.\n23 of Mr. Says M. at work.\n* Tonight I'm Phil:\nWednesday 12th. Lincoln ditto & Maria a warrant from James Richardson Esquire.\nFloyd Lincoln will for going last night & setting old Candle\nabout his hogs etc.\nSent Mr. Unknown some muffins, and cut & shaving by Jimmy.\nRode to Savanna-la-Mar, dined at Mr. Dobson's, or Didaho.\nIn Hayward and Mr. James Saunders.\n\n21 of Mr. Says M. at work. Jaba & Amelia Smith.\n* Near Miss Comming from is moved to Back River, Missie\non office in the Army of a very so-so character, the worst\nSavanna-la-Mar some 8 or 10 years ago; but is the person\nwho took Miss Meade for the Ignorote, at Sheffield.\nReceived of Mr. James Tomlinson \u00a310 in full for the goods.\nReceived of Mr. John Tomlinson my account \u00a313:1 in full, had a\nReceived of Mr. Drummond on Macworth \u00a32:1:10\u00bd in full I had his account.\n\n80",
+    "people": {
+      "enslaved_people": [
+        "Phil",
+        "Lincoln",
+        "Maria",
+        "Floyd",
+        "Candle",
+        "Jimmy",
+        "Jaba",
+        "Amelia Smith"
+      ],
+      "white_overseers_owners": [
+        "Mr. Annatt",
+        "James Richardson Esqr.",
+        "Mr. Unknown",
+        "Mr. Dobson",
+        "Hayward",
+        "Mr. Ja: Saunders",
+        "Miss Comming",
+        "Missie",
+        "Miss Meade",
+        "Mr. James Tomlinson",
+        "Mr. John Tomlinson",
+        "Mr. Drummond",
+        "Macworth"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Savanna la Mor",
+      "Didaho",
+      "Back River",
+      "Sheffield"
+    ],
+    "economy": [
+      "Shrimps (goods)",
+      "Muffins (goods)",
+      "Cut & Shaving (service)",
+      "\u00a3 10 (payment received for goods)",
+      "\u00a3 D: 13:1 (payment received, likely \u00a313 and 1 shilling)",
+      "\u00a3 2:1:10\u00bd (payment received, \u00a32, 1 shilling, 10.5 pence)",
+      "Acct. (account)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Implied work by enslaved people (killing hog caught yesterday).",
+      "Enslaved people working (23 of Mr. Says M. at Work, 21 of Mr. Says M. at Work, Jaba & Amelia Smith).",
+      "Lincoln and Maria, likely enslaved, mentioned in context of a 'Wiffort' (warrant) from James Richardson Esqr., possibly related to their legal status or transfer.",
+      "Actions of enslaved people (Floyd Lincoln Will for going last Night & Setting old Candle about his hoggs &c.), noted by Thistlewood, potentially problematic or requiring discipline.",
+      "Jimmy, an enslaved person, performing a task (delivering muffins, cut & shaving).",
+      "The term 'Ignorote' used in reference to Miss Meade, possibly a derogatory term for an enslaved person or a person of low status, indicating social hierarchy."
+    ],
+    "sex_and_sexuality": [
+      "Implied sexual encounter with an enslaved person: '* to Night I'm Phil:'"
+    ],
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11872335.pdf_28"
+  }
+]

@@ -1,0 +1,87 @@
+[
+  {
+    "transcription_verbatim": "Sunday, January 4th. 1797. X. Cha. D. Lincolin & D. Ingram. D:\n2 Harde getting Westst grofs for Mr. Smiths horses.\n+ About \u00bd past 4 O'Clock This Morning Set out for Salts Spring\nState in Hanover. (rode Thro\u2019 Caberetta, and Albany States, &c\ngot to the Welly Severn about \u00bd 6 O\u2019Clock. I Paid for Tea 2 bille\nond Jimmy\u2019s Cualeffort a bitt \u2013 When just Went & before went\nthe Couper of Rundalls Hoy, who informed us that Wm: Miller\nWas gone to the New Hope, So we returned, and rode Thro\u2019 the\nMint Estate, Mont Eagle, ond Came Savanna States. gave one\nof the Mint Negroes a bitt for Showing us the Good\ngot to the Retrieve about Noon, Paid bitt Mr. Westmoreland\nMr. Scott, or Did Mr. Michael Guy also.\nD.11. Rode to the New Hope, Where found Miller and one Mr:\nogilbye. After talking over Matters With Mr. Miller, rode home.\nX Paid for Lima Beans, 5 bille, and Peas, 7 bille. \u2013 12 bille.\n\nWednesday 5th. X. Cha. D: X Negroes all as before.\nSent Mr: Coxe my Holt grofs without of Hus, has not being folt also\nA Forbidden fruit. 13 Sweet Limes. Lima Beans, Flowers, &c. I have tried\n(Such to have tried\nbut Mr. Smith\nappointed me.",
+    "transcription_normalized": "Sunday, January 4th, 1797. [Cross mark] [Charge] [Debit] Lincolin and [Debit] Ingram. [Debit]:\nTwo [people] working hard getting West's grass for Mr. Smith's horses.\nAbout half past 4 o'clock this morning, set out for Salt Spring\nEstate in Hanover. (rode through Cabaritta, and Albany Estates, etc.)\ngot to the Valley Severn about half past 6 o'clock. I paid for tea, 2 bills.\nand Jimmy's Cualeffort a bit. \u2013 When just went and before went\nthe Cooper of Rundall's Hoy, who informed us that William Miller\nwas gone to New Hope. So we returned, and rode through the\nMint Estate, Mount Eagle, and Cane Savanna Estates. gave one\nof the Mint Negroes a bit for showing us the way.\ngot to The Retrieve about noon. Paid a bit to Mr. Westmoreland,\nMr. Scott, and Mr. Michael Guy also.\nDebit 11. Rode to New Hope, where found Miller and one Mr.\nOgilby. After talking over matters with Mr. Miller, rode home.\n[Cross mark] Paid for Lima Beans, 5 bills, and Peas, 7 bills. \u2013 Total 12 bills.\n\nWednesday 5th. [Cross mark] [Charge] [Debit]: [Cross mark] Negroes all as before.\nSent Mr. Coxe my Holt's grass without husks, has not been sold also.\nA Forbidden fruit. 13 Sweet Limes. Lima Beans, Flowers, etc. I have tried\n(Such to have tried)\nbut Mr. Smith\nappointed me.",
+    "people": {
+      "enslaved_people": [
+        "Jimmy",
+        "Mint Negroes",
+        "Negroes"
+      ],
+      "white_overseers_owners": [
+        "Lincolin",
+        "Ingram",
+        "Mr. Smith",
+        "Couper (Cooper)",
+        "Wm: Miller (William Miller)",
+        "Mr. Westmoreland",
+        "Mr. Scott",
+        "Mr. Michael Guy",
+        "Mr. Ogilby",
+        "Mr. Coxe"
+      ],
+      "family": []
+    },
+    "geography": [
+      "Salts Spring (Salt Spring)",
+      "Hanover",
+      "Caberetta (Cabaritta) Estate",
+      "Albany States (Albany Estate)",
+      "Welly Severn (Valley Severn)",
+      "Rundalls Hoy (Rundall's Hoy)",
+      "New Hope",
+      "Mint Estate",
+      "Mont Eagle (Mount Eagle)",
+      "Came Savanna States (Cane Savanna Estates)",
+      "The Retrieve"
+    ],
+    "economy": {
+      "transactions": [
+        "Paid for Tea 2 bille",
+        "Paid Jimmy a bitt",
+        "Paid Mint Negroes a bitt",
+        "Paid bitt Mr. Westmoreland",
+        "Paid for Lima Beans, 5 bille",
+        "Paid for Peas, 7 bille (Total 12 bille)"
+      ],
+      "prices": {
+        "Tea": "2 bille",
+        "Lima Beans": "5 bille",
+        "Peas": "7 bille"
+      },
+      "debts": [
+        "D. Lincolin",
+        "D. Ingram",
+        "D:",
+        "D.11."
+      ],
+      "goods_mentioned": [
+        "Westst grofs (West's grass)",
+        "Tea",
+        "Jimmy\u2019s Cualeffort (unclear item/service)",
+        "Lima Beans",
+        "Peas",
+        "Holt grofs (Holt's grass)",
+        "Forbidden fruit",
+        "Sweet Limes",
+        "Flowers"
+      ],
+      "wagers": null,
+      "other_notes": [
+        "Holt grofs without of Hus, has not being folt also (not sold)"
+      ]
+    },
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Implied labor of enslaved people: '2 Harde getting Westst grofs for Mr. Smiths horses.'",
+      "Payment to enslaved people for services: 'Jimmy\u2019s Cualeffort a bitt', 'Mint Negroes a bitt for Showing us the Good'",
+      "General note on enslaved people's status/work: 'Negroes all as before.'"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11872823.pdf_3"
+  }
+]

@@ -1,0 +1,77 @@
+[
+  {
+    "transcription_verbatim": "Sunday, July 30. 1775 X Rec: a Note from Mr. In:\nSerrod my Piggs, 24 bitth. X for 100 Corn, 2 bitth.\nJohn over at D: Penn, gave him a Pr. of New Shoes.\n\nTo Mr. Wm: Blake abated me 5/ from the \u00a35 for the Land of\nMr. Which I Paid him for a good while ago, or he Says he did.\nRec: for \u00a34:15: Costh.\nTo Joseph Underwood for a Bottle of Anchovies, 5 bitth.\nRec: for Fish, 2 bitth. 1051. bitth.\n\nCont Jenny Young Mockey hope to Paradise.\nThen twoe Dropd a Year, a he & a She.\n\nMonday 31: X Lincola Fishing. X Pompey, Harry, & Maria Come.\n+\nNegroes at Home, hoeing over old Garden. X Took Swarm of Bees Mr. Ash.\nFor Vinegar a bitth. & a Bottle of Vinegar, 2 bitth. X Padakefont Dropd.\n\nRec: for Asparagus, 4 bitth. Sidney Brown, 2 D: and Indian Sale 2 D:= 1059.\nA.M. Rode to Savanna la Mar, returned home to Dinner.\n\nRec: a Letter from Mr. Wm: Horaby, returned on Answer and Sent\nhim 6 Forbidden Fruit, and allsofted off the Paddock. X Mr. Whittington Mr.\n1119",
+    "transcription_normalized": "Sunday, July 30, 1775. Received a note from Mr. Innes Serrod regarding my pigs, 24 bits. Also for 100 corn, 2 bits. John, who is over at D. Penn, I gave him a pair of new shoes.\n\nTo Mr. William Blake, he abated me 5 shillings from the 5 pounds for the land of Mr. Which, which I paid him for a good while ago, or he says he did. Received for 4 pounds, 15 shillings cash.\nTo Joseph Underwood for a bottle of anchovies, 5 bits. Received for fish, 2 bits. Total 1051 bits.\n\nConcerning Jenny Young Mockey, hoping for Paradise. Then two dropped a year, a male and a female.\n\nMonday 31st: Lincoln was fishing. Pompey, Harry, and Maria came.\n\nThe enslaved people at home were hoeing over the old garden. Took a swarm of bees, Mr. Ash.\nFor vinegar, one bit, and a bottle of vinegar, 2 bits. Padakefont died.\n\nReceived for asparagus, 4 bits. Sidney Brown, 2 ditto, and Indian Sale 2 ditto. Total 1059.\nIn the morning, rode to Savanna-la-Mar, returned home to dinner.\n\nReceived a letter from Mr. William Hornby, returned an answer and sent him 6 forbidden fruit, and all was sorted off the paddock. Mr. Whittington.",
+    "people": {
+      "enslaved_people": [
+        "John",
+        "Jenny Young Mockey",
+        "Lincola",
+        "Pompey",
+        "Harry",
+        "Maria",
+        "Padakefont"
+      ],
+      "white_overseers_owners": [
+        "Mr. Innes Serrod",
+        "Mr. William Blake",
+        "Mr. Which",
+        "Joseph Underwood",
+        "Mr. Ash",
+        "Sidney Brown",
+        "Mr. William Hornby",
+        "Mr. Whittington"
+      ],
+      "family": null
+    },
+    "geography": [
+      "D: Penn",
+      "old Garden",
+      "Savanna la Mar",
+      "Paddock"
+    ],
+    "economy": {
+      "transactions": [
+        "Received a note from Mr. Innes Serrod for my pigs, 24 bits.",
+        "Received for 100 corn, 2 bits.",
+        "Mr. William Blake abated 5 shillings from 5 pounds for land.",
+        "Paid Mr. Blake for land, 4 pounds 15 shillings cash.",
+        "Paid Joseph Underwood for a bottle of anchovies, 5 bits.",
+        "Received for fish, 2 bits.",
+        "Paid for vinegar, 1 bit.",
+        "Paid for a bottle of vinegar, 2 bits.",
+        "Received for asparagus, 4 bits.",
+        "Received from Sidney Brown, 2 bits.",
+        "Received from Indian Sale, 2 bits."
+      ],
+      "prices": [
+        "Pigs: 24 bits",
+        "100 Corn: 2 bits",
+        "Land: 5 pounds (with 5 shillings abatement)",
+        "Bottle of Anchovies: 5 bits",
+        "Fish: 2 bits",
+        "Vinegar: 1 bit",
+        "Bottle of Vinegar: 2 bits",
+        "Asparagus: 4 bits"
+      ],
+      "debts": null,
+      "wagers": null
+    },
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "John, an enslaved person, was given a pair of new shoes.",
+      "Enslaved people (Negroes) were at home, hoeing over the old garden.",
+      "Mention of enslaved individuals: Jenny Young Mockey, Lincola, Pompey, Harry, Maria, Padakefont.",
+      "Two enslaved people (a male and a female) 'dropped' (died) in a year.",
+      "Padakefont, an enslaved person, 'dropped' (died)."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": [
+      "\"Cont Jenny Young Mockey hope to Paradise.\" (Possible religious sentiment regarding an enslaved person's passing or well-being)"
+    ],
+    "chunk_id": 0,
+    "entry_id": "Diary_11872825.pdf_50"
+  }
+]

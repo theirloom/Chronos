@@ -1,0 +1,94 @@
+[
+  {
+    "transcription_verbatim": "Sunday, August 18th: 1771. X For Montaner, for John, 2 bitts.\nX In the Morning, Cam Abba (mea) Soze: Cats: Jomo. & gave do: 2 bitts.\nWhibbah Went to Logget to Old Sarah: Burial. Grandpa\nFombe also, de\nHad a Quail Duck Killed for Dinner.\n\nMonday 19th",
+    "transcription_normalized": "Sunday, August 18th, 1771. Paid Montaner, for John, 2 bitts.\nIn the morning, Cam, Abba (my) Soze, Cats, Jomo. And gave them 2 bitts.\nWhibbah went to Logget for Old Sarah's burial. Grandpa Fombe also went.\nHad a quail duck killed for dinner.\n\nMonday 19th",
+    "people": {
+      "enslaved_people": [
+        "John",
+        "Cam",
+        "Abba",
+        "Soze",
+        "Cats",
+        "Jomo",
+        "Whibbah",
+        "Old Sarah",
+        "Grandpa Fombe"
+      ],
+      "white_overseers_owners": [
+        "Montaner"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Logget"
+    ],
+    "economy": [
+      "2 bitts (payment)",
+      "2 bitts (payment)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Payment made for John (an enslaved person)",
+      "Payment given to Cam, Abba, Soze, Cats, Jomo (enslaved people)",
+      "Enslaved people (Whibbah, Grandpa Fombe) attended the burial of Old Sarah (an enslaved person)"
+    ],
+    "sex_and_sexuality": [
+      "Abba (mea) Soze (implies an intimate or possessive relationship with the enslaved woman Abba)"
+    ],
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 2,
+    "entry_id": "Diary_11864880.pdf_50"
+  },
+  {
+    "transcription_verbatim": ": X Tommy Minding the goats. Left at Mr. Moragas as before\nNegroes finished fuming against Mr. Cox, Sozing Logwood against the\nNails, &c\nX Shoba Paid up, Came yest: X Maria, go: X Tommy Minding: (Cats:\n(Chub Paid up to)\nRec: for Cucumber 2 bitts = 275 bitts.\nLittle Member, Comed from Logget to Joseph this Morning in a\nCanoe, Said to be going to Mifsory.\n\nIn ye: Evening, Apollo Come from Mr: Hughes, With my tree: for John:\nSchooling to ye: 14th: J Sent 2 Potatoes & a half, Viz 50 for\nthe Or: Schooling and 15 bitts, because that I Could not make Change\nto Way, part time = \u00a32:19:42. Sent back the tree: to hoveallet.\n1749\nupon it.",
+    "transcription_normalized": "Tommy minding the goats. Left at Mr. Moragas as before.\nNegroes finished fuming against Mr. Cox, sawing logwood against the nails, etc.\nShoba paid up, came yesterday. Maria, go. Tommy minding. (Cats: (Chub paid up too)\nReceived for cucumber, 2 bitts. (Total) 275 bitts.\nLittle Member came from Logget to Joseph this morning in a canoe, said to be going to Missoury.\n\nIn the evening, Apollo came from Mr. Hughes with my tree for John. Schooling to the 14th. I sent 2 potatoes and a half, namely 50 (bitts) for the ordinary schooling and 15 bitts, because I could not make change to pay part time = \u00a32:19:42. Sent back the tree to Hoveallet.\n1749 upon it.",
+    "people": {
+      "enslaved": [
+        "Tommy",
+        "Negroes",
+        "Shoba",
+        "Maria",
+        "Chub",
+        "Little Member",
+        "Joseph",
+        "Apollo",
+        "John"
+      ],
+      "white_overseers_owners": [
+        "Mr. Moragas",
+        "Mr. Cox",
+        "Mr. Hughes",
+        "Hoveallet"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Logget",
+      "Missoury"
+    ],
+    "economy": [
+      "Sale of cucumber for 2 bitts",
+      "Total bitts received: 275",
+      "Payment for schooling: 2.5 potatoes (valued at 50 bitts) and 15 bitts",
+      "Monetary amount: \u00a32:19:42"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Enslaved people (Tommy) minding goats",
+      "Enslaved people (Negroes) fuming against Mr. Cox (suggests resistance/discontent)",
+      "Enslaved people (Negroes) sawing logwood",
+      "Accounts/payments related to enslaved people (Shoba, Chub)",
+      "Movement/transfer of enslaved person (Little Member from Logget to Joseph, going to Missoury)",
+      "Movement of enslaved person (Apollo from Mr. Hughes)",
+      "Schooling provided for an enslaved person (John)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 3,
+    "entry_id": "Diary_11864880.pdf_50"
+  }
+]

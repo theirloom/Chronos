@@ -1,0 +1,75 @@
+[
+  {
+    "transcription_verbatim": "still in\n\n27\nI have a very bad Cold. bad Shibbals Still Continues, very ill all day.\nAbba also ill.\n\nTuesday 5:x Dompey, & Ruth, & Di: & Peggy, & : Phillis a Richon.\nCold Continues. Shibbals also, and Abba, &c.\n\nWednesday 6:x Dompey, and Ruth, & : also Peggy. x Forthead a bill.\n\nCut for y Peggy a bill: one for a Black Gown, on a bill = 39 bills.\n\nThe: a State from Mr Haywart.\n\nMy Cold Continues also Mrs: Abba, Mrs: Peggy, Jimmy.\n+ at Night Solon Came to bequaint me,\nThursday 7:x Dompey, &c. + that Holly is runaway, who Come yesterday\nMorning.\nOne of my Geese laid on legg last Night, which is for 1: this year.\n\nMr: Jay, Jimmy, Sancho, for brought Mr: Jay, Harry, & from\nMr: Sulley Edwardill, and turned him loose here.\n\nAbba made me a Present of a fine Coating, Viz: Madit soortko for\nDinny, Sent Mine horse for Mr: Ragwort, who Come and dined with\nme, and in the Evening Went home: x Mr: Clarke Came & Stay y: Evening with me.\n28",
+    "transcription_normalized": "I have a very bad cold. Bad Shibbals still continues, very ill all day. Abba also ill.\n\nTuesday 5: Dompey, Ruth, Di, Peggy, and Phillis at Richon.\nCold continues. Shibbals also, and Abba, etc.\n\nWednesday 6: Dompey, and Ruth, and also Peggy. I forehad a bill.\n\nCut for Peggy a bill: one for a black gown, on a bill = 39 bills.\n\nReceived a statement from Mr. Haywart.\n\nMy cold continues, also Mrs. Abba, Mrs. Peggy, and Jimmy.\nAt night Solon came to acquaint me,\nThursday 7: Dompey, etc., that Holly is runaway, who came yesterday morning.\nOne of my geese laid an egg last night, which is the first for this year.\n\nMr. Jay, Jimmy, and Sancho brought Mr. Jay, Harry, and from Mr. Sulley, Edwardill, and turned him loose here.\n\nAbba made me a present of a fine coating, namely Madit soortko for Dinny. I sent my horse for Mr. Ragwort, who came and dined with me, and in the evening went home. Mr. Clarke came and stayed the evening with me.",
+    "people": {
+      "enslaved_people": [
+        "Abba",
+        "Dompey",
+        "Ruth",
+        "Di",
+        "Peggy",
+        "Phillis",
+        "Solon",
+        "Holly",
+        "Jimmy",
+        "Sancho",
+        "Harry",
+        "Edwardill",
+        "Dinny"
+      ],
+      "white_overseers_owners": [
+        "Mr Haywart",
+        "Mr Jay",
+        "Mr Sulley",
+        "Mr Ragwort",
+        "Mr Clarke"
+      ],
+      "family": null
+    },
+    "geography": {
+      "estates": null,
+      "towns": null,
+      "specific_fields": [
+        "Richon"
+      ]
+    },
+    "economy": {
+      "transactions": [
+        "Cut for Peggy a bill",
+        "one for a Black Gown, on a bill = 39 bills",
+        "a State from Mr Haywart"
+      ],
+      "prices_of_goods": {
+        "Black Gown": "39 bills"
+      },
+      "debts": null,
+      "wagers": null
+    },
+    "weather": {
+      "meteorological_conditions": [
+        "very bad Cold",
+        "Cold Continues"
+      ],
+      "rainfall": null,
+      "storms": null,
+      "temperature_notes": null
+    },
+    "punishment": null,
+    "slavery": {
+      "notes": [
+        "Holly is runaway",
+        "turned him loose here (Edwardill)"
+      ],
+      "resistance": [
+        "Holly is runaway"
+      ],
+      "purchases": null
+    },
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 2,
+    "entry_id": "Diary_11864880.pdf_10"
+  }
+]

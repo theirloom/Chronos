@@ -1,0 +1,53 @@
+[
+  {
+    "transcription_verbatim": "T. Smith: M.K. 2. Ed: A. Nat: 12mo. Cond: 1701. Will 2d 1701.\nThe & Dentons, if gil. Illus of Santithone. a New Tranhtation\nby gl: Leather of Gabriel Madan adorned wift 33 Catty\nin A. Wall: Small 12mo or rather 16. 5th Ed: Cond: 1704.\n\nD.M. I rode to the Catartha Effects Jimmy Carried my Hydrometer\nand tryed she one Liquor from gl: Will it is Inowriffe today ft:\nth: 116: Phat is about 1066 Spec: grouity, Between 4 & 5.\nDrinks. In siy allower about 20 st. Ent to goe down in thin-\nnings.\nCarried m: Joy Some Cackles, encrease Dion\nto. Plant. A Jint of Rum, and 4 Chickens to Joseph by Vacchus.\n\nSaturday 29: gave our Negroes to day.\ngave Will a New fill.\n\nOpened Shorell of Eftates, havings N:2. But the: Avord this year.\nFinished Shorell of my Eltower N: 103. 241 At Th got.\ntheld out about 150 full Jants.\nIngli. Laving rode to Joseph Jinn.\n++\nat Night tom Chits:\nConsidered J: Intende for Asking upon him too mach, &c.\n\n156",
+    "transcription_normalized": "T. Smith: M.K. 2nd Edition: A. Nat: 12mo. Concluded: 1701. Will 2nd 1701.\nThe & Dentons, if gilt. Illustrations of Santithone. A New Translation\nby G.L. Leather of Gabriel Madan adorned with 33 Cuts\nin A. Wall: Small 12mo or rather 16. 5th Edition: Concluded: 1704.\n\nIn the morning, I rode to the Cataract Effects. Jimmy carried my hydrometer\nand tried the one liquor from G.L. Will. It is in a rough state today, fluid\nthat is 116, which is about 1066 specific gravity, between 4 & 5\ndrinks. In my allowance, about 20 strength units to go down in thinnings.\nCarried Mr. Joy some cackles [chickens], increase Dion\nto the Plantation. A pint of rum, and 4 chickens to Joseph by Vacchus.\n\nSaturday 29: gave our Negroes today.\nGave Will a new fill [supply/tool].\n\nOpened Survey of Estates, having N:2. But the [avoided/awarded] this year.\nFinished Survey of my Estate N: 103. 241. At this I got.\nYielded out about 150 full [plants/gallons].\nHaving rode to Joseph Jinn.\n++\nAt night, Tom Chits:\nConsidered J. Intended for asking upon him too much, etc.",
+    "people": [
+      "T. Smith",
+      "G.L. Leather",
+      "Gabriel Madan",
+      "A. Wall",
+      "Jimmy",
+      "Will",
+      "Mr. Joy",
+      "Dion",
+      "Joseph",
+      "Vacchus",
+      "Joseph Jinn",
+      "Tom Chits",
+      "J. Intended",
+      "our Negroes"
+    ],
+    "geography": [
+      "Cataract Effects",
+      "Plantation"
+    ],
+    "economy": [
+      "Hydrometer",
+      "liquor",
+      "cackles (chickens)",
+      "rum",
+      "pint of rum",
+      "4 chickens",
+      "Survey of Estates",
+      "my Estate",
+      "yielded out about 150 full [plants/gallons]",
+      "1066 specific gravity",
+      "20 strength units"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Jimmy Carried my Hydrometer",
+      "increase Dion to the Plantation",
+      "A pint of Rum, and 4 Chickens to Joseph by Vacchus",
+      "gave our Negroes to day",
+      "gave Will a New fill"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_12013702.pdf_53"
+  }
+]

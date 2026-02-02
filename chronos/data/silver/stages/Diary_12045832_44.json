@@ -1,0 +1,53 @@
+[
+  {
+    "transcription_verbatim": "Monday July 31: 1786x (Cadian & Pompy Watchmen,\n(Such present) & Phabe & Peggy Winding in y. Garden.\n\nAbbe Sick, She is Harrowing, gave her a Dollar.\nWrote to M. Peter Hunt at Swat Swin, & Sent (incola\nfor some young Date plants: viz: 2 D. Suckers & 3 young Ginger.\nMine Negroes in the Savanna, at Work for Aschie Howen.\n\nViz: a Note from M. John Cooper Jun. & Fils: Aschie Howen.\nViz: a Note from M. Leicinter, & Sent for, on legorean Jamine\nSome brabian Jamine plants, Josephs Seedidacon, & Und. Kinds.\n\nM. Cooper & M. W. Blake, died with one & Hand taste the\nJamine, gave M. Cooper some Queen Sied, Saved in my Garden\nThey intermeded for my State together in M. W. Blake, Which\npartly promised.\n\nM. Cooper & M. W. Blake, Captain rode over & Staid\na While.\n\n+ gave one old Food, in the Month, and (incola has Stated to Whitting\nSucker, a young Duck, to 5 Coots.\n\n130\nDas hat 1786. Mine House & Whie Houns",
+    "transcription_normalized": "Monday, July 31, 1786. Cadian and Pompy are watchmen. Such are present. Phoebe and Peggy are weeding in the garden.\n\nAbbe is sick. She is harrowing. I gave her a dollar.\nI wrote to Mr. Peter Hunt at Swat Swin and sent a note for some young date plants: specifically, 2 date suckers and 3 young ginger plants.\nMy Negroes are in the Savanna, at work for Aschie Howen.\n\nSpecifically, a note from Mr. John Cooper Junior and Fils: Aschie Howen.\nSpecifically, a note from Mr. Leicinter, and sent for, on Legorian Jasmine.\nSome Arabian Jasmine plants, Joseph's Seeded-acon, and other kinds.\n\nMr. Cooper and Mr. W. Blake did with one hand taste the Jasmine. I gave Mr. Cooper some Queen Seed, saved in my garden.\nThey interceded for my estate together with Mr. W. Blake, which was partly promised.\n\nMr. Cooper and Mr. W. Blake, Captain, rode over and stayed a while.\n\nI gave one old food during the month, and a note has stated to Whitting Sucker, concerning a young duck, to 5 coots.\n\n130.\nThis happened in 1786. My house and white hounds.",
+    "people": {
+      "enslaved_people": [
+        "Cadian",
+        "Pompy",
+        "Phabe",
+        "Peggy",
+        "Abbe",
+        "Joseph"
+      ],
+      "white_overseers_owners": [
+        "M. Peter Hunt",
+        "M. John Cooper Jun.",
+        "M. W. Blake",
+        "M. Leicinter",
+        "Aschie Howen"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Swat Swin",
+      "Garden",
+      "Savanna",
+      "Mine House"
+    ],
+    "economy": [
+      "gave Abbe a Dollar",
+      "Sent for some young Date plants: viz: 2 D. Suckers & 3 young Ginger",
+      "Mine Negroes in the Savanna, at Work for Aschie Howen",
+      "gave M. Cooper some Queen Sied, Saved in my Garden",
+      "They intermeded for my State together in M. W. Blake, Which partly promised",
+      "gave one old Food, in the Month",
+      "a young Duck, to 5 Coots"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Cadian & Pompy Watchmen",
+      "Phabe & Peggy Winding in y. Garden",
+      "Abbe Sick, She is Harrowing",
+      "Mine Negroes in the Savanna, at Work for Aschie Howen",
+      "Josephs Seedidacon"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_12045832.pdf_44"
+  }
+]

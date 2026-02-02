@@ -1,0 +1,49 @@
+[
+  {
+    "transcription_verbatim": "Thursday February 1st: 1770. X Aston Sick,\nhad very ill, took a dose of Salts, Worked\nV.M. had bech, very Chilly, I am all over Thirsty, no appetite.\nSent Tommy to Mr. Robertsons to See if any off my Cattle there.\nbut he Saw None.\n\nKilled a Hinn. X Employed about the Lime Kiln.\nGive a Note from Mr. John Hambon, & Sent a Small Supple Some\nHatchets. X Mr. Shrops.\n\nFriday 2d: X Employed about ye Lime Kiln = 212 Jops about it.\nSent Mr. Willy Williams, by a Wench del Sent a large Piece\nof honey. X Mr. L. Living Joe that a pr. of Scales.\nRecd: a Note from Mr. Cope, With a Small Shaddock She Sent\nme, Written in bechwer, hata a Handle of Potatoes Hoes & a\nlittle Swat Hat Gil.\n\nX Grounding onwall, about 2. V.M. took a large Table Spoon fulls\nof Flower off from Home, in a gill off Cyder.\n\nSaturday 3: X gave my Negroes to day.\nTo Juppy, & Gelly, to assist them a bit.\nMr. Mitchell Come over & Breakfasted With one.\nRecd: a Packet from Mr. Samuel Hile, Containing Manifests\nfor my Vessels: With to him by Joe, also to Mr. Robertson.\n16",
+    "transcription_normalized": "Thursday February 1st, 1770. Aston is sick, had been very ill, took a dose of Salts. Worked in the morning, had a bath, felt very chilly. I am all over thirsty, no appetite. Sent Tommy to Mr. Robertson's to see if any of my cattle were there, but he saw none. Killed a hen. Employed about the Lime Kiln. Received a note from Mr. John Hambon, and sent a small supply of some hatchets to Mr. Shrops.\n\nFriday 2nd: Employed about the Lime Kiln, 212 'Jops' about it. Sent Mr. Willy Williams, by a Wench, a large piece of honey. Mr. L. Living Joe has a pair of scales. Received a note from Mr. Cope, with a small shaddock she sent me, written in 'bechwer'. Also received a handle for potato hoes and a little 'Swat Hat Gil'. Grounding on the wall, about 2 o'clock in the morning/afternoon. Took a large tablespoon full of flour from home, in a gill of cider.\n\nSaturday 3rd: Gave something to my Negroes today, specifically to Juppy and Gelly, to provide them with some assistance. Mr. Mitchell came over and breakfasted with me. Received a packet from Mr. Samuel Hile, containing manifests for my vessels. Sent a message/item to him by Joe, and also to Mr. Robertson.",
+    "people": {
+      "enslaved_people": [
+        "Aston",
+        "Tommy",
+        "Wench",
+        "Mr. L. Living Joe",
+        "Juppy",
+        "Gelly",
+        "Joe"
+      ],
+      "white_overseers_owners": [
+        "Mr. Robertson",
+        "Mr. John Hambon",
+        "Mr. Shrops",
+        "Mr. Willy Williams",
+        "Mr. Cope",
+        "Mr. Mitchell",
+        "Mr. Samuel Hile"
+      ],
+      "family": null
+    },
+    "geography": null,
+    "economy": [
+      "Cattle",
+      "Hatchets",
+      "212 Jops",
+      "honey",
+      "pr. of Scales",
+      "Shaddock",
+      "Handle of Potatoes Hoes",
+      "Swat Hat Gil",
+      "Flower",
+      "Cyder",
+      "Manifests for my Vessels"
+    ],
+    "weather": "very Chilly",
+    "punishment": null,
+    "slavery": "Aston is sick; Tommy is sent on an errand; a Wench delivers honey; Mr. L. Living Joe is noted to have scales; Thistlewood refers to 'my Negroes' and gives something to Juppy and Gelly for assistance; Joe acts as a messenger.",
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11875008.pdf_6"
+  }
+]

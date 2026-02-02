@@ -1,0 +1,54 @@
+[
+  {
+    "transcription_verbatim": "3\n\nI went to Mr. Cox's\n& from thence to Mr.\nWilsons, where I saw\nMr. & Mrs. Wilson, &\nMiss Wilson, I stay'd\nthere some time, & then\nwent to Mr. Cox's again\n& from thence home.\nI was very well all\nday.\n\nMount Hall, Mond, Sunday, January 1st: 1775-\nx First Fuitful (This year 4555) 160 given out in 1774\n(Last year 4395)\n+ A.M. I Shot 3 White Willy'd Dents, and 3 Cuba Seel.\nRu: for a Pair of Dents, & a Pair of Seel, 8 bills.\n+ D.M. I Shot a Pair of Cuba Seel.\n\nMonday 2: x Solon fishing, & Cesar at home lomer, gave him\nBad Dick, each a Ward, 8 bills.\n\n+ Sent Nine Negroes upon the Kings Road, which, with Egypts,\nbegan at Coismontee Pond, and began to mind toward, d: Hyes.\n\nx Not falling, & Tearing away Logwood, in my Pasture No. 8\nfrom the Irish Turn ground.\n\nRu: for Asparagus, 2 bills, and Potatoes, 2 d: = 12 bills.\n\nVorste to Dr: John Drummond, by Jimmy, he was not at home/\nbut un: on business from Dr: Robt: Quescotthe.\n\nMr: Hayward gave me a Iron Window Pennis; to hold up d: Nicholson.\n\nTo: Mr: Daker mended the Negroes upon the Road all day.",
+    "transcription_normalized": "I went to Mr. Cox's house and from thence to Mr. Wilson's house, where I saw Mr. and Mrs. Wilson, and Miss Wilson. I stayed there some time, and then went to Mr. Cox's house again and from thence home. I was very well all day.\n\nMount Hall, Sunday, January 1st, 1775.\nFirst Fruitful (This year 4555) 160 given out in 1774 (Last year 4395).\nIn the morning, I shot 3 White Willy'd Dents and 3 Cuba Teal. Received for a pair of Dents and a pair of Teal, 8 bills.\nIn the afternoon, I shot a pair of Cuba Teal.\n\nMonday 2nd: Solon was fishing, and Cesar was at home, lomer. I gave Bad Dick, and each [Solon and Cesar] a ward, 8 bills.\n\nSent nine enslaved people upon the King's Road, who, with Egypts, began at Coismontee Pond, and began to work towards Hyes.\n\nNot felling, and tearing away logwood, in my Pasture No. 8 from the Irish Turn ground.\n\nReceived for asparagus, 2 bills, and potatoes, 2 pence, totaling 12 bills.\n\nWrote to Dr. John Drummond, by Jimmy. He was not at home, but was on business from Dr. Robert Quescotthe.\n\nMr. Hayward gave me an iron window pinion, to hold up Nicholson.\n\nMr. Daker mended the enslaved people's equipment/clothing upon the road all day.",
+    "people": [
+      "Mr. Cox",
+      "Mr. Wilson",
+      "Mrs. Wilson",
+      "Miss Wilson",
+      "Solon (enslaved)",
+      "Cesar (enslaved)",
+      "Bad Dick (enslaved)",
+      "Egypts (enslaved)",
+      "Jimmy (enslaved)",
+      "Dr. John Drummond",
+      "Dr. Robert Quescotthe",
+      "Mr. Hayward",
+      "Mr. Daker",
+      "Nicholson"
+    ],
+    "geography": [
+      "Mr. Cox's",
+      "Mr. Wilson's",
+      "Mount Hall",
+      "Kings Road",
+      "Coismontee Pond",
+      "Hyes",
+      "Pasture No. 8",
+      "Irish Turn ground"
+    ],
+    "economy": [
+      "Received 8 bills for a pair of Dents and a pair of Seel.",
+      "Received 2 bills for asparagus and 2 pence for potatoes, totaling 12 bills.",
+      "Mr. Hayward gave an iron window pinion (gift).",
+      "8 bills given as a ward to Bad Dick, Solon, and Cesar."
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "First Fuitful (This year 4555) 160 given out in 1774 (Last year 4395) (general record, possibly related to estate productivity or enslaved population)",
+      "Solon fishing (task for enslaved person)",
+      "Cesar at home lomer (task/state for enslaved person)",
+      "gave Bad Dick, each a Ward, 8 bills (provision/payment for enslaved people)",
+      "Sent Nine Negroes upon the Kings Road (forced labor)",
+      "Egypts (enslaved person or group working on the road)",
+      "Mr. Daker mended the Negroes upon the Road all day (supervision/maintenance for enslaved laborers)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11872825.pdf_2"
+  }
+]

@@ -1,0 +1,41 @@
+[
+  {
+    "transcription_verbatim": "ta Gyrost also y mri In: Intended being going to Settle his\nNigrous Somewhere in our Neighbourhood\n\n+ That I Doraguits, they are very bold among Com.\n\nIt does not look well, to Say no Worse, in Mr Donnells Father used to Say.\n\n+ I hired my Nigran, the Son of Mr Sorrel of Gunning, Which\nheld out 3 a Shine round, & Stately of Statt & Stubble.",
+    "transcription_normalized": "Mr. Gyatt also, I'm informed, intended being going to settle his\nNegroes somewhere in our neighbourhood.\n\n+ That the Negroes, they are very bold among company.\n\nIt does not look well, to say no worse, as Mr. Donnell's father used to say.\n\n+ I hired my Negro, the son of Mr. Sorrel of Gunning, which\nheld out 3 acres around, and stately of statute and stubble.",
+    "people": {
+      "enslaved_people": [
+        "Negroes",
+        "Negro (son of Mr. Sorrel)"
+      ],
+      "white_overseers_owners": [
+        "Mr. Gyatt",
+        "Mr. Donnell",
+        "Mr. Donnell's father",
+        "Mr. Sorrel"
+      ],
+      "family": null
+    },
+    "geography": [
+      "our Neighbourhood",
+      "Gunning"
+    ],
+    "economy": [
+      "Intended being going to settle his Negroes",
+      "I hired my Negro",
+      "held out 3 acres around (implying productivity/land worked)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Settle his Negroes",
+      "the Negroes, they are very bold (note on slave behavior/resistance)",
+      "I hired my Negro",
+      "the Son of Mr. Sorrel (identifying an enslaved person by parentage and owner)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 2,
+    "entry_id": "Diary_11872839.pdf_37"
+  }
+]

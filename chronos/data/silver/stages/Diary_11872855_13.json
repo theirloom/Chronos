@@ -1,0 +1,69 @@
+[
+  {
+    "transcription_verbatim": "Tuesday 25th February 1779. X Sent my Negroes to Highlowfields yesterday\nEvening. So 15 at Walkerton. X Audine Batchemon & Massey at have land.\nD.M. D. Son: Will Colled & Hoyd a While.\n\n* Drink the Sorsogorella, & take the Antimonial Uictuary.\n\nWednesday 26th. X In the Morning rode to Mr: Nyttoms to meet Mr:\nWm. Henry Whistler, but he was not there. So rode to Susanna\nla Mar with Mr: Nyttom, & about Noon rode home.\n\nFor Iquad, a bottle. Wine, a bottle. X Salt Fish, a bottle.\n\nX Ve: for Asparagus 2 bottle, & Onion 1 Do: = 345 bottle. Gave Mr: Hayward\nSome Peas.\n\nAssign'd the Title & that for \u00a3500 / for 2 Vacells off Land to Mr:\nHugh Wilson, Patented in my Name. X Mr: John Finley Witness in\nbent: before Mr: Batchelor.\n\nX Ve: by Samples from Mr: Fullman, of Capt: Carling Cocoa, in the bag.\nWeighed 21. 12, the bag Weighed 13. 07. So have 20: 15 Nett Cocoa\nbut the Joint me the rest of others, to make up the It of 100 pounds?\n\nMr: Wilson Came over & I sent for Loming Will with me. gave him Trouble\n& What of the Ground, &c &c &c.\n\n37\n\nThursday 27th. 8 A.M. Mr: Wilson Came & Staid a While.\n\nL. Estate of Sundries, J.M.\n37\nThursday 27th: 8 A.M. Mr: Bilson Come & Staid a While?\n+ Expert Congo Potato, died today.\nAbba Catched a Many Hills today, at Sundwell Host, or they Called\nOne gave me a Large Mouthful.\n\nUncommonly Cold, & exceeding drying.\n\nFriday 28th Mr: Bilson breakfasted & Dined With me.\n\nFor I went, a little. + Paid for Asparagus, 2 little, & Peas, 10d: = 348.\nMr: Dobson Sent me a piece of Beef, as a present.\n\n38",
+    "transcription_normalized": "Tuesday 25th February 1779. Sent my enslaved people to Highlowfields yesterday evening. So, 15 enslaved people at Walkerton. Audine, Batchemon, and Massey have land. D.M. D. Son: Will Colled and Hoyd for a while.\nDrink the Sarsaparilla, and take the Antimonial Electuary.\n\nWednesday 26th. In the morning, I rode to Mr. Nyttom's to meet Mr. William Henry Whistler, but he was not there. So, I rode to Susanna la Mar with Mr. Nyttom, and about noon rode home.\nFor Iquad, a bottle [unit of value]. Wine, a bottle [unit of value]. Salt Fish, a bottle [unit of value].\nReceived for Asparagus, 2 bottles [units of value], and Onion, 1 dozen; total value 345 [units of value]. Gave Mr. Hayward some Peas.\nAssigned the title and that for \u00a3500 for 2 parcels of land to Mr. Hugh Wilson, patented in my name. Mr. John Finley witnessed in person before Mr. Batchelor.\nReceived by samples from Mr. Fullman, of Captain Carling's Cocoa, in the bag. Weighed 21 pounds, 12 ounces; the bag weighed 13 pounds, 7 ounces. So, I have 20 pounds, 15 ounces Nett Cocoa. But did the joint [account/portion] make up the rest of the others, to make up the total of 100 pounds?\n\nMr. Wilson came over, and I sent for Loming Will with me. Gave him trouble and what of the ground, etc.\n\nThursday 27th. 8 A.M. Mr. Wilson came and stayed a while.\nL. Estate of Sundries, J.M.\nThursday 27th: 8 A.M. Mr. Bilson came and stayed a while.\nExpert Congo Potato, an enslaved person, died today.\nAbba made many hills (for planting) today, at Sundwell Host, or they called one [person] who gave me a large mouthful [of food].\n\nUncommonly cold, and exceedingly drying.\n\nFriday 28th Mr. Bilson breakfasted and dined with me.\nFor I went, a little [unit of value]. Paid for Asparagus, 2 little [units of value], and Peas, 10 pence; total value 348 [units of value].\nMr. Dobson sent me a piece of Beef, as a present.",
+    "people": {
+      "enslaved": [
+        "Negroes",
+        "Audine",
+        "Batchemon",
+        "Massey",
+        "Will Colled",
+        "Hoyd",
+        "Iquad",
+        "Loming Will",
+        "Expert Congo Potato",
+        "Abba"
+      ],
+      "white_overseers_owners": [
+        "Mr: Nyttoms",
+        "Mr: Wm. Henry Whistler",
+        "Susanna la Mar",
+        "Mr: Hayward",
+        "Mr: Hugh Wilson",
+        "Mr: John Finley",
+        "Mr: Batchelor",
+        "Mr: Fullman",
+        "Capt: Carling",
+        "Mr: Bilson",
+        "Mr: Dobson"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Highlowfields",
+      "Walkerton",
+      "Susanna la Mar",
+      "Sundwell Host"
+    ],
+    "economy": [
+      "\u00a3500 for 2 Vacells off Land",
+      "Asparagus 2 bottle, & Onion 1 Do: = 345 bottle",
+      "Iquad, a bottle",
+      "Wine, a bottle",
+      "Salt Fish, a bottle",
+      "Cocoa, in the bag. Weighed 21. 12, the bag Weighed 13. 07. So have 20: 15 Nett Cocoa",
+      "Paid for Asparagus, 2 little, & Peas, 10d: = 348",
+      "piece of Beef, as a present"
+    ],
+    "weather": [
+      "Uncommonly Cold, & exceeding drying"
+    ],
+    "punishment": null,
+    "slavery": [
+      "Sent my Negroes to Highlowfields",
+      "15 at Walkerton",
+      "Audine Batchemon & Massey at have land",
+      "Will Colled & Hoyd a While",
+      "Iquad, a bottle",
+      "Loming Will with me. gave him Trouble & What of the Ground",
+      "Expert Congo Potato, died today",
+      "Abba Catched a Many Hills today, at Sundwell Host"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11872855.pdf_13"
+  }
+]

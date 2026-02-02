@@ -1,0 +1,70 @@
+[
+  {
+    "transcription_verbatim": "Saturday, October 30th/1799. & gave my Stigives today\nNu Siffer Ospengen, a bit \u2013 1206 bits.\n\nSent Mr. Jenkinsy by Flavia, 2 ducks, 6 Sweet limes, a rye\nLoaf, & Flower. (Linder that Mr. F. took & all Mr. & the grey ducks.\nMr. Wilson Sent me a fine Sorter Melon.\nRecd. a Note from Mr. Jones Hornby, about John running away from\nhis Work every Saturday, &c. Return answer, by George, & Sent\nhim a Pair of Stockings.\nRecd. for a Pair of grey ducks, 5 bits = 12\u00bd bits.\n\nFor Crab, a bit. X Mr. Zuloning killed a Fat Calf.\nTook Swarm of Bees, 11. 35. All Benington, Jedlichen Mr. Cope.\nMulatto Sakey hard at Work. Sent Mr. Cope 12 bits by hon.\n\nSunday 31: X I Paid Tommy a bit, for his loss of time yesterday\n& today, about my Calf, Selling the Veal, &c.\n\nLinder that a White Colliged duck.\nMr. Wilson dined with me. I Paid him the remaining \u00a35.\n\nHren of the Calf killed last Night as follows\n179\n64. 10",
+    "transcription_normalized": "Saturday, October 30th, 1799. And gave my Stivers today.\nNu Siffer Ospengen, a bit \u2013 1206 bits.\n\nSent Mr. Jenkins by Flavia, 2 ducks, 6 sweet limes, a rye\nloaf, and flour. (Consider that Mr. F. took and all Mr. and the grey ducks.\nMr. Wilson sent me a fine sort of melon.\nReceived a note from Mr. Jones Hornby, about John running away from\nhis work every Saturday, etc. Returned answer, by George, and sent\nhim a pair of stockings.\nReceived for a pair of grey ducks, 5 bits = 12\u00bd bits.\n\nFor Crab, a bit. Mr. Zuloning killed a fat calf.\nTook a swarm of bees, 11.35. All Benington, Jedlichen Mr. Cope.\nMulatto Sakey hard at work. Sent Mr. Cope 12 bits by hand.\n\nSunday 31st: I paid Tommy a bit, for his loss of time yesterday\nand today, about my calf, selling the veal, etc.\n\nConsider that a white collared duck.\nMr. Wilson dined with me. I paid him the remaining \u00a35.\n\nHide of the calf killed last night as follows:\n179\n64. 10",
+    "people": {
+      "enslaved_people": [
+        "Flavia",
+        "John",
+        "George",
+        "Sakey",
+        "Tommy",
+        "Crab"
+      ],
+      "white_overseers_owners": [
+        "Mr. Jenkinsy",
+        "Mr. F.",
+        "Mr. Wilson",
+        "Mr. Jones Hornby",
+        "Mr. Zuloning",
+        "Mr. Cope"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Benington",
+      "Jedlichen"
+    ],
+    "economy": {
+      "transactions": [
+        "gave my Stigives today",
+        "Nu Siffer Ospengen, a bit \u2013 1206 bits",
+        "Sent Mr. Jenkinsy by Flavia, 2 ducks, 6 Sweet limes, a rye Loaf, & Flower",
+        "Recd. for a Pair of grey ducks, 5 bits = 12\u00bd bits",
+        "For Crab, a bit",
+        "Sent Mr. Cope 12 bits by hon.",
+        "Paid Tommy a bit, for his loss of time yesterday & today, about my Calf, Selling the Veal",
+        "Paid Mr. Wilson the remaining \u00a35"
+      ],
+      "prices_of_goods": [
+        "2 ducks",
+        "6 Sweet limes",
+        "a rye Loaf",
+        "Flower",
+        "a fine Sorter Melon",
+        "a Pair of grey ducks (5 bits = 12\u00bd bits)",
+        "a Fat Calf",
+        "Veal"
+      ],
+      "debts": [
+        "remaining \u00a35 (paid to Mr. Wilson)"
+      ],
+      "wagers": null
+    },
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Flavia (delivering items)",
+      "John running away from his Work (slave resistance)",
+      "George (delivering answer)",
+      "Mulatto Sakey hard at Work (enslaved labor)",
+      "Tommy (paid for loss of time, indicating enslaved labor with specific compensation)",
+      "Crab (received payment, indicating enslaved labor with specific compensation)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11875001.pdf_59"
+  }
+]

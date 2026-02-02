@@ -1,0 +1,89 @@
+[
+  {
+    "transcription_verbatim": "Wednesday, May 17th 1780. X Solon Stite 12/9.\nOut gone to Report, So to Road, at Mr. Mober.\n\nFint Mr. John Cope, 2 fatt Brothers, & 6 Dry Cocoa Nuts, by John\nDavis, & as a Present for Sea Stock.\n\nFint Mr. Hayward Some Asperages.\n\nRecd for Asperages, 4 bits, & Lima Beans a bit \u2013 561 bits.\n\nPaid Mr. Dobson for a guilt Winding, 2 bits.\n\n+ Rode to Savanna la Mor, thence to Mr. Meglon in the Savanna\nWhere dined, or Did also Mr. Cope, his 3 Sons, & Mr. John Kimber\ntheir Sister. for ye Evening rode home.\n\nPaid Mr. Stites for the last half Dozen off Port Wine baskets.\n20/\n* Gave Mr. Wm. Arthor, & Capt. Wm. Brown, each a Small Bundle of\nPads, Containing: 1. Iuca, Anotta, bonetto, or, Cocow \u2013 2. Mimosa Similis, or\nSensitive, & others Seeds of the Water Sensitives. * 4. Poinciana, Cauda\nDavonis, Spanish Carnation, Flower fence, or Doodledoo. 5. Portulaca\nGrandiflora. 6. Spathelia, Spath of Growne. 7. Mr. Margina or beggartick\n8. Camilla Alba, or Sweetly Ciled Wild Cinnamon. 9. Sweet Myrtle, or Cobb Nut.\n10. Secundaca Gorgona. 11. Algine, or Wild Liquorice. 12. Aristoloca, or\n13. Fromatoxylon, Blood Wood, Red Wood, Logwood.\n\n77",
+    "transcription_normalized": "Wednesday, May 17th, 1780. Solon Stite [account entry] 12 shillings, 9 pence.\n[I] went out to Report, then to the Road, at Mr. Mober's.\n\n[I] found Mr. John Cope, 2 fat Brothers, and 6 Dry Cocoa Nuts, [delivered] by John Davis, and as a present for sea stock.\n\n[I] found Mr. Hayward some Asparagus.\n\nReceived for Asparagus, 4 bits, and Lima Beans a bit \u2013 [total] 561 bits.\n\nPaid Mr. Dobson for a gilt Winding, 2 bits.\n\n[I] rode to Savanna-la-Mar, thence to Mr. Meglon's in the Savanna, where [I] dined, as did also Mr. Cope, his 3 sons, and Mr. John Kimber, and their sister. For the evening, [I] rode home.\n\nPaid Mr. Stites for the last half dozen of Port Wine baskets. 20 shillings.\n\nGave Mr. William Arthor and Captain William Brown each a small bundle of pads, containing: 1. Yucca, Anatto, Bonito, or Cocoa \u2013 2. Mimosa Similis, or Sensitive, and other seeds of the Water Sensitives. 4. Poinciana, Cauda Davonis, Spanish Carnation, Flower Fence, or Doodledoo. 5. Portulaca Grandiflora. 6. Spathelia, Spathe of Grown. 7. Mr. Margina or Beggar-tick. 8. Camilla Alba, or Sweetly Scented Wild Cinnamon. 9. Sweet Myrtle, or Cobb Nut. 10. Secundaca Gorgona. 11. Algine, or Wild Liquorice. 12. Aristolochia, or [unspecified]. 13. Haematoxylon, Bloodwood, Redwood, Logwood.",
+    "people": [
+      {
+        "name": "Solon Stite",
+        "type": "enslaved person"
+      },
+      {
+        "name": "Mr. Mober",
+        "type": "white"
+      },
+      {
+        "name": "Mr. John Cope",
+        "type": "white"
+      },
+      {
+        "name": "John Davis",
+        "type": "enslaved person"
+      },
+      {
+        "name": "Mr. Hayward",
+        "type": "white"
+      },
+      {
+        "name": "Mr. Dobson",
+        "type": "white"
+      },
+      {
+        "name": "Mr. Meglon",
+        "type": "white"
+      },
+      {
+        "name": "Mr. Cope's 3 Sons",
+        "type": "white, family"
+      },
+      {
+        "name": "Mr. John Kimber",
+        "type": "white"
+      },
+      {
+        "name": "Mr. Cope's Sister",
+        "type": "white, family"
+      },
+      {
+        "name": "Mr. Stites",
+        "type": "white"
+      },
+      {
+        "name": "Mr. Wm. Arthor",
+        "type": "white"
+      },
+      {
+        "name": "Capt. Wm. Brown",
+        "type": "white"
+      }
+    ],
+    "geography": [
+      "Report",
+      "Road",
+      "Savanna la Mor (Savanna-la-Mar)",
+      "Savanna",
+      "home"
+    ],
+    "economy": [
+      "X Solon Stite 12/9 (accounting entry, possibly payment or debt)",
+      "2 fatt Brothers, & 6 Dry Cocoa Nuts (goods received)",
+      "Present for Sea Stock (goods for a voyage)",
+      "Some Asperages (goods received)",
+      "Recd for Asperages, 4 bits (receipt)",
+      "Lima Beans a bit (receipt)",
+      "561 bits (total receipt)",
+      "Paid Mr. Dobson for a guilt Winding, 2 bits (payment)",
+      "Paid Mr. Stites for the last half Dozen off Port Wine baskets. 20/ (payment)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Solon Stite is likely an enslaved person, indicated by the 'X' prefix and the accounting entry.",
+      "John Davis is likely an enslaved person, acting as a deliverer of goods."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11875006.pdf_25"
+  }
+]

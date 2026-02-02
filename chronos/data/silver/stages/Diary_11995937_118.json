@@ -1,0 +1,49 @@
+[
+  {
+    "transcription_verbatim": "Ithen gave our Joint Bond for \u00a3550 Gazetter the\n4th day of May 1766, being intent from the 3. July\n1765.\n\nAnd then I same Day mr: Say gave mr: Hannette\na tt: in full for \u00a3100 in Cost of Payment\nWhich She owed to Jeremiah Migher Esqr.\n\nAnd July 22d: Did mr: Say Paid, by Messr: Mygatt & Carpenter\n\u00a3150\n\nJuly 3d: 1766. Paid mr: Young \u00a310 for a years Intent.\nAnd \u00a3113:0:0 in Cost of the Principal.\n\n353\n\nDue Submission & I think there are Several other intel bile\ny\nht\n\n111",
+    "transcription_normalized": "I then gave our Joint Bond for \u00a3550, dated the 4th day of May 1766, being interest from the 3rd July 1765.\n\nAnd then, on the same day, Mr. Say gave Mr. Hannette a bill in full for \u00a3100 in cost of payment, which she owed to Jeremiah Migher Esquire.\n\nAnd on July 22nd, Mr. Say paid, by Messrs. Mygatt & Carpenter, \u00a3150.\n\nOn July 3rd, 1766, I paid Mr. Young \u00a310 for a year's interest, and \u00a3113:0:0 in cost of the principal.\n\nDue Submission, and I think there are several other intelligible...",
+    "people": [
+      {
+        "name": "Thistlewood",
+        "role": "white overseer/owner/other"
+      },
+      {
+        "name": "Mr. Say",
+        "role": "white overseer/owner/other"
+      },
+      {
+        "name": "Mr. Hannette",
+        "role": "white overseer/owner/other"
+      },
+      {
+        "name": "Jeremiah Migher Esquire",
+        "role": "white overseer/owner/other"
+      },
+      {
+        "name": "Messrs. Mygatt & Carpenter",
+        "role": "white overseer/owner/other"
+      },
+      {
+        "name": "Mr. Young",
+        "role": "white overseer/owner/other"
+      }
+    ],
+    "geography": null,
+    "economy": [
+      "Joint Bond for \u00a3550",
+      "Interest from 3rd July 1765",
+      "Bill for \u00a3100 in cost of payment",
+      "Payment of \u00a3150",
+      "Payment of \u00a310 for a year's interest",
+      "Payment of \u00a3113:0:0 for the principal"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": null,
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11995937.pdf_118"
+  }
+]

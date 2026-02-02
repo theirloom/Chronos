@@ -1,0 +1,25 @@
+[
+  {
+    "transcription_verbatim": "Wednesday 29th November 1780. x\nMargaret, Dinner, &c. Aftern. a. (Chatham)\n\n[Blank Page]\n\nWedensday 29th Novembr 1710. x. Mr. Higgins. Dr. Smalridge. Mr. Potter. a. (Chr)",
+    "transcription_normalized": "Wednesday, 29th November 1780. Margaret, Dinner, et cetera. Afternoon. (Chatham)\n\n[Blank Page]\n\nWednesday, 29th November 1710. Mr. Higgins. Doctor Smalridge. Mr. Potter. (Christ Church)",
+    "people": [
+      "Margaret",
+      "Mr. Higgins",
+      "Dr. Smalridge",
+      "Mr. Potter"
+    ],
+    "geography": [
+      "Chatham",
+      "Christ Church (inferred from Chr)"
+    ],
+    "economy": null,
+    "weather": null,
+    "punishment": null,
+    "slavery": null,
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11875006.pdf_81"
+  }
+]

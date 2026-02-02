@@ -1,0 +1,105 @@
+[
+  {
+    "transcription_verbatim": "337\n\n338\n\nLondon Octr: 31st: 1763-\n\nN\u00b0: 1. a Bundle qtr: (ost Cord, & (moch, \u00a30:1:6\na very good Strong Money Chest\nwith on Extra: Lock & Key. 1:3:2\u00bd . . . . 0:5:5\nd. 18 D\u00b0:\na Gro: qtr: & Cort . . . . . . 0:0:6\n8 Oz: Ginger long. . . . . . 0:0:9\n8 D\u00b0: Piper Cordomoms . . . . 0:4:0\n1 Pint Finett. Center & Bottler. 0:6:0\n4 Oz: Almond Horax & Gost . . . 0:8:1\n\u00bdtt: Spanish Liquorie . . . . 0:1:0\n1 Gro\u017fs: Celery . . . . . . 0:4:0\n1 Lunnings Dispensatory . . . . 0:6:0\n1 hogs: Grocers Provist . . . . 0:1:6\nCustom house Charges, &c . . . . 0:4:0\nFreight & primage & Bills of Lading. 0:7:6\n\nCommission a 2\u00bd Ct: \u00a30:5:6\n10:16:6\n\nCustome Roche Bergen, &c. 339. 0:4:0\nFreight & Primaze & 3367 0:5:6\nCommissions a 2\u00bd p Ct. 10:16:6\nSunt on Mr. Tom. Hayward, by Mr. Robt. Scott, by\nthe Westmoreland, Ct: Wm. Hove.",
+    "transcription_normalized": "London, October 31st, 1763.\nNumber 1: a bundle, quarter (cost cord) and (much), \u00a30:1:6\nA very good strong money chest with an extra lock and key. 1:3:2\u00bd ... 0:5:5\nDitto, 18 ditto:\nA gross, quarter and sort ... 0:0:6\n8 ounces long ginger ... 0:0:9\n8 ditto piper cardamoms ... 0:4:0\n1 pint Finett, center and bottler ... 0:6:0\n4 ounces almond borax and cost ... 0:8:1\n\u00bd pound Spanish liquorice ... 0:1:0\n1 gross celery ... 0:4:0\n1 Lunning's Dispensatory ... 0:6:0\n1 hogshead grocer's provost ... 0:1:6\nCustom house charges, etc. ... 0:4:0\nFreight and primage and bills of lading ... 0:7:6\nCommission at 2\u00bd percent: \u00a30:5:6\nTotal: \u00a310:16:6\nCustom Roche Bergen, etc. 339. \u00a30:4:0\nFreight and primage and 3367. \u00a30:5:6\nCommissions at 2\u00bd percent. \u00a310:16:6\nSent to Mr. Tom Hayward, by Mr. Robert Scott, by the Westmoreland, Captain William Hove.",
+    "people": [
+      "Mr. Tom Hayward",
+      "Mr. Robt. Scott",
+      "Ct: Wm. Hove",
+      "Lunning"
+    ],
+    "geography": [
+      "London",
+      "Roche Bergen",
+      "Westmoreland"
+    ],
+    "economy": {
+      "date": "October 31st, 1763",
+      "goods_and_services": [
+        {
+          "item": "a Bundle qtr: (ost Cord, & (moch",
+          "price": "\u00a30:1:6"
+        },
+        {
+          "item": "a very good Strong Money Chest with on Extra: Lock & Key",
+          "details": "1:3:2\u00bd",
+          "price": "\u00a30:5:5"
+        },
+        {
+          "item": "a Gro: qtr: & Cort",
+          "price": "\u00a30:0:6"
+        },
+        {
+          "item": "8 Oz: Ginger long",
+          "price": "\u00a30:0:9"
+        },
+        {
+          "item": "8 D\u00b0: Piper Cordomoms",
+          "price": "\u00a30:4:0"
+        },
+        {
+          "item": "1 Pint Finett. Center & Bottler",
+          "price": "\u00a30:6:0"
+        },
+        {
+          "item": "4 Oz: Almond Horax & Gost",
+          "price": "\u00a30:8:1"
+        },
+        {
+          "item": "\u00bdtt: Spanish Liquorie",
+          "price": "\u00a30:1:0"
+        },
+        {
+          "item": "1 Gro\u017fs: Celery",
+          "price": "\u00a30:4:0"
+        },
+        {
+          "item": "1 Lunnings Dispensatory",
+          "price": "\u00a30:6:0"
+        },
+        {
+          "item": "1 hogs: Grocers Provist",
+          "price": "\u00a30:1:6"
+        },
+        {
+          "item": "Custom house Charges",
+          "price": "\u00a30:4:0"
+        },
+        {
+          "item": "Freight & primage & Bills of Lading",
+          "price": "\u00a30:7:6"
+        },
+        {
+          "item": "Commission a 2\u00bd Ct",
+          "price": "\u00a30:5:6"
+        },
+        {
+          "item": "Custome Roche Bergen",
+          "details": "339",
+          "price": "\u00a30:4:0"
+        },
+        {
+          "item": "Freight & Primaze",
+          "details": "3367",
+          "price": "\u00a30:5:6"
+        },
+        {
+          "item": "Commissions a 2\u00bd p Ct",
+          "price": "\u00a310:16:6"
+        }
+      ],
+      "totals": [
+        "\u00a310:16:6"
+      ],
+      "transaction_details": "Goods sent to Mr. Tom Hayward, by Mr. Robt. Scott, by the Westmoreland, Ct: Wm. Hove."
+    },
+    "weather": null,
+    "punishment": null,
+    "slavery": null,
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11995937.pdf_113"
+  }
+]

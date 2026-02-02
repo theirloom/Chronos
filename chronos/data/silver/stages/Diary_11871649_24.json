@@ -1,0 +1,74 @@
+[
+  {
+    "transcription_verbatim": "Wednesday of 5. Contained. 1791. James & Johnfors a Male\nto through a hole. I on this Estate\nThursday 8. Took Wright my still in y. Boding.\nDiftilling Rum. Put 12. Small doses in y. Butt.\n& Cost Employd. Cutting Corn in y. Ligg Forepick\nDunbar ground. 17. Cotton in y. field.\n\nMe us. Wer dires, v. M\u00fcller. M. griffitt Willson\n# In of. Swang & that & Whitting Quash in y.\ngreat flood.\nBeen informed y. I was told over yestorday and\nArdm opposing to taurell, but\nWas not worth 2-5# The Wh- was\nlost in Study and put in y. Dungeon of day after\ninformation\nFriday 8: 18. Cotton in y. field: CAM. in Dunbar\nFogs Fore piece. PM. in y. old Scotch gooppr.\nlast Night Philips Spell.\n3 Cost Employd.\nCrudden Wandling all day.\nWork to mr. Sorrell by Sefondh: returned mr. Daniel.\nNorman his Chizell. PM: Mitchel Will Come over\nand stess Philips, brought on some Algures to his y.",
+    "transcription_normalized": "Wednesday, 5th [of the month], 1791. [Events] continued. James and John forced a male [person or animal] to go through a hole. I [was] on this estate. Thursday, 8th [of the month]. Took Wright, my still, in the Boding. Distilling rum. Put 12 small doses in the butt. And enslaved people employed cutting corn in the Ligg Forepick and Dunbar ground. 17 [people] cottoning in the field.\n\n[Fragment:] Me us. Were dires, versus M\u00fcller. Mr. Griffith Willson. [Note:] In of. Swang and that and Whitting Quash in the great flood.\nBeen informed that I was told yesterday and Ardm [person/group] opposing to Taurell [person/group], but [it] was not worth 2-5 [currency/weight unit]. The Wh- [unclear, possibly 'White' or a name] was lost in study and put in the dungeon the day after [receiving] information.\nFriday, 8th [of the month]: 18 [people] cottoning in the field. CAM [unclear abbreviation] in Dunbar Fogs Forepiece [field]. Post meridiem (afternoon) in the old Scotch [unclear, possibly 'ground' or 'cooperage']. Last night, Philips' spell [of duty/work].\n3 enslaved people employed.\nCrudden wandering all day.\nWork to Mr. Sorrell by Sefondh [unclear, possibly a person's name or abbreviation]. Mr. Daniel returned Norman his chisel. Post meridiem (afternoon): Mitchel will come over and [unclear, possibly 'stress' or 'assess'] Philips, brought on some [unclear, possibly 'algars' or 'algae'] to his [unclear].",
+    "people": {
+      "enslaved_people": [
+        "James",
+        "John",
+        "Wright",
+        "Whitting Quash",
+        "Philips",
+        "Crudden",
+        "Norman",
+        "Mitchel"
+      ],
+      "white_overseers_owners": [
+        "M\u00fcller",
+        "M. Griffitt Willson",
+        "Mr. Sorrell",
+        "Mr. Daniel"
+      ],
+      "family": [],
+      "ambiguous": [
+        "Ardm",
+        "Taurell",
+        "The Wh-",
+        "Sefondh"
+      ]
+    },
+    "geography": [
+      "This Estate",
+      "Boding",
+      "Ligg Forepick",
+      "Dunbar ground",
+      "Dunbar Fogs Forepiece",
+      "old Scotch gooppr",
+      "Dungeon"
+    ],
+    "economy": [
+      "Distilling Rum",
+      "12 small doses in the butt (rum production)",
+      "Cutting Corn (agricultural labor)",
+      "Cottoning (agricultural labor)",
+      "2-5# (monetary value or weight)",
+      "Work to Mr. Sorrell (service/transaction)"
+    ],
+    "weather": [
+      "great flood"
+    ],
+    "punishment": [
+      "put in y. Dungeon"
+    ],
+    "slavery": [
+      "James & Johnfors a Male to through a hole (forced labor/action)",
+      "Took Wright my still (enslaved person associated with work)",
+      "Diftilling Rum (labor performed by enslaved people)",
+      "Cost Employd. Cutting Corn (enslaved labor)",
+      "17. Cotton in y. field (enslaved labor)",
+      "Whitting Quash in y. great flood (enslaved person mentioned)",
+      "The Wh- was lost in Study and put in y. Dungeon (enslaved person punished)",
+      "18. Cotton in y. field (enslaved labor)",
+      "Philips Spell (enslaved person's work shift)",
+      "3 Cost Employd. (enslaved labor)",
+      "Crudden Wandling all day (enslaved person's activity)",
+      "Norman his Chizell (enslaved person's tool for work)",
+      "Mitchel Will Come over and stess Philips (interaction involving enslaved people)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11871649.pdf_24"
+  }
+]

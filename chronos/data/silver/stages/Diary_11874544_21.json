@@ -1,0 +1,215 @@
+[
+  {
+    "transcription_verbatim": "Monday 31. March 1760. Employ'd Binding, Clossing round of ye Pond\nand Laying Timber for Supplying in ye Millwood Tree Piece.\n* Morning of Cutton of Lignum N:21. gt 20 Smelt Tom & fow Lines.\n+ k.M. I: gave him a large Bottle of Filmon or fudd.\nIn hand Cutting and Carrying grass for our Cattle. I gave his Mother New hoe.\n* Continue much yt: Some have a Cold & Cough.\n\nJohn groves, had 12 yards of 8/8. Capes Oznabrigs, in Posty Dinger.\n\nSunday April 6: 1760. My Johanie Commence to 2 Hills & Son.\nAt Some hand Cutting and Carrying grass for ye: Cattle on yesterday.\nEmploy'd Supplying in water, he have give one e. + Filmon or fudd.\n* Morning of Cutton of Lignum N:20, gt 19 Smelt Tom & fow Lines.\nEmploy'd Spinning fatter in Jude house and Quie on yesterday.\nAccord yt: I had gt from ye groto before of Dom, French.\n* Continue as before, furnish, Freddish, Tom in my Bones, very bad\nCough and Cold, yt.\n\nWednesday 2d: Worth to me John Rivelock at Cawina.\nSent him with a Male & May for Clay, to Clay Dayer; India May.\n61.\n\nSat. Din. Bill to Make\nMake & Day for Clay, to Clay\nTages; And: a Day.\nFinished getting up for ye Cattle on yesterday.\nEmployed in getting up ye Thomsons on yesterday. Val. 2:10. Jaml. way?\n* Getting Home yeat up 14 South Yard.\n* Washing yesterday. in all respects.",
+    "transcription_normalized": "Monday, March 31, 1760. Employed binding, closing around the pond and laying timber for supplying in the Millwood Tree Piece.\nMorning of cutting of Lignum Vitae number 21, great 20. Smelt Tom and four lines.\nI gave him a large bottle of Filmon or fudd.\nIn hand, cutting and carrying grass for our cattle. I gave his mother a new hoe.\nIt continues much that some have a cold and cough.\n\nJohn Groves had 12 yards of 8/8 Capes Osnaburgs, in Posty Dinger.\n\nSunday, April 6, 1760. My Johanie commenced to 2 Hills and Son.\nAt some hand, cutting and carrying grass for the cattle yesterday.\nEmployed supplying water. He gave one e. plus Filmon or fudd.\nMorning of cutting of Lignum Vitae number 20, great 19. Smelt Tom and four lines.\nEmployed spinning fatter in Jude's house and Quie yesterday.\nAccording to that, I had got from the grotto before of Dom, French.\nContinue as before. Furnish, Freddish, Tom in my bones, very bad cough and cold, that.\n\nWednesday 2nd: Worth to me John Rivelock at Cawina.\nSent him with a male and May for clay, to Clay Dayer; India May.\n61.\n\nSaturday. Dinner. Bill to make.\nMake and Day for clay, to Clay Tages; and a day.\nFinished getting up [fodder] for the cattle yesterday.\nEmployed in getting up the Thomsons yesterday. Value 2 shillings, 10 pence. Jamaica way?\nGetting home [something] up 14 South Yard.\nWashing yesterday, in all respects.",
+    "people": {
+      "enslaved": [
+        "Tom",
+        "Tom's Mother",
+        "Johanie",
+        "Freddish",
+        "Male",
+        "May",
+        "India May"
+      ],
+      "white_overseers_owners": [
+        "John Groves",
+        "John Rivelock",
+        "Thistlewood (implied 'I')"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Pond",
+      "Millwood Tree Piece",
+      "Posty Dinger",
+      "Jude house",
+      "Quie",
+      "groto",
+      "Cawina",
+      "Clay Dayer",
+      "Clay Tages",
+      "South Yard"
+    ],
+    "economy": {
+      "transactions": [
+        "John Groves had 12 yards of 8/8 Capes Oznabrigs",
+        "Worth to me John Rivelock at Cawina",
+        "Val. 2:10. Jaml. way? (Value 2 shillings, 10 pence, Jamaica currency/method)"
+      ],
+      "goods": [
+        "Lignum Vitae",
+        "grass",
+        "New hoe",
+        "Filmon or fudd",
+        "Capes Oznabrigs (Osnaburgs fabric)",
+        "clay",
+        "Thomsons"
+      ],
+      "debts": null,
+      "wagers": null
+    },
+    "weather": null,
+    "punishment": null,
+    "slavery": {
+      "labor_activities": [
+        "Binding",
+        "Clossing round of ye Pond",
+        "Laying Timber for Supplying in ye Millwood Tree Piece",
+        "Cutton of Lignum",
+        "Cutting and Carrying grass for our Cattle",
+        "Supplying in water",
+        "Spinning fatter",
+        "getting up for ye Cattle",
+        "getting up ye Thomsons",
+        "Getting Home yeat up",
+        "Washing"
+      ],
+      "slave_resistance": null,
+      "purchases_sales": null,
+      "general_notes": [
+        "Provision of a new hoe to Tom's Mother",
+        "Provision of Filmon or fudd to Tom and Johanie",
+        "Enslaved people (Male, May, India May) sent for clay"
+      ]
+    },
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11874544.pdf_21"
+  },
+  {
+    "transcription_verbatim": "Sat. Din. Bill to Make\nMake & Day for Clay, to Clay\nTages; And: a Day.\nFinished getting up for ye Cattle on yesterday.\nEmployed in getting up ye Thomsons on yesterday. Val. 2:10. Jaml. way?\n* Getting Home yeat up 14 South Yard.\n* Washing yesterday. in all respects.",
+    "transcription_normalized": "Saturday. Dinner. Bill to Make.\nMake and Day for Clay, to Clay.\nTages; And: a Day.\nFinished getting up for the Cattle on yesterday.\nEmployed in getting up the Thomsons on yesterday. Value 2 pounds, 10 shillings. Jaml. way?\nGetting home yet up 14 South Yard.\nWashing yesterday, in all respects.",
+    "people": [
+      {
+        "name": "Thomsons",
+        "role": "enslaved people"
+      }
+    ],
+    "geography": [
+      "South Yard"
+    ],
+    "economy": [
+      "Bill to Make",
+      "Day for Clay",
+      "a Day",
+      "Val. 2:10 (Value 2 pounds, 10 shillings)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "labor: getting up for the Cattle",
+      "labor: getting up the Thomsons",
+      "labor: getting home yet up 14 South Yard",
+      "labor: washing"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 1,
+    "entry_id": "Diary_11874544.pdf_21"
+  },
+  {
+    "transcription_verbatim": null,
+    "transcription_normalized": null,
+    "people": null,
+    "geography": null,
+    "economy": null,
+    "weather": null,
+    "punishment": null,
+    "slavery": null,
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 2,
+    "entry_id": "Diary_11874544.pdf_21"
+  },
+  {
+    "transcription_verbatim": null,
+    "transcription_normalized": null,
+    "people": [],
+    "geography": [],
+    "economy": [],
+    "weather": [],
+    "punishment": [],
+    "slavery": [],
+    "sex_and_sexuality": [],
+    "family_matters": [],
+    "religion": [],
+    "chunk_id": 3,
+    "entry_id": "Diary_11874544.pdf_21"
+  },
+  {
+    "transcription_verbatim": "Foreday April 4th may be\nOld Shop Den Due.\nopening of: boxes for Supplying the\nLondon & dorinda as usual.\ngetting and weighing goods for Mr. Cotte on yesterday.\nof: Eston of: Liquor of: 22. got 24 Small Joun of Now Biews.\na Small Juflemation of: and of: Denis, and of:\nof: Dozward Sumsitt\nalso: Small\nnot quite so bad as before.\nthat lights Impire dos Somewhat Dissatisfide, in good of: Liver.\nJust on Board the Angell.\nof: Liver Sugar.\nE. Fe. No. C. 24. H. Love.\n7525\n567 Ford\n6358 the\nMr. Syard William Morfon\nSaturday 5th Employd so yesterday. London & dorinda as yesterday.\nIn hand getting and weighing goods for Mr. Cotte. Father Wood & Hill.\nof: Stilling Rum, got 14 Small Joun. Mr. Cotte setting on Symmonds Wharfe.\nof: Salt & Eston of: Liquor. No. 30. 26 Both Tomber: 15 Mlyon & of: fildt Boton.\nNo. 31. 27 Both sent 15 Mlyon and of: fildt Boton.\nof: fildt all manner of: Victuals. the a Nigroe Mon of: C. Horley's\nWent of: Apling for 1: Joun, & he paid her 5:10 down, and is\n63",
+    "transcription_normalized": "Foreday, April 4th, may be.\nOld Shop Den Due.\nOpening of boxes for supplying the\nLondon and Dorinda as usual.\nGetting and weighing goods for Mr. Cotte yesterday.\nOf Eston of Liquor of 22. Got 24 small jars of New Brews.\nA small inflammation of and of Denis, and of:\nOf Dozward Sumsitt.\nAlso small,\nnot quite so bad as before.\nThat [his] lungs' impairment does somewhat dissatisfy, in good of Liver.\nJust on board the Angell [ship].\nOf Liver Sugar.\nE. Fe. No. C. 24. H. Love.\n7525\n567 Ford\n6358 the\nMr. Syard William Morfon\nSaturday 5th. Employed so yesterday. London and Dorinda as yesterday.\nIn hand, getting and weighing goods for Mr. Cotte. Father Wood and Hill.\nOf Stilling Rum, got 14 small jars. Mr. Cotte sitting on Symmonds Wharf.\nOf Salt and Eston of Liquor. No. 30. 26. Both Timber: 15 [Mullion/Million] and of [field/filled] [bottom/baton].\nNo. 31. 27. Both sent 15 [Mullion/Million] and of [field/filled] [bottom/baton].\nOf [field/filled] all manner of victuals. The a Negro man of C. Horley's\nWent of [Appling/Applying] for 1 jar, and he paid her 5 shillings 10 pence down, and is\n63",
+    "people": {
+      "enslaved_people": [
+        "London",
+        "Dorinda",
+        "Denis",
+        "Nigroe Mon (of C. Horley's)"
+      ],
+      "white_overseers_owners": [
+        "Mr. Cotte",
+        "Eston",
+        "Dozward Sumsitt",
+        "H. Love",
+        "Ford",
+        "Mr. Syard William Morfon",
+        "Father Wood",
+        "Hill",
+        "C. Horley",
+        "Apling"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Old Shop Den",
+      "Symmonds Wharfe"
+    ],
+    "economy": {
+      "transactions": [
+        "getting and weighing goods for Mr. Cotte",
+        "opening of boxes for supplying the London & Dorinda",
+        "transaction involving 'Apling' for 1 jar, with a payment of 5 shillings 10 pence down"
+      ],
+      "goods": [
+        "Liquor",
+        "New Brews",
+        "Liver Sugar",
+        "Stilling Rum",
+        "Salt",
+        "Timber",
+        "Victuals"
+      ],
+      "prices_debts_wagers": [
+        "5:10 (5 shillings, 10 pence) paid down"
+      ],
+      "shipping_inventory": [
+        "E. Fe. No. C. 24. H. Love.",
+        "7525",
+        "567 Ford",
+        "6358",
+        "Angell (ship)",
+        "No. 30. 26 Both Tomber: 15 Mlyon & of: fildt Boton.",
+        "No. 31. 27 Both sent 15 Mlyon and of: fildt Boton."
+      ]
+    },
+    "weather": [
+      "Foreday (early morning)"
+    ],
+    "punishment": null,
+    "slavery": [
+      "London & Dorinda as usual (implying regular labor)",
+      "Denis (suffering from inflammation, indicating health monitoring of enslaved people)",
+      "a Nigroe Mon of: C. Horley's (mention of an enslaved man and his owner)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 4,
+    "entry_id": "Diary_11874544.pdf_21"
+  }
+]

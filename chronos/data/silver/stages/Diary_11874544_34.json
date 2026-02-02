@@ -1,0 +1,46 @@
+[
+  {
+    "transcription_verbatim": "Wednesday 28th Employd (orging song out of gl: great Good, and lying down also I Lay down Good all day very easy gl: Root of Bookham's Chariot took off. that all Night. cart yle Men bor one gl: Booths housen King. John Doherty the Head had all Night and Judy to help Watch, &c. to Brother's. When gl: Report was gl: &c. in over: they are Pretty Custom saying Wore in Evening. What they had I said, in gl: Field on Saturday Bull, that he, that signifyd him in Bonds died in gl: no from many & that (ustom Cafe gl: &c. was very extingious. 100",
+    "transcription_normalized": "Wednesday 28th. Employed (organizing something out of the great good, and lying down also). I lay down feeling good all day, very easy. The Root of Bookham's Chariot took off that all night. Cart, the men bore one to the Booth's house, King. John Doherty, the head, had all night and Judy to help watch, etc., at Brother's. When the report was, etc., in over: they are a pretty custom, saying 'were' in the evening. What they had, I said, in the field on Saturday. Bull, that he, that signified him in bonds, died in the [unclear], from many, and that custom case, the, etc., was very egregious.",
+    "people": [
+      {
+        "name": "John Doherty",
+        "role": "white overseer/owner"
+      },
+      {
+        "name": "Judy",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Brother",
+        "role": "family"
+      },
+      {
+        "name": "unnamed enslaved person",
+        "role": "enslaved person, died"
+      }
+    ],
+    "geography": [
+      "Booth's house",
+      "Brother's [place]",
+      "Field"
+    ],
+    "economy": [
+      "100 (potential monetary amount, quantity, or page number - ambiguous)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Judy performing labor (watching)",
+      "Mention of a person 'in Bonds' (enslaved) who died",
+      "Reference to a 'custom case' related to the death of an enslaved person"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": [
+      "Visit or interaction related to Thistlewood's brother"
+    ],
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11874544.pdf_34"
+  }
+]

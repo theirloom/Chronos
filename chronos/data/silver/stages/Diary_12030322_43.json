@@ -1,0 +1,79 @@
+[
+  {
+    "transcription_verbatim": "Saturday July 13th: 1782. X I ligwer imployed as before.\n\u2713 Mr. Saunders & 7 Band.\nX A.M. Cuffee returnd, Mary not in Lucia yet, neither does\nhe know say thing about her.\n+ Paid Instotta Major, the Taylor 24 shilly for assisting Sifter the\ntwo last Weeks, in making 2 frocks, & 3 Di off Hancher.\nIn the Evening Mr. John Cox Junr. Come to See me & said the\nDissenting B. Cloth then Beat Mr. Drinkings.\nSunday 14th: X This Morning my hopes Could not be found\nfor 12 Ventons, a bit \u2013 wrote to Effie Hayward by Nelly.\n+ The Weather very hot, I drank better of Water than to-day.\nMr. Wilson Come over in the Evening.\nHeard Mr. Thos. Ingoldsby has lately discharged from the Service\nLately.\n127\nMonday 15: X Hunter's\nBertone Marf Shil away, over a Picket to\nM: Hayward, Coffee & Sent him out to look for.\n+ Cadieu & Young Watchman. X Dick ffising.\nVincola Veter, Cofer & Stroy, Digging Piazza Post holes, thro' rock\nis receivd hard. Yet Reading the Fortune.\n\u221a M: Saunders & le Bond. X had a the Comb brot.\nX In the Morning (Com. Gelf) (new in Rue) Have room M: Corner Stone.\n+ gave D: 2 bits.\nThis Morning my hafer could not be found again, at last, about Noon\nthey found him in M: Robertson's Pasture.\n+ About 1 M: M: John Cofer called & staid a While.\nTuesday 16th: X Negroes imployed as yesterday.\n+ Vincola Shot 2 Cooks. X M: W: Monteath, Much at good Mood did.\n\u221a M: Saunders & 7 Sandl.\nX In the Morning rode into the Savanna, M: John Berber is gone\nto Wellsors. Threw to the Hay, and Edward Youngman Williams.\n128",
+    "transcription_normalized": "Saturday July 13th, 1782. I was employed as before.\nMr. Saunders and seven hands.\nIn the morning, Cuffee returned. Mary was not in Lucea yet, neither does he know anything about her.\nPaid Instotta Major, the tailor, 24 shillings for assisting Sifter the two last weeks in making 2 frocks and 3 diapers/drawers from handkerchief material.\nIn the evening, Mr. John Cox Junior came to see me and said the Dissenting Baptist Church then beat Mr. Drinkings (in a legal case or argument).\nSunday 14th. This morning my hogs could not be found for 12 [unclear unit], a bit. Wrote to Effie Hayward by Nelly.\nThe weather was very hot; I drank more water than today.\nMr. Wilson came over in the evening.\nHeard Mr. Thomas Ingoldsby has lately been discharged from the service.\nMonday 15th. Hunter's steer/mule strayed away, over a picket fence, to Mr. Hayward's. Cuffee was sent out to look for it.\nCadieu and Young Watchman. Dick was fishing.\nVincola, Peter, Cofer, and Stroy were digging piazza post holes; digging through rock was very difficult. (Yet Reading the Fortune.)\nMr. Saunders and seven hands. Had a comb brought.\nIn the morning, (Come, Gelf), (new in the street/view), have room, Mr. Corner Stone.\nGave D. two bits.\nThis morning my heifer could not be found again; at last, about noon, they found him in Mr. Robertson's pasture.\nAbout 1 P.M. Mr. John Cofer called and stayed a while.\nTuesday 16th. Negroes employed as yesterday.\nVincola shot two cocks (birds).\nMr. W. Monteath was in a very good mood.\nMr. Saunders and seven hands.\nIn the morning, rode into the Savanna. Mr. John Berber is gone to Wellsors. Threw to the Hay, and Edward Youngman Williams.",
+    "people": {
+      "enslaved_people": [
+        "Cuffee",
+        "Mary",
+        "Sifter",
+        "Nelly",
+        "Hunter",
+        "Cadieu",
+        "Young Watchman",
+        "Dick",
+        "Vincola",
+        "Peter",
+        "Cofer",
+        "Stroy",
+        "Gelf",
+        "D."
+      ],
+      "white_overseers_owners": [
+        "Mr. Saunders",
+        "Instotta Major",
+        "Mr. John Cox Junr.",
+        "Mr. Drinkings",
+        "Effie Hayward",
+        "Mr. Wilson",
+        "Mr. Thos. Ingoldsby",
+        "Mr. Hayward",
+        "Mr. Corner Stone",
+        "Mr. Robertson",
+        "Mr. W. Monteath",
+        "Mr. John Berber",
+        "Edward Youngman Williams"
+      ],
+      "family": []
+    },
+    "geography": [
+      "Lucia (Lucea)",
+      "Mr. Hayward's",
+      "Mr. Robertson's Pasture",
+      "Savanna",
+      "Wellsors"
+    ],
+    "economy": [
+      "Paid Instotta Major, the Taylor 24 shilly",
+      "making 2 frocks",
+      "making 3 Di off Hancher",
+      "gave D: 2 bits"
+    ],
+    "weather": [
+      "The Weather very hot"
+    ],
+    "punishment": null,
+    "slavery": [
+      "7 Band (seven hands, referring to enslaved laborers)",
+      "Cuffee returnd",
+      "Mary not in Lucia yet",
+      "Sifter (assisted by tailor for work)",
+      "Nelly (delivering letter)",
+      "Hunter's (animal strayed, Cuffee sent to look for it)",
+      "Cadieu & Young Watchman (roles)",
+      "Dick ffising (activity)",
+      "Vincola Veter, Cofer & Stroy, Digging Piazza Post holes (labor)",
+      "Negroes imployed as yesterday (general labor)",
+      "Vincola Shot 2 Cooks (activity, possibly hunting birds)",
+      "le Bond (seven hands, referring to enslaved laborers)",
+      "7 Sandl (seven hands, referring to enslaved laborers)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": [
+      "Dissenting B. Cloth (Dissenting Baptist Church)"
+    ],
+    "chunk_id": 0,
+    "entry_id": "Diary_12030322.pdf_43"
+  }
+]

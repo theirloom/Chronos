@@ -1,0 +1,62 @@
+[
+  {
+    "transcription_verbatim": "*Honny non y: Newmel Schnose, you i per a Menorcap 163\nMonday 18:x sombatond Batting the Mus. Nigroe house. &\nSaton Watching Proodion of: Com. Wompey filling Nigroes, (having ozwood on before\nDork Cat at blue Castle Come. x suit in bilboa Come. x Chab, yaw,\nx incoln at home ill of the Swor se. x Thabe of on immoderate flux\nIf the Maser. x Dift. of the Class. x Cabbok & Honny also have\nDift. Sorte do : but are at work, and Maria is Farmd out lais Morning come.\nA.M. Sorte to Mr: dmeil Hughes by Jimmy, and Font Lady Montegues\nLetter and Postulate Dorks for her Jansel. Quiba Answer, with the\nLoon of the Epistles of Thabosis. Compleated from the guech, to which are add.d\nSome Sehat Ques, Gr\u00e4tters of the most menun guech Writers.\nby Thomas Franklin M.D. Com: 1749. large 4to. with a beautifull frontispice,\nA.M. Mr: Says Vine, Thad incoln and Thabe: for me.\nMr: John hartnole Dined with me had a poost Quech for\n* at Night I took a Memorial Will, and gone Honny one.\nTuesday 19:x sombatond D:x Wompey:x Nigroes d:\nMr: John hartnole Sint me to See inl. A.M. Mr: Says our to See inl.\n+ A.M. Thot a way large white gesicht near the wichsen, in P. Merch.\nA.M. waste to Mr: John Orommond, by Jimmy, on Mackey kohe, au: be beheer, with\nSome Wills, Howden and Orommond, for Thabel. x (quod est) Honny cach, a Memorial Will.\n164",
+    "transcription_normalized": "(Marginal note: Honny non y: Newmel Schnose, you I per a Menorcap 163 - illegible)\nMonday 18: Some about, batting the musty Negro house. &\nSaton watching provisions of corn. Wompey felling Negroes, (having oxwood on before).\nDark Cat at Blue Castle came. A suit in Bilboa came. Chab, Yaw,\nLincoln at home, ill of the scurvy. Thabe has an immoderate flux\nof the measles. Distemper of the class. Cabbok & Honny also have\ndistemper of the same sort, but are at work. And Maria is farmed out this morning.\nA.M. Sent to Mr. Daniel Hughes by Jimmy, and sent Lady Montagu's\nletter and postulate documents for her Jane's self. Quibba's answer, with the\nloan of the Epistles of Thabosis. Completed from the Greek, to which are added\nsome select queries, glosses of the most eminent Greek writers.\nBy Thomas Franklin M.D. Completed: 1749. Large quarto, with a beautiful frontispiece.\nA.M. Mr. Say's wine. Had Lincoln and Thabe for me.\nMr. John Hartnoll dined with me. Had a post-Greek query/discussion for\nat night I took a memorial will, and gave Honny one.\nTuesday 19: Some about D. Wompey's Negroes did.\nMr. John Hartnoll sent me to see him. A.M. Mr. Say's overseer to see him.\nA.M. Shot away a large white goose near the witches, in P. March.\nA.M. Wrote to Mr. John Drummond, by Jimmy, on Mackay's Hole, about his business, with\nsome wills, Howden and Drummond, for Thabel. (Quod est) Honny each, a memorial will.",
+    "people": {
+      "enslaved_people": [
+        "Saton",
+        "Wompey",
+        "Dark Cat",
+        "Chab",
+        "Yaw",
+        "Lincoln",
+        "Thabe",
+        "Cabbok",
+        "Honny",
+        "Maria",
+        "Jimmy",
+        "Quibba",
+        "D. Wompey's Negroes",
+        "Thabel"
+      ],
+      "white_overseers_owners": [
+        "Mr. Daniel Hughes",
+        "Lady Montagu",
+        "Thomas Franklin M.D.",
+        "Mr. Say",
+        "Mr. John Hartnoll",
+        "Mr. John Drummond",
+        "Howden"
+      ],
+      "family": [
+        "Jane (associated with Lady Montagu)"
+      ]
+    },
+    "geography": [
+      "Blue Castle",
+      "Bilboa",
+      "Mackay's Hole",
+      "P. March"
+    ],
+    "economy": [
+      "Provisions of corn",
+      "Maria is farmed out (hiring out enslaved labor)",
+      "Suit in Bilboa (likely a shipment of goods/cloth)",
+      "Memorial Will (legal document concerning property/inheritance)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Batting the musty Negro house (maintenance of enslaved people's housing)",
+      "Wompey felling Negroes (assigning work, likely felling trees for them)",
+      "Maria is farmed out (economic exploitation of enslaved labor)",
+      "D. Wompey's Negroes did (assigned tasks)",
+      "Illness among enslaved people (Lincoln with scurvy, Thabe with measles, Cabbok & Honny with distemper)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11864878.pdf_55"
+  }
+]

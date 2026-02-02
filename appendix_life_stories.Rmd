@@ -1,0 +1,816 @@
+---
+title: "Appendix: Biographical Summaries of Key Individuals"
+author: "Digital Humanities Project"
+date: "`r Sys.Date()`"
+output:
+  html_document:
+    toc: true
+    toc_float: true
+    theme: united
+---
+
+# Biographical Summaries
+
+This appendix contains the AI-generated biographical summaries for the top 100 most frequently mentioned individuals in the Thistlewood diaries. Each summary was synthesized by a local Gemma model from a chronologically-sorted "dossier" of every sentence in which the individual was mentioned.
+
+ ## Mr.
+
+*(Total Sentence Mentions: 80597)*
+
+
+
+---
+
+## Jagg
+
+*(Total Sentence Mentions: 19803)*
+
+
+
+---
+
+## John
+
+*(Total Sentence Mentions: 49082)*
+
+
+
+---
+
+## Chief
+
+*(Total Sentence Mentions: 33505)*
+
+
+
+---
+
+## Sap
+
+*(Total Sentence Mentions: 9718)*
+
+
+
+---
+
+## Scott
+
+*(Total Sentence Mentions: 46217)*
+
+
+
+---
+
+## Mis
+
+*(Total Sentence Mentions: 19234)*
+
+
+
+---
+
+## Heus
+
+*(Total Sentence Mentions: 56809)*
+
+
+
+---
+
+## Swiss
+
+*(Total Sentence Mentions: 21721)*
+
+
+
+---
+
+## Cook
+
+*(Total Sentence Mentions: 15992)*
+
+
+
+---
+
+## Sun
+
+*(Total Sentence Mentions: 47062)*
+
+
+
+---
+
+## Dagg
+
+*(Total Sentence Mentions: 33233)*
+
+
+
+---
+
+## Mary
+
+*(Total Sentence Mentions: 229830)*
+
+
+
+---
+
+## Bachs
+
+*(Total Sentence Mentions: 13666)*
+
+
+
+---
+
+## Cumberland
+
+*(Total Sentence Mentions: 12020)*
+
+
+
+---
+
+## White
+
+*(Total Sentence Mentions: 87792)*
+
+
+
+---
+
+## James
+
+*(Total Sentence Mentions: 11211)*
+
+
+
+---
+
+## Hewitt
+
+*(Total Sentence Mentions: 11805)*
+
+
+
+---
+
+## Man
+
+*(Total Sentence Mentions: 18637)*
+
+
+
+---
+
+## Sally
+
+*(Total Sentence Mentions: 16904)*
+
+
+
+---
+
+## Soynes
+
+*(Total Sentence Mentions: 6905)*
+
+
+
+---
+
+## Cato
+
+*(Total Sentence Mentions: 10803)*
+
+
+
+---
+
+## Legg
+
+*(Total Sentence Mentions: 5575)*
+
+
+
+---
+
+## Cyle
+
+*(Total Sentence Mentions: 6648)*
+
+
+
+---
+
+## French
+
+*(Total Sentence Mentions: 7738)*
+
+
+
+---
+
+## Maid
+
+*(Total Sentence Mentions: 16631)*
+
+
+
+---
+
+## Horietton
+
+*(Total Sentence Mentions: 2873)*
+
+
+
+---
+
+## Martyn
+
+*(Total Sentence Mentions: 1967)*
+
+
+
+---
+
+## Dame
+
+*(Total Sentence Mentions: 27128)*
+
+
+
+---
+
+## Honny
+
+*(Total Sentence Mentions: 47966)*
+
+
+
+---
+
+## Rd
+
+*(Total Sentence Mentions: 37350)*
+
+
+
+---
+
+## Sapall
+
+*(Total Sentence Mentions: 2310)*
+
+
+
+---
+
+## Smith
+
+*(Total Sentence Mentions: 60982)*
+
+
+
+---
+
+## Butt
+
+*(Total Sentence Mentions: 51329)*
+
+
+
+---
+
+## Goodday
+
+*(Total Sentence Mentions: 40437)*
+
+
+
+---
+
+## Cam
+
+*(Total Sentence Mentions: 55655)*
+
+
+
+---
+
+## Gaske
+
+*(Total Sentence Mentions: 2351)*
+
+
+
+---
+
+## Mason
+
+*(Total Sentence Mentions: 3127)*
+
+
+
+---
+
+## Sor
+
+*(Total Sentence Mentions: 4762)*
+
+
+
+---
+
+## Diddy
+
+*(Total Sentence Mentions: 24550)*
+
+
+
+---
+
+## Heston
+
+*(Total Sentence Mentions: 1666)*
+
+
+
+---
+
+## Hird
+
+*(Total Sentence Mentions: 23240)*
+
+
+
+---
+
+## Sue
+
+*(Total Sentence Mentions: 43827)*
+
+
+
+---
+
+## Burce
+
+*(Total Sentence Mentions: 3607)*
+
+
+
+---
+
+## Capn
+
+*(Total Sentence Mentions: 1302)*
+
+
+
+---
+
+## Dounce
+
+*(Total Sentence Mentions: 2290)*
+
+
+
+---
+
+## George
+
+*(Total Sentence Mentions: 6380)*
+
+
+
+---
+
+## Huycket
+
+*(Total Sentence Mentions: 1607)*
+
+
+
+---
+
+## wigs
+
+*(Total Sentence Mentions: 42331)*
+
+
+
+---
+
+## Tom
+
+*(Total Sentence Mentions: 37409)*
+
+
+
+---
+
+## Wolley
+
+*(Total Sentence Mentions: 24272)*
+
+
+
+---
+
+## Morris
+
+*(Total Sentence Mentions: 14096)*
+
+
+
+---
+
+## Ships
+
+*(Total Sentence Mentions: 1546)*
+
+
+
+---
+
+## Soniel
+
+*(Total Sentence Mentions: 10045)*
+
+
+
+---
+
+## Cir
+
+*(Total Sentence Mentions: 2446)*
+
+
+
+---
+
+## Hannius
+
+*(Total Sentence Mentions: 1617)*
+
+
+
+---
+
+## Mullatoe
+
+*(Total Sentence Mentions: 2549)*
+
+
+
+---
+
+## Mennis
+
+*(Total Sentence Mentions: 961)*
+
+
+
+---
+
+## Michel
+
+*(Total Sentence Mentions: 892)*
+
+
+
+---
+
+## Rich
+
+*(Total Sentence Mentions: 10106)*
+
+
+
+---
+
+## Brunet
+
+*(Total Sentence Mentions: 1295)*
+
+
+
+---
+
+## Christopher
+
+*(Total Sentence Mentions: 1598)*
+
+
+
+---
+
+## Cooper
+
+*(Total Sentence Mentions: 8752)*
+
+
+
+---
+
+## Croke
+
+*(Total Sentence Mentions: 2480)*
+
+
+
+---
+
+## Daniel
+
+*(Total Sentence Mentions: 1926)*
+
+
+
+---
+
+## Goon
+
+*(Total Sentence Mentions: 12856)*
+
+
+
+---
+
+## Hall
+
+*(Total Sentence Mentions: 17357)*
+
+
+
+---
+
+## Married
+
+*(Total Sentence Mentions: 1180)*
+
+
+
+---
+
+## Fras
+
+*(Total Sentence Mentions: 800)*
+
+
+
+---
+
+## Greiten
+
+*(Total Sentence Mentions: 19864)*
+
+
+
+---
+
+## Hind
+
+*(Total Sentence Mentions: 8529)*
+
+
+
+---
+
+## Hope
+
+*(Total Sentence Mentions: 5488)*
+
+
+
+---
+
+## Juba
+
+*(Total Sentence Mentions: 2231)*
+
+
+
+---
+
+## Welch
+
+*(Total Sentence Mentions: 13282)*
+
+
+
+---
+
+## Minding
+
+*(Total Sentence Mentions: 3781)*
+
+
+
+---
+
+## Tagg
+
+*(Total Sentence Mentions: 15853)*
+
+
+
+---
+
+## Thabe
+
+*(Total Sentence Mentions: 3793)*
+
+
+
+---
+
+## Bale
+
+*(Total Sentence Mentions: 20691)*
+
+
+
+---
+
+## Bride
+
+*(Total Sentence Mentions: 2816)*
+
+
+
+---
+
+## Capt
+
+*(Total Sentence Mentions: 3934)*
+
+
+
+---
+
+## Fell
+
+*(Total Sentence Mentions: 10059)*
+
+
+
+---
+
+## Hor
+
+*(Total Sentence Mentions: 22392)*
+
+
+
+---
+
+## Joy
+
+*(Total Sentence Mentions: 41585)*
+
+
+
+---
+
+## Savory
+
+*(Total Sentence Mentions: 1930)*
+
+
+
+---
+
+## Scotch
+
+*(Total Sentence Mentions: 3941)*
+
+
+
+---
+
+## Barten
+
+*(Total Sentence Mentions: 408)*
+
+
+
+---
+
+## Caps
+
+*(Total Sentence Mentions: 4128)*
+
+
+
+---
+
+## Goff
+
+*(Total Sentence Mentions: 3816)*
+
+
+
+---
+
+## Ing
+
+*(Total Sentence Mentions: 1346)*
+
+
+
+---
+
+## Jto
+
+*(Total Sentence Mentions: 1348)*
+
+
+
+---
+
+## M
+
+*(Total Sentence Mentions: 203210)*
+
+
+
+---
+
+## Wife
+
+*(Total Sentence Mentions: 4155)*
+
+
+
+---
+
+## Dorr
+
+*(Total Sentence Mentions: 11002)*
+
+
+
+---
+
+## Graham
+
+*(Total Sentence Mentions: 3862)*
+
+
+
+---
+
+## Midete
+
+*(Total Sentence Mentions: 953)*
+
+
+
+---
+
+## Schetton
+
+*(Total Sentence Mentions: 4688)*
+
+
+
+---
+
+## Whites
+
+*(Total Sentence Mentions: 4785)*
+
+
+
+---
+
+## Cold
+
+*(Total Sentence Mentions: 7472)*
+
+
+
+---
+
+## Commins
+
+*(Total Sentence Mentions: 7747)*
+
+
+
+---
+
+## Cudjoe
+
+*(Total Sentence Mentions: 2682)*
+
+
+
+---
+
+

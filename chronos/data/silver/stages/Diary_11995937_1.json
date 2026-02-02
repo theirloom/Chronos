@@ -1,0 +1,36 @@
+[
+  {
+    "transcription_verbatim": "January 4: 1763.\nReady Money 42: 7: 6.\n\nNigros.\nLincoln.\nJohnie.\nDick.\nWill.\nChr.\nMon.\nJompey. 7.\nWoba & Mary 9.\nNanny.\nMaria.\nCoobch.\nSukey. 13.\nSally 14.\n\n2\n\n.3",
+    "transcription_normalized": "January 4: 1763.\nReady Money \u00a342, 7 shillings, 6 pence.\n\nNegroes.\nLincoln.\nJohnie.\nDick.\nWill.\nChristopher.\nMonday.\nJompey. 7.\nWoba and Mary 9.\nNanny.\nMaria.\nCoobch.\nSukey. 13.\nSally 14.\n\n2\n\n.3",
+    "people": {
+      "enslaved_people": [
+        "Lincoln",
+        "Johnie",
+        "Dick",
+        "Will",
+        "Chr. (Christopher)",
+        "Mon. (Monday)",
+        "Jompey",
+        "Woba",
+        "Mary",
+        "Nanny",
+        "Maria",
+        "Coobch",
+        "Sukey",
+        "Sally"
+      ],
+      "white_overseers_owners": [],
+      "family": []
+    },
+    "geography": null,
+    "economy": "Ready Money \u00a342, 7 shillings, 6 pence is noted, indicating cash on hand.",
+    "weather": null,
+    "punishment": null,
+    "slavery": "A list of individuals under the heading 'Nigros' (Negroes) is provided, indicating the presence and naming of enslaved people. Numbers next to some names (e.g., Jompey. 7., Woba & Mary 9., Sukey. 13., Sally 14.) may refer to ages or other identifiers related to their status.",
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11995937.pdf_1"
+  }
+]

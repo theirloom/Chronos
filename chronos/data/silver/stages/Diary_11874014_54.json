@@ -1,0 +1,152 @@
+[
+  {
+    "transcription_verbatim": "Friday 21: October 1767\nGordon's Will Catched eating dirt exon\nit then So. Employd holing on ye: terday. * In: moping that by London to Egypt to ym\nEmployd holing on ye: terday. * give Mr: Stett, Ruff & D: Proctors.\nIndion Jenny Boild Some more Soap, ys: remoens of 4: lost, made up with both bye, se\nSaturday 22: Te: home at Past from Tobey, and 12 Coopers from Luke.\nEmployd holing as Before. Yolk, Mr. Sombo, Mr. as usuall * Mandell Small homings\n* give Mr: Five good, Conno brgs. (Mr. Con Robin North End Room, Sup: Floor.\n* In: Said that the different Negroe Min, by with Aurelia let Nightt Neger\nTe: a Letter from Mr: Hinjomen Bough, by Isaac, a Mulatto Wood belonging Danl: Flood.\n1400 Shingles got this Bush = 13900. 3 more duckling droo\nTe: 25 New Letter from Sombo! Note Chopone Assisted him\nSunday 23: had a Roost Squabble for Dinner: Remaines 16\nPlanted 2 Bushes of Kidney Beans, in my New gorden\nWorrd of Bush all out, Began half Worrd to:\nThe Dog Sancho being returnd, and Destroying my New gorden, this Morning\nhad him hang'd. Lummina hong'd him.\nBefore Noon Lincoln Come from Egypt, & brought me 2 loaves of Bread at:\n30 Cabbes, Black & White, Some Cornd Fish, 5 dryd Fish, 12 Eggs, 10 Potatoes,\nSome Oxtoel Juice off Castile Soap, and Some fresh Madfish, 3 Oranges, &c\n162\nMonday 24: Employd holing that dirt in Macdonolds, Juice, We: End turned.\n400 Corns",
+    "transcription_normalized": "Friday, 21 October 1767\nGordon's Will caught eating dirt; examined it then so. Employed holing on the yesterday. In the morning, moping that by London to Egypt to them.\nEmployed holing on the yesterday. Gave Mister Stett, Ruff, and D. Proctors.\nIndian Jenny boiled some more soap; this remains of 4 lost, made up with both by, so.\nSaturday, 22. Received home at past from Tobey, and 12 coopers from Luke.\nEmployed holing as before. Yolk, Mister Sombo, Mister as usual. Mandell Small hominy.\nGave Mister Fivegood. Conno brings (Mister Con Robin) North End Room, Upper Floor.\nSaid that the different Negro men, by with Aurelia last night, a Negro.\nReceived a letter from Mister Hinjomen Bough, by Isaac, a Mulatto wood belonging to Daniel Flood.\n1400 shingles got this bush = 13900. 3 more ducklings drowned.\nReceived 25. New letter from Sombo! Note: Chopone assisted him.\nSunday, 23. Had a roast squabble for dinner. Remains: 16.\nPlanted 2 bushes of kidney beans in my new garden.\nWork of Bush all out. Began half work to:\nThe dog Sancho being returned and destroying my new garden this morning, had him hanged. Lummina hanged him.\nBefore noon, Lincoln came from Egypt and brought me 2 loaves of bread at:\n30 cabbages (black & white), some corned fish, 5 dried fish, 12 eggs, 10 potatoes, some ox-tail juice, Castile soap, and some fresh mudfish, 3 oranges, etc.\nMonday, 24. Employed holing that dirt in Macdonolds. Juice, West End turned.\n400 corn.",
+    "people": [
+      {
+        "name": "Gordon's Will",
+        "status": "enslaved person"
+      },
+      {
+        "name": "Mr. Stett",
+        "status": "white overseer/owner"
+      },
+      {
+        "name": "Ruff",
+        "status": "unclear status"
+      },
+      {
+        "name": "D. Proctors",
+        "status": "unclear status"
+      },
+      {
+        "name": "Indian Jenny",
+        "status": "enslaved person"
+      },
+      {
+        "name": "Tobey",
+        "status": "unclear status (person or place)"
+      },
+      {
+        "name": "Luke",
+        "status": "unclear status (person or place)"
+      },
+      {
+        "name": "Yolk",
+        "status": "unclear status"
+      },
+      {
+        "name": "Mr. Sombo",
+        "status": "white overseer/owner"
+      },
+      {
+        "name": "Mr. Fivegood",
+        "status": "white overseer/owner"
+      },
+      {
+        "name": "Conno",
+        "status": "unclear status"
+      },
+      {
+        "name": "Mr. Con Robin",
+        "status": "white overseer/owner"
+      },
+      {
+        "name": "Aurelia",
+        "status": "enslaved person"
+      },
+      {
+        "name": "Mr. Hinjomen Bough",
+        "status": "white overseer/owner"
+      },
+      {
+        "name": "Isaac",
+        "status": "enslaved mulatto belonging to Daniel Flood"
+      },
+      {
+        "name": "Daniel Flood",
+        "status": "white owner"
+      },
+      {
+        "name": "Chopone",
+        "status": "enslaved person"
+      },
+      {
+        "name": "Sancho",
+        "status": "dog"
+      },
+      {
+        "name": "Lummina",
+        "status": "enslaved person"
+      },
+      {
+        "name": "Lincoln",
+        "status": "enslaved person"
+      },
+      {
+        "name": "London",
+        "status": "unclear status (person or place)"
+      }
+    ],
+    "geography": [
+      "Egypt (plantation/estate)",
+      "North End Room",
+      "Upper Floor",
+      "Bush (area of land)",
+      "New Garden",
+      "Macdonolds (field/area)",
+      "West End"
+    ],
+    "economy": {
+      "transactions": [
+        "Received 12 coopers from Luke",
+        "Received a letter from Mr. Hinjomen Bough by Isaac",
+        "Received 2 loaves of bread from Lincoln",
+        "Received 30 cabbages (black & white)",
+        "Received some corned fish",
+        "Received 5 dried fish",
+        "Received 12 eggs",
+        "Received 10 potatoes",
+        "Received some ox-tail juice",
+        "Received Castile soap",
+        "Received some fresh mudfish",
+        "Received 3 oranges"
+      ],
+      "goods_and_production": [
+        "1400 shingles got this Bush (total 13900)",
+        "3 ducklings drowned (loss)",
+        "400 corn (production/inventory)"
+      ],
+      "labor": [
+        "Employed holing",
+        "Indian Jenny boiled soap",
+        "Chopone assisted",
+        "Lummina hanged the dog",
+        "Lincoln brought goods"
+      ],
+      "debts_wagers": null
+    },
+    "weather": null,
+    "punishment": [
+      "Gordon's Will caught eating dirt; examined it then so (implies scrutiny or action taken for pica)"
+    ],
+    "slavery": [
+      "Gordon's Will caught eating dirt (pica, a condition often associated with enslaved people)",
+      "Enslaved people employed in holing (agricultural labor)",
+      "Indian Jenny boiled soap (domestic/industrial labor by an enslaved person)",
+      "12 coopers from Luke (likely enslaved laborers)",
+      "Mention of 'Negro men' and 'a Negro'",
+      "Isaac, a Mulatto wood belonging to Daniel Flood (explicit ownership and identification of an enslaved person)",
+      "Chopone assisted (likely an enslaved person performing a task)",
+      "Lummina hanged the dog (likely an enslaved person performing a task)",
+      "Lincoln came from Egypt and brought goods (likely an enslaved person performing a task)"
+    ],
+    "sex_and_sexuality": [
+      "Said that the different Negro men, by with Aurelia last night, a Negro (suggests an interaction, possibly sexual, between enslaved men and Aurelia)"
+    ],
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11874014.pdf_54"
+  }
+]

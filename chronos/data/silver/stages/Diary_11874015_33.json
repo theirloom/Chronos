@@ -1,0 +1,60 @@
+[
+  {
+    "transcription_verbatim": "Thursday 17th Augt: 1758. Nine loads Dung Carried out.\nQuomima & Sowney finishing Cutting of: young Logwood Home left\nHand Side, old Porchi gate: Begon against yt: Morlighs Piece.\nPhoto & Lurie as yesterday. + Colonna finishing the to Intervall Woods.\nEmployed Clearing of: old Negroe house Piece, Clearing of Logwood\nFence Bottoms, &c.\n++\nAbout 11. A.M. Com Mazerme, Jugt: Jussi: in yt: Lower Coffee\nground Both Nice. (gave D: a Bitt.\n* Michael one of Mr. Moulds Negroes died, about 1. A.M.\nFriday 18th: Sun. loads dung Carried out. (+1/2 P.M. Com White.\nJarmina & Sowney on Beffore. & Photo & London Cutting as yesterday.\nRevie & Job in yt: Still house, Distilling Rum, but or yt: Still\n(Small Still) bushed out of low Wines, So first by yt: Nozzle, we only got\none Goor of Rum, to put in yt: first Still in yt: Coming house: Then\ntook yt: low Wines out off yt: Still again.\ngave Minor a New Hoe. (For a Roll of Tobacco 3 Bitts.\n+ Employed Clearing, finishing, &c. in yt: old Negroe house Piece, Cone Nice\nand about Negroe house time, Begon to hole in di: by the Porchis gate.",
+    "transcription_normalized": "Thursday 17th August 1758. Nine loads of dung carried out.\nQuomima and Sowney finishing cutting of: young logwood home, left-hand side, old porch gate: Began against the Morlighs Piece.\nPhoto and Lurie as yesterday. Colonna finishing the two Intervall Woods.\nEmployed clearing of: old Negro house Piece, clearing of logwood fence bottoms, etc.\nAbout 11 A.M. Came Mazerme, Judge Jussi, in the Lower Coffee ground. Both Nice. (Gave D. a bitt).\nMichael, one of Mr. Mould's Negroes, died, about 1 A.M.\nFriday 18th: Sundry loads of dung carried out. (1/2 P.M. Came White).\nJarmina and Sowney on before. And Photo and London cutting as yesterday.\nRevie and Job in the Still house, distilling rum, but the Still (Small Still) bushed out of low wines. So first by the nozzle, we only got one gore of rum, to put in the first Still in the Coming house. Then took the low wines out of the Still again.\nGave Minor a new hoe. (For a roll of tobacco, 3 bitts).\nEmployed clearing, finishing, etc., in the old Negro house Piece. Came Nice.\nAnd about Negro house time, began to hole in the by the porch gate.",
+    "people": {
+      "enslaved": [
+        "Quomima",
+        "Sowney",
+        "Photo",
+        "Lurie",
+        "Colonna",
+        "Michael",
+        "Jarmina",
+        "London",
+        "Revie",
+        "Job",
+        "Minor"
+      ],
+      "white_overseers_owners": [
+        "Mr. Mould",
+        "Mazerme",
+        "Judge Jussi",
+        "White"
+      ],
+      "family": [],
+      "ambiguous": [
+        "D."
+      ]
+    },
+    "geography": [
+      "young Logwood Home left Hand Side",
+      "old Porchi gate",
+      "Morlighs Piece",
+      "Intervall Woods",
+      "old Negroe house Piece",
+      "Logwood Fence Bottoms",
+      "Lower Coffee ground",
+      "Still house",
+      "Coming house",
+      "Porchis gate"
+    ],
+    "economy": [
+      "gave D: a Bitt",
+      "For a Roll of Tobacco 3 Bitts"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Enslaved people (Quomima, Sowney, Photo, Lurie, Colonna, Jarmina, London, Revie, Job, Minor) engaged in various tasks: cutting logwood, clearing land, distilling rum, and holing.",
+      "Death of an enslaved person: Michael, belonging to Mr. Mould, died.",
+      "Provisioning: Minor received a new hoe.",
+      "References to slave housing/areas: 'old Negroe house Piece', 'Negroe house time'."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11874015.pdf_33"
+  }
+]

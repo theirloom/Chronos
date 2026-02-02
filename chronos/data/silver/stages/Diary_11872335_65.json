@@ -1,0 +1,59 @@
+[
+  {
+    "transcription_verbatim": "Monday, October) 15th 1798. & Zinele Sichting & Con usual?\n+ Phoebe is not get well so She is at home get doing Laundry\nin yl: gardens. + Coobah get ill, She Seem's Swilld, gewester.\n+ The Wood Duild. + Hosier at home also; gave him Wood and Will.\n\n* 13 Negroes Only at the Retrieve.\n\non tue. Drizzd a 9? Thee Combs, but one of them Soon Died.\n\n* Hode to Tasonna la Mar. Died at Mr. Hayward and\nSaid Ditto. Miss A O' Look at Sight. Visited Jupiter through\nhis Telescope, Saw his. Bette; his Color is also very\nPlainly Shorter than his Equatorial. only 3. Satellite Visible.\n\n+ Was at Mr. Jones Colbertson' and Mr. Hayward also, to see\nhow he has Mounted Dollond's 8 feet Telescope, on a Circumferented\nEgg, Viz: With a Hall & Socket &\n\nalso Said Mr. Colbertson & 6 on Mr. Says that: and he Said one\n4. Bitte for the gogglen.\n\nx Viz: of Mr. George Williams \u00a3 20. 16. 8. in full for 8. Travil order\non him: on Mr. Says that: gave him a Quit.\n\n193",
+    "transcription_normalized": "Monday, October 15th, 1798. Fairly clear and quite usual.\nPhoebe is not yet well, so she is at home getting laundry done in the gardens. Coobah got ill; she seems swollen, wasted.\nThe wood was drilled. Hosier is at home also; gave him wood and Will.\n\nOnly 13 Negroes at the Retrieve.\n\nOn Tuesday, it drizzled. Nine young animals, but one of them soon died.\n\nRode to Tasonna la Mar. Dined at Mr. Hayward's and said ditto. Miss A. O'Look at sight. Visited Jupiter through his telescope, saw his belt; its polar diameter is also very plainly shorter than its equatorial diameter. Only 3 satellites visible.\n\nWas at Mr. Jones Colbertson's and Mr. Hayward's also, to see how he has mounted Dollond's 8-foot telescope on a circumferented egg, namely: with a ball and socket.\n\nAlso, Mr. Colbertson said, and six [shillings/pence] on Mr. Says that; and he said one four-bit for the goggles.\n\nNamely: of Mr. George Williams, \u00a320 16s 8d in full for 8 travel orders on him; on Mr. Says that, gave him a quittance.",
+    "people": {
+      "enslaved_people": [
+        "Phoebe",
+        "Coobah",
+        "Hosier",
+        "Will"
+      ],
+      "white_overseers_owners": [
+        "Mr. Hayward",
+        "Miss A O' Look",
+        "Mr. Jones Colbertson",
+        "Mr. George Williams",
+        "Mr. Says that"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Retrieve",
+      "Tasonna la Mar"
+    ],
+    "economy": {
+      "transactions": [
+        "gave him Wood and Will",
+        "8. Travil order",
+        "gave him a Quit"
+      ],
+      "prices_of_goods": [
+        "\u00a3 20. 16. 8.",
+        "6 [shillings/pence]",
+        "one 4. Bitte for the gogglen"
+      ],
+      "debts": null,
+      "wagers": null
+    },
+    "weather": [
+      "Drizzd"
+    ],
+    "punishment": null,
+    "slavery": {
+      "general_notes": [
+        "Phoebe is not get well so She is at home get doing Laundry in yl: gardens.",
+        "Coobah get ill, She Seem's Swilld, gewester.",
+        "Hosier at home also; gave him Wood and Will.",
+        "13 Negroes Only at the Retrieve."
+      ],
+      "slave_resistance": null,
+      "purchases": null
+    },
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11872335.pdf_65"
+  }
+]

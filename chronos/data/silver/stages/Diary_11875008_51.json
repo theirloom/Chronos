@@ -1,0 +1,60 @@
+[
+  {
+    "transcription_verbatim": "Saturday 29th: July: 1791. X gave my Regiards to day.\nTo Miss Solly for 2 Guineas off Fatt Stuff, & 6 bills.\nTommy Hears Nothing off Mary. This Evening the Beef roast much\nHad Prince Horse removed.\n\n+ gave Abba 10 bits, to assist her in her illness.\n\nSunday 30th: X For limes, a bit.\n\nIn the Morning rode to Ji: Joy, Swore M: Haywards Gyves,\nFlagged M: Star, & Stole him on a Watchhook: He made away with\n21 bits of the Nigroes, but with allowance, Besides his own allowance\na Bubs Work Past, & te bills Paid for bringing him home = 43 bits.\n\nRecd: of Mr: for. Moore Senr. \u00a3 2.17. 6. Which he had Charged twice,\nCalled at Mr: Woodhines, he read over Mr: Underwood, letters &\nhis business, &c. Went home to Dinner.\n\nRecd: a letter from Mr: David Murray. Wrote to Mr: Abz: Gibb at Alcester.\nD.M. Had Joe Flagged for Impudence to me, Riegener to be drunk.\nand had Wicket Convicted for lying & impudence also.\n\n*Heard Mr: John Prince did Part Night.\n153",
+    "transcription_normalized": "Saturday, July 29th, 1791. I gave my regards today.\nTo Miss Solly for 2 Guineas off 'Fatt Stuff' (likely fattened livestock or produce), and 6 bills.\nTommy hears nothing from Mary. This evening the beef roasted much.\nHad Prince, the horse, removed.\n\nGave Abba 10 bits to assist her in her illness.\n\nSunday, 30th. For limes, one bit.\n\nIn the morning, rode to Ji: Joy. Swore Mr. Hayward's gyves (fetters/chains).\nFlagged Mr. Star and placed him on a watch hook (possibly a form of restraint or punishment). He made away with 21 bits belonging to the Negroes, but with allowance, besides his own allowance, a 'Bubs Work Past' (unclear, possibly a past work task or payment), and the bills paid for bringing him home, totaling 43 bits.\n\nReceived from Mr. Moore Senior \u00a32. 17s. 6d., which he had charged twice.\nCalled at Mr. Woodhines's; he read over Mr. Underwood's letters and his business, etc. Went home to dinner.\n\nReceived a letter from Mr. David Murray. Wrote to Mr. Abz: Gibb at Alcester.\nDavid Murray had Joe flagged for impudence to me. Riegener was noted to be drunk.\nAnd had Wicket convicted for lying and impudence also.\n\nHeard Mr. John Prince died last night.",
+    "people": {
+      "enslaved_people": [
+        "Abba",
+        "M: Star",
+        "Joe",
+        "Riegener",
+        "Wicket"
+      ],
+      "white_overseers_owners": [
+        "Miss Solly",
+        "Ji: Joy",
+        "M: Haywards",
+        "Mr: Moore Senr.",
+        "Mr: Woodhines",
+        "Mr: Underwood",
+        "Mr: David Murray",
+        "Mr: Abz: Gibb",
+        "Mr: John Prince"
+      ],
+      "family": []
+    },
+    "geography": [
+      "Alcester"
+    ],
+    "economy": [
+      "2 Guineas",
+      "6 bills",
+      "10 bits",
+      "a bit",
+      "21 bits",
+      "43 bits",
+      "\u00a3 2.17. 6"
+    ],
+    "weather": null,
+    "punishment": [
+      "Flagged M: Star",
+      "Stole him on a Watchhook",
+      "Had Joe Flagged for Impudence to me",
+      "Riegener to be drunk",
+      "Wicket Convicted for lying & impudence also"
+    ],
+    "slavery": [
+      "Abba (enslaved, given 10 bits for illness)",
+      "M: Star (enslaved, punished for taking 21 bits from other enslaved people)",
+      "Nigroes (group of enslaved people from whom bits were taken)",
+      "Joe (enslaved, flagged for impudence)",
+      "Riegener (enslaved, noted as drunk)",
+      "Wicket (enslaved, convicted for lying and impudence)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11875008.pdf_51"
+  }
+]

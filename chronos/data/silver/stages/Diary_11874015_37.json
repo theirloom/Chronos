@@ -1,0 +1,103 @@
+[
+  {
+    "transcription_verbatim": "Thursday 28th September 1758. Worfoe Sint to Vorodice bill\nBalls of Cocoa, Cafador Cohes, &c. Mr. Gee brought to H.d. of a girl.\nThorn Woods dung Corried out. A.M. Rypond yt: Confeway.\n\nEmployed Minting, &c. Philips assisting Justhe.\nFriday 29th. Employed Clearing yt: lower Coffee ground, & Jath Juice.\nSaturn Woods dung Corried out: equals 63 this week, ond 159 in all upon this\nJuice.\nA.M. Bester in yt: Old Coring-hope Cont. Juice Com 56 Dong Bosketts full\nin yt: bush. Philips assisting Justhe.\nSaturday 30th: gave yt: Nguon to day. A.M. was at hill.\n\n+ A.M. Rode to yt: Hoy: for 3 Spring Knives 3 Witth, gave Abba,\nSimon and Jahnie, each one. * Witth for 3 good Hives, a Witth.\n+ A.M. Com Mountain Lucy, Sapy, Jorr: full nygroes gr: by marsh Side.\ngave di 2 Witth.\n\nAt Dinner time, Mr. Voor, who lives at Capt: Foresth Colled.\nThis Forenoon had an ugly Fall from my horse, in yt: guova Wall.\n\nSunday October 7: 1758. For an hundred & fifteen times for my Nygrors a Witth.\n+ A.M. Com Megeiel, Joh. Der: in Schotto (in Ghe by marsh Side, gave di a Witth.",
+    "transcription_normalized": "Thursday 28th September 1758. Worsoe sent to Paradise bill Balls of Cocoa, Casador Cohes, etc. Mr. Gee brought to had of a girl.\nThorn Woods dung carried out. A.M. Ripened that Confeway.\n\nEmployed Minting, etc. Philips assisting Justhe.\nFriday 29th. Employed Clearing that lower Coffee ground, and Jath Juice.\nSaturn Woods dung carried out: equals 63 this week, and 159 in all upon this Juice.\nA.M. Bester in that Old Coring-hope. Continued Juice. Came 56 Dung Baskets full in that bush. Philips assisting Justhe.\nSaturday 30th: gave that Nguon today. A.M. was at hill.\n\n+ A.M. Rode to that Hoy: for 3 Spring Knives. 3 Witth, gave Abba, Simon and Jahnie, each one. * Witth for 3 good Hives, a Witth.\n+ A.M. Came Mountain Lucy, Sapy, Jorr: full Negroes. Ground by marsh side. Gave them 2 Witth.\n\nAt Dinner time, Mr. Voor, who lives at Captain Foresth, called.\nThis Forenoon had an ugly Fall from my horse, in that guava Wall.\n\nSunday October 7: 1758. For an hundred and fifteen times for my Negroes, a Witth.\n+ A.M. Came Megeiel, Joh. Der: in Schotto (in Ghe by marsh side), gave them a Witth.",
+    "people": {
+      "enslaved": [
+        "Worfoe",
+        "Cafador Cohes",
+        "Philips",
+        "Justhe",
+        "Nguon",
+        "Abba",
+        "Simon",
+        "Jahnie",
+        "Mountain Lucy",
+        "Sapy",
+        "Jorr",
+        "Megeiel",
+        "Joh. Der"
+      ],
+      "white_overseers_owners": [
+        "Mr. Gee",
+        "Mr. Voor",
+        "Capt: Foresth"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Vorodice",
+      "Thorn Woods",
+      "Confeway",
+      "lower Coffee ground",
+      "Saturn Woods",
+      "Old Coring-hope",
+      "bush",
+      "hill",
+      "Hoy",
+      "marsh Side",
+      "guova Wall",
+      "Schotto",
+      "Ghe"
+    ],
+    "economy": {
+      "transactions": [
+        "Worfoe Sint to Vorodice bill Balls of Cocoa, Cafador Cohes",
+        "Mr. Gee brought to H.d. of a girl",
+        "gave yt: Nguon to day",
+        "Rode to yt: Hoy: for 3 Spring Knives 3 Witth",
+        "gave Abba, Simon and Jahnie, each one",
+        "Witth for 3 good Hives, a Witth",
+        "gave di 2 Witth",
+        "For an hundred & fifteen times for my Nygrors a Witth",
+        "gave di a Witth"
+      ],
+      "goods": [
+        "Balls of Cocoa",
+        "Cafador Cohes",
+        "Spring Knives",
+        "Hives"
+      ],
+      "debts": null,
+      "wagers": null
+    },
+    "weather": null,
+    "punishment": null,
+    "slavery": {
+      "mentions_of_enslaved_people": [
+        "Worfoe",
+        "Cafador Cohes",
+        "Philips",
+        "Justhe",
+        "Nguon",
+        "Abba",
+        "Simon",
+        "Jahnie",
+        "Mountain Lucy",
+        "Sapy",
+        "Jorr",
+        "Nygrors",
+        "Megeiel",
+        "Joh. Der"
+      ],
+      "labor_or_tasks": [
+        "Worfoe Sint to Vorodice bill Balls of Cocoa, Cafador Cohes",
+        "Thorn Woods dung Corried out",
+        "Employed Minting",
+        "Clearing yt: lower Coffee ground",
+        "Saturn Woods dung Corried out",
+        "Bester in yt: Old Coring-hope Cont. Juice Com 56 Dong Bosketts full in yt: bush",
+        "gr: by marsh Side"
+      ],
+      "resistance": null,
+      "purchases_or_sales": [
+        "Mr. Gee brought to H.d. of a girl"
+      ]
+    },
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11874015.pdf_37"
+  }
+]

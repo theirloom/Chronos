@@ -1,0 +1,62 @@
+[
+  {
+    "transcription_verbatim": "A.M. Con Solly Min,\nDoz: For: oum Morfs\nSuch a bit.\nFor Milk a bit.\nGive 2 bits.\nBottle of Rum, 2 bits:\non 2 hund, a bit.\nF.A.M. 2 Shirts, 2 Coats, & 2 Fool.\n\nD.M. Wrote to Mr. Valentine by Achi. gave Wotford 2 bits\nfor Reading, Judice, & things.\n\n* I. huy, gathering things, & bending Naily.\n\nThursday 3d: * Judice Much the Same. things, & Fanny, hating both\nFrom Milk, a bill.\n\nIn ye Morning rode into the Savanna, Colled at Mr. Robt. Jackson,\nAnd gave him a Goger off the time, off the New Moon, full & Quarter\nfor 1779. to find the Inventor of the Wighton Jurnills.\nColled at Mr. Wighton, acquainted with him, Mr. Wighton ill.\n\nThen gave of then rode home.\n\nSome hand, in the State as before. Colling thatch: Recd: 42 bonds = 137 bonds.\nRent of ye Negroes, billing Doctors, &c. & for ye long time to State home to be payed.\n\nRode to Mr. Robt. Newcastle at Mr. Commins & Queenster, by Marilla.\nJe Wm. not at home to su: No Sehwin.\n\n#C.M. that a Diff. of White Jellys, & a gray duck. Recd. for thony\nbith = 1245.\nMr. Bilson Come over in the Evening, & Staied till Nine o' Clock.\n202",
+    "transcription_normalized": "A.M. (Ante Meridiem - Morning) Concerned Solly Min. Doz: For: our Morfs. Such a bit. For Milk a bit. Give 2 bits. Bottle of Rum, 2 bits. On 2 hundred, a bit. F.A.M. (possibly initials or a task) 2 Shirts, 2 Coats, & 2 Fowls. D.M. (Diurnum Meridiem - Afternoon/Daytime) Wrote to Mr. Valentine by Achi. Gave Wotford 2 bits for Reading, Judice, & things. I. Huy (possibly a person or a task), gathering things, & bending nails. Thursday 3rd: Judice much the same. Things, & Fanny, hating both. From Milk, a bill. In the Morning rode into the Savanna. Called at Mr. Robert Jackson's, and gave him a Gager (a device or calculation for measuring time/astronomical events) of the time, of the New Moon, full & Quarter for 1779. To find the inventor of the Wighton Journals. Called at Mr. Wighton's, acquainted with him, Mr. Wighton ill. Then gave off, then rode home. Some hands, in the state as before. Calling thatch: Received: 42 bonds = 137 bonds. Rent of the Negroes, billing Doctors, etc. & for the long time to state home to be paid. Rode to Mr. Robert Newcastle at Mr. Commins' & Queenster, by Marilla. Joe William not at home to see: No Sehwin. C.M. (possibly initials or a task) that a difference of White Jellies, & a gray duck. Received for Thony birth = 1245. Mr. Bilson came over in the Evening, & stayed till Nine o' Clock.",
+    "people": {
+      "enslaved_people": [
+        "Solly Min",
+        "Morfs",
+        "Achi",
+        "Wotford",
+        "Judice",
+        "Fanny",
+        "Wm.",
+        "Sehwin",
+        "thony"
+      ],
+      "white_overseers_owners": [
+        "Mr. Valentine",
+        "Mr. Robt. Jackson",
+        "Mr. Wighton",
+        "Mr. Robt. Newcastle",
+        "Mr. Commins",
+        "Queenster",
+        "Marilla",
+        "Mr. Bilson"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Savanna",
+      "Mr. Robt. Jackson's (residence)",
+      "Mr. Wighton's (residence)",
+      "Mr. Robt. Newcastle's (residence)",
+      "Mr. Commins' (residence)",
+      "Queenster (location/estate)",
+      "Marilla (location/estate)"
+    ],
+    "economy": [
+      "bit (currency)",
+      "Bottle of Rum, 2 bits (purchase)",
+      "gave Wotford 2 bits for Reading, Judice, & things (payment for services/goods)",
+      "From Milk, a bill (debt/transaction for milk)",
+      "Recd: 42 bonds = 137 bonds (financial accounting)",
+      "Rent of ye Negroes (income from hiring out enslaved people)",
+      "billing Doctors (medical expenses)",
+      "Recd. for thony bith = 1245 (financial transaction, possibly related to a birth or person named Thony)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Mentions of enslaved people (Solly Min, Morfs, Achi, Wotford, Judice, Fanny, Wm., Sehwin, thony)",
+      "Labor performed by enslaved people (gathering things, bending Naily, Colling thatch)",
+      "Economic exploitation through 'Rent of ye Negroes' (hiring out enslaved labor)",
+      "Payment to enslaved individuals or for their services ('gave Wotford 2 bits for Reading, Judice, & things')"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11873957.pdf_67"
+  }
+]

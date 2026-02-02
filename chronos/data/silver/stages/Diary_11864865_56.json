@@ -1,0 +1,84 @@
+[
+  {
+    "transcription_verbatim": "+ This Morning I.\nCan Common Proof, 119 gall: &c. &c. as I. and y. Stobo Sanchez\nMr. Hutcheson Went to Sovanna to Mas: Come home in y: following.\nOrder to Mr. Cope by Quamino, Sent Some More Sugar, Samples of Mr. Hugar\n10 hhds: - 9 Squad Ducker, & 2 young Pigeons.\nSent Mr. Hayward Some Graithfill, but I confels, not a Note from him, and\nthe last gazette, but must now send for the Week before, or Mr. Amore Stopt the\nSovanna to Mas: Mail last Week, upon Acct: of Mr. Tilfons being upon the Journey.\n+ Gave a little rum refreshment at Dinner time, lives at Mr. Fannin, I believe\nhe which hose died in f: Good near y: Chappell last Week.\nXX Mr. Com Mr. Huey, Soze: Set: in Stator house. + gave d: 2: q: titles.\nThursday y: Son of a Sitten and Stone, & Flonders d: & Mr. Hutcheson Spells.\nEmploy'd or before. & Cot & Male men do:\nMy Negroes d: & ombatind d: & Ellinor at Egypt with her Child Sick.\nMr. Chamber, Junay Sick. & 5 y: for Quinter, & 8 y: for Ducker in d: Field.\n* A.M. It fell my hygrometer, which broke & gashs in a Thors: Siver\nand damaged the Top of the Mahogony Hos: file from d: gate, Set in the\ngreat house Piazza into garden, upon the Piazza Floor.\nA.M. Rose to y: d: Vin.\n+ at Night Com Chib:\nSent a bag of Thistle of Job: Coffing - a bag of Stone Thistle, from Coller & Vine of Chaine\nto d: d: Vin.\n168\n192",
+    "transcription_normalized": "This morning I can common proof, 119 gallons, etc., etc., as I and the Stobo Sanchez.\nMr. Hutcheson went to Savanna to Master. Come home in the following.\nOrder to Mr. Cope by Quamino. Sent some more sugar, samples of Mr. Hugar.\n10 hogsheads. 9 'Squad Ducker' (unclear, possibly a group of enslaved people or a type of duck), and 2 young pigeons.\nSent Mr. Hayward some 'Graithfill' (unclear item), but I confess, not a note from him, and\nthe last gazette, but must now send for the week before, or Mr. Amore stopped the\nSavanna to Master's mail last week, on account of Mr. Tilson's being upon the journey.\nGave a little rum refreshment at dinner time. Lives at Mr. Fannin, I believe\nhe, which horse died in 'f. Good' (unclear, possibly a field or area) near the chapel last week.\nMr. Com, Mr. Huey, 'Soze' (unclear, possibly 'Overseer' or 'Supervisor') set in 'Stator house' (unclear, possibly 'Storehouse' or 'Steward's house'). Gave 'd. 2. q. titles' (unclear, possibly 'deeds, 2 quarts, titles' or a monetary amount).\nThursday, the son of a Sitten and Stone, and Flonders died, and Mr. Hutcheson spells.\nEmployed or before. And Cot and male men do.\nMy Negroes died, and 'ombatind' (unclear, likely an enslaved person) died, and Ellinor at Egypt with her child sick.\nMr. Chamber, Junay sick. And 5 'y' (unclear, possibly 'years' or a unit of currency/labor) for Quinter, and 8 'y' for Ducker in the field.\nA.M. It fell, my hygrometer, which broke and 'gashs' (unclear, possibly 'gashed' or 'splintered') in a 'Thors: Siver' (unclear, possibly 'Thorn Silver' or a specific type of container/surface)\nand damaged the top of the mahogany 'Hos: file' (unclear, possibly 'horse-file' or a piece of furniture) from the gate, set in the\ngreat house piazza into garden, upon the piazza floor.\nA.M. Rose to the 'd. Vin' (unclear, possibly 'dining room' or a person's name 'Devin').\nAt night, 'Com Chib' (unclear, possibly 'Come, Chib' or a name/event).\nSent a bag of thistle of 'Job: Coffing' (unclear, possibly a person or a type of plant/seed) - a bag of stone thistle, from 'Coller & Vine of Chaine' (unclear, possibly a person or place)\nto the 'd. Vin'.\n168\n192",
+    "people": {
+      "enslaved_people": [
+        "Quamino",
+        "Ducker",
+        "Flonders (deceased)",
+        "Cot",
+        "ombatind (deceased)",
+        "Ellinor",
+        "Ellinor's Child",
+        "Junay",
+        "Quinter",
+        "My Negroes",
+        "Male men"
+      ],
+      "white_overseers_owners": [
+        "Stobo Sanchez",
+        "Mr. Hutcheson",
+        "Master (Thistlewood or other white owner)",
+        "Mr. Cope",
+        "Mr. Hugar",
+        "Mr. Hayward",
+        "Mr. Amore",
+        "Mr. Tilson",
+        "Mr. Fannin",
+        "Mr. Com",
+        "Mr. Huey",
+        "Sitten (son of)",
+        "Stone (son of)",
+        "Mr. Chamber"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Sovanna (Savanna)",
+      "Chappell (Chapel)",
+      "Egypt (field/area)",
+      "great house Piazza",
+      "garden",
+      "Piazza Floor",
+      "d: Field"
+    ],
+    "economy": [
+      "119 gall (gallons, likely of liquid commodity)",
+      "Sugar (commodity)",
+      "Samples of Mr. Hugar (sugar samples)",
+      "10 hhds (hogsheads, likely of sugar)",
+      "2 young Pigeons (goods)",
+      "Graithfill (unclear item)",
+      "Rum (commodity)",
+      "Loss of a horse (asset)",
+      "d: 2: q: titles (unclear transaction/item)",
+      "5 y: for Quinter (unclear unit/transaction)",
+      "8 y: for Ducker (unclear unit/transaction)",
+      "Damaged Mahogony Hos: file (loss/repair)",
+      "Bag of Thistle of Job: Coffing (seeds/plants)",
+      "Bag of Stone Thistle (seeds/plants)"
+    ],
+    "weather": [
+      "Hygrometer (broken, instrument for weather observation)"
+    ],
+    "punishment": null,
+    "slavery": [
+      "Quamino (messenger)",
+      "9 Squad Ducker (likely a group of enslaved people)",
+      "Cot (enslaved laborer)",
+      "Male men (enslaved laborers)",
+      "My Negroes d: (death of enslaved people)",
+      "ombatind d: (death of an enslaved person)",
+      "Ellinor at Egypt with her Child Sick (health issues among enslaved people)",
+      "Junay Sick (health issues among enslaved people)",
+      "5 y: for Quinter (assignment/labor unit for enslaved person)",
+      "8 y: for Ducker (assignment/labor unit for enslaved person)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11864865.pdf_56"
+  }
+]

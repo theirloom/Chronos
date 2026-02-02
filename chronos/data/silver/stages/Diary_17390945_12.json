@@ -1,0 +1,48 @@
+[
+  {
+    "transcription_verbatim": "him, She is to Coll at Mr. Sheston, and then be inoculated by\nDr. Hugh for the Small pox.\n35\nCumberland took down that old board, between she hall, and the\nRoom Where she slept, and began to stat up, Now One Jr.\n\nMr. John Hustwistle dened here. and left his old horse forward\nto Seich he will shirt up any thing here: that he ton some again,\nIn ye following m: viz: Olyphant rode over here.\n\nWednesday 17th: Cumberland did again hold board, &c. for him.\n\nSent m: Smithson a Josicle, and a fine kidney bean, pr. Giff.\nShe sent me a piece of Cheese. Brott to Mr. Hayward and\nSent him a few green Peas: returned him Mr. Giff. Wife, and Sent\nmy bennual Register for 1766. viz: Catalogue of Books, &c.\n\nViz: a Note from Mr. John Hustwistle: D.M. Wade to Egypt: Driver\nJohnie has Some Hills come out, which Suspect to be of Small pox.\n+ Fat Night Com Ghib: viz: Mr. H. Munson.\n36",
+    "transcription_normalized": "Him, she is to call at Mister Sheston, and then be inoculated by Doctor Hugh for the smallpox.\nCumberland took down that old board, between the hall and the room where she slept, and began to set up. Now one junior.\nMister John Hustwistle dined here and left his old horse forward to see if he will shift up anything here: that he turn some again.\nIn the following morning, namely: Olyphant rode over here.\nWednesday the 17th: Cumberland did again hold board, et cetera, for him.\nSent Mister Smithson a Josicle (a type of plant or item), and a fine kidney bean, per Giff.\nShe sent me a piece of cheese. Brought to Mister Hayward and sent him a few green peas: returned him Mister Giff's wife, and sent my annual Register for 1766, namely: Catalogue of Books, et cetera.\nNamely: a note from Mister John Hustwistle: D.M. Wade to Egypt: Driver Johnie has some pustules come out, which I suspect to be of smallpox.\nAt night, Company Ghib: namely: Mister H. Munson.",
+    "people": {
+      "enslaved_people": [
+        "Cumberland",
+        "Driver Johnie"
+      ],
+      "white_overseers_owners": [
+        "Mr. Sheston",
+        "Dr. Hugh",
+        "Mr. John Hustwistle",
+        "Olyphant",
+        "Mr. Smithson",
+        "Giff",
+        "Mr. Hayward",
+        "Mr. Giff. Wife",
+        "Mr. H. Munson"
+      ],
+      "family": [],
+      "unclear": [
+        "D.M. Wade"
+      ]
+    },
+    "geography": [
+      "Thistlewood's residence (implied by 'here', 'hall', 'Room Where she slept')",
+      "Egypt (context unclear, possibly a place or reference)"
+    ],
+    "economy": [
+      "Arrangement regarding Mr. John Hustwistle's horse (potential transaction/use)",
+      "Exchange of goods: Josicle, kidney bean, cheese, green peas",
+      "Mention of 'bennual Register for 1766. viz: Catalogue of Books, &c.' (record-keeping/assets)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Cumberland performing labor (taking down/setting up boards)",
+      "Driver Johnie, an enslaved person, showing symptoms of smallpox",
+      "The title 'Driver' indicates a position of authority within the enslaved community, typically appointed by the owner."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_17390945.pdf_12"
+  }
+]

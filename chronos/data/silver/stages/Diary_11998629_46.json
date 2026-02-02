@@ -1,0 +1,57 @@
+[
+  {
+    "transcription_verbatim": "Caga digging in the Jorden: Mytune (orrying dung\n135\n+ In q: Pethook, Et: Lay: Margarine. Lettuce &c.\nEmployd making a Good- from q: High land back of\nthe large Cotton Tree, to q: little Island Where grows the 2. West Trees\nabout 140 yards, food with Goshon 24 feet wide, a foot set off on each\nSide from q: West Side, equally 26 feet, then a 12 feet Ditch on each\nSide, with yt: Earth thrown up, in q: Middle, surrounding.\n\nat m: Hemant Some Com to plant.\n\nNear John is gone to School to day, to m: Hughs: gone a little en trone.\nm: Tomlinsons 3 Negroes here, and 17 of m: Haywards.\n\nm: by Sancho Some Stores for Sugar hogheads.\nand Sent for Flower Hordle of Sugar by Sancho. Conoe: 217 to 16/16.\n\nTuesday 22: Man of a Listen, & At a Listen.\n\nas usual, Jago for in q: Jarden, had thatst got to Shade & fitted.\n\nPlanted q: Some Calabash & Siminto Tree Pieces with\nEmployd about q: Wood, &c. Had q: Cattle out to feed in q: Cattle as.\n\n* From a good deal not well, goin in my House, Frowith, &c.\nm: Samuel Hayward Send here, he gave me 4 Spoons.\nT.d Negroes With Barr: V. m: m: Hayward, Tom Donting.\n136",
+    "transcription_normalized": "Caga digging in the Garden. Mytune carrying dung.\nIn the Pethook, etc. Lay: Margarine, Lettuce, etc.\nEmployed making a road from the high land back of the large Cotton Tree, to the little island where grows the two West Trees, about 140 yards, formed with a Goshen [feature/material], 24 feet wide, a foot set off on each side from the west side, equally 26 feet, then a 12-foot ditch on each side, with the earth thrown up in the middle, surrounding.\n\nAt Mr. Hemant's, some corn to plant.\n\nNear John is gone to school today, to Mr. Hughs. Gone a little in front.\nMr. Tomlinson's three Negroes are here, and seventeen of Mr. Hayward's.\n\nReceived by Sancho some stores for sugar hogsheads.\nAnd sent for flour and a hogshead of sugar by Sancho. Canoe: 217 [pounds/units] to 16/16 [price/weight notation].\n\nTuesday 22: A man of a listen, and at a listen.\n\nAs usual, Jago for in the Garden, had that [item/task] got to shade and fitted.\n\nPlanted the some Calabash and Siminto Tree pieces with [something].\nEmployed about the wood, etc. Had the cattle out to feed in the cattle pasture.\n\nFrom a good deal not well, going in my house, forthwith, etc.\nMr. Samuel Hayward sent here; he gave me four spoons.\nThistlewood's Negroes with Barr. Visited Mr. Hayward, Tom Donting.",
+    "people": {
+      "enslaved_people": [
+        "Caga",
+        "Mytune",
+        "Near John",
+        "Sancho",
+        "Jago",
+        "Barr",
+        "Tom Donting"
+      ],
+      "white_overseers_owners": [
+        "Mr. Hemant",
+        "Mr. Hughs",
+        "Mr. Tomlinson",
+        "Mr. Hayward",
+        "Mr. Samuel Hayward"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Jorden",
+      "Pethook",
+      "High land back of the large Cotton Tree",
+      "little Island Where grows the 2. West Trees",
+      "Cattle as"
+    ],
+    "economy": {
+      "transactions": [
+        "Acquisition of corn (from Mr. Hemant)",
+        "Received stores for sugar hogsheads (by Sancho)",
+        "Sent for flour and a hogshead of sugar (by Sancho)",
+        "Gift of 4 spoons (from Mr. Samuel Hayward)"
+      ],
+      "prices_debts_wagers": [
+        "Canoe: 217 to 16/16 (weight/price notation for sugar)"
+      ]
+    },
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Enslaved labor (Caga digging, Mytune carrying dung, Jago working in garden)",
+      "Education of an enslaved person (Near John going to school)",
+      "Rental/exchange of enslaved labor (Mr. Tomlinson's 3 Negroes and Mr. Hayward's 17 Negroes present)",
+      "Enslaved people involved in transactions/transport (Sancho)",
+      "Thistlewood's Negroes mentioned with Barr"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11998629.pdf_46"
+  }
+]

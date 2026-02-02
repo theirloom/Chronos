@@ -1,0 +1,63 @@
+[
+  {
+    "transcription_verbatim": "3 hard handkerchiefs, and 2\u00bd yds, off white Lussia Duck, by yds and Oranges & Pears.\nFriday ye 8th. Frenchd Still at home. I sent Goode at & Loggyd.\nWrote to Mr. James Robertson, by Joe, and returned the Bond and mo\nto Mr. bity: and he lent me, a Dictionary of Chemistry, translated\nfrom the French, in 2 Vol.s. 8vo. bound in one Lond: 1791. Supposed to\nbe wrote by Mr. Macquer.\n*Recd. for Mr. Younger 2 bills India Bills & I cashed 3 Do: = 662 bits.\nRecd: a Note from Mr. Whitehead.\nRecd: a Note from Mr. Thos. Tomlinson.\nX Mr. Mr. Mr. Coulson & me rode to Thandwile Green, Dined with\nMr. Sharp, in ye Evening returned home.\n\nSaturday 10th: X gave my Negroes today.\nMr. Saml. Hill came over & Breakfasted with me, Recd. 7 dely\ndelivered by Hall Goats.\n*Recd. from Hibbs: as a gift \u00a33.9.4\u00bd in Silver.\nTo Peggy, for 11 Crabs, a bitto.\nMr. James Campbell is arrived, and gone to ye Mr. Hopes.\n152",
+    "transcription_normalized": "3 hard handkerchiefs, and 2\u00bd yards, of white Russia Duck, by yards and Oranges & Pears.\nFriday the 8th. French still at home. I sent Goode to [a task/place] and logged.\nWrote to Mr. James Robertson, by Joe, and returned the Bond and money\nto Mr. Bity: and he lent me, a Dictionary of Chemistry, translated\nfrom the French, in 2 Volumes. 8vo. bound in one London: 1791. Supposed to\nbe written by Mr. Macquer.\n*Received for Mr. Younger 2 bills India Bills & I cashed 3 ditto: = 662 bits.\nReceived a Note from Mr. Whitehead.\nReceived a Note from Mr. Thomas Tomlinson.\n[Thistlewood], Mr. Coulson & I rode to Thandwile Green, Dined with\nMr. Sharp, in the Evening returned home.\n\nSaturday 10th: [Thistlewood] gave my Negroes today.\nMr. Samuel Hill came over & Breakfasted with me, Received 7 items\ndelivered by Hall Goats.\n*Received from Hibbs: as a gift \u00a33.9.4\u00bd in Silver.\nTo Peggy, for 11 Crabs, a bit.\nMr. James Campbell is arrived, and gone to the Mr. Hopes's [residence].",
+    "people": {
+      "enslaved_people": [
+        "French",
+        "Goode",
+        "Joe",
+        "Negroes",
+        "Peggy"
+      ],
+      "white_overseers_owners": [
+        "Mr. James Robertson",
+        "Mr. Bity",
+        "Mr. Macquer",
+        "Mr. Younger",
+        "Mr. Whitehead",
+        "Mr. Thomas Tomlinson",
+        "Mr. Coulson",
+        "Mr. Sharp",
+        "Mr. Samuel Hill",
+        "Hall Goats",
+        "Hibbs",
+        "Mr. James Campbell",
+        "Mr. Hopes"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Lond:",
+      "Thandwile Green",
+      "Mr. Hopes"
+    ],
+    "economy": [
+      "3 hard handkerchiefs",
+      "2\u00bd yds, off white Lussia Duck",
+      "Oranges & Pears",
+      "Bond and mo",
+      "Dictionary of Chemistry (lent)",
+      "2 bills India Bills",
+      "3 India Bills cashed = 662 bits",
+      "Note from Mr. Whitehead",
+      "Note from Mr. Thos. Tomlinson",
+      "7 dely delivered by Hall Goats",
+      "gift \u00a33.9.4\u00bd in Silver from Hibbs",
+      "payment to Peggy for 11 Crabs, a bitto"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "I sent Goode at & Loggyd.",
+      "Wrote to Mr. James Robertson, by Joe",
+      "X gave my Negroes today.",
+      "To Peggy, for 11 Crabs, a bitto."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11875001.pdf_50"
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "transcription_verbatim": "Monday 7th October 1791. x Pompey Minding the goods\nMaria in her house got. x Solon laid up, Come.\nChabe bonding in the garden.\nx George upraising the Hattoe: Chabe listing Jim.\nNegroes Wanting Logwood near the Stone Pillar.\nx In the Morning I Shot 3 Cuba fial. x For Wood, a bitt\nRice for Cuba fial, 3 bitts. Mash Melon, 5 bitts. Cucumbar 2 bitts = 540.\nx A.M. Upon old Thatch free Joye Tort: in little Island, North of Woods duck. x for James, 2 bitts.\nOphib: gave me a Clever Shiel with a ground Hopper.\n\nTuesday 8th x Pompey Do: x Chabe Do: x George and Chabe Do:\nNegroes finished Wanting Logwood to the Stone Pillar, except that\na bitt off with Morch: and Now getting Hater, & Nails.\nNed a Bottle, killed for James.\nx Rice for 7 Eggs, a bitt. 12 Cucumbris, 2 bitts. a Mash Melon, a bitt.\nand Some Savoys, 1/4 bitts. 5/4 bitts.\nFor fun, 1/2 bitts. Flower, 2 bitts.\n\nWednesday 9th x Pompey Do: x George & Chabe Do:\n\n179\nWill in the h. h. of the little Island: Corn, 95 Done Horthills, full by sides a",
+    "transcription_normalized": "Monday 7th October 1791. Pompey minding the goods.\nMaria stayed in her house. Solon was laid up (ill/resting), then came (recovered/returned to work).\nChabe working/tending in the garden.\nGeorge raising/using the hatchet/hoe; Chabe assisting Jim.\nEnslaved people cutting/processing logwood near the Stone Pillar.\nIn the morning, I shot 3 Cuba fowl/birds. For wood, one bit.\nRice for Cuba fowl/birds, 3 bits. Muskmelon, 5 bits. Cucumber, 2 bits = 540.\nIn the morning, upon old thatch, a free Joy Tortoise/Turtle: in the little island, north of Wood's duck. For James, 2 bits.\nOphib gave me a clever shell/shield with a grasshopper.\n\nTuesday 8th. Pompey ditto; Chabe ditto; George and Chabe ditto.\nEnslaved people finished cutting/processing logwood to the Stone Pillar, except that\na bit was taken off with Morch (a person or transaction type); and now getting hatchet and nails.\nNed killed an animal (or consumed a bottle of spirits) for James.\nRice for 7 eggs, one bit. 12 cucumbers, 2 bits. A muskmelon, one bit.\nAnd some Savoy cabbages, 1/4 bit. Total 5/4 bits.\nFor 'fun' (item/transaction), 1/2 bit. Flour, 2 bits.\n\nWednesday 9th. Pompey ditto; George and Chabe ditto.\n\nWill in the hog house/house of the little island: Corn, 95 (units) done in Horthills, full by the sides of a...",
+    "people": {
+      "enslaved_people": [
+        "Pompey",
+        "Maria",
+        "Solon",
+        "Chabe",
+        "George",
+        "Jim",
+        "Ned",
+        "James",
+        "Ophib",
+        "Will",
+        "Negroes"
+      ],
+      "white_overseers_owners": [
+        "I"
+      ],
+      "family": [],
+      "other_or_ambiguous": [
+        "Morch"
+      ]
+    },
+    "geography": [
+      "garden",
+      "Stone Pillar",
+      "little Island",
+      "North of Woods duck",
+      "Horthills"
+    ],
+    "economy": [
+      "For Wood, a bitt",
+      "Rice for Cuba fial, 3 bitts",
+      "Mash Melon, 5 bitts",
+      "Cucumbar 2 bitts",
+      "Total 540",
+      "for James, 2 bitts",
+      "a bitt off with Morch",
+      "getting Hater, & Nails",
+      "Rice for 7 Eggs, a bitt",
+      "12 Cucumbris, 2 bitts",
+      "a Mash Melon, a bitt",
+      "Some Savoys, 1/4 bitts",
+      "Total 5/4 bitts",
+      "For fun, 1/2 bitts",
+      "Flower, 2 bitts",
+      "Corn, 95 Done Horthills"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Pompey Minding the goods",
+      "Maria in her house got",
+      "Solon laid up, Come",
+      "Chabe bonding in the garden",
+      "George upraising the Hattoe",
+      "Chabe listing Jim",
+      "Negroes Wanting Logwood near the Stone Pillar",
+      "Negroes finished Wanting Logwood to the Stone Pillar",
+      "Ned a Bottle, killed for James",
+      "Will in the h. h. of the little Island",
+      "Corn, 95 Done Horthills",
+      "Ophib: gave me a Clever Shiel with a ground Hopper"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11864880.pdf_60"
+  }
+]

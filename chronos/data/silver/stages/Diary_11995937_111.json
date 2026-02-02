@@ -1,0 +1,85 @@
+[
+  {
+    "transcription_verbatim": "London 29th. March 1763.\n\nMr. Robt. Cott\n\nIt\nto. of the Compst of Apothecaries for Mr. S. Hi.\n\nAlom. Com.",
+    "transcription_normalized": "London, 29th March 1763.\n\nMr. Robert Cott\n\nIt\nto. of the Company of Apothecaries for Mr. S. Hi.\n\nAlum. Compound.",
+    "people": [
+      {
+        "name": "Mr. Robt. Cott",
+        "role": "white overseer/owner/associate"
+      },
+      {
+        "name": "Mr. S. Hi.",
+        "role": "white overseer/owner/associate"
+      }
+    ],
+    "geography": [
+      {
+        "name": "London",
+        "type": "city"
+      }
+    ],
+    "economy": [
+      {
+        "item": "Compst of Apothecaries",
+        "type": "organization"
+      },
+      {
+        "item": "Alom. Com.",
+        "type": "good/product"
+      }
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": null,
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 3,
+    "entry_id": "Diary_11995937.pdf_111"
+  },
+  {
+    "transcription_verbatim": "Mor. Sulgph.",
+    "transcription_normalized": "Morning Sulphur.",
+    "people": null,
+    "geography": null,
+    "economy": null,
+    "weather": null,
+    "punishment": null,
+    "slavery": null,
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 5,
+    "entry_id": "Diary_11995937.pdf_111"
+  },
+  {
+    "transcription_verbatim": null,
+    "transcription_normalized": null,
+    "people": [],
+    "geography": [],
+    "economy": [],
+    "weather": [],
+    "punishment": [],
+    "slavery": [],
+    "sex_and_sexuality": [],
+    "family_matters": [],
+    "religion": [],
+    "chunk_id": 6,
+    "entry_id": "Diary_11995937.pdf_111"
+  },
+  {
+    "transcription_verbatim": null,
+    "transcription_normalized": null,
+    "people": null,
+    "geography": null,
+    "economy": null,
+    "weather": null,
+    "punishment": null,
+    "slavery": null,
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 7,
+    "entry_id": "Diary_11995937.pdf_111"
+  }
+]

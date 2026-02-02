@@ -1,0 +1,58 @@
+[
+  {
+    "transcription_verbatim": "Friday 11th June 1794 continued & Killed in old Images Cure\nSent Miss Solley a 2d and gave Mary & Sick Sift the rest.\nWrote a Note from Mr John Thompson & Wrote to Boston.\nSaturday 12th X Negroes Digging &c in Vine garden.\n\nI gave a thing a Fittell & I wrote to go look for George\nShipping Jorey has the boat on Board of the Sloop in the Harbour\nWhat found no took up by Jackson, Says he gave them\n3 dollars, and the more to go on Board let him 2 bits\nhowever he brought & Delivered land to George\nA.M. Rode to the Bay, returned to Dinner.\nPd. \u00a350. 9. m. George Noble for 10 Ton of Logwood by the\nGoods off Andrews Machay. al's engaged Some more Logwood\nTo Mr. Thos. Sills Mr. John Thompson\nx 112 lb x 21 = 2352 lb. for Ton of Logwood, at Susanna la blar.\nSent Mr. S. B. Walker for Carriage\nIn the Evening rode to Mr. John Johnson & Staid a While.\nMr. Martin Wastaffs (Mr. & Mr. Woolford, now is Settled near Little London.\n93",
+    "transcription_normalized": "Friday 11th June 1794 continued. And killed in Old Images Creek.\nSent Miss Solley two pence and gave Mary and Sick Sift the rest.\nWrote a note from Mr. John Thompson and wrote to Boston.\nSaturday 12th. Negroes digging etc. in the Vine Garden.\n\nI gave a thing a fetter (or 'fettle') and I wrote to go look for George.\nShipping Jorey has the boat on board of the sloop in the harbour.\nWhat was found, no one took up by Jackson. Says he gave them three dollars, and the more to go on board, let him have two bits.\nHowever, he brought and delivered land to George.\nA.M. Rode to the Bay, returned to dinner.\nPaid \u00a350, 9 [shillings/pence/marks] to George Noble for 10 tons of logwood by the goods off Andrews Machay. Also engaged some more logwood.\nTo Mr. Thomas Sills, Mr. John Thompson.\nCalculation: 112 pounds x 21 = 2352 pounds for a ton of logwood, at Susanna La Blar.\nSent Mr. S. B. Walker for carriage (transport).\nIn the evening rode to Mr. John Johnson and stayed a while.\nMr. Martin Wastaffs. Mr. Woolford is now settled near Little London.",
+    "people": [
+      "Miss Solley",
+      "Mary",
+      "Sick Sift",
+      "Mr John Thompson",
+      "Boston",
+      "George",
+      "Jorey",
+      "Jackson",
+      "George Noble",
+      "Andrews Machay",
+      "Mr. Thos. Sills",
+      "Susanna la blar",
+      "Mr. S. B. Walker",
+      "Mr. John Johnson",
+      "Mr. Martin Wastaffs",
+      "Mr. Woolford",
+      "Negroes"
+    ],
+    "geography": [
+      "old Images Cure (Old Images Creek)",
+      "Vine garden",
+      "Harbour",
+      "The Bay",
+      "Little London"
+    ],
+    "economy": [
+      "Sent Miss Solley a 2d (two pence)",
+      "gave Mary & Sick Sift the rest (distribution of goods/money)",
+      "3 dollars",
+      "2 bits",
+      "Pd. \u00a350. 9. m. George Noble for 10 Ton of Logwood",
+      "Goods off Andrews Machay",
+      "engaged Some more Logwood",
+      "x 112 lb x 21 = 2352 lb. for Ton of Logwood, at Susanna la blar (logwood transaction details)",
+      "Sent Mr. S. B. Walker for Carriage (transport costs)",
+      "Killed in old Images Cure (resource acquisition/consumption)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Negroes Digging &c in Vine garden (forced labor)",
+      "Sick Sift (likely an enslaved person, possibly ill)",
+      "go look for George (suggests George is an enslaved person, possibly absconded or being sought for work)",
+      "Shipping Jorey has the boat on Board of the Sloop (Jorey is likely an enslaved person involved in maritime labor)",
+      "I gave a thing a Fittell (If 'Fittell' means 'fetter,' it implies the use of restraints on an enslaved person or animal.)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_12045829.pdf_31"
+  }
+]

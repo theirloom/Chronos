@@ -1,0 +1,90 @@
+[
+  {
+    "transcription_verbatim": "To his Negroes, only, Worked 3 days, upon the Good: it was said\n50 with or, 30 and a fort mending the hole against Fitzpatrick\nbut the Father part don't find? 69 then at their Allotment.\nI dined at Egypt, & did see Mr: Horton.\nMr. Worker and Julina has made a Match, I find.\n\nFriday 21: X Morning dich &c?\nNicola, Solon & Cudjoe, getting Wattles to repair the Arbor.\nCut Winding in the Garden.\n\nAbout Noon John Come home from School, having broke up against\nChristmas.\nMr: M: Mister Sent me a Sparerib of Juth Work, by Juch.\nSent her Some grajues & Flowers.\n+ A.M. I That a Cuba Fowl & a gray Juch: & in the Evening of?\n(Catstail.\nHer for the Juch & Seal 3 billy, Eggs a billy. Cucumbers 2 billy.\nWater Melons, a billy. 1056-billy. + at all: Total = 1059 billy.\n\nSent Mr: Worker Some Cucumbers.\n+ In the Evening I That a Whistling Juch and then a pair of Whistling",
+    "transcription_normalized": "To his Negroes, only, worked 3 days upon the Good. It was said\nwith or, 30 and a fort mending the hole against Fitzpatrick,\nbut the Father part don't find? Then at their Allotment.\nI dined at Egypt and did see Mr. Horton.\nMr. Worker and Julina have made a match, I find.\n\nFriday 21: Morning ditch etc.\nNicola, Solon, and Cudjoe were getting wattles to repair the arbor.\nCut winding in the garden.\n\nAbout noon, John came home from school, having broken up for\nChristmas.\nMr. M. Mister sent me a sparerib of 'Juth Work' by Juch.\nSent her some grapes and flowers.\nIn the morning, I had a Cuba Fowl and a gray 'Juch'; and in the evening of\nCatstail.\nHer for the 'Juch' and Seal: 3 'billy', Eggs: 1 'billy', Cucumbers: 2 'billy',\nWater Melons: 1 'billy'. 1056 'billy' at all. Total = 1059 'billy'.\n\nSent Mr. Worker some cucumbers.\nIn the evening, I had a whistling 'Juch' and then a pair of whistling [Juchs].",
+    "people": {
+      "enslaved_people": [
+        "Nicola",
+        "Solon",
+        "Cudjoe",
+        "his Negroes"
+      ],
+      "white_overseers_owners": [
+        "Mr. Horton",
+        "Mr. Worker",
+        "Mr. M. Mister",
+        "Fitzpatrick"
+      ],
+      "family": [
+        "John"
+      ],
+      "other": [
+        "Julina",
+        "Juch",
+        "Seal"
+      ]
+    },
+    "geography": [
+      "the Good",
+      "Allotment",
+      "Egypt",
+      "Garden"
+    ],
+    "economy": {
+      "transactions": [
+        "Mr. M. Mister Sent me a Sparerib of Juth Work, by Juch.",
+        "Sent her Some grajues & Flowers.",
+        "I That a Cuba Fowl & a gray Juch",
+        "Her for the Juch & Seal 3 billy, Eggs a billy. Cucumbers 2 billy. Water Melons, a billy. 1056-billy. + at all: Total = 1059 billy.",
+        "Sent Mr: Worker Some Cucumbers.",
+        "I That a Whistling Juch and then a pair of Whistling"
+      ],
+      "prices_and_values": [
+        "3 billy (for Juch & Seal)",
+        "1 billy (for Eggs)",
+        "2 billy (for Cucumbers)",
+        "1 billy (for Water Melons)",
+        "1056 billy (at all)",
+        "Total = 1059 billy"
+      ],
+      "goods_and_services": [
+        "Sparerib of Juth Work",
+        "grajues (grapes)",
+        "Flowers",
+        "Cuba Fowl",
+        "gray Juch (fowl)",
+        "Catstail",
+        "Eggs",
+        "Cucumbers",
+        "Water Melons",
+        "Whistling Juch (fowl)",
+        "Wattles",
+        "Labor (mending, getting wattles, cutting winding)"
+      ]
+    },
+    "weather": null,
+    "punishment": null,
+    "slavery": {
+      "labor_and_tasks": [
+        "To his Negroes, only, Worked 3 days, upon the Good",
+        "mending the hole against Fitzpatrick",
+        "Nicola, Solon & Cudjoe, getting Wattles to repair the Arbor.",
+        "Cut Winding in the Garden."
+      ],
+      "living_conditions": [
+        "then at their Allotment"
+      ]
+    },
+    "sex_and_sexuality": [
+      "Mr. Worker and Julina has made a Match"
+    ],
+    "family_matters": [
+      "About Noon John Come home from School, having broke up against Christmas."
+    ],
+    "religion": [
+      "broke up against Christmas"
+    ],
+    "chunk_id": 0,
+    "entry_id": "Diary_11864879.pdf_76"
+  }
+]

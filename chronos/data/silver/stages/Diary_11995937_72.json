@@ -1,0 +1,74 @@
+[
+  {
+    "transcription_verbatim": "Wednesday 31: August 1763. Employ'd on yesterday.\nSt. Andrews and Humphry as usual. + Davie & Justhe as before.\nMake Men as before & had 16 Loads of Dung Red out.\n+Mr. Tomlinsons 4, and Mr. Davie 3 Negroes here\ngave 2. Mimber a New hoe.\n\nA.M. Mr. Heron Moffatt, and Mr. John Forward called\n& told me, Mr. Cope desired I Would Sent Davie &\nMason Justhe to Mr. Crawford's to assist in Bringing\nin their Cornaway's, that Mr. Gothkin him drove away.\nV.M. Sent them.\n\n215.\n\nThursday 1st: September 1763. + (For Weed a Witt.\n\nThursday 1st: September 1763. (For Bread a little.\nEmployd on yesterday (2 Mule men as before.\nBlonder and Humphrey on ofnal. (had 16 food, dung led out.\nMr. Tomlinson and Mr. Doan Negroes as before.\nSent Mr. Cope Some Child's encrease from Mr. Prince.\n++ At Night Com Phi: Says: Let:\nFriday 2d: gave our Negroes to day, It is a fast.\nSent Mr. Cope G: Sapio 2 young Fowles, 2 Ducks,\n9 Eggs, and Some Lignum Vita Wood.\nHad a Letter from Mr. Samuel Hayward, & G: Coffee & Shugghie\nand a Box with a Hog in it, Containing \u00a369.19.3 in Silver\nto take Care of till his return from Town: (Wrote to Mr.\nHayward, and enclosd the Rects for John: Monument if he\nCan get it out of gl: Secretarys office (Sent Mr. Hayward 2 Shugghie.\n216",
+    "transcription_normalized": "Wednesday, August 31, 1763. Employed as yesterday.\nSt. Andrews and Humphry as usual. Davie and Justhe as before.\nMake Men as before and had 16 loads of dung led out.\nMr. Tomlinson's four, and Mr. Davie's three Negroes were here.\nGave to Mimber a new hoe.\n\nA.M. Mr. Heron Moffatt and Mr. John Forward called\nand told me Mr. Cope desired I would send Davie and\nMason Justhe to Mr. Crawford's to assist in bringing\nin their corn harvest, which Mr. Gothkin drove away.\nP.M. Sent them.\n\nThursday, September 1, 1763. (For Weed a Witt.\n\nThursday, September 1, 1763. (For bread, a little.\nEmployed as yesterday (two Mule men as before.\nBlonder and Humphrey as usual. (Had 16 loads of dung led out.\nMr. Tomlinson's and Mr. Doan's Negroes as before.\nSent Mr. Cope some child's increase from Mr. Prince.\nAt night, Com Phi: Says: Let:\nFriday, September 2. Gave our Negroes today, it is a fast.\nSent Mr. Cope G. Sapio, two young fowls, two ducks,\nnine eggs, and some Lignum Vitae wood.\nHad a letter from Mr. Samuel Hayward, and G. Coffee and Shugghie,\nand a box with a hogshead in it, containing \u00a369.19.3 in silver\nto take care of until his return from town. (Wrote to Mr.\nHayward, and enclosed the receipts for John Monument if he\ncan get it out of the Governor's Secretary's office. (Sent Mr. Hayward two Shugghie.",
+    "people": {
+      "enslaved_people": [
+        "St. Andrews",
+        "Humphry",
+        "Davie",
+        "Justhe",
+        "Mimber",
+        "Mason Justhe",
+        "Blonder",
+        "John Monument"
+      ],
+      "white_overseers_owners": [
+        "Mr. Tomlinson",
+        "Mr. Davie",
+        "Mr. Heron Moffatt",
+        "Mr. John Forward",
+        "Mr. Cope",
+        "Mr. Crawford",
+        "Mr. Gothkin",
+        "Mr. Doan",
+        "Mr. Prince",
+        "Mr. Samuel Hayward"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Mr. Crawford's",
+      "Town",
+      "Governor's Secretary's office"
+    ],
+    "economy": {
+      "transactions": [
+        "\u00a369.19.3 in Silver"
+      ],
+      "goods": [
+        "16 Loads of Dung",
+        "New hoe",
+        "Cornaway's (corn harvest)",
+        "Child's encrease",
+        "2 young Fowles",
+        "2 Ducks",
+        "9 Eggs",
+        "Some Lignum Vita Wood",
+        "Hog (hogshead)",
+        "G: Coffee (coffee)",
+        "Shugghie (sugar/commodity)"
+      ],
+      "debts": null,
+      "wagers": null
+    },
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Work assignments (St. Andrews, Humphry, Davie, Justhe, Make Men, Blonder, Mason Justhe)",
+      "Hiring/loaning of enslaved labor (Mr. Tomlinsons 4, and Mr. Davie 3 Negroes; Mr. Tomlinson and Mr. Doan Negroes)",
+      "Provision for enslaved person (gave 2. Mimber a New hoe)",
+      "Inter-estate labor (Sent Davie & Mason Justhe to Mr. Crawford's)",
+      "Transfer/potential sale of enslaved child or its produce (Sent Mr. Cope Some Child's encrease from Mr. Prince)",
+      "Provision/observation related to enslaved people (gave our Negroes to day, It is a fast)",
+      "Enslaved people involved in errands/logistics (John: Monument)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": [
+      "It is a fast"
+    ],
+    "chunk_id": 0,
+    "entry_id": "Diary_11995937.pdf_72"
+  }
+]

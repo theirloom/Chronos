@@ -1,0 +1,75 @@
+[
+  {
+    "transcription_verbatim": "Friday 6th: October 1786. (continued) x Ant. &c. to bober\na Rain of Soil.\nRecd. from Saml. Lyon, a bill = 1683 bits.\nDick brought ye Good. & safe, but escaped from the Negroes house?\nx Saint. Peach, & full of Grain.\nMr. Brydone having returned from St. Elizabeth, to see\nafter his Mother, &c. Come over & I sent Gibson with one.\nSt. Alexr. Gordon gives him \u00a3100 commonly has the offer.\nyou also lent him a safe Mule & boy.\nMr. Robt. Brown made him greater fun.\n\nSaturday 7th: x Gave the Negroes to day\nXod. I sent about y. Norm. House, exceedingly slow.\nMr. Kyle & Mr. Brydone dined with me & I sent bits\nthe Evening.\nx Much as before. & very cautious.\n\n172\nSunday 8th: x To carry, 3 bits, to find\n\n172\n\nSunday 9th X To Peggy, 3 bits, to find\nbits. To Joel Darratt 40 bits = 50 Grandison\nJosh Grimstone & mile hie Merch.\n\n* Continued Much the Same A.M. at about 4 oClock P.M.\nMonday 9th X Tompey & Cadine Butch Negroes\nJimmy Says up of his foot.\n\nTuesday Ditto.\nJoel Darratt Ploughing harriene house the no Effected\nSearching yet quite. After attending him.\n\n+ Recd. a letter from Mr. John Rotherford (D. Sharps) of yesterday's date.\n+ Mr. Sheffield & hay, returned tob. for mostly of his\nyouthly on his 2 Volls. 2 Kind of gentlemen hats, N.C. ??\nyesterday I was gone to bed, Mr. Haywood came over got up, &\nRecd. a bed friend for him as Mr. Dillon is full of Company.\n\n* Jake Grimstone but Continue very uncaife.\n\n173",
+    "transcription_normalized": "Friday 6th: October 1786. (continued) [Note: Ant. etc. to bother]\nA rain of soil.\nReceived from Samuel Lyon, a bill = 1683 bits.\nDick brought the goods safe, but escaped from the Negroes' house?\n[Note: Saint. Peach, and full of Grain.]\nMr. Brydone having returned from St. Elizabeth, to see after his Mother, etc. Came over, and I sent Gibson with one.\nSir Alexander Gordon gives him \u00a3100, [he] commonly has the offer.\nYou also lent him a safe mule and boy.\nMr. Robert Brown made him greater fun.\n\nSaturday 7th: [Note: Gave the Negroes today]\n[Xod.] I sent about the Norman House, exceedingly slow.\nMr. Kyle and Mr. Brydone dined with me, and I sent bits [in] the evening.\n[Note: Much as before, and very cautious.]\n\nSunday 8th: [Note: To carry, 3 bits, to find]\n\nSunday 9th [Note: To Peggy, 3 bits, to find]\nbits. To Joel Darratt 40 bits = 50 Grandison.\nJosh Grimstone and a Mile High Merchant.\n\n* Continued much the same A.M. at about 4 o'clock P.M.\nMonday 9th [Note: Tompey and Cadine, Butch Negroes]\nJimmy says [he is] up of his foot.\n\nTuesday Ditto.\nJoel Darratt ploughing, harrowing [the] house, but no effect.\nSearching yet quite. After attending him.\n\n+ Received a letter from Mr. John Rotherford (D. Sharps) of yesterday's date.\n+ Mr. Sheffield and Mr. Hay returned to [unclear], for mostly of his youthful [items/pursuits] on his 2 volumes, 2 kinds of gentlemen's hats, N.C. (unclear).\nYesterday I was gone to bed, Mr. Haywood came over, got up, and received a bed friend for him as Mr. Dillon is full of company.\n\n* Jake Grimstone but continues very uneasy.",
+    "people": {
+      "enslaved": [
+        "Ant.",
+        "Dick",
+        "Gibson",
+        "Boy",
+        "Peggy",
+        "Joel Darratt",
+        "Grandison",
+        "Tompey",
+        "Cadine",
+        "Jimmy"
+      ],
+      "white_overseers_owners": [
+        "Saml. Lyon",
+        "Mr. Brydone",
+        "St. Alexr. Gordon",
+        "Mr. Robt. Brown",
+        "Mr. Kyle",
+        "Josh Grimstone",
+        "Mr. John Rotherford (D. Sharps)",
+        "Mr. Sheffield",
+        "Mr. Hay",
+        "Mr. Haywood",
+        "Mr. Dillon",
+        "Jake Grimstone"
+      ],
+      "family": []
+    },
+    "geography": [
+      "St. Elizabeth",
+      "Norm. House"
+    ],
+    "economy": [
+      "bill = 1683 bits",
+      "\u00a3100",
+      "Mule (lent)",
+      "3 bits (to carry)",
+      "3 bits (to Peggy)",
+      "40 bits (to Joel Darratt)",
+      "50 Grandison",
+      "2 Volls. (volumes)",
+      "2 Kind of gentlemen hats"
+    ],
+    "weather": [
+      "Rain of Soil",
+      "Much as before"
+    ],
+    "punishment": null,
+    "slavery": [
+      "Dick escaped from the Negroes house",
+      "Gave the Negroes to day Xod.",
+      "I sent Gibson with one",
+      "lent him a safe Mule & boy",
+      "To Peggy, 3 bits",
+      "To Joel Darratt 40 bits",
+      "Tompey & Cadine Butch Negroes",
+      "Jimmy Says up of his foot",
+      "Joel Darratt Ploughing"
+    ],
+    "sex_and_sexuality": [
+      "Recd. a bed friend for him as Mr. Dillon is full of Company."
+    ],
+    "family_matters": [
+      "Mr. Brydone having returned from St. Elizabeth, to see after his Mother"
+    ],
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_12045832.pdf_58"
+  }
+]

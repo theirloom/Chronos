@@ -1,0 +1,112 @@
+[
+  {
+    "transcription_verbatim": "Wednesday July 19th: 1775. X Solon brought no fifth, but Come home in ye Evening.\nYoung, Thorp & Maria D: X Sent Mr: Hayward Some Riding beans 2\nFor Bund a bill. To Mr: Hayward for 2 New Sergon & bills worth 12 bills.\nX. For A. Holles off honey, 10 bills Indian Cake, 2. D: X: Sidney Burns 3. D:\nAnd Asparagus, 5 D: = 996 bills.\nX: 2. Gutter mended by Mr: Jobson.\nX: at Gutter from Hugh White Esqr: X: of of: 11: X: for the Gutter & Gate.\nX: David Costin: X: Holk- in tree. Esqr: X: Honed Mep Stuff \u00a3 5:0:0\nX: do but that the bills. . 1:15:0\nX: Boy D: hors Esqr: 3. . 1:15:0\n\u00a3 8:10:0\n\n+ Rode to Mr: May, Din'd and Drank Tea at Mr: Hayward, in ye Evening rode\nhome about 8 at Night. Mr: Peter Richardson Come to my house, Supp'd\n& Stay'd in the Blue Room.\n\nX: Returned to pay: George Richardson by putt &\n2:10:13 = \u00a316:11: of Howard,\nX: Gold that now twent was in the Hand belonging Mr: Cope / he is\nto dispose of this for What it will fetch and bring with Sundries,\naccording to a Item Dr: given him at the Same time.\nalso Delivered him 1:11:16 = \u00a39:0:0 X: Gold belonging to Joseph Holles.\nX: to Joseph Holles.",
+    "transcription_normalized": "Wednesday, July 19th, 1775. Solon brought no fifth [item or quota], but came home in the evening.\nYoung, Thorp, and Maria [ditto/debtor]. Sent Mr. Hayward some riding beans, 2 [units/shillings].\nFor Bund, a bill. To Mr. Hayward for 2 new serge and bills worth 12 bills.\nFor A. Holles, [of/off] honey, 10 bills; Indian Cake, 2 [units/currency]; Sidney Burns, 3 [units/currency];\nAnd Asparagus, 5 [units/currency]. Total = 996 bills.\nA gutter mended by Mr. Jobson.\nAt Gutter from Hugh White Esquire. [Unclear phrase, possibly related to a payment or item from Hugh White for the gutter and gate].\nDavid Costin. Holk- in tree, Esquire. Honed Mep Stuff, \u00a35:0:0.\nDitto, but that the bills, \u00a31:15:0.\nBoy [ditto] horse, Esquire, 3. \u00a31:15:0.\nTotal: \u00a38:10:0.\n\nRode to Mr. May's, dined and drank tea at Mr. Hayward's. In the evening, rode\nhome about 8 at night. Mr. Peter Richardson came to my house, supped\nand stayed in the Blue Room.\n\nReturned to pay George Richardson by putt and [unclear financial notation].\n[Amount] 2:10:13 [unusual financial notation] = \u00a316:11:0 of Howard.\nGold that now went was in the hand belonging to Mr. Cope. He is\nto dispose of this for what it will fetch and bring with sundries,\naccording to an item debtor given him at the same time.\nAlso delivered him [amount] 1:11:16 [unusual financial notation] = \u00a39:0:0 gold belonging to Joseph Holles.\nTo Joseph Holles.",
+    "people": [
+      {
+        "name": "Solon",
+        "type": "enslaved person"
+      },
+      {
+        "name": "Young",
+        "type": "enslaved person"
+      },
+      {
+        "name": "Thorp",
+        "type": "enslaved person"
+      },
+      {
+        "name": "Maria",
+        "type": "enslaved person"
+      },
+      {
+        "name": "Mr: Hayward",
+        "type": "white associate/neighbor"
+      },
+      {
+        "name": "Bund",
+        "type": "associate"
+      },
+      {
+        "name": "A. Holles",
+        "type": "associate"
+      },
+      {
+        "name": "Sidney Burns",
+        "type": "associate"
+      },
+      {
+        "name": "Mr: Jobson",
+        "type": "white craftsman"
+      },
+      {
+        "name": "Hugh White Esqr:",
+        "type": "white gentleman"
+      },
+      {
+        "name": "David Costin",
+        "type": "associate"
+      },
+      {
+        "name": "Holk- in tree. Esqr:",
+        "type": "white gentleman"
+      },
+      {
+        "name": "Mr: May",
+        "type": "white associate/neighbor"
+      },
+      {
+        "name": "Mr: Peter Richardson",
+        "type": "white visitor/associate"
+      },
+      {
+        "name": "George Richardson",
+        "type": "white associate"
+      },
+      {
+        "name": "Howard",
+        "type": "associate"
+      },
+      {
+        "name": "Mr: Cope",
+        "type": "white associate/merchant"
+      },
+      {
+        "name": "Joseph Holles",
+        "type": "white associate"
+      }
+    ],
+    "geography": [
+      "home",
+      "Blue Room"
+    ],
+    "economy": [
+      "Sent Mr: Hayward Some Riding beans 2",
+      "For Bund a bill",
+      "To Mr: Hayward for 2 New Sergon & bills worth 12 bills",
+      "For A. Holles off honey, 10 bills",
+      "Indian Cake, 2. D:",
+      "Sidney Burns 3. D:",
+      "Asparagus, 5 D:",
+      "Total 996 bills",
+      "Honed Mep Stuff \u00a3 5:0:0",
+      "bills \u00a3 1:15:0",
+      "Boy D: hors Esqr: 3. . 1:15:0",
+      "Total \u00a3 8:10:0",
+      "Returned to pay: George Richardson by putt & 2:10:13 = \u00a316:11: of Howard",
+      "Gold that now twent was in the Hand belonging Mr: Cope / he is to dispose of this for What it will fetch and bring with Sundries, according to a Item Dr: given him at the Same time",
+      "Delivered him 1:11:16 = \u00a39:0:0 X: Gold belonging to Joseph Holles"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Solon brought no fifth (implies a task or quota for an enslaved person)",
+      "Young, Thorp & Maria D: (likely enslaved people being accounted for)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11872825.pdf_47"
+  }
+]

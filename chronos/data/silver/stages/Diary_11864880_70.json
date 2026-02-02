@@ -1,0 +1,101 @@
+[
+  {
+    "transcription_verbatim": "Monday, November 18th 1791. x Women Antich the gout.\nWilba, Domfile, Jimmy and Jeffy about ye: house. Colon Yame.\nX. Sent Lincoln at home to Howl & to Londres Jobbi.\n\n* Jefford Day This Morning. Sent onder Dich, along with m:\nHayward, Grover, the following 13 # of Mine, to Work upon Mophmase\nEstate. \" Dich. Caspele. Chuck. & Son. Jakey. Frombe. Robe. Sally. Abbah.",
+    "transcription_normalized": "Monday, November 18th, 1791. [Cross mark] Women attack the gout.\nWilba, Domville, Jimmy, and Jeffy about the house. Colonel Yame.\n[Cross mark] Sent Lincoln at home to Howl and to London's Jobbi.\n\nJefford Day this morning. Sent under Dick, along with Mr. Hayward, Grover, the following 13 people of mine, to work upon Mophmas Estate: Dick, Caspele, Chuck, and Son, Jakey, Frombe, Robe, Sally, Abbah.",
+    "people": {
+      "enslaved_people": [
+        "Wilba",
+        "Domfile",
+        "Jimmy",
+        "Jeffy",
+        "Lincoln",
+        "Dich",
+        "Caspele",
+        "Chuck",
+        "Chuck's Son",
+        "Jakey",
+        "Frombe",
+        "Robe",
+        "Sally",
+        "Abbah"
+      ],
+      "white_overseers_owners": [
+        "Mr. Hayward",
+        "Grover"
+      ],
+      "family": null,
+      "other": [
+        "Colon Yame",
+        "Jobbi"
+      ]
+    },
+    "geography": [
+      "Thistlewood's house (implied)",
+      "Howl",
+      "Londres (London)",
+      "Mophmase Estate"
+    ],
+    "economy": "Deployment of 13 enslaved people for labor on Mophmase Estate, indicating a labor transaction or arrangement.",
+    "weather": null,
+    "punishment": null,
+    "slavery": "Enslaved women possibly suffering from or treating gout. Enslaved people (Wilba, Domfile, Jimmy, Jeffy) performing domestic duties around the house. Enslaved person Lincoln sent for tasks to Howl and to Jobbi. Thirteen enslaved people (Dich, Caspele, Chuck, Chuck's Son, Jakey, Frombe, Robe, Sally, Abbah) deployed from Thistlewood's ownership to work on Mophmase Estate under the supervision of Mr. Hayward and Grover.",
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11864880.pdf_70"
+  },
+  {
+    "transcription_verbatim": "207\n\nTuesday 19th: X Morning Do: X Solon Jone: X Lincoln or yesterday.\n+ A.M. Lincoln Shott a white bellyed Duck, 2 Grey Ducks, and 4 Teal\nfor them 13 bitts, and for Cabbage a bitt = 032 bitts.\n\nFor Oven, 2 bitts:\n+ In the Evening Lincoln Shot 4 Teal and a (Shovel bitts) for him.\nDue for them 8 bitts = 040 bitts.\n\n# In the Evening, Rode out on Horseback to Cabaretta Bridge &c.\nStill Continue to Heal odey, Weakly, &c.\n\nWednesday 20th: X Morning Do: X Lincoln Do:\nFor fund, a bitt: For faith, a bitt: For Oranges, a bitt.\n+ Via a Note from 20th: Haywood by Coffee, bitts with the two first Holl:\nof the Wh: Troni: Wrote an Answer, and Sent Holl: & Sent Holl:\n+ In the Morning Lincoln Shot 3 Cuba Teal: &c: for a all: Teal.\n3 bitts & cucumber a bitt = 044 bitts.\nMy Domble having been at the Jay fort Night to see her husband\nin M: of the George, got bitt for toley on the Leg with a dog. She Concechtit\nbut & found it out &c: & Drove, flogged her well & Put her in the Bilboes.\n208",
+    "transcription_normalized": "207\n\nTuesday 19th: Morning [activities] [related to] Solon Jone and Lincoln, or yesterday.\n+ A.M. Lincoln shot a white-bellied duck, 2 grey ducks, and 4 teal.\nPaid 13 bitts for them, and 1 bitt for cabbage = 32 bitts total.\n\nFor the oven, 2 bitts.\n+ In the evening, Lincoln shot 4 teal and a (shovel bitts) for him.\nDue for them 8 bitts = 40 bitts total.\n\n# In the evening, [I] rode out on horseback to Cabaretta Bridge, etc.\nStill continue to heal slowly, weakly, etc.\n\nWednesday 20th: Morning [activities] [related to] Lincoln.\nFor 'fund', 1 bitt; for 'faith', 1 bitt; for oranges, 1 bitt.\n+ Received a note from Haywood via Coffee, with bitts, along with the first two 'Holl:' of the 'Wh: Troni:'. Wrote an answer and sent 'Holl:' and sent 'Holl:'.\n+ In the morning, Lincoln shot 3 Cuba teal, etc., for 'all: Teal'.\n3 bitts and a cucumber 1 bitt = 44 bitts total.\nMy enslaved woman Domble, having been at the jail for a fortnight to see her husband (who is in the 'M:' of the 'George'), got a bitt for an injury on the leg with a dog. She concealed it, but [I] found it out, etc., and drove her, flogged her well, and put her in the bilboes.\n208",
+    "people": {
+      "enslaved_people": [
+        "Lincoln",
+        "Solon Jone",
+        "Coffee",
+        "Domble",
+        "Domble's husband"
+      ],
+      "white_overseers_owners": [
+        "Thistlewood",
+        "Haywood"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Cabaretta Bridge",
+      "Jay (Jail)",
+      "M: of the George (ship)"
+    ],
+    "economy": [
+      "13 bitts for ducks and teal",
+      "1 bitt for cabbage",
+      "2 bitts for oven",
+      "8 bitts due for teal and 'Shovel bitts'",
+      "1 bitt for 'fund'",
+      "1 bitt for 'faith'",
+      "1 bitt for oranges",
+      "bitts with the two first Holl: of the Wh: Troni:",
+      "3 bitts for Cuba Teal",
+      "1 bitt for cucumber",
+      "1 bitt for 'toley' (injury/treatment related payment)"
+    ],
+    "weather": null,
+    "punishment": [
+      "Domble was flogged well",
+      "Domble was put in the Bilboes"
+    ],
+    "slavery": [
+      "Mention of enslaved people: Lincoln, Solon Jone, Coffee, Domble, Domble's husband.",
+      "Domble's visit to her husband in jail.",
+      "Domble's concealment of an injury.",
+      "Punishment of Domble (flogging, bilboes) for concealing injury and possibly for visiting her husband or the injury itself.",
+      "The term 'My Domble' indicates ownership."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 1,
+    "entry_id": "Diary_11864880.pdf_70"
+  }
+]

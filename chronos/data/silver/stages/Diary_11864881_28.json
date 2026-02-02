@@ -1,0 +1,51 @@
+[
+  {
+    "transcription_verbatim": "* I have the Rheumatism in my eyes, & and greatly not Well.\nx Planted 8 oz of Asparagus Seed, in 2 Beds, in the garden, S. 2007\nin each of the Beds: Note: above 1600 Seeds in each ounce.\n+ Some few begun to appear on Sunday 24th:\n\nMr. George Thompson, Who sometime ago lived with Mr. Collinwood did\nMr. Musgrave, and Mr. Hughes is also exceeding ill.\n\nSunday 12th: x Downing d: x Corbett d: xx Hallight (on his:\n\nVisited Mr. Roberts Chamber, & Sent him Some garden Seed, see: in Answer.\n\nViz: for Asparagus 7 Bills \u2013 363 Bills\n\nReturned Whitlock, Fronks, &cconia. \u00a3 26:2:6\n\n* Planted 2 Rows of Temperceil Pears, and a row of Some\nother Sort, Sowd in my garden.\n\nRecd: a Note from Mr. Collingwood, and returned an Answer.\n\nIn the Evening Mr. Yorker, and Mr. Mr. Jeon rode over the whole\ngarden, Viz: of garden gate is now 9\u00bd feet high, and that Sort of ye:\ngate 8\u00bd feet high. They Hard bite 9 o\u2019Clock. Nowed them\nThe Magpie Lanthorn, &c.\n\n82.",
+    "transcription_normalized": "I have rheumatism in my eyes, and am greatly unwell.\nPlanted 8 ounces of asparagus seed in 2 beds in the garden, sowing 2007 seeds in each of the beds. Note: above 1600 seeds in each ounce.\nSome few began to appear on Sunday the 24th.\n\nMr. George Thompson, who sometime ago lived with Mr. Collingwood and also worked for Mr. Musgrave, and Mr. Hughes is also exceedingly ill.\n\nSunday the 12th: Downing [task/activity marker] [status marker]; Corbett [task/activity marker] [status marker]; Hallight [task/activity marker] [status marker] (on his [incomplete phrase]).\n\nVisited Mr. Roberts' chamber, and sent him some garden seed, see [my] answer.\n\nNamely: for asparagus, 7 bills [plants/seedlings] \u2013 363 bills [plants/seedlings].\n\nReturned Whitlock, Fronks, and [something ending in] -conia. \u00a326, 2 shillings, 6 pence.\n\nPlanted 2 rows of Temperceil pears, and a row of some other sort, sown in my garden.\n\nReceived a note from Mr. Collingwood, and returned an answer.\n\nIn the evening, Mr. Yorker and Mr. Jeon rode over the whole garden. Namely: the garden gate is now 9\u00bd feet high, and that sort of the gate is 8\u00bd feet high. They departed at 9 o'clock. They mowed [near] The Magpie Lantern, etc.\n\n82.",
+    "people": {
+      "enslaved_people": [
+        "Downing",
+        "Corbett",
+        "Hallight"
+      ],
+      "white_overseers_owners": [
+        "Mr. George Thompson",
+        "Mr. Collinwood",
+        "Mr. Musgrave",
+        "Mr. Hughes",
+        "Mr. Roberts",
+        "Mr. Yorker",
+        "Mr. Jeon"
+      ],
+      "family": []
+    },
+    "geography": [
+      "the garden",
+      "Mr. Roberts Chamber",
+      "The Magpie Lanthorn"
+    ],
+    "economy": [
+      "8 oz of Asparagus Seed",
+      "Asparagus 7 Bills \u2013 363 Bills (plants/seedlings)",
+      "Some garden Seed",
+      "Whitlock, Fronks, &cconia",
+      "\u00a3 26:2:6",
+      "2 Rows of Temperceil Pears",
+      "garden gate (9\u00bd feet high)",
+      "garden gate (8\u00bd feet high)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Mention of enslaved individuals: Downing, Corbett, Hallight, indicated by typical diary entries for recording their activities or status."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": [
+      "Sunday 24th",
+      "Sunday 12th"
+    ],
+    "chunk_id": 0,
+    "entry_id": "Diary_11864881.pdf_28"
+  }
+]

@@ -1,0 +1,66 @@
+[
+  {
+    "transcription_verbatim": "Sunday 10: Hor 10 to of Ruth Huff to Mr. Hob: Moodie, 10 bitty\n* A.M. Mr. Robert Chamber Called at Mr. Dunn, 118 and I rode with\nhim to Egypt Where we Dined with Mr. John Hartente. In ye\nEvening went home, in Mr. Chamber's horse, Mygid, and\ntumbled down over\nCatella Bridge or we got on it, insomuch that we were obliged to\ntake him out of the River before he Could get up again.\nFor White at twatton Colled to Shelter from ye: Shower at Egypt\nand another man twill him. X A.M. me gave me of him Hosh Wilson\n* At Night from Whit: the Robert Mason.\n\nMonday 11: Negrows imploy'd tearing of and towardy of: Lime Kiln\nand also toward my Mother with wind, &c.\nCumberland Cutting up a Shelter or rather drifting, in: Cook room\n&c.\n\nColton and Thabe get home.\n\n* Tue: 12 bitty, Gibbon her carried by Cowing: = 362 bitty\nTuesday 12th: Negrows did in Cumberland Making a Yd. Head for Huli John.\n\n* About 8 O Clock in ye: Morning Mr. John Hartente Called and\nwe rode to Gibbon hay together. Spent 2 bitty, at Mr. Smith's at Cargene.\n119",
+    "transcription_normalized": "Sunday 10: Horse 10 to Ruth Huff to Mr. Hobart Moodie, 10 bitty.\n* A.M. Mr. Robert Chamber called at Mr. Dunn, 118, and I rode with him to Egypt where we dined with Mr. John Hartente. In the evening went home, in Mr. Chamber's horse, Mygid, and [it] tumbled down over Catella Bridge ere we got on it, insomuch that we were obliged to take him out of the river before he could get up again.\nFor White at Twatton called to shelter from the shower at Egypt and another man with him. X A.M. he gave me of him Hosh Wilson.\n* At night from White: the Robert Mason.\n\nMonday 11: Negroes employed tearing off and towards the Lime Kiln and also towards my Mother with wind, etc.\nCumberland cutting up a shelter or rather drifting, in the cook room etc.\n\nColton and Thabe get home.\n\n* Tuesday: 12 bitty, Gibbon hay carried by Cowing: = 362 bitty.\nTuesday 12th: Negroes did in Cumberland making a Yard Head for Huli John.\n\n* About 8 o'clock in the morning Mr. John Hartente called and we rode to Gibbon Hay together. Spent 2 bitty, at Mr. Smith's at Cargene.\n119",
+    "people": {
+      "enslaved_people": [
+        "Cumberland",
+        "Colton",
+        "Thabe",
+        "Huli John"
+      ],
+      "white_overseers_owners": [
+        "Mr. Hobart Moodie",
+        "Mr. Robert Chamber",
+        "Mr. Dunn",
+        "Mr. John Hartente",
+        "White",
+        "Hosh Wilson",
+        "Robert Mason",
+        "Cowing",
+        "Mr. Smith"
+      ],
+      "family": [
+        "My Mother"
+      ],
+      "other": [
+        "Ruth Huff"
+      ]
+    },
+    "geography": [
+      "Egypt",
+      "Catella Bridge",
+      "Twatton",
+      "Lime Kiln",
+      "Cook room",
+      "Cumberland",
+      "Gibbon hay",
+      "Cargene"
+    ],
+    "economy": [
+      "10 bitty (transaction)",
+      "362 bitty (value of Gibbon hay)",
+      "2 bitty (spent)"
+    ],
+    "weather": [
+      "Shower",
+      "Wind"
+    ],
+    "punishment": null,
+    "slavery": [
+      "Negroes employed tearing off and towards the Lime Kiln",
+      "Cumberland cutting up a shelter or rather drifting, in the cook room",
+      "Colton and Thabe get home",
+      "Negroes did in Cumberland making a Yard Head for Huli John"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": [
+      "towards my Mother with wind, etc."
+    ],
+    "religion": [
+      "Sunday 10"
+    ],
+    "chunk_id": 0,
+    "entry_id": "Diary_17390945.pdf_40"
+  }
+]

@@ -1,0 +1,56 @@
+[
+  {
+    "transcription_verbatim": "185\nFor hund, a bill. And Onion, 2 bills.\nRec: for Asperagus 3 bills. Eggs, 2 D: and Honey, 4 D: = 1273 bills.\nMr. Dowlls Dog, at Savanna la Mar, fit Jummy\n* Froush, not well, a Sort of Study &\nWednesday 20th: Solon Jr: & Fronk, Jr:\nSent miss Josfie in morning & Mr. Worth with a few Grozes.\nWalked to Mr: Briton in ye Morning, but she was allready gone out.\n\nTo Haber Cato, for Cutting my hair, 2 bills.\nRec: for Indian hole a bill, & Potatoes 3 D: = 1274 bills.\n\nRode down to Savanna la Mar, Sined, and Drank South Sea\nTea with Mr: Hayward, in the Evening rode home.\nRec: a Note and Letter from Mr: Jn: Walker off the 26th: Past: date.\nRecd: of Mr: Jn: Codon, Sale: Coohis Land, the 5th: Past: J. Hunt\nof D: 5: Justis, and Dockett for \u00a3243:0:9: 12th: Sept: 1776.\n\n186",
+    "transcription_normalized": "185\nFor hundred, a bill. And Onion, 2 bills.\nReceived for Asparagus 3 bills. Eggs, 2 pence; and Honey, 4 pence. Total = 1273 bills.\nMr. Dowll's Dog, at Savanna la Mar, fit Jummy.\n* Froush, not well, a sort of study &\nWednesday 20th: Solon Junior & Fronk Junior.\nSent Miss Josfie in the morning & Mr. Worth with a few groceries.\nWalked to Mr. Briton in the morning, but she was already gone out.\n\nTo barber Cato, for cutting my hair, 2 bills.\nReceived for Indian hole a bill, & Potatoes 3 pence. Total = 1274 bills.\n\nRode down to Savanna la Mar, dined, and drank South Sea\nTea with Mr. Hayward. In the evening, rode home.\nReceived a note and letter from Mr. John Walker, dated the 26th past.\nReceived of Mr. John Codon, sale: Cook's Land, the 5th past. Justice Hunt\nof ditto 5: Justice, and docket for \u00a3243:0:9: 12th September 1776.\n\n186",
+    "people": {
+      "enslaved_people": [
+        "Jummy",
+        "Froush",
+        "Solon Jr.",
+        "Fronk Jr.",
+        "Cato"
+      ],
+      "white_overseers_owners": [
+        "Mr. Dowll",
+        "Miss Josfie",
+        "Mr. Worth",
+        "Mr. Briton",
+        "Mr. Hayward",
+        "Mr. John Walker",
+        "Mr. John Codon",
+        "Justice Hunt"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Savanna la Mar",
+      "Indian hole",
+      "Cook's Land"
+    ],
+    "economy": [
+      "Purchase of hundred: 1 bill",
+      "Purchase of Onion: 2 bills",
+      "Receipt for Asparagus: 3 bills",
+      "Receipt for Eggs: 2 pence",
+      "Receipt for Honey: 4 pence",
+      "Accounting Note: Running total of bills = 1273",
+      "Payment to Cato for haircut: 2 bills",
+      "Receipt for Indian hole: 1 bill",
+      "Receipt for Potatoes: 3 pence",
+      "Accounting Note: Running total of bills = 1274",
+      "Receipt from Mr. John Codon for sale of Cook's Land, including a docket for \u00a3243:0:9, dated 12th September 1776"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Mention of enslaved people: Jummy, Solon Jr., Fronk Jr.",
+      "Health note for enslaved person: Froush, not well.",
+      "Enslaved person Cato performing a service (haircutting)."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11872823.pdf_63"
+  }
+]

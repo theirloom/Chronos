@@ -1,0 +1,156 @@
+[
+  {
+    "transcription_verbatim": "1779 Made of Sundries\nWild Fowl, & Ducks, Teal, &c\ngo bitts go bitts\nGoats Flesh\n124. 124\nWasaffer\n42. 42\nTurkeys\n12\nMinorca Ducks\n45\n95\nEnglish Ducks\n12\nEggs\n26\nPeas\n76\nCucumber\n29\nWater Melons\n23\nMusk Melons\n31\nTurnips\n3\nIndian Kale\n105\nOchroe\n40\nCabages, &c\n50\n909\nKidney Beans\n20\nLima Beans\n72\nAsparagus\n405\nPotatoes\n0\nSalads\n1\nPumpkins\n1\nSweet Corn\n2\nSugar Beans\n247.\n43\n12.60 bitts, or\n\u00a3-39:7:6",
+    "transcription_normalized": "1779. A list of sundries made or produced.\nWild Fowl, Ducks, Teal, etc.: 90 bitts.\nGoat's Flesh: 124.\nWasaffer: 42.\nTurkeys: 12.\nMinorca Ducks: 45.\nUnspecified quantity: 95.\nEnglish Ducks: 12.\nEggs: 26.\nPeas: 76.\nCucumber: 29.\nWater Melons: 23.\nMusk Melons: 31.\nTurnips: 3.\nIndian Kale: 105.\nOchroe: 40.\nCabbages, etc.: 50.\nUnspecified quantity: 909.\nKidney Beans: 20.\nLima Beans: 72.\nAsparagus: 405.\nPotatoes: 0.\nSalads: 1.\nPumpkins: 1.\nSweet Corn: 2.\nSugar Beans: 247.\nUnspecified quantity: 43.\nTotal: 1260 bitts, or \u00a339, 7 shillings, 6 pence.",
+    "people": null,
+    "geography": null,
+    "economy": {
+      "year": "1779",
+      "description": "A detailed list of various sundries, including game, produce, and vegetables, with associated quantities or values, culminating in a total monetary conversion.",
+      "items": [
+        {
+          "item": "Wild Fowl, & Ducks, Teal, &c",
+          "quantity_verbatim": "go bitts go bitts",
+          "quantity_normalized": "90 bitts"
+        },
+        {
+          "item": "Goats Flesh",
+          "quantity_verbatim": "124. 124",
+          "quantity_normalized": "124"
+        },
+        {
+          "item": "Wasaffer",
+          "quantity_verbatim": "42. 42",
+          "quantity_normalized": "42"
+        },
+        {
+          "item": "Turkeys",
+          "quantity_verbatim": "12",
+          "quantity_normalized": "12"
+        },
+        {
+          "item": "Minorca Ducks",
+          "quantity_verbatim": "45",
+          "quantity_normalized": "45"
+        },
+        {
+          "item": "Unspecified item/quantity",
+          "quantity_verbatim": "95",
+          "quantity_normalized": "95"
+        },
+        {
+          "item": "English Ducks",
+          "quantity_verbatim": "12",
+          "quantity_normalized": "12"
+        },
+        {
+          "item": "Eggs",
+          "quantity_verbatim": "26",
+          "quantity_normalized": "26"
+        },
+        {
+          "item": "Peas",
+          "quantity_verbatim": "76",
+          "quantity_normalized": "76"
+        },
+        {
+          "item": "Cucumber",
+          "quantity_verbatim": "29",
+          "quantity_normalized": "29"
+        },
+        {
+          "item": "Water Melons",
+          "quantity_verbatim": "23",
+          "quantity_normalized": "23"
+        },
+        {
+          "item": "Musk Melons",
+          "quantity_verbatim": "31",
+          "quantity_normalized": "31"
+        },
+        {
+          "item": "Turnips",
+          "quantity_verbatim": "3",
+          "quantity_normalized": "3"
+        },
+        {
+          "item": "Indian Kale",
+          "quantity_verbatim": "105",
+          "quantity_normalized": "105"
+        },
+        {
+          "item": "Ochroe",
+          "quantity_verbatim": "40",
+          "quantity_normalized": "40"
+        },
+        {
+          "item": "Cabages, &c",
+          "quantity_verbatim": "50",
+          "quantity_normalized": "50"
+        },
+        {
+          "item": "Unspecified item/quantity",
+          "quantity_verbatim": "909",
+          "quantity_normalized": "909"
+        },
+        {
+          "item": "Kidney Beans",
+          "quantity_verbatim": "20",
+          "quantity_normalized": "20"
+        },
+        {
+          "item": "Lima Beans",
+          "quantity_verbatim": "72",
+          "quantity_normalized": "72"
+        },
+        {
+          "item": "Asparagus",
+          "quantity_verbatim": "405",
+          "quantity_normalized": "405"
+        },
+        {
+          "item": "Potatoes",
+          "quantity_verbatim": "0",
+          "quantity_normalized": "0"
+        },
+        {
+          "item": "Salads",
+          "quantity_verbatim": "1",
+          "quantity_normalized": "1"
+        },
+        {
+          "item": "Pumpkins",
+          "quantity_verbatim": "1",
+          "quantity_normalized": "1"
+        },
+        {
+          "item": "Sweet Corn",
+          "quantity_verbatim": "2",
+          "quantity_normalized": "2"
+        },
+        {
+          "item": "Sugar Beans",
+          "quantity_verbatim": "247.",
+          "quantity_normalized": "247"
+        },
+        {
+          "item": "Unspecified item/quantity",
+          "quantity_verbatim": "43",
+          "quantity_normalized": "43"
+        }
+      ],
+      "total_value": {
+        "verbatim": "12.60 bitts, or \u00a3-39:7:6",
+        "normalized": "1260 bitts, or \u00a339, 7 shillings, 6 pence"
+      }
+    },
+    "weather": null,
+    "punishment": null,
+    "slavery": null,
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11872335.pdf_83"
+  }
+]

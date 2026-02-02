@@ -1,0 +1,128 @@
+[
+  {
+    "transcription_verbatim": "195 xhird C road off\nTown in Med. 1. Tangin Yea. 2. Schmeine. 3. Mignient.\n4. Moridoren. 5. Pres. Schmeine Mitte. 7. Alba Tenbingine.\n8. Swat Sutton. 9. Unknown Yea. 10. Joffy. 11. Fuge. 12. Eggston.\n13. Swarting Yea. 14. Unknown. 15. Tantopet. 16. 2 Unknown\nSude. 17. 2 Pretle. 101. Moving off toge Solondon.\n\n+ Jonahle Stil 5 Tiel. xh. #20. 6 lite = 1594 ft.\nX gave Mutatto Money, This. Some daughter, a Mar against Christmas.\n\nSunday 4th: x Biding in oth Garden. Ha Comb Ingete.\n+ Jonahle Stil & Bewi\u00df dente, and iffer them 10 lite= 1604.\nThe uur Makhtesher & sent a Letter of This Days Date, to 97. Somson Fette.\nGaid on. John lethin & H for the Care (vide this)\nhad had her ne\n\nTo m. Watter, ffor a Black Vest (or) ffor Fichtel,\n16/3. the Days, it Cost him 3/9. Nothing at home.\n+ The D. of Mr. Millon (my) bill for Indies he Sold at\nLondon for the 10.17.102. Gave a Hette.\nVa ser diel remeine in wir Badr Behelt.\n+ M.IN. Plade do The Shay, vetered to divers, but gul\nAwit going home. Returned at 97. Robertfany a Ashle.\n196",
+    "transcription_normalized": "195 Third Cross Road off Town in Meadow. 1. Tangin Yard. 2. Schmeine. 3. Mignient. 4. Moridoren. 5. Preserved Schmeine Middle. 7. Alba Tenbingine. 8. Swat Sutton. 9. Unknown Yard. 10. Joffy. 11. Fuge. 12. Eggston. 13. Swarting Yard. 14. Unknown. 15. Tantopet. 16. 2 Unknown Side. 17. 2 Prettle. 101. Moving off towards Solondon.\n\nJournal Style: 5 Tile, [unclear abbreviation] #20. 6 line = 1594 feet.\nThistlewood gave Mulatto Money. This, some daughter, a [unclear] against Christmas.\n\nSunday 4th: Thistlewood biding in the Garden. Had come in late.\nJournal Style and [unclear] data, and offer them 10 line = 1604.\nThe [unclear person/title] Makhtesher sent a letter of this day's date to Somson Fette.\nPaid on John Lethin and him for the care (vide this) had had her [unclear].\n\nTo Mr. Watter, for a Black Vest (or) for Fichtel, 16 shillings 3 pence. The days, it cost him 3 shillings 9 pence. Nothing at home.\nThe Debt of Mr. Millon (my) bill for Indies he sold at London for 10 pounds, 17 shillings, and 102 pence (which converts to 11 pounds, 5 shillings, and 6 pence). Gave a note.\nIt was the remainder in our [unclear] held.\nMr. [unclear initials] Plade to the shay, ventured to divers, but [unclear] going home. Returned at Robertfany at Ashley.",
+    "people": [
+      {
+        "name": "Thistlewood",
+        "role": "white owner/overseer",
+        "notes": "Implied by 'X' and 'x' in the diary entries."
+      },
+      {
+        "name": "Mulatto",
+        "role": "person of color",
+        "notes": "Recipient of 'Mutatto Money', likely an enslaved or free person of color."
+      },
+      {
+        "name": "Some daughter",
+        "role": "child",
+        "notes": "Mentioned in context with 'Mutatto Money', likely a mulatto child, possibly Thistlewood's own with an enslaved woman."
+      },
+      {
+        "name": "Makhtesher",
+        "role": "person",
+        "notes": "Sent a letter, possibly an overseer or another individual."
+      },
+      {
+        "name": "Somson Fette",
+        "role": "person",
+        "notes": "Recipient of a letter."
+      },
+      {
+        "name": "John Lethin",
+        "role": "person",
+        "notes": "Received payment for care."
+      },
+      {
+        "name": "Mr. Watter",
+        "role": "person",
+        "notes": "Purchased a vest or item for Fichtel."
+      },
+      {
+        "name": "Fichtel",
+        "role": "person",
+        "notes": "Associated with the purchase of a vest."
+      },
+      {
+        "name": "Mr. Millon",
+        "role": "person",
+        "notes": "Owed a debt for goods sold in London."
+      },
+      {
+        "name": "M.IN. Plade",
+        "role": "person",
+        "notes": "Ventured out and returned."
+      },
+      {
+        "name": "Robertfany",
+        "role": "person",
+        "notes": "Returned to this person at Ashley."
+      }
+    ],
+    "geography": [
+      "Town",
+      "Meadow",
+      "Tangin Yard",
+      "Schmeine",
+      "Mignient",
+      "Moridoren",
+      "Preserved Schmeine Middle",
+      "Alba Tenbingine",
+      "Swat Sutton",
+      "Joffy",
+      "Fuge",
+      "Eggston",
+      "Swarting Yard",
+      "Tantopet",
+      "Solondon",
+      "London",
+      "Ashley"
+    ],
+    "economy": [
+      {
+        "item": "Mulatto Money",
+        "type": "payment",
+        "notes": "Money given to a mulatto person, likely for support of a child."
+      },
+      {
+        "item": "Black Vest (or) for Fichtel",
+        "price": "16 shillings 3 pence",
+        "type": "purchase"
+      },
+      {
+        "item": "Cost to Mr. Watter",
+        "price": "3 shillings 9 pence",
+        "type": "cost/expense"
+      },
+      {
+        "item": "Bill for Indies",
+        "amount": "10 pounds, 17 shillings, 102 pence (equivalent to 11 pounds, 5 shillings, 6 pence)",
+        "type": "debt/transaction",
+        "notes": "Debt owed by Mr. Millon for goods from the West Indies sold in London."
+      }
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      {
+        "event": "Mulatto Money given to 'some daughter'",
+        "notes": "This entry strongly suggests financial support for a child of mixed race, likely born to an enslaved woman, a common practice for enslavers. It indicates the presence of enslaved people and the complex social dynamics of slavery."
+      }
+    ],
+    "sex_and_sexuality": [
+      {
+        "event": "Thistlewood gave Mulatto Money to 'some daughter'",
+        "notes": "This entry implies Thistlewood's financial support for a mulatto child, likely his own, born to an enslaved woman. This points to sexual relations, likely exploitative given the power dynamics, between Thistlewood and an enslaved woman."
+      }
+    ],
+    "family_matters": [
+      {
+        "event": "Mention of 'some daughter'",
+        "notes": "While potentially Thistlewood's child, the context with 'Mulatto Money' suggests a child born to an enslaved woman, blurring the lines with slavery and sexual exploitation rather than typical family interactions."
+      }
+    ],
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_12045829.pdf_66"
+  }
+]

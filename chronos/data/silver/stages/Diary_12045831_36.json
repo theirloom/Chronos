@@ -1,0 +1,53 @@
+[
+  {
+    "transcription_verbatim": "103\nMr Wilson Sent me a large Quickship the Hesper\nMr James Campbell and his Infantry are got on board Capt\nSheephills, who is to Sail today\nJames Campbell has got his Tickets.\n\nFor Shupe 2 bits, Whilest Sent to Mr. Young.\nMr. Ashe Inmoney Sent me a Tongue.\nMr. Offer Forney, 3 bits 130 bits.\n\nSent many Sundry Some Barbados Rum.\n* Gover Shelly, Janny, Bristol, Jufstie, Weibbete, &\na bit to buy Stuff with, & Vine, a five penny for di.\n\nThursday 30: X Winding in New Gardin, Attending\nfor Mr. Manning rode to Smithfield, due: 7 in\nHills of Co: for 300 Sterling, & 71.19.3 Sterling.\ngave him up his acknowledgement Vide 21:\nCalled at Mr. (much thanks) going and at ye: Court house\nreturning: got have to dinner & Nothing like the truth.\nLincoln much the same, but I hope got Safe.\nMr. Wilson come over & Spent the Evening. 104",
+    "transcription_normalized": "On page 103:\nMr. Wilson sent me a large quickship, the Hesper.\nMr. James Campbell and his infantry are got on board Captain Sheephills, who is to sail today.\nJames Campbell has got his tickets.\n\nFor Shupe, 2 bits, whilst sent to Mr. Young.\nMr. Ashe Inmoney sent me a tongue.\nMr. Offer Forney, 3 bits, 130 bits.\n\nSent many sundry items, some Barbados Rum.\nGover Shelly, Janny, Bristol, Jufstie, Weibbete, and a bit to buy stuff with; and Vine, a five penny for them.\n\nThursday, December 30: Winding [cotton/thread] in New Garden, attending for Mr. Manning. Rode to Smithfield. Due: 7 in Hills of Company for 300 Sterling, and 71 pounds, 19 shillings, 3 pence Sterling.\nGave him up his acknowledgement. See page 21.\nCalled at Mr. [unnamed, 'much thanks' is a parenthetical note] going, and at the Courthouse returning. Got home to dinner, and [found] nothing like the truth.\nLincoln [is] much the same, but I hope [he/it] got safe.\nMr. Wilson came over and spent the evening.\nOn page 104.",
+    "people": [
+      "Mr. Wilson (white associate)",
+      "Mr. James Campbell (white associate)",
+      "Captain Sheephills (white associate)",
+      "Shupe (enslaved person)",
+      "Mr. Young (white associate)",
+      "Mr. Ashe Inmoney (white associate)",
+      "Mr. Offer Forney (white associate)",
+      "Gover Shelly (enslaved person)",
+      "Janny (enslaved person)",
+      "Bristol (enslaved person)",
+      "Jufstie (enslaved person)",
+      "Weibbete (enslaved person)",
+      "Vine (enslaved person)",
+      "Mr. Manning (white associate)",
+      "Lincoln (person, status unknown)"
+    ],
+    "geography": [
+      "New Gardin (New Garden)",
+      "Smithfield",
+      "Hills of Co (Hills of Company/County)",
+      "Court house"
+    ],
+    "economy": [
+      "Quickship (delivery/trade item)",
+      "2 bits (currency)",
+      "Tongue (food item, possibly payment/gift)",
+      "3 bits (currency)",
+      "130 bits (currency)",
+      "Barbados Rum (good)",
+      "a bit to buy Stuff with (currency/goods)",
+      "a five penny (currency)",
+      "300 Sterling (debt/currency)",
+      "71.19.3 Sterling (debt/currency)",
+      "acknowledgement (financial document)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Shupe, Gover Shelly, Janny, Bristol, Jufstie, Weibbete, and Vine are likely enslaved people, indicated by the context of small payments or goods given to them by Thistlewood.",
+      "Thistlewood providing small sums or goods to enslaved individuals (a bit to buy stuff with, a five penny for them)."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_12045831.pdf_36"
+  }
+]

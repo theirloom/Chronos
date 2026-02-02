@@ -1,0 +1,53 @@
+[
+  {
+    "transcription_verbatim": "ortgager Deed, of the Sale of the farm Mr: on Mr: one\nof Dorasder Estate 1650 acres of land to Mr: John Commerolle, & Mr: John Chamber.\none Moiety, or equal half to each, with danlich Horses, Cattle, Negroes, Eithe\nw.b: for 10500. but 75 Negroes are to be Conveyed both to Mr:\nJohn Chamber and myself, Signed as Witnesses to Mr: & Mr: Cooper.",
+    "transcription_normalized": "Mortgagor Deed, concerning the sale of the farm [unspecified] on Dorasder Estate, 1650 acres of land, to Mr. John Commerolle and Mr. John Chamber. One moiety, or equal half, to each, with all such Horses, Cattle, Negroes, etc., with all appurtenances, for 10,500 [currency]. But 75 Negroes are to be conveyed both to Mr. John Chamber and myself. Signed as witnesses to Mr. [unspecified] and Mr. Cooper.",
+    "people": [
+      {
+        "name": "John Commerolle",
+        "role": "white owner/buyer"
+      },
+      {
+        "name": "John Chamber",
+        "role": "white owner/buyer"
+      },
+      {
+        "name": "Thomas Thistlewood",
+        "role": "white owner/buyer (implied by 'myself')"
+      },
+      {
+        "name": "Cooper",
+        "role": "witness"
+      },
+      {
+        "name": "Unspecified Mr.",
+        "role": "witness"
+      },
+      {
+        "name": "Enslaved people",
+        "role": "property (75 Negroes)"
+      }
+    ],
+    "geography": [
+      "Dorasder Estate",
+      "the farm (unnamed, on Dorasder Estate)"
+    ],
+    "economy": [
+      "Sale of a farm and 1650 acres of land",
+      "Price: 10,500 (currency unspecified)",
+      "Assets included: Horses, Cattle, Negroes (75 individuals)",
+      "Moiety, or equal half (division of ownership)",
+      "Mortgagor Deed (legal document)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "75 'Negroes' are explicitly mentioned as property to be conveyed in a sale transaction, indicating their status as chattel."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 1,
+    "entry_id": "Diary_11872823.pdf_33"
+  }
+]

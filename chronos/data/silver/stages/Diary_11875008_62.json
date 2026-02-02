@@ -1,0 +1,77 @@
+[
+  {
+    "transcription_verbatim": "gillet Letter, &c.\n\nTo Mr. Bilson Come over in the Evening & Drank Tea, &c.\nDie Degen, Eigend Condider, in in the Mentigo Stang Degen\nand Teams approved, by most of the N.D. Post Tuesday.\n\n+ Sent Duplicate of Letter to Mr. Henry Hewitt, Will Fitzg\nFitzg. inclosed, of Sybr. 24th. Date, With the 3 Sund. Bills of\nExch. & Vide Sybr. 24th. Paid 6 bits Nettiges to Town, to\ngo by the Vayenne Jacquet.\n\nTuesday 13th. X Negroes carrying Home as yesterday.\nDo. Hand, a bout the Hat.\n\n+ In the Morning, Vineder Shot a pr. of Teal.\n\n+ Sent Mr. Saml. Hill, I went on board on Reason & Hill, Sent\nit him, by Mr. Wistal.\n\nWrote to Mr. Charles Lewes, Robertfon, by Joe, With a gun\nLock, to get the Steel hardened, & Sent in Mr. Robertfon\na pr. of Teal, on Mr. Hill: the Lock, With the Steel hardened.\n\n# I was Still Bad, but not quite So much mended as before.\nIn the Evening Walked over to Mr. Bilson, Staid a While.\n\n184",
+    "transcription_normalized": "Gillet letter, etc.\n\nMr. Bilson came over in the evening and drank tea, etc.\nThe Degen, Eigend Condider, in the Mentigo Stang Degen and teams approved by most of the N.D. Post on Tuesday.\n\nSent a duplicate of a letter to Mr. Henry Hewitt, with Will Fitzg. enclosed, dated September 24th, with three sundry bills of exchange. See September 24th. Paid 6 bits (currency) for Nettiges to town, to go by the Vayenne Jacquet.\n\nTuesday 13th. Ten Negroes carrying home as yesterday.\nDitto Hand, about the hat.\n\nIn the morning, Vineder shot a pair of teal.\n\nSent to Mr. Samuel Hill. I went on board the [ship] Reason & Hill. Sent it to him by Mr. Wistal.\n\nWrote to Mr. Charles Lewes Robertson, by Joe, with a gun lock to get the steel hardened, and sent to Mr. Robertson a pair of teal, on [behalf of] Mr. Hill: the lock, with the steel hardened.\n\nI was still bad, but not quite so much mended as before.\nIn the evening, walked over to Mr. Bilson, stayed a while.",
+    "people": [
+      {
+        "name": "Mr. Bilson",
+        "type": "white acquaintance"
+      },
+      {
+        "name": "Mr. Henry Hewitt",
+        "type": "white acquaintance"
+      },
+      {
+        "name": "Will Fitzg",
+        "type": "white acquaintance"
+      },
+      {
+        "name": "Nettiges",
+        "type": "ambiguous (person or goods/services)"
+      },
+      {
+        "name": "Vayenne Jacquet",
+        "type": "ambiguous (person or ship name)"
+      },
+      {
+        "name": "Negroes",
+        "type": "enslaved people"
+      },
+      {
+        "name": "Vineder",
+        "type": "white worker/hunter"
+      },
+      {
+        "name": "Mr. Saml. Hill",
+        "type": "white acquaintance"
+      },
+      {
+        "name": "Mr. Wistal",
+        "type": "white acquaintance"
+      },
+      {
+        "name": "Mr. Charles Lewes Robertfon",
+        "type": "white acquaintance"
+      },
+      {
+        "name": "Joe",
+        "type": "enslaved person"
+      },
+      {
+        "name": "Hand",
+        "type": "ambiguous (enslaved person or work group)"
+      }
+    ],
+    "geography": [
+      "Town (unspecified)",
+      "Reason & Hill (ship)"
+    ],
+    "economy": [
+      "3 Sundry Bills of Exchange",
+      "Paid 6 bits (currency)",
+      "Gun lock (for hardening)",
+      "Pair of Teal (gift/consumption)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Ten enslaved people ('Negroes') carrying home",
+      "Enslaved person 'Joe' acting as a messenger"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11875008.pdf_62"
+  }
+]

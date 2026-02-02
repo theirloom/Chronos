@@ -1,0 +1,45 @@
+[
+  {
+    "transcription_verbatim": "Wednesday April 10: 1791. x Vomping D: x Lincoln in the Garden\nMorning in the Billbos.\nx Morted 2 Coddi Behra Sud. Sowed in Hoder, Olive and\nYellow Lupines, Sweet Scented Peas, Love lies a Bleeding, Planted\nLadys, Kn. x Mr. David Copy Sud. Callimbe.\n\nFor Wood a Bill, For Sea Fish a Bill.\n\nThe Henry Off: the Windsor, arrived at Jarr: to Max Today.\nAnd in the Evening rec: a Note from Mr. Hayward Acquainting me\nthat 2 young Men Were come to Johnson in the Richardson from\nMr. Kwitter to me: Wrote on Answer.\n\nx Rec: a Fork and Hoops from Mr. Hayward for turning up\nAsparagus Bedd, and 2 Small Hooks for Scale from end.\n\nThursday 11: x Vomping D: x Lincoln Do. &c.\nPlanted Some Kidney Beans and 3 rows of Peas in one of the Garden Beds.\nHad a Capon killed.\nRec: a Letter from Mr. Tom Clay by Sancho, Wrote an Answer.",
+    "transcription_normalized": "Wednesday, April 10, 1791. Vomiting Day. Lincoln in the Garden. Morning in the Bilboes. Mortared 2 Coddi Behra seeds. Sowed in Hoder, Olive and Yellow Lupines, Sweet Scented Peas, Love-lies-a-Bleeding. Planted Lady's Knot. Mr. David Copy seeds. Callimbe. For Wood, a Bill. For Sea Fish, a Bill. The Henry, off the Windsor, arrived at Jamaica to Max today. And in the Evening, received a Note from Mr. Hayward, acquainting me that 2 young Men were come to Johnson in the Richardson from Mr. Kwitter to me. Wrote an Answer. Received a Fork and Hoops from Mr. Hayward for turning up the Asparagus Bed, and 2 Small Hooks for Scale from the end. Thursday, April 11. Vomiting Day. Lincoln Ditto, et cetera. Planted some Kidney Beans and 3 rows of Peas in one of the Garden Beds. Had a Capon killed. Received a Letter from Mr. Tom Clay by Sancho. Wrote an Answer.",
+    "people": {
+      "enslaved_people": [
+        "Lincoln",
+        "Sancho"
+      ],
+      "white_overseers_owners": [
+        "Mr. David",
+        "Max",
+        "Mr. Hayward",
+        "Johnson",
+        "Mr. Kwitter",
+        "Mr. Tom Clay"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Garden (Thistlewood's estate)",
+      "Jamaica"
+    ],
+    "economy": [
+      "Bill for Wood",
+      "Bill for Sea Fish",
+      "Receipt of a Fork and Hoops (from Mr. Hayward)",
+      "Capon (killed for consumption)"
+    ],
+    "weather": null,
+    "punishment": [
+      "Lincoln in the Billbos (Bilboes are iron fetters used for confinement and punishment)"
+    ],
+    "slavery": [
+      "Mention of Lincoln, likely an enslaved person, being in bilboes (a form of punishment and control).",
+      "Mention of Sancho, likely an enslaved person, delivering a letter.",
+      "The diary entries implicitly detail the management of an estate reliant on enslaved labor for gardening and other tasks."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11864880.pdf_23"
+  }
+]

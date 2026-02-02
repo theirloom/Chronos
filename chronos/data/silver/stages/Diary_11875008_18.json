@@ -1,0 +1,52 @@
+[
+  {
+    "transcription_verbatim": "Wednesday, April 11th: 1791. X Ph\u0153be & Nanny lay up:\nNegroes as before. X Hue: 3 big Canoe loads of Sand = 30 turn.\nRec: a Letter from Dr. Ja: Drummond, by Franke, with\nChamomile Flowers, Hitten, and Spirit Vitriol.\n\nIn the Morning Mr. Dobson came to See me & Staid a While.\nat Night Mr. Bilson Walked over, read the Pilgrim &c.\nX very unwell, but better than yesterday.\n\nThursday 12th: X Ph\u0153be & Nanny lay up: gave Nanny a dose of Salts.\nNegroes as before. X Hue: 3 big Canoe loads = 33 turns.\n\nX very ill all day, had no Shaking fitts, but about help\nPast 10 P.M. The Fever came on, & Pain all over, and a\nContinual Violent Head Ach. In the Morning drank half a\nPint of the infusion of Chamomile Flower, with 40 drops of\nSpirit of Vitriol in it.\n\nIn the Evening Walked over to Mr. Bilson's, to See Mrs. Fowle & Son,\nwho is there Sick and is going off to New york for Mr. Heath.\n\n53\nX Health. Solon Grouse Solby Home",
+    "transcription_normalized": "Wednesday, April 11th: 1791. Phoebe and Nanny lay up [are unwell/resting].\nNegroes as before. Hue [an enslaved person]: 3 big canoe loads of sand = 30 turns.\nReceived a letter from Dr. James Drummond, by Franke [an enslaved person], with\nChamomile Flowers, Hitten [a specific medicinal ingredient], and Spirit of Vitriol.\n\nIn the morning Mr. Dobson came to see me and stayed a while.\nAt night Mr. Bilson walked over, read The Pilgrim [likely Pilgrim's Progress] etc.\n[I was] very unwell, but better than yesterday.\n\nThursday 12th: Phoebe and Nanny lay up [are unwell/resting]: gave Nanny a dose of Salts [a laxative, e.g., Epsom salts].\nNegroes as before. Hue [an enslaved person]: 3 big canoe loads = 33 turns.\n\n[I was] very ill all day, had no shaking fits, but about half\npast 10 P.M. the fever came on, and pain all over, and a\ncontinual violent headache. In the morning drank half a\npint of the infusion of Chamomile Flower, with 40 drops of\nSpirit of Vitriol in it.\n\nIn the evening walked over to Mr. Bilson's, to see Mrs. Fowle and Son,\nwho is there sick and is going off to New York for Mr. Heath.\n\n[Page number] 53\n[Regarding my] Health. Solon, Grouse, Solby [likely names of enslaved people] Home [are home/present].",
+    "people": {
+      "enslaved_people": [
+        "Ph\u0153be",
+        "Nanny",
+        "Hue",
+        "Franke",
+        "Solon",
+        "Grouse",
+        "Solby"
+      ],
+      "white_overseers_owners": [
+        "Dr. Ja: Drummond",
+        "Mr. Dobson",
+        "Mr. Bilson",
+        "Mrs. Fowle",
+        "Mr. Heath",
+        "Mrs. Fowle's Son"
+      ],
+      "family": []
+    },
+    "geography": [
+      "New york",
+      "Mr. Bilson's"
+    ],
+    "economy": [
+      "3 big Canoe loads of Sand = 30 turn",
+      "3 big Canoe loads = 33 turns"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Ph\u0153be & Nanny lay up",
+      "Negroes as before",
+      "Hue: 3 big Canoe loads of Sand = 30 turn",
+      "Franke (as messenger)",
+      "gave Nanny a dose of Salts",
+      "Hue: 3 big Canoe loads = 33 turns",
+      "Solon Grouse Solby Home"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": [
+      "read the Pilgrim &c."
+    ],
+    "chunk_id": 0,
+    "entry_id": "Diary_11875008.pdf_18"
+  }
+]

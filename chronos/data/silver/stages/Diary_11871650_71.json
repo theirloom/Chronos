@@ -1,0 +1,31 @@
+[
+  {
+    "transcription_verbatim": "Fine of Nice Done. Expence in Grocefion from Saturday\nAug: 17th: 1754. Half pint given to Mr. Wm. West: Carpenter\nSunday 18:\nMonday 19th\nTuesday 20:\nWednesday 21th\nThursday 22:\nFriday 23:\nSaturday 24:\nSunday 25:\nMonday 26th\nTuesday 27th\nThursday 29:\nHalf pint Flower. 60 Corn\nSaturday 31:\nSunday 1: September.\nMonday 2:\n15 Flower.\n60 Corn\n30 Corn.",
+    "transcription_normalized": "Fine, all is well. Expense in provisions from Saturday, August 17th, 1754. Half pint given to Mr. William West, a carpenter. Sunday 18th. Monday 19th. Tuesday 20th. Wednesday 21st. Thursday 22nd. Friday 23rd. Saturday 24th. Sunday 25th. Monday 26th. Tuesday 27th. Thursday 29th. Half pint of flour. 60 units of corn. Saturday 31st. Sunday 1st September. Monday 2nd. 15 units of flour. 60 units of corn. 30 units of corn.",
+    "people": [
+      {
+        "name": "Mr. Wm. West",
+        "role": "Carpenter",
+        "status": "white overseers/owners"
+      }
+    ],
+    "geography": null,
+    "economy": [
+      "Expence in Grocefion",
+      "Half pint given to Mr. Wm. West",
+      "Half pint Flower",
+      "60 Corn",
+      "15 Flower",
+      "60 Corn",
+      "30 Corn"
+    ],
+    "weather": "Fine",
+    "punishment": null,
+    "slavery": null,
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11871650.pdf_71"
+  }
+]

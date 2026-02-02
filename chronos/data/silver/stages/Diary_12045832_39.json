@@ -1,0 +1,55 @@
+[
+  {
+    "transcription_verbatim": "Saturday 8th: July 1786. X gave my Negroes to Such Provision, Which on that Account was known.\n\n+ In the Morning rode to Cabaretta Bridge, & returned. Soon\nafter I got home, Mr: Frazier came to my house & staid\na While.\n\nX for Crabs, a bit. x (for Bitter Cafada, 4 bits. x (to Jizzy,\nto buy Provisions, for West Week, 3 bits. x (had to use, to\nspend here, 2 bits.\n\n\"I recd: a Note from Mr: Hylton, Esqr: with the root of a\npretty Coloured Lily, & Some broad leaved Myrtle tied\ngave the Boy a bit. x Planted 4 Lily in New Jardin\nx also Some Myrtle tied in Good Soil for 4 bits.\n\nMr: Doctor Lushee, Called here, having Called some\nWith Croombah & Mutella Jemmy.\n\nSunday 9th: of Lincoln Shot a coot.\nAbout 2 O.M. Mr: Hodington came & Dined, very Good\nDined before he came. x Mr: Trypone came and overstayed.\n\n116\n\nMonday 10th: Mempey & Judia Watchman, 4 Shillings.",
+    "transcription_normalized": "Saturday 8th: July 1786. I gave my Negroes such provision, which on that account was known.\n\nIn the morning, I rode to Cabaretta Bridge and returned. Soon after I got home, Mr. Frazier came to my house and stayed a while.\n\nI paid for crabs, one bit. I paid for bitter cassava, four bits. I gave to Jizzy to buy provisions for next week, three bits. I had to use to spend here, two bits.\n\nI received a note from Mr. Hylton, Esquire, with the root of a pretty colored lily, and some broad-leaved myrtle. I gave the boy a bit. I planted four lilies in New Garden, and also some myrtle tied in good soil for four bits.\n\nMr. Doctor Lushee called here, having called some with Croombah and Mutella Jemmy.\n\nSunday 9th: Lincoln shot a coot.\nAbout 2 P.M. Mr. Hodington came and dined. I had very good dinner before he came. Mr. Trypone came and overstayed.\n\nMonday 10th: Mempey and Judia Watchman, four shillings.",
+    "people": {
+      "enslaved_people": [
+        "Negroes",
+        "Jizzy",
+        "the Boy",
+        "Croombah",
+        "Mutella Jemmy",
+        "Mempey",
+        "Judia Watchman"
+      ],
+      "white_overseers_owners": [
+        "Mr. Frazier",
+        "Mr. Hylton, Esqr.",
+        "Mr. Doctor Lushee",
+        "Lincoln",
+        "Mr. Hodington",
+        "Mr. Trypone"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Cabaretta Bridge",
+      "New Jardin"
+    ],
+    "economy": {
+      "transactions": [
+        "Crabs: a bit",
+        "Bitter Cafada: 4 bits",
+        "Provisions for Jizzy: 3 bits",
+        "Spending: 2 bits",
+        "Payment to the Boy: a bit",
+        "Myrtle (cost/value): 4 bits",
+        "Mempey & Judia Watchman (cost/value): 4 Shillings"
+      ]
+    },
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Provisioning of enslaved people (Negroes)",
+      "Enslaved person (Jizzy) entrusted with money to buy provisions",
+      "Enslaved person (the Boy) acting as a messenger",
+      "Named enslaved individuals (Croombah, Mutella Jemmy, Mempey, Judia Watchman)",
+      "Enslaved people in specific roles (Judia Watchman)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_12045832.pdf_39"
+  }
+]

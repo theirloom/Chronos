@@ -1,0 +1,72 @@
+[
+  {
+    "transcription_verbatim": "Sunday 15. X for 10/ Montons 2 bits. X (ofor H. H. Mary H.\nVolley H. + Con H. di. X for 2/6 of Wastwood, 2 bits.\nMr. Wilson Sent me a fine Jr. of Oath. Gave billy a bit.\nSent Mr. Wilson a Hogs of French Year, and 3 Shuts of two Tongues:\nWm. Rode to J: May Gave Mr. B: May; & returned.\nRecd. 14 bits for lightens Wages.\n\nDined at Mr. Wilson on Did also Mr. Hobb. Howard.\nDr. Samuel Hall, Mrs. John Barker, & Mrs. Andrew Hallintyre.\n* About Mr. Hie Mr. Simpson & Mr. Henry, come to Dine with\nme but as I was going to Dine out they went away\nagain. Mr. Hallintyre Went over & Hopt at my house.\nMr. Mr. Dawes Quarle has discharged him from the Grange State\nAnd he is now looking employ.\n\nMonday 16. X. Dening Worth 4. give. X. ofor Mr. Dogwood.\nDiggy says up yet. & Daniel says in\nOverseer Binding Hies. & Thorp fits in theys Hill.\nMr. H. Simpson at Work at Cappy for Mr. Rd. Gill.\nMr. Hallintyre Went away early this Morning.\n130",
+    "transcription_normalized": "Sunday 15. [Unknown symbol] for 10 shillings. Montons 2 bits. [Unknown symbol] (for H. H. Mary H. Volley H. + Con H. did. [Unknown symbol] for 2 shillings 6 pence of Wastwood, 2 bits.\nMr. Wilson sent me a fine jar of oats. Gave Billy a bit.\nSent Mr. Wilson a hogshead of French wine, and 3 sheets of two tongues.\nWilliam rode to J. May. Gave Mr. B. May and returned.\nReceived 14 bits for Lighten's wages.\n\nDined at Mr. Wilson's. Did also Mr. Hobb. Howard.\nDr. Samuel Hall, Mrs. John Barker, and Mrs. Andrew Hallintyre.\nAbout Mr. Hie, Mr. Simpson, and Mr. Henry, came to dine with me, but as I was going to dine out, they went away again. Mr. Hallintyre went over and slept at my house.\nMr. Dawes Quarles has discharged him from The Grange Estate, and he is now looking for employment.\n\nMonday 16. [Unknown symbol]. Dening worth 4. give. [Unknown symbol] for Mr. Dogwood.\nDiggy says up yet, and Daniel says in.\nOverseer binding Hies, and Thorp fits in their hill.\nMr. H. Simpson at work at Cappy for Mr. Richard Gill.\nMr. Hallintyre went away early this morning.",
+    "people": {
+      "enslaved_people": [
+        "Montons",
+        "Mary H.",
+        "Volley H.",
+        "Con H.",
+        "Wastwood",
+        "Billy",
+        "Diggy",
+        "Daniel",
+        "Hies",
+        "Thorp"
+      ],
+      "white_overseers_owners": [
+        "Mr. Wilson",
+        "William",
+        "J. May",
+        "Mr. B. May",
+        "Mr. Hobb. Howard",
+        "Dr. Samuel Hall",
+        "Mrs. John Barker",
+        "Mrs. Andrew Hallintyre",
+        "Mr. Hie",
+        "Mr. Simpson",
+        "Mr. Henry",
+        "Mr. Hallintyre",
+        "Mr. Dawes Quarles",
+        "Mr. Dogwood",
+        "Overseer",
+        "Mr. H. Simpson",
+        "Mr. Richard Gill",
+        "Lighten"
+      ],
+      "family": null
+    },
+    "geography": [
+      "The Grange Estate",
+      "Cappy",
+      "theys Hill"
+    ],
+    "economy": [
+      "10 shillings (currency)",
+      "2 bits (currency)",
+      "2 shillings 6 pence (currency)",
+      "a bit (currency)",
+      "hogshead of French wine (goods exchanged)",
+      "3 sheets of two tongues (goods exchanged)",
+      "14 bits (currency received for wages)",
+      "employment (looking for)",
+      "Dening worth 4 (value/transaction)",
+      "work at Cappy for Mr. Rd. Gill (employment)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Work performed by enslaved individuals/groups (Montons, Mary H., Volley H., Con H., Wastwood, Diggy, Daniel, Hies, Thorp)",
+      "Small payments/tips to enslaved people (Billy, Montons, Wastwood)",
+      "Management of enslaved labor by an overseer (binding Hies, Thorp fits in their hill)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": [
+      "Sunday (day of the week, often associated with religious observance)"
+    ],
+    "chunk_id": 0,
+    "entry_id": "Diary_12045829.pdf_44"
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "transcription_verbatim": "Thursday 23d: May 1776. x Lincoln, Martilla, & Younged:\nFlaggd Sally and made her Weed in the Garden also.\nLast Night gave Grittitta a Memorial Gill.\n\nRode to Mr: Collingwood, Drank Tea with Mr: & Mrs: Collingwood\nto enquire about Mr: John Graham a Cooper, at Lucia, who died\nMony years ago: and had 20 Negroes or More, Mony of them\nTradesmen & very thristy, Valuable Negroes, and a house and\nLand, but for on hand: Auding at last, &c.\n\nRode to Savanna, Sa Mrs: Thame home.\n\n* Eat very badly fast Night, I was all over, &c.\nAunt Mrs: Morris, Some Asparagus.\n\nFriday 24th: x Lincoln & Sally D: x & Young, &c:\ngave Martilla a Hose: Gill last Night, & a dose of Camphrick, &c.\nMorning a bad Cold, &c. x Killd a Chicken for Dinner, &c.\nx In the Morning com Abba, Mrs: &c: x gave 2 Bills.\n\n95",
+    "transcription_normalized": "Thursday, 23rd May 1776. [Thistlewood notes sexual encounters with] Lincoln, Martilla, and Younged.\nWhipped Sally and made her weed in the garden also.\nLast night gave Grittitta a memorial gill [of rum].\n\nRode to Mr. Collingwood's, drank tea with Mr. and Mrs. Collingwood\nto inquire about Mr. John Graham, a cooper, at Lucia, who died\nmany years ago, and had 20 Negroes or more, many of them\ntradesmen and very thrifty, valuable Negroes, and a house and\nland, but for on hand: Auditing at last, etc.\n\nRode to Savanna, saw Mrs. Thame home.\n\n* Ate very badly last night, I was all over, etc.\nAunt Mrs. Morris, some asparagus.\n\nFriday, 24th. [Thistlewood notes sexual encounters with] Lincoln and Sally D; and Young, etc.\nGave Martilla a 'Hose Gill' [of rum] last night, and a dose of Camphoric, etc.\nMorning, a bad cold, etc. Killed a chicken for dinner, etc.\n[Thistlewood notes a sexual encounter with] Abba in the morning, Mrs. etc. Gave 2 bills.",
+    "people": {
+      "enslaved": [
+        "Lincoln",
+        "Martilla",
+        "Younged",
+        "Sally",
+        "Grittitta",
+        "Sally D",
+        "Young",
+        "Abba",
+        "20 Negroes or More"
+      ],
+      "white_overseers_owners": [
+        "Mr. Collingwood",
+        "Mrs. Collingwood",
+        "Mr. John Graham",
+        "Mrs. Thame"
+      ],
+      "family": [
+        "Aunt Mrs. Morris"
+      ]
+    },
+    "geography": [
+      "Garden",
+      "Mr. Collingwood's (residence)",
+      "Lucia",
+      "Savanna"
+    ],
+    "economy": [
+      "Valuable Negroes (as assets)",
+      "Auding (auditing accounts)",
+      "house and Land (as assets)",
+      "gave 2 Bills (financial transaction)"
+    ],
+    "weather": null,
+    "punishment": [
+      "Flaggd Sally (whipping)"
+    ],
+    "slavery": [
+      "Ownership of enslaved people (20 Negroes or More)",
+      "Forced labor (made her Weed in the Garden)",
+      "Description of enslaved people's skills and value (Tradesmen & very thristy, Valuable Negroes)",
+      "Provision of goods/medicine to enslaved people (gave Grittitta a Memorial Gill, gave Martilla a Hose: Gill, dose of Camphrick)",
+      "Sexual exploitation (implied by 'x' notation)"
+    ],
+    "sex_and_sexuality": [
+      "x Lincoln, Martilla, & Younged (implied sexual encounters with enslaved women)",
+      "x Lincoln & Sally D: x & Young (implied sexual encounters with enslaved women)",
+      "x In the Morning com Abba (implied sexual encounter with an enslaved woman)"
+    ],
+    "family_matters": [
+      "Interaction with Aunt Mrs. Morris"
+    ],
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11864880.pdf_32"
+  }
+]

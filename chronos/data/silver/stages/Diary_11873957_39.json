@@ -1,0 +1,46 @@
+[
+  {
+    "transcription_verbatim": "of Mr. Atkinson Contract to Supply his Majesty's forces in Jamaica\nWillson at 5.3. Hogshead. D. 2. gallon\nMd. August 27: 1793.\nFirst Cost 2/9. Jamaica Currency equals Sterling\nShipping Charges 5. Sterling D. Cent. Commission\nLeakage in the Hogshead 2\u00bd D. Cent.\nCommission 5. D. Cent.\nCost on Board at Jamaica\nInsurance to the Amount of Sterling &\naveraged at 13 gallons D. Cent.\nFreight & Primoge\nby money in Jamaica 10. Sterling D. Commission.\nLanding Charges D. 2/6. Sterling\nInterest of Money & Charges in England 3. D. Cent.\nLeakage Still Landing 10. D. Cent.\nLong Sting Charged to I. Alment.\n* against Did Wor. Bought at 2/9. Now above 3/6.",
+    "transcription_normalized": "Regarding Mr. Atkinson's contract to supply His Majesty's forces in Jamaica. Willson's price is 5 shillings 3 pence per hogshead, and 2 pence per gallon. Memorandum, August 27, 1793. First cost 2 shillings 9 pence Jamaica Currency, which equals Sterling. Shipping charges 5 Sterling per cent commission. Leakage in the hogshead 2\u00bd per cent. Commission 5 per cent. Cost on board at Jamaica. Insurance to the amount of Sterling, and averaged at 13 gallons per cent. Freight and primage. By money in Jamaica, 10 Sterling for commission. Landing charges: 2 shillings 6 pence Sterling. Interest of money and charges in England 3 per cent. Leakage still landing 10 per cent. Long Sting charged to I. Alment. Against Did Wor., bought at 2 shillings 9 pence, now above 3 shillings 6 pence.",
+    "people": [
+      "Mr. Atkinson",
+      "Willson",
+      "I. Alment",
+      "Did Wor."
+    ],
+    "geography": [
+      "Jamaica",
+      "England"
+    ],
+    "economy": [
+      "Contract to Supply his Majesty's forces",
+      "Pricing: 5 shillings 3 pence per hogshead",
+      "Pricing: 2 pence per gallon",
+      "First Cost: 2 shillings 9 pence Jamaica Currency",
+      "Currency conversion: Jamaica Currency equals Sterling",
+      "Shipping Charges: 5 Sterling per cent commission",
+      "Leakage in the Hogshead: 2\u00bd per cent",
+      "Commission: 5 per cent",
+      "Cost on Board at Jamaica",
+      "Insurance to the Amount of Sterling",
+      "Averaged at 13 gallons per cent",
+      "Freight",
+      "Primage",
+      "Money in Jamaica: 10 Sterling for commission",
+      "Landing Charges: 2 shillings 6 pence Sterling",
+      "Interest of Money & Charges in England: 3 per cent",
+      "Leakage Still Landing: 10 per cent",
+      "Long Sting Charged to I. Alment (debt/charge)",
+      "Bought at 2 shillings 9 pence",
+      "Now above 3 shillings 6 pence (price change)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": null,
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11873957.pdf_39"
+  }
+]

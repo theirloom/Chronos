@@ -1,0 +1,40 @@
+[
+  {
+    "transcription_verbatim": "*Johmin and gang #ting in synes, Lond.\n#ting\nTolmie and gang #ting old Duding the Plum Tree, and 2.9.M.\n20: M. Somuel Hogword. N: 41.\nOctobon 5: Mr. Jones hyndman. N: 43.\n10: Mr. Richord hoagford. + N: 46.\nNovbr 1: Mr. Somuel Hogword. N: 48.\n12: Mr. Somuel Hogword. N: 50.\n19: Newger John Stonelife. N: 51.\nDecembr 19: Mr. Pet. Tomlinson Jun: N: 53.\n23: John Gorhinson Esqr. N: 54.\n24: Mr. Samuel Hogword. N: 55.\n1762.\nJany 15: Mr. Little, N: 57.\nMarch 15: Pet: Tomlinson Junr. Esqr. N: 59.\n\n341\n39\n76\n113\n76\n76\n39\n76\n39\n39\n76\n76\n\n342\n\nfor lam, lam Vanny Wine\n342\n-",
+    "transcription_normalized": "Johmin and his gang are setting [or cutting] canes in [the field called] London.\nTolmie and his gang are setting [or cutting] the old Duding Plum Tree, and 2.9.M. [possibly a quantity or measurement].\n[Date entries, likely accounts or payments received]:\n[Month/Day not specified]: Mr. Samuel Hogword. Account No. 41.\nOctober 5: Mr. Jones Hyndman. Account No. 43.\nOctober 10: Mr. Richard Hoagford. Account No. 46.\nNovember 1: Mr. Samuel Hogword. Account No. 48.\nNovember 12: Mr. Samuel Hogword. Account No. 50.\nNovember 19: Negro John Stonelife. Account No. 51.\nDecember 19: Mr. Peter Tomlinson Junior. Account No. 53.\nDecember 23: John Gorhinson Esquire. Account No. 54.\nDecember 24: Mr. Samuel Hogword. Account No. 55.\n1762.\nJanuary 15: Mr. Little. Account No. 57.\nMarch 15: Peter Tomlinson Junior Esquire. Account No. 59.\n\n[Associated monetary values or quantities]:\n341\n39\n76\n113\n76\n76\n39\n76\n39\n39\n76\n76\n\n[Entry for] 342 [units/price] for Lamb, Lamb Vanny Wine.\n342\n-",
+    "people": {
+      "enslaved_people": [
+        "Johmin",
+        "Tolmie",
+        "John Stonelife"
+      ],
+      "white_overseers_owners": [
+        "Mr. Somuel Hogword",
+        "Mr. Jones hyndman",
+        "Mr. Richord hoagford",
+        "Mr. Pet. Tomlinson Jun:",
+        "John Gorhinson Esqr.",
+        "Mr. Little"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Lond.",
+      "Duding the Plum Tree"
+    ],
+    "economy": {
+      "transactions": "Account entries for various individuals, possibly payments or debts, indicated by 'N:' numbers and associated numerical values (341, 39, 76, etc.). A transaction for 'lam, lam Vanny Wine' with a quantity or price of '342'.",
+      "prices_of_goods": null,
+      "debts": "Likely implied by the account entries.",
+      "wagers": null
+    },
+    "weather": null,
+    "punishment": null,
+    "slavery": "Mentions of 'Johmin and gang' and 'Tolmie and gang' working, likely enslaved labor. Explicit mention of 'Newger John Stonelife', indicating an enslaved or free Black individual.",
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11874553.pdf_114"
+  }
+]

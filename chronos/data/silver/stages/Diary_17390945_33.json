@@ -1,0 +1,52 @@
+[
+  {
+    "transcription_verbatim": "Saturday June 11th: 1768. X Continued. X at High Town this:\nX In ye Evening Mr: Lewis, who has long lived at Tobarto State;\nCome to See me, he is gone to live up to Mr:\nWindword.\nWrite to Mr: John Bush by Jimmy and Sent him Some\nCole Worting, Lett, Mangold, Celery, and Forrage Seed\nalso Some Cabbage, Brocoli, & Young Cabbage, and Potts\nMarigold Plants.\n\nSunday 12th: X For 10 lb of Justice, 10 bill.\nFor Herod a bill. X gave Corbok who is just come out of\nthe Small Pox a bill. X For Musseth a bill.\nWrite to Mr: Lau: Oliphant & Mr: Sakey returned the\nHobber 2 shill: and Sent him Musseth and a Schalters.\nMr: In: Justinthe dined with me & I Sent him the Midnight Sky for\n+ In ye Evening that a Whitting Sail from of the Trees, near the\nHonding Lane Milns\n100\n\nMonday 13th: X Lincoln Came & dined & I Settled Food of thatet",
+    "transcription_normalized": "Saturday June 11th: 1768. Continued. At High Town this evening.\nIn the evening Mr. Lewis, who has long lived at Tobarto Estate, came to see me. He is gone to live up to Mr. Windword.\n[I] wrote to Mr. John Bush by Jimmy and sent him some Coleworting, Lettuce, Mangold, Celery, and Forage Seed, also some Cabbage, Broccoli, & Young Cabbage, and Pot Marigold Plants.\n\nSunday 12th: For Justice, 10 pounds (currency) and 10 shillings.\nFor Herod, a shilling. [I] gave Corbok, who is just come out of the Small Pox, a shilling. For Musseth, a shilling.\n[I] wrote to Mr. Lawrence Oliphant & Mr. Sakey returned the Hobber, 2 shillings, and sent him Musseth and a Schalters.\nMr. In. Justinthe dined with me & I sent him The Midnight Sky.\nIn the evening, that a Whiting Sail from off the trees, near the Honding Lane Mills.\n\nMonday 13th: Lincoln came & dined & I settled food for that [day/matter].",
+    "people": [
+      "Mr: Lewis",
+      "Mr: Windword",
+      "Mr: John Bush",
+      "Jimmy",
+      "Justice",
+      "Herod",
+      "Corbok",
+      "Musseth",
+      "Mr: Lau: Oliphant",
+      "Mr: Sakey",
+      "Mr: In: Justinthe",
+      "Lincoln"
+    ],
+    "geography": [
+      "High Town",
+      "Tobarto State",
+      "Honding Lane Milns"
+    ],
+    "economy": [
+      "Sent Cole Worting, Lett, Mangold, Celery, Forrage Seed, Cabbage, Brocoli, Young Cabbage, and Potts Marigold Plants to Mr. John Bush",
+      "Payment of 10 pounds and 10 shillings related to Justice",
+      "Payment of 1 shilling related to Herod",
+      "Payment of 1 shilling to Corbok",
+      "Payment of 1 shilling related to Musseth",
+      "Returned 2 shillings for the Hobber",
+      "Sent Musseth and a Schalters to Mr. Sakey",
+      "Sent The Midnight Sky to Mr. In. Justinthe",
+      "Settled food"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Jimmy (likely enslaved messenger)",
+      "Justice (enslaved, subject of a payment/valuation)",
+      "Herod (enslaved, subject of a payment/valuation)",
+      "Corbok (enslaved, received a payment, recovering from Small Pox)",
+      "Musseth (enslaved, subject of a payment/valuation, sent to Mr. Sakey)",
+      "Lincoln (enslaved, dined with Thistlewood)",
+      "The entries of payments ('bill', 'shill') for enslaved individuals highlight their economic status as property and the system of allowances or transactions within slavery."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_17390945.pdf_33"
+  }
+]

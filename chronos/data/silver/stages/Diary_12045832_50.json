@@ -1,0 +1,188 @@
+[
+  {
+    "transcription_verbatim": "To Yizzy 3 bits, to buy Provisions. Paid 3\nDoct. Smith Died with me. Paid him for 8 holls: If\nBrandy, bought from Mr. Carting of Bristol. \u00a31.17.6\nTo disburse for Yizzy & Co.\nhad a Coat.\n\u00a35.5.0\n\u00a37.2.6\nFor Robe, a bit. To Wilson spent & coming with me.\nSunday 27. X For hussle & Betty 6 bits. X 2 lambs Bought.\nPaid Alba a Dollar, for younging ships.\nAnd gave her a Dollar to buy Provisions for our Children.\nTo Day my Negroes bought is tolerable corn for a bit.\nTo Mr. Langsthorne came over in the Evening. XX at Night from Jobin.\nMonday 28. X Nadine & Yizzy both Negroes received. X Dutch shilling.\nNegroes coming old & young old & young.\nX I recd. a Note from Jane Hoyle & Betty & Mr. Anderson Muldong, but\nMine. Neither from Wilson & Philosophy Holt. X Mr. Hatfield is very Ill.\nFree: an Invitation from Mr. Hadley, to Grand Inquest General?\nat Mr. Goodins, Jun. 10 O\u2019Clock To-morrow Morning.\nTo offer for Yizzy, 3 bits & find Year of D: = 1529 bits.\nX Am exceedingly Unwell. You are in my Back Valley to.\n1417\nX Major General John Myrie Died at Mr. Goodins, Jun, born in July 1732.\n\nSunday 29th: August 1786. X. Agreem.t Between\none lott of Ground, between old garden, & the division line.\n\nOne of the late dagt. Combs Died.\n\nWm. Mr. Wilson, & me rode to Mr. Goodwins, Mr.\nIngram, then, Ground in the Plantation, a little before Noon\nwith Military Honours, 3 Volleys being fired over him\nin abundance of People there.\n\nWent home to Dinner.\n\n+ Mrs. young Child Died, this afternoon.\n\nWednesday 30th: X. Agreem.t Go. finished.\n\nX. Jenny, Wife of the Parson, Gave her a dose of Salts.\nRecd: for punch, 1 Year, 10 Vils. & for money, 1 A. Di= 1543 Vils.\n\nX. Set of to Mr. Wilson, & Mr. Ayres, set out & rode to\neither London, Called at Mr. Kimballs, & staid a while,\nhe being sick in bed. Then rode to Mr. Maul & Mr.\nHales, where I dined & spent the afternoon & slept.\n\n148\nX. Admin.r, John. Loving Son.r. C.r. Jun.r. & Mr. Duggold, by the\nWill.",
+    "transcription_normalized": "To Yizzy, three bits to buy provisions. Paid [amount, possibly 3]. Doctor Smith died with me. Paid him for eight hogsheads of brandy, bought from Mr. Carting of Bristol. \u00a31.17.6. To disburse for Yizzy and Company, had a coat. \u00a35.5.0. Total \u00a37.2.6. For Robe, a bit. To Wilson, spent and coming with me.\nSunday 27th. For Hussle and Betty, six bits. Two lambs bought. Paid Alba a dollar for younging ships. And gave her a dollar to buy provisions for our children. Today my Negroes bought tolerable corn for a bit. Mr. Langsthorne came over in the evening. At night from Jobin.\nMonday 28th. Nadine and Yizzy, both Negroes, received a Dutch shilling. Negroes coming, old and young. I received a note from Jane Hoyle and Betty and Mr. Anderson Muldong, but not mine. Neither from Wilson and Philosophy Holt. Mr. Hatfield is very ill. Free: an invitation from Mr. Hadley to the Grand Inquest General at Mr. Goodins, Junior, at 10 o'clock tomorrow morning. To offer for Yizzy, three bits and find [unclear 'Year of D'] = 1529 bits. I am exceedingly unwell. You are in my Back Valley too.\nMajor General John Myrie died at Mr. Goodins, Junior, born in July 1732.\n\nSunday 29th August 1786. Agreement between one lot of ground, between the old garden and the division line.\n\nOne of the late daughter Combs died.\n\nWilliam Mr. Wilson and I rode to Mr. Goodwins. Mr. Ingram, then, ground in the plantation, a little before noon with military honors, three volleys being fired over him in abundance of people there.\n\nWent home to dinner.\n\nMrs. young Child died this afternoon.\n\nWednesday 30th. Agreement Go. finished.\n\nJenny, wife of the Parson, gave her a dose of salts. Received for punch, one year, ten vills, and for money, one A. Di = 1543 vills.\n\nSet off to Mr. Wilson and Mr. Ayres, set out and rode to either London. Called at Mr. Kimballs and stayed a while, he being sick in bed. Then rode to Mr. Maul and Mr. Hales, where I dined and spent the afternoon and slept.\n\nAdministrator, John. Loving Son. C.r. Junior. and Mr. Duggold, by the Will.",
+    "people": [
+      {
+        "name": "Yizzy",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Doct. Smith",
+        "role": "white, professional (doctor)"
+      },
+      {
+        "name": "Mr. Carting",
+        "role": "white, merchant"
+      },
+      {
+        "name": "Robe",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Wilson",
+        "role": "white, associate"
+      },
+      {
+        "name": "hussle",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Betty",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Alba",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Mr. Langsthorne",
+        "role": "white, associate"
+      },
+      {
+        "name": "Jobin",
+        "role": "unclear, possibly enslaved or associate"
+      },
+      {
+        "name": "Nadine",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Jane Hoyle",
+        "role": "white, associate"
+      },
+      {
+        "name": "Mr. Anderson Muldong",
+        "role": "white, associate"
+      },
+      {
+        "name": "Philosophy Holt",
+        "role": "unclear, possibly white associate or enslaved"
+      },
+      {
+        "name": "Mr. Hatfield",
+        "role": "white, associate"
+      },
+      {
+        "name": "Mr. Hadley",
+        "role": "white, associate"
+      },
+      {
+        "name": "Mr. Goodins, Jun.",
+        "role": "white, associate"
+      },
+      {
+        "name": "Major General John Myrie",
+        "role": "white, military, deceased"
+      },
+      {
+        "name": "dagt. Combs",
+        "role": "unclear, possibly 'daughter Combs', deceased"
+      },
+      {
+        "name": "Wm. Mr. Wilson",
+        "role": "white, associate"
+      },
+      {
+        "name": "Mr. Ingram",
+        "role": "white, associate"
+      },
+      {
+        "name": "Mrs. young Child",
+        "role": "unclear, deceased"
+      },
+      {
+        "name": "Jenny",
+        "role": "white, wife of the Parson"
+      },
+      {
+        "name": "Parson",
+        "role": "white, professional"
+      },
+      {
+        "name": "Mr. Ayres",
+        "role": "white, associate"
+      },
+      {
+        "name": "Mr. Kimballs",
+        "role": "white, associate"
+      },
+      {
+        "name": "Mr. Maul",
+        "role": "white, associate"
+      },
+      {
+        "name": "Mr. Hales",
+        "role": "white, associate"
+      },
+      {
+        "name": "John",
+        "role": "unclear, possibly administrator or beneficiary"
+      },
+      {
+        "name": "Loving Son",
+        "role": "unclear, possibly administrator or beneficiary"
+      },
+      {
+        "name": "C.r. Jun.r",
+        "role": "unclear, possibly administrator or beneficiary"
+      },
+      {
+        "name": "Mr. Duggold",
+        "role": "white, associate"
+      }
+    ],
+    "geography": [
+      "Bristol",
+      "old garden",
+      "division line",
+      "Plantation",
+      "London (likely a local place name)",
+      "Mr. Kimballs (residence)",
+      "Mr. Maul (residence)",
+      "Mr. Hales (residence)",
+      "Back Valley"
+    ],
+    "economy": [
+      "3 bits (currency, paid to Yizzy)",
+      "8 holls: If Brandy (8 hogsheads of brandy)",
+      "\u00a31.17.6 (price of brandy)",
+      "\u00a35.5.0 (cost of a coat for Yizzy & Co.)",
+      "\u00a37.2.6 (total disbursement)",
+      "a bit (currency, for Robe)",
+      "6 bits (currency, for hussle & Betty)",
+      "2 lambs Bought (transaction)",
+      "a Dollar (currency, paid to Alba)",
+      "a Dollar (currency, given to Alba for provisions)",
+      "a bit (currency, for corn)",
+      "Dutch shilling (currency, received by Nadine & Yizzy)",
+      "1529 bits (value offered for Yizzy)",
+      "1 Year, 10 Vils. (currency/value for punch, 'Vils' likely 'vills')",
+      "1 A. Di= 1543 Vils. (currency/value for money, 'A. Di' and 'Vils' are abbreviations)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Yizzy (enslaved person, given money, valued for potential sale/hire)",
+      "Robe (enslaved person, given money)",
+      "hussle (enslaved person, given money)",
+      "Betty (enslaved person, given money)",
+      "Alba (enslaved person, paid for 'younging ships', given money for children's provisions)",
+      "my Negroes (collective, bought corn)",
+      "Nadine (enslaved person, received Dutch shilling)",
+      "Negroes coming old & young (general observation about enslaved people)",
+      "\"To offer for Yizzy, 3 bits & find Year of D: = 1529 bits.\" (implies Yizzy is property, being valued or offered for sale/hire)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": [
+      "\"our Children\" (Thistlewood's children, likely with an enslaved woman, as Alba is given money for their provisions)"
+    ],
+    "religion": [
+      "\"Jenny, Wife of the Parson\" (mentions a parson, implying a religious community or figure)",
+      "Sunday 27.",
+      "Sunday 29th: August 1786."
+    ],
+    "chunk_id": 0,
+    "entry_id": "Diary_12045832.pdf_50"
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "transcription_verbatim": "Thursday 24th May, 1781. X Negroes imployed on\nA.M. Mr. Morrell Colled, & Stand a while.\n\n* Readbeck & Fowrfler, &c. Xa the Comb Dryle.\n*A.M. Negroes weeding the home garden, & the Water run\nDown So much, that they could not proceed with the Work they were\nabout.\n\nFriday 25th: X Weeding home garden. X (Crabs run plentifully.\nP.d. for Asparagus, 2 bits. Water Melons, 2 bits. Potatoes, 3 bits.\nand ochroe, a bit = 170 bits.\n\nFor 2 quarts off Salt, 2 bits; & 3 pints of Oile, 3 bits.\n\n* Fowr I head-ach, & all day long very Unwell.\n\nSaturday 26th: X gave the Negroes today 3 bits a piece.\nA.M. Rode to Sovanna la Mar, Went home to dinner.\n\nTo Mr. Richardsons Bearing appeared Top at Sunduet at 9?\nHalbarina North, & the. X Saw the New Yarston Strand.\n* Fowr & Head-ach & the W. & Charlotte Come on\nSunday 27th: X Rode to Mr. Hayward.\nGave Sally, 2 bits, to fetch them. X For Jimes, 2 bits.\n73\nA.M. Mr. Mr. went to see me & gave him the Sum at 3.\n\nMr. In. Mr. Mitchel Come to See me, & gave him the two pair\nof Shoes I've got from Mr. Jones, Cobutton for his Majesty's Vessel.\n* Mach as yesterday.\n\nMonday 28th X Maria lies up, Come. X Dick Fiffing.\nIndice & Jumping Batchemen.\n\nNigroes weeding the Home garden. finished Do:\n\nRuiffer 2 water Melons, 2 little and ofserages, 2 bits = 102 82.\nSent 30: Chombers, by Fronte, 2 Muschito, one of them very large\nand 2 big ray fish.\n\n# Swonth & not to Settle. X Mr. Wilson Come over & said I. weary.\nof sending forterday because very Stale.\nTuesday 29th X Maria lies up, and Mr. Instilla of I. headache.\n\nWeeding the garden.\n\nMr. Wilson Sent me 107 fine Corn off Corn, Just bookden.\n& gave him Moosh Asha brought it abt.\n\nWash in the Colourd Corn. Planted January 29th\n\nPlanted 2 beds with Kidney beans in Home garden, part\nSmall White, part yellow.\n\n* Still Swonth, &c.\n\n74",
+    "transcription_normalized": "Thursday 24th May, 1781. Negroes employed on [unclear].\n**A.M.** Mr. Morrell called and stood a while.\n\nReadbeck and Fowler, etc., at the Corn Dry Land.\n**A.M.** Negroes weeding the home garden, and the water ran down so much that they could not proceed with the work they were about.\n\nFriday 25th: Weeding home garden. Crabs ran plentifully.\nPaid for asparagus, 2 bits; watermelons, 2 bits; potatoes, 3 bits; and okra, 1 bit. (Note: The sum '170 bits' is a clear discrepancy with the listed items totaling 8 bits).\n\nFor 2 quarts of salt, 2 bits; and 3 pints of oil, 3 bits.\n\nFowler had a headache, and all day long was very unwell.\n\nSaturday 26th: Gave the Negroes today 3 bits apiece.\n**A.M.** Rode to Savanna-la-Mar. Went home to dinner.\n\nTo Mr. Richardson's. Bearing appeared top at sunset at 9? Halfway Tree North, etc. Saw the New Yallahs Strand.\nFowler had a headache, and the wind and Charlotte came on.\nSunday 27th: Rode to Mr. Hayward.\nGave Sally, 2 bits, to fetch them. For James, 2 bits.\n**A.M.** Mr. [unclear] went to see me and gave him the sum at 3.\n\nMr. Mitchel came to see me and gave him the two pair of shoes I had got from Mr. Jones, Captain for His Majesty's Vessel.\nMuch as yesterday.\n\nMonday 28th: Maria lies up, came. Dick fishing.\nIndice and Jumping Batchmen.\n\nNegroes weeding the home garden. Finished ditto.\n\nReceived 2 watermelons, 2 little and asparagus, 2 bits = 102 82. (Note: The sum '102 82' is a clear discrepancy with the listed items).\nSent 30 chambers, by Frank, 2 mosquitos, one of them very large, and 2 big ray fish.\n\nSwarthy and not to settle. Mr. Wilson came over and said I was weary of sending yesterday because [it was] very stale.\nTuesday 29th: Maria lies up, and Mr. [unclear] instead of a headache.\n\nWeeding the garden.\n\nMr. Wilson sent me 107 fine ears of corn, just booked.\nAnd gave him [something, as] Moses Asa brought it about.\n\nWashed in the coloured corn. Planted January 29th.\n\nPlanted 2 beds with kidney beans in home garden, part small white, part yellow.\n\nStill swarthy, etc.",
+    "people": {
+      "enslaved_people": [
+        "Sally",
+        "Jimes (James)",
+        "Maria",
+        "Dick",
+        "Indice",
+        "Jumping Batchemen",
+        "Fronte (Frank)",
+        "Moosh Asha (Moses Asa)"
+      ],
+      "white_overseers_owners": [
+        "Mr. Morrell",
+        "Readbeck",
+        "Fowrfler (Fowler)",
+        "Mr. Richardsons",
+        "Mr. Hayward",
+        "Mr. Mitchel",
+        "Mr. Jones",
+        "Mr. Wilson"
+      ],
+      "family": null,
+      "other_or_ambiguous": [
+        "Charlotte"
+      ]
+    },
+    "geography": [
+      "home garden",
+      "Comb Dryle (Corn Dry Land)",
+      "Sovanna la Mar (Savanna-la-Mar)",
+      "Halbarina North (Halfway Tree North)",
+      "New Yarston Strand (New Yallahs Strand)"
+    ],
+    "economy": {
+      "transactions": [
+        "Paid for Asparagus, 2 bits",
+        "Paid for Water Melons, 2 bits",
+        "Paid for Potatoes, 3 bits",
+        "Paid for ochroe (okra), 1 bit",
+        "Paid for 2 quarts of Salt, 2 bits",
+        "Paid for 3 pints of Oile (oil), 3 bits",
+        "Gave Negroes 3 bits a piece",
+        "Gave Sally, 2 bits",
+        "Gave Jimes (James), 2 bits",
+        "Received 2 water Melons, 2 little and ofserages (asparagus), 2 bits = 102 82 (value noted as 102 82)",
+        "Sent 30: Chombers (chambers), 2 Muschito (mosquitos), one of them very large and 2 big ray fish",
+        "Received 107 fine Corn off Corn (ears of corn) from Mr. Wilson",
+        "Received two pair of Shoes from Mr. Jones"
+      ],
+      "debts": null,
+      "wagers": null
+    },
+    "weather": [
+      "Water run Down So much (implying heavy rain or high water levels)",
+      "Swonth (Swarthy - hot, humid, oppressive weather)",
+      "Still Swonth (Still swarthy)"
+    ],
+    "punishment": null,
+    "slavery": [
+      "Negroes imployed (employed) on various tasks",
+      "Negroes weeding the home garden",
+      "Negroes working at the Comb Dryle (Corn Dry Land)",
+      "Negroes given 3 bits a piece (payment/gift)",
+      "Maria lies up (indicating illness or confinement, preventing work)",
+      "Dick Fiffing (fishing)",
+      "Indice & Jumping Batchemen (working group)",
+      "Nigroes (Negroes) weeding the Home garden, finished Do (ditto)",
+      "Fronte (Frank) used as a messenger/carrier",
+      "Moosh Asha (Moses Asa) used as a carrier",
+      "Work involving 'Colourd Corn' and planting Kidney beans"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11875008.pdf_25"
+  }
+]

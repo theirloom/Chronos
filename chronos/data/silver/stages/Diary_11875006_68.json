@@ -1,0 +1,58 @@
+[
+  {
+    "transcription_verbatim": "203\n* Taking Sick, very indifferent.\n* Mr. John Chamber, & Miss Effie Chamber, both ill of the Fevers.\nTuesday 26th: x gave my Negroes to-day. X a Lamb died.\nMr. Wilson dined with me. * Taking back, & unwell.\nWednesday 27th: x Negroes Collecting Stones for Building.\nSally hunting, Sent Aston to look after her, & she brought Roast Mutton.\nSent Mr. Hayward Some Shrimps, &c by Joe. x fat Misshton White.\nThen Mr. Yommells, Old Juicy, Did not Wash.\n* Taking back, & Unwell.\nx Jacob Johnstone Esqr. Did: He said he has left the Children,\nWhite & of Colour.\nThursday 28th: x Negroes repairing garden, & Negroe ground fence.\nD.M. Collecting Stones as before. x Lincola Shot a Duck.\nThe Cattle in the House garden last Night, & Did Mischief.\nSent Jimmy to look for my Cattle he found them in Goodins runnates?\nx We sent 2 Joshey Cattle, Sold by Joe, & I habe 20 bits = 1503 bits\nequally \u00a346.19.8\u00bd in all.\n204",
+    "transcription_normalized": "203\n* Taking sick, very indifferent.\n* Mr. John Chamber, and Miss Effie Chamber, both ill of fevers.\nTuesday 26th: I gave my Negroes today. A lamb died.\nMr. Wilson dined with me. * Taking a turn for the worse, and unwell.\nWednesday 27th: Negroes collecting stones for building.\nSally was hunting. I sent Aston to look after her, and she brought roast mutton.\nI sent Mr. Hayward some shrimps, etc., by Joe. Fat Misshton White.\nThen Mr. Yommells. Old Juicy did not wash.\n* Taking a turn for the worse, and unwell.\nJacob Johnstone Esquire died. He said he has left the children,\nwhite and of color.\nThursday 28th: Negroes repairing the garden and Negro ground fence.\nDitto Morning: Collecting stones as before. Lincola shot a duck.\nThe cattle were in the house garden last night and did mischief.\nI sent Jimmy to look for my cattle. He found them in Goodin's runnates.\nWe sent two Joshey cattle, sold by Joe, and I have 20 bits, totaling 1503 bits,\nequaling \u00a346.19.8\u00bd in all.\n204",
+    "people": {
+      "enslaved_people": [
+        "Sally",
+        "Aston",
+        "Joe",
+        "Misshton White",
+        "Old Juicy",
+        "Lincola",
+        "Jimmy",
+        "Joshey"
+      ],
+      "white_overseers_owners": [
+        "Mr. John Chamber",
+        "Miss Effie Chamber",
+        "Mr. Wilson",
+        "Mr. Hayward",
+        "Mr. Yommells",
+        "Jacob Johnstone Esqr."
+      ],
+      "family": null
+    },
+    "geography": [
+      "House garden",
+      "Negroe ground",
+      "Goodins runnates"
+    ],
+    "economy": [
+      "Sent Mr. Hayward Some Shrimps, &c by Joe.",
+      "We sent 2 Joshey Cattle, Sold by Joe, & I habe 20 bits = 1503 bits equally \u00a346.19.8\u00bd in all."
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "gave my Negroes to-day.",
+      "Negroes Collecting Stones for Building.",
+      "Sally hunting, Sent Aston to look after her",
+      "Sent Mr. Hayward Some Shrimps, &c by Joe.",
+      "fat Misshton White.",
+      "Old Juicy, Did not Wash.",
+      "Jacob Johnstone Esqr. Did: He said he has left the Children, White & of Colour.",
+      "Negroes repairing garden, & Negroe ground fence.",
+      "Lincola Shot a Duck.",
+      "Sent Jimmy to look for my Cattle",
+      "We sent 2 Joshey Cattle, Sold by Joe"
+    ],
+    "sex_and_sexuality": [
+      "Jacob Johnstone Esqr. Did: He said he has left the Children, White & of Colour."
+    ],
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11875006.pdf_68"
+  }
+]

@@ -1,0 +1,71 @@
+[
+  {
+    "transcription_verbatim": "Saturday 19th December 1769. X gove my Nigroes Today\nX Cumberland Do:\n+ At Night from Phil:\n+ A.M. I Ftit a Pair of Cuba Fial, in for Morfs over the\nLine, Fiala one a Single one in a Pond emongst gl: ogwood\nX Sint m: Cope 3 Cuba Fial by Jimmy on Machie\nm: Cope Sint me Some Garden Seed.\n\nSunday 20th: X Wrote to m: John Hartnole by Jimmy\nand Sint him a quarter of the Chube I Ftatley Bougtit\n+ m: John Hartnole rode over, dined, & Ftatid y: afternoon\nwith me. X m: Cope got home from Town Today\n+ C.M. I Ftit Cuba Fial in my Morfs Such Pond.\nI Ftit he brought me out &, nowing Fecrited one for m: self\nwe Cow him take as, From 'about 40 in y: Flour.\n+ gave m: Hartnole a y: Some with him.\n\nMonday 21: am Varline boarding against the Ciayza.\nI Ftit I Sint ogwood &C. had y: Liency Some Sweet\n282",
+    "transcription_normalized": "Saturday 19th December 1769. I gave my Negroes today.\nCumberland did the same.\nAt night, [I received something] from Philadelphia.\nA.M. I fished a pair of Cuba fish, in for Moor's over the line. I fished one, a single one, in a pond amongst glass logwood.\nSent Mr. Cope 3 Cuba fish by Jimmy on Machie.\nMr. Cope sent me some garden seed.\n\nSunday 20th: I wrote to Mr. John Hartnole by Jimmy and sent him a quarter of the chub I lately bought.\nMr. John Hartnole rode over, dined, and stayed the afternoon with me.\nMr. Cope got home from town today.\nC.M. I fished Cuba fish in my Moor's such pond.\nI fished; he brought me out, and knowing I secreted one for myself, we saw him take as, from about 40 in the flour.\nGave Mr. Hartnole a portion of the same with him.\n\nMonday 21st: A.M. Varline boarding against the clay pit.\nI fished; I sent logwood &c. and had the licence for some sweet [produce].",
+    "people": [
+      {
+        "name": "my Nigroes",
+        "type": "enslaved people"
+      },
+      {
+        "name": "Cumberland",
+        "type": "white overseer/owner"
+      },
+      {
+        "name": "Mr. Cope",
+        "type": "white overseer/owner"
+      },
+      {
+        "name": "Jimmy",
+        "type": "enslaved person"
+      },
+      {
+        "name": "Machie",
+        "type": "person"
+      },
+      {
+        "name": "Mr. John Hartnole",
+        "type": "white overseer/owner"
+      },
+      {
+        "name": "he",
+        "type": "enslaved person"
+      },
+      {
+        "name": "Varline",
+        "type": "enslaved person"
+      }
+    ],
+    "geography": [
+      "Philadelphia",
+      "Moor's",
+      "Pond",
+      "Town",
+      "Ciayza (clay pit)"
+    ],
+    "economy": [
+      "Cuba Fial (fish)",
+      "Garden Seed",
+      "Chube (chub fish)",
+      "logwood",
+      "Sweet (produce)",
+      "quarter of the Chube I lately bought (transaction)",
+      "40 in the Flour (quantity of fish, possibly preserved)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Thistlewood gave his Negroes something today.",
+      "Cumberland also gave his Negroes something today.",
+      "Jimmy, an enslaved person, acted as a messenger.",
+      "An unnamed enslaved person assisted Thistlewood with fishing.",
+      "Thistlewood observed an enslaved person taking some fish from a quantity stored in flour.",
+      "Varline, an enslaved person, was working at the clay pit."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11864865.pdf_93"
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "transcription_verbatim": "the Carpenters Come & Staid a While.\n\n167\n\nOn Lord's Day next, gave her to the Negroes. Ethoch remain 65.",
+    "transcription_normalized": "The carpenters came and stayed a while. On Lord's Day next, gave her to the Negroes. Ethoch remain 65.",
+    "people": [
+      "Carpenters",
+      "Negroes",
+      "her"
+    ],
+    "geography": null,
+    "economy": null,
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Interaction with enslaved people (Negroes)",
+      "Potential assignment or transfer of an enslaved female",
+      "Inventory or count related to enslaved people (Ethoch remain 65)"
+    ],
+    "sex_and_sexuality": [
+      "Potential sexual exploitation or assignment of an enslaved female ('gave her to the Negroes')"
+    ],
+    "family_matters": null,
+    "religion": [
+      "Lord's Day (Sunday)"
+    ],
+    "chunk_id": 7,
+    "entry_id": "Diary_11875006.pdf_55"
+  }
+]

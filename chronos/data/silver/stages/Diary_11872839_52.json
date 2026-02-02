@@ -1,0 +1,100 @@
+[
+  {
+    "transcription_verbatim": "Sunday, September 15. 1776. For Crobbs, a bitt.\nTo Peggy 2 bitts to help her. And for Provision for Joe & D. Do:\nBeganed & began Horrel of Stuff N\u00b0. 2.\n* very ill all day of a bad Cold. I gave Abba, 2 bitts.\nMonday 2. Do: Solon finishing of Shabet Still Paid up Some.\n\nNegroes having finished Cleaning Abba's, & Sophy's, & Damfels ground,\nbefore Noon, then began to Hoist up Wine grapes in Do: Venture.\nWrote to Mr: Tho: Townshend by John, to get both\nMr: Inman's & Mr: Thor: on Uniform: i see: on business of Mr: Townshend, a bitt.\n+ Had Solon flogged for laziness, & Villainy (taken in hayward, Asparagus.\nMade Enders to-day: the first time this year.\n\nx Mr. M. Mr: Kirkwood walked over, & staid a while: I suspect his proposed\nSolution of the Tide of a Square = 100 feet, When A feet go sideways, &c.\n+ In the Evening Mr: Wilson walked over, & staid a while.\nRecd. for Asparagus, 4 bitts, and Indian Hole, Do: 155 794 bitts.",
+    "transcription_normalized": "Sunday, September 15, 1776. For Crobbs, one bitt.\nTo Peggy, two bitts to help her. And for provision for Joe and D. Do:\nBegan and began Horrel of Stuff No. 2.\nVery ill all day with a bad cold. I gave Abba, two bitts.\nMonday 2. Do: Solon finishing of Shabet. Still paid up some.\n\nNegroes having finished cleaning Abba's, Sophy's, and Damfels' ground,\nbefore noon, then began to hoist up wine grapes in Do: Venture.\nWrote to Mr. Thomas Townshend by John, to get both\nMr. Inman's and Mr. Thor: on uniform: I see: on business of Mr. Townshend, one bitt.\nHad Solon flogged for laziness and villainy (taken in hayward, asparagus).\nMade Enders today: the first time this year.\n\nMr. M. Mr. Kirkwood walked over and stayed a while: I suspect his proposed\nsolution of the tide of a square = 100 feet, when A feet go sideways, etc.\nIn the evening Mr. Wilson walked over and stayed a while.\nReceived for asparagus, four bitts, and Indian Hole, Do: 155,794 bitts.",
+    "people": [
+      {
+        "name": "Crobbs",
+        "type": "enslaved_person"
+      },
+      {
+        "name": "Peggy",
+        "type": "enslaved_person"
+      },
+      {
+        "name": "Joe",
+        "type": "enslaved_person"
+      },
+      {
+        "name": "D.",
+        "type": "enslaved_person"
+      },
+      {
+        "name": "Abba",
+        "type": "enslaved_person"
+      },
+      {
+        "name": "Solon",
+        "type": "enslaved_person"
+      },
+      {
+        "name": "Sophy",
+        "type": "enslaved_person"
+      },
+      {
+        "name": "Damfels",
+        "type": "enslaved_person"
+      },
+      {
+        "name": "John",
+        "type": "enslaved_person"
+      },
+      {
+        "name": "Mr. Tho: Townshend",
+        "type": "white_person"
+      },
+      {
+        "name": "Mr. Inman",
+        "type": "white_person"
+      },
+      {
+        "name": "Mr. Thor:",
+        "type": "white_person"
+      },
+      {
+        "name": "Mr. M.",
+        "type": "white_person"
+      },
+      {
+        "name": "Mr. Kirkwood",
+        "type": "white_person"
+      },
+      {
+        "name": "Mr. Wilson",
+        "type": "white_person"
+      }
+    ],
+    "geography": [
+      "Abba's ground",
+      "Sophy's ground",
+      "Damfels' ground",
+      "Do: Venture",
+      "hayward",
+      "Indian Hole"
+    ],
+    "economy": [
+      "a bitt",
+      "2 bitts",
+      "Provision",
+      "Horrel of Stuff N\u00b0. 2",
+      "Paid up Some",
+      "Solution of the Tide of a Square = 100 feet",
+      "Recd. for Asparagus, 4 bitts",
+      "Indian Hole, Do: 155 794 bitts"
+    ],
+    "weather": "very ill all day of a bad Cold",
+    "punishment": [
+      "Had Solon flogged for laziness, & Villainy"
+    ],
+    "slavery": [
+      "Negroes having finished Cleaning Abba's, & Sophy's, & Damfels ground",
+      "began to Hoist up Wine grapes",
+      "Had Solon flogged for laziness, & Villainy"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11872839.pdf_52"
+  }
+]

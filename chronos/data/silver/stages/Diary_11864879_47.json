@@ -1,0 +1,110 @@
+[
+  {
+    "transcription_verbatim": "Wednesday August 22: 1790. X Pompey Solon & Maria &\nNegroes, D:\nXX for right Com. Philbin\nFor Muschiffe to Fenders a bill. X for Peter Masons a bill \u2013 AAA bill.\nIn the Morning (incola That a Whistling Duck and 2 Red Hoded fosts.\nX\nWrote to m. (oje by Jimmy, returned the Hook off Receipts the sent me.\nSunt her a Whistling Duck and Some rice bonatta Seed. Also Sunt Timbery Toback\nSome Snuffish.\nThursday 23: X Pompey D: X Solon & Maria D:\nNegroes having finished hoeing the Rock hole Provision &; excejet a\nlow bill Comer. Watting up Stokes & D. Coats, against ye. Venguins are\nThe Inside, to help hugg her Gabriel (etto out \u2013 also lining and diground\nat 6 feet of Stone, lay Stones in the row.\nX Let Vine Wait for Tow, who is a brumming, into of: Haze to our Hoar.\nfor Head a bill. for Sea fish a bill.\nX for Oehone, and Indian Hale 4 bill \u2013 AAA bill.\nG.M. Sunt m. Duck Some fine Conches, off Groper, by Jimmy.\n+ In the Evening I Shot a Whistling Duck, flying.\n* Near m. Dawer ofis to take Mightly quantity of Opium, long time Yest.\nto hugg up her Spiritts.\nFriday 24: X Pompey D: X Maria and Solon D: X Negroes D:",
+    "transcription_normalized": "Wednesday August 22: 1790. X Pompey, Solon and Maria and\nNegroes, Drank:\nXX for right Commissioner Philbin.\nFor Muschiffe to Fenders a bill. X for Peter Mason's a bill \u2013 A.A.A. bill.\nIn the morning (observed that) a Whistling Duck and 2 Red Hooded fowls.\nX\nWrote to Mr. [Oje/Rose/Coke] by Jimmy, returned the book of receipts she sent me.\nSent her a Whistling Duck and some rice bonatta seed. Also sent Timbery tobacco\nand some snuff.\nThursday 23: X Pompey Drank: X Solon and Maria Drank:\nNegroes having finished hoeing the Rock Hole Provision Ground; except a\nlow hill corner. Wattling up stakes and D. Coats, against the [unclear] are\nThe inside, to help Gabriel get out \u2013 also lining and digging around\nat 6 feet of stone, lay stones in the row.\nX Let Vine wait for Tow, who is humming, into the haze to our [unclear].\nfor Head a bill. for Sea fish a bill.\nX for O'Hone, and Indian Meal a bill \u2013 A.A.A. bill.\nG.M. Sent Mr. Duck some fine conches, off Groper, by Jimmy.\n+ In the evening I shot a Whistling Duck, flying.\n* Near Mr. Dawer often used to take a mighty quantity of opium, for a long time past.\nto buoy up her spirits.\nFriday 24: X Pompey Drank: X Maria and Solon Drank: X Negroes Drank:",
+    "people": [
+      {
+        "name": "Pompey",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Solon",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Maria",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Philbin",
+        "role": "white commissioner"
+      },
+      {
+        "name": "Muschiffe",
+        "role": "unclear"
+      },
+      {
+        "name": "Fenders",
+        "role": "unclear"
+      },
+      {
+        "name": "Peter Mason",
+        "role": "white individual"
+      },
+      {
+        "name": "m. (oje)",
+        "role": "white individual"
+      },
+      {
+        "name": "Jimmy",
+        "role": "enslaved person, messenger"
+      },
+      {
+        "name": "Timbery",
+        "role": "enslaved person"
+      },
+      {
+        "name": "D. Coats",
+        "role": "unclear"
+      },
+      {
+        "name": "Gabriel",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Vine",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Tow",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Head",
+        "role": "unclear"
+      },
+      {
+        "name": "Oehone",
+        "role": "unclear"
+      },
+      {
+        "name": "m. Duck",
+        "role": "white individual"
+      },
+      {
+        "name": "m. Dawer",
+        "role": "white individual"
+      }
+    ],
+    "geography": [
+      "Rock hole Provision Ground"
+    ],
+    "economy": [
+      "bill (Muschiffe to Fenders)",
+      "bill (Peter Mason)",
+      "AAA bill",
+      "Whistling Duck (gift)",
+      "rice bonatta Seed (gift)",
+      "Timbery Toback (tobacco)",
+      "Snuffish (snuff)",
+      "bill (Head)",
+      "bill (Sea fish)",
+      "bill (Oehone and Indian Hale)",
+      "Conches (gift)",
+      "Groper (fish)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Enslaved people (Pompey, Solon, Maria, Jimmy, Timbery, Gabriel, Vine, Tow) are mentioned by name.",
+      "Enslaved people are given 'D:' (Drank/Dined), likely rations.",
+      "Enslaved people are engaged in labor: 'hoeing the Rock hole Provision Ground'.",
+      "Enslaved people are involved in construction/excavation: 'Watting up Stokes & D. Coats', 'help hugg her Gabriel (etto out', 'lining and diground at 6 feet of Stone, lay Stones in the row'."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11864879.pdf_47"
+  }
+]

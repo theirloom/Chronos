@@ -1,0 +1,46 @@
+[
+  {
+    "transcription_verbatim": "In. Chamber. Drank Tea, & in the Evening rode Home.\nGave Mr. Lock 5. young Geese, Sent them by his Negroes.\nIn ye. Evening last up Meets of June, 28th & 29.\nSaturday 28th. gave my Negroes today.\n\nMy young Hose lately Cat. has got his left Eye almost put out\nSuspect Throgm knocking him.\n\nA.M. Rode down to Savanna in Mer, & Said Mr. Andrews\nyoung Men, for Mr. Lock, was late Monday at little, also Said\nthat I better for Brother, to Set on the little Rough Door,\nreturned home to dinner.\n\nSettled Mr. Whittaker's Acct, both Mr. Thd. Bill at 216:13:11\u00bd\nSigned the Acct. & gave him ye. Acct. good, and gave\nhim a Satisfaction.\n\nMr. Robertson Sent me a Calf with 2 Geese in it & Hogs.\nat Night am Shilo.\n\n150",
+    "transcription_normalized": "In [my] Chamber. Drank Tea, and in the Evening rode Home.\nGave Mr. Lock five young geese, sent them by his Negroes.\nIn the Evening, [I] last [caught] up [on] minutes of June 28th and 29th.\nSaturday 28th. Gave my Negroes today [provisions/a day off].\n\nMy young horse, lately castrated, has got his left eye almost put out.\n[I] suspect Throgmorton knocking him.\n\nIn the morning, [I] rode down to Savanna-la-Mar, and [Mr. Andrews] said [that] Mr. Lock's young men were late Monday at [the] little [estate/place]. [He] also said that it would be better for [my] brother to set on the little rough door.\n[I] returned home to dinner.\n\nSettled Mr. Whittaker's account, both Mr. Thistlewood's bill at \u00a3216 13 shillings 11\u00bd pence.\nSigned the account and gave him the account good, and gave him a satisfaction [receipt].\n\nMr. Robertson sent me a calf with two geese in it and hogs.\nAt night, [I was] with Shilo.",
+    "people": [
+      "Mr. Lock",
+      "Negroes",
+      "Throgm",
+      "Mr. Andrews",
+      "young Men",
+      "Brother",
+      "Mr. Whittaker",
+      "Mr. Thd.",
+      "Mr. Robertson",
+      "Shilo"
+    ],
+    "geography": [
+      "Home",
+      "Savanna in Mer",
+      "little"
+    ],
+    "economy": [
+      "Gave Mr. Lock 5. young Geese",
+      "Settled Mr. Whittaker's Acct",
+      "Mr. Thd. Bill at 216:13:11\u00bd",
+      "Signed the Acct. & gave him ye. Acct. good, and gave him a Satisfaction.",
+      "Mr. Robertson Sent me a Calf with 2 Geese in it & Hogs."
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Sent them by his Negroes.",
+      "gave my Negroes today.",
+      "Suspect Throgm knocking him.",
+      "Mr. Andrews young Men, for Mr. Lock",
+      "at Night am Shilo."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": [
+      "Brother"
+    ],
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11872839.pdf_51"
+  }
+]

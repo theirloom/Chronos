@@ -1,0 +1,60 @@
+[
+  {
+    "transcription_verbatim": "Monday May 17th 1773. Continued. & Mr Wedderburn Says he\nis well informed about 13. Wt int is Strong enough to Sett it down\nand that if the Ft. Fucket or Jarr off low Wines is Proofs the Petition\ndoes not doo Strong. That Mr. Chanks, often 50, or more above\n60. Wt int, Proofs from from 100 gallons of Melasses, both then,\nThe mony bont of getting much more, Which he greatly doubts.\nand thinks 7. & gallon for Melasses is better than to distill it.\nThat Come in Simper Wines with the oily, & I. cant undson the Sugar so potable\n& Shooting into Crystals. but that too great a Quantity off Lime, enoug\nbe very Injudicious.\n\nObserve, he has had the 5 or 6 times within these 4 years, twice\nat incommensurate times being obliged to drink 1/2 a yett never took one\ndose off stephit, but Curid them more effectually by injections.\nThat he Does not think the. Does much harm to ye Constitution it may\nWeaken the Parts Somewhat, but it is the Gout & Gravel & Morphew\ntook to Correct it, that ruins the Constitution. &c.\n\n19. of Mr. T. Says Higginson at the Fort: Klein, & Jaba ill.\nMr. Wedderburn sent me, Imprisoned Doctrine of bennifities &c. Conde 1742. No Stittd\nin Stein. I am to return & to Mr. Wm. Gentle., 85\n\nSunday 18th is Conde Diet Higginson D:",
+    "transcription_normalized": "Monday, May 17th, 1773. Continued. Mr. Wedderburn says he is well informed that 13 weight interest is strong enough to set it down, and that if the foot-fucket or jar of low wines is proof, the petition does not do strong. Mr. Chanks often gets 50, or more above 60, weight interest proofs from 100 gallons of molasses, both then. The money to be gained from getting much more, which he greatly doubts. And thinks 7 [shillings?] a gallon for molasses is better than to distill it. That [they] come in simper wines with the oily, and I can't understand the sugar so potable and shooting into crystals. But that too great a quantity of lime, enough to be very injudicious.\n\nObserve, he has had [the condition] 5 or 6 times within these 4 years, twice at incommensurate times, being obliged to drink half a [pint/draught?], yet never took one dose of stiffit, but cured them more effectually by injections. That he does not think the [condition] does much harm to the constitution; it may weaken the parts somewhat, but it is the gout and gravel and morphew taken to correct it, that ruins the constitution, etc.\n\nOn the 19th [of May], Mr. T. says Higginson at the Fort reports: Klein and Jaba are ill. Mr. Wedderburn sent me 'Imprisoned Doctrine of Benefices, etc. Conde 1742. No Stittd in Stein.' I am to return it to Mr. William Gentle. [Page] 85.\n\nSunday, the 18th [of May or another month/year, given the date discrepancy], Conde Diet. Higginson D[ined/Drank/Doctor?].",
+    "people": [
+      {
+        "name": "Mr Wedderburn",
+        "role": "white overseer/owner/associate"
+      },
+      {
+        "name": "Mr. Chanks",
+        "role": "white overseer/owner/associate"
+      },
+      {
+        "name": "Mr. T.",
+        "role": "white owner/associate (likely Thistlewood)"
+      },
+      {
+        "name": "Higginson",
+        "role": "white overseer/owner/associate"
+      },
+      {
+        "name": "Klein",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Jaba",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Mr. Wm. Gentle",
+        "role": "white associate"
+      },
+      {
+        "name": "Conde",
+        "role": "person (possibly associated with a diet or book)"
+      }
+    ],
+    "geography": [
+      "The Fort"
+    ],
+    "economy": [
+      "Discussion of 'weight interest' (proof/strength) of spirits from molasses",
+      "Yield of proofs from 100 gallons of molasses",
+      "Price of molasses: '7. & gallon' (7 [shillings?] per gallon)",
+      "Discussion of profitability: 'mony bont of getting much more' vs. distilling molasses"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Mention of enslaved people 'Klein, & Jaba ill.'",
+      "Discussion of molasses production and distillation, central to the slave economy"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11872335.pdf_29"
+  }
+]

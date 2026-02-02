@@ -1,0 +1,77 @@
+[
+  {
+    "transcription_verbatim": "Monday 15th November 1789. X Cudjoe & Dominy botchmen. + Lincola hilling.\nNegroes Duding in the New Garden.\nSubey Cookshanks Jane Suway.\nIn the Morning Lincola Shot a Shifting Duck & a gung Duck.\nX Recd. for Indian hole 2 tite, & 2 Rill Ducks, 5 Di: = 1418 tite.\nMr. Wilson Dined With me. Had Spruce Shears in Cattle good Din\n+ Dompel Got her foot in They then homing.\nX Mr. Wilson agreed I the Comy I Sent him, April 26th: Past.\n\nTuesday 16th: X Subey Cookshanks Di: X Negroes Dishing all the\nMorning Viz: Viz: Viz: of her Valley.\nRecd: a State from Mr. Hayward, by John, With 3:6: & 4:6: of Reviews.\nWrote to him, & Sent him the 5:6: & 6: Sent Mrs. Gyles & Sweet limes.\nIn the Morning Lincola Shot a pair of Ducks, & D.M. 3 Ful.\nRecd: for a pair of Ducks, 5 tite = 1419 tite.\nSome Que, as by a State She had begged I would.\nRecd: for 3 Ful, 4 tite = 1428 tite.\n187\nX Subey Cookshanks Di:\nRecd.",
+    "transcription_normalized": "Monday, 15th November 1789. Cudjoe and Dominy [were] botchmen. Lincola was hilling.\nNegroes were weeding in the New Garden.\nSubey Cookshanks, Jane Suway.\nIn the morning, Lincola shot a shifting duck and a young duck.\nReceived for Indian Hole, 2 tite [ducks], and 2 Rill Ducks, 5 [currency unit]. Total: 1418 tite [units].\nMr. Wilson dined with me. [We] had spruce shears in cattle for a good dinner.\nDompel got her foot in [something]. They then [were] homing.\nMr. Wilson agreed [to] the commission I sent him, April 26th last.\n\nTuesday, 16th. Subey Cookshanks [dined/was present]. Negroes were dishing all the morning, namely, namely, namely, of her valley.\nReceived a statement from Mr. Hayward, by John, with 3 shillings 6 pence and 4 shillings 6 pence of reviews.\nWrote to him, and sent him 5 shillings 6 pence and 6 [shillings/pence]. Sent Mrs. Gyles sweet limes.\nIn the morning, Lincola shot a pair of ducks, and D.M. [shot] 3 fowl.\nReceived for a pair of ducks, 5 tite [units]. Total: 1419 tite [units].\nSome query, as by a statement she had begged I would [do/provide].\nReceived for 3 fowl, 4 tite [units]. Total: 1428 tite [units].\nSubey Cookshanks [dined/was present].\nReceived.",
+    "people": {
+      "enslaved": [
+        "Cudjoe",
+        "Dominy",
+        "Lincola",
+        "Negroes",
+        "Subey Cookshanks",
+        "Jane Suway",
+        "Dompel",
+        "John",
+        "D.M."
+      ],
+      "white_overseers_owners": [
+        "Mr. Wilson",
+        "Mr. Hayward",
+        "Mrs. Gyles",
+        "Thistlewood (implied 'me')"
+      ],
+      "family": null
+    },
+    "geography": [
+      "New Garden",
+      "Indian hole",
+      "her Valley"
+    ],
+    "economy": {
+      "transactions": [
+        "Received for Indian hole 2 tite, & 2 Rill Ducks, 5 Di: = 1418 tite.",
+        "Mr. Wilson agreed to the commission I sent him, April 26th last.",
+        "Received a statement from Mr. Hayward, by John, With 3:6: & 4:6: of Reviews.",
+        "Wrote to him, & Sent him the 5:6: & 6:",
+        "Sent Mrs. Gyles & Sweet limes.",
+        "Received for a pair of Ducks, 5 tite = 1419 tite.",
+        "Received for 3 Ful, 4 tite = 1428 tite."
+      ],
+      "goods": [
+        "Shifting Duck",
+        "gung Duck",
+        "Rill Ducks",
+        "Cattle",
+        "Sweet limes",
+        "Ducks",
+        "Ful (Fowl)"
+      ],
+      "currency_or_units": [
+        "tite (unit of measure for ducks/fowl)",
+        "Di: (currency unit)",
+        "3:6 (3 shillings 6 pence)",
+        "4:6 (4 shillings 6 pence)",
+        "5:6 (5 shillings 6 pence)",
+        "6 (6 shillings/pence)"
+      ]
+    },
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Cudjoe & Dominy botchmen (specific tasks/roles)",
+      "Lincola hilling (agricultural task)",
+      "Negroes Duding in the New Garden (agricultural task, likely weeding)",
+      "Lincola Shot a Shifting Duck & a gung Duck (task, hunting)",
+      "Dompel Got her foot in They then homing (activity/task)",
+      "Subey Cookshanks Di: (activity, possibly dining or present for a task)",
+      "Negroes Dishing all the Morning (task, possibly serving food or agricultural)",
+      "John acting as a messenger for Mr. Hayward",
+      "Lincola Shot a pair of Ducks (task, hunting)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11875001.pdf_62"
+  }
+]

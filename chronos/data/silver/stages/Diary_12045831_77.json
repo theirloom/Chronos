@@ -1,0 +1,76 @@
+[
+  {
+    "transcription_verbatim": "Jany 1st Sold in my Dishony a Turkey Cock for\n3d: Do:\n8th a Turkey Pullet to Do for\n31: 2 Squob Ducks for\nMay 1st 2 Chicken Sold for\nJuly 26th 10 Squob Moscovia Ducks Sold for\nOctobr 2 Do:\n5th 2 Do: to Mr. Liptins Junny for\nNovembr 20th 1 a Moscovia Drake Sold for\n\nFor 3899 Com\nSold more Then Laid out in Corn, by\n\nRilled\nJany 13th a Turkey Pullet.\n16th a Fat Capon.\n29th a Do: Capon.\nFebry 8th a Squob Moscovia Duck.\nMarch 2d: a Turkey Pullet.\nApril 3d: a Turkey Pullet.\n20th a Cock.\nMay 11th a Turkey Pullet.\n26th a Capon.\n29: a young Cock.\nJune 7th: a Pullet.\n\n22 bits.\n22\n14\n12\n5\n55\n10\n10\n10\n6\n166 bits d\n150 bits\n16 bits.\n\n227\n1 T.A. Pullet.\n\nJune 7th: a Buttet.\n8th: a Capon.\nJuly 12th: a young Capon.\nAugt: 21: a Squab Duck.\nSepbr: 21: a Chicken.\n25th: a Buttet.\n27th: a Buttet.\nOctober 5th: a Buttet.\n9th: a Buttet.\n15th: a Capon.\n26th: a fat goose.\nNovbr. 6th: a Squab Muscovia Duck.\n10th: a Capon.\n19th: a Chicken.\nDecbr: 7th: a young Turkey Cock.\n18th: a Buttet.\n22: a Capon. = 29 killed?\n24th: Part m: Madey, Turkey a goose, remains 14?\n\n4 Turkey Buttet.\n1 Josh Cock.\n3 Squabs Muscovia Ducks.\n1 Capon.\n2 Cocks.\n6 Buttets.\n2 Chickens.\na goose = 27. killed?\n\n228\n\n1785 January 1st: Large Barbados Cherry Trees, in the New garden,\nnow full off Green & ripe fruit. x 1st: time.\nMarch 22d: x 2d: time.\nMay 10th Do: x 3d: time.\nJune 27th Do: x 4th: time.\nAugust 13th Do: x 5th: time.\nOctober 5th Do: x 6th: time.\nNovember 16th Do: x 7th: time, but not quite so great a Crop, as\n(the rest)\n\n229",
+    "transcription_normalized": "January 1st: Sold in my Dishony a Turkey Cock for\nJanuary 3rd: [Sold in my] Dishony [a Turkey Cock for]\nJanuary 8th: a Turkey Pullet to [Dishony] for\nJanuary 31st: 2 Squab Ducks for\nMay 1st: 2 Chickens Sold for\nJuly 26th: 10 Squab Muscovy Ducks Sold for\nOctober 2nd: [10 Squab Muscovy Ducks Sold for]\nOctober 5th: 2 [Squab Muscovy Ducks] to Mr. Liptins Junior for\nNovember 20th: 1 Muscovy Drake Sold for\n\nFor 3899 [units/value of] Corn\nSold more than laid out in Corn, by\n\nKilled:\nJanuary 13th: a Turkey Pullet.\nJanuary 16th: a Fat Capon.\nJanuary 29th: a [Fat] Capon.\nFebruary 8th: a Squab Muscovy Duck.\nMarch 2nd: a Turkey Pullet.\nApril 3rd: a Turkey Pullet.\nApril 20th: a Cock.\nMay 11th: a Turkey Pullet.\nMay 26th: a Capon.\nMay 29th: a young Cock.\nJune 7th: a Pullet.\n\n[Sales amounts:]\n22 bits.\n22 [bits]\n14 [bits]\n12 [bits]\n5 [bits]\n55 [bits]\n10 [bits]\n10 [bits]\n10 [bits]\n6 [bits]\nTotal: 166 bits.\n[Less] 150 bits\n[Remaining] 16 bits.\n\n[Page number] 227\n1 T.A. Pullet.\n\nJune 7th: a Buttet.\nJune 8th: a Capon.\nJuly 12th: a young Capon.\nAugust 21st: a Squab Duck.\nSeptember 21st: a Chicken.\nSeptember 25th: a Buttet.\nSeptember 27th: a Buttet.\nOctober 5th: a Buttet.\nOctober 9th: a Buttet.\nOctober 15th: a Capon.\nOctober 26th: a fat goose.\nNovember 6th: a Squab Muscovy Duck.\nNovember 10th: a Capon.\nNovember 19th: a Chicken.\nDecember 7th: a young Turkey Cock.\nDecember 18th: a Buttet.\nDecember 22nd: a Capon. = 29 killed?\nDecember 24th: Part [of] Mrs. Madey's Turkey, a goose, remains 14?\n\n[Summary of stock/killed:]\n4 Turkey Buttet.\n1 Josh Cock.\n3 Squab Muscovy Ducks.\n1 Capon.\n2 Cocks.\n6 Buttets.\n2 Chickens.\na goose = 27. killed?\n\n[Page number] 228\n\n1785 January 1st: Large Barbados Cherry Trees, in the New garden,\nnow full of Green & ripe fruit. First time.\nMarch 22nd: Second time.\nMay 10th: [Cherry trees] Third time.\nJune 27th: [Cherry trees] Fourth time.\nAugust 13th: [Cherry trees] Fifth time.\nOctober 5th: [Cherry trees] Sixth time.\nNovember 16th: [Cherry trees] Seventh time, but not quite so great a Crop, as\n(the rest)\n\n[Page number] 229",
+    "people": [
+      {
+        "name": "Mr. Liptins Junny",
+        "role": "white overseer/owner"
+      },
+      {
+        "name": "Mrs. Madey",
+        "role": "white overseer/owner"
+      }
+    ],
+    "geography": [
+      {
+        "name": "Dishony",
+        "type": "estate/property"
+      },
+      {
+        "name": "New garden",
+        "type": "specific location within property"
+      },
+      {
+        "name": "Barbados",
+        "type": "origin of goods"
+      }
+    ],
+    "economy": {
+      "transactions": [
+        "Sold a Turkey Cock",
+        "Sold a Turkey Pullet",
+        "Sold 2 Squab Ducks",
+        "Sold 2 Chickens",
+        "Sold 10 Squab Muscovy Ducks",
+        "Sold 2 Squab Muscovy Ducks to Mr. Liptins Junny",
+        "Sold 1 Muscovy Drake"
+      ],
+      "prices": [
+        "22 bits",
+        "22 bits",
+        "14 bits",
+        "12 bits",
+        "5 bits",
+        "55 bits",
+        "10 bits",
+        "10 bits",
+        "10 bits",
+        "6 bits"
+      ],
+      "calculations": [
+        "Total sales: 166 bits",
+        "Amount laid out in Corn: 150 bits",
+        "Remainder/Profit: 16 bits",
+        "Sold more than laid out in Corn by 3899 Com (units/value)"
+      ],
+      "goods_traded": [
+        "Turkey Cock",
+        "Turkey Pullet",
+        "Squab Ducks",
+        "Chicken",
+        "Squab Muscovy Ducks",
+        "Muscovy Drake",
+        "Corn"
+      ]
+    },
+    "weather": null,
+    "punishment": null,
+    "slavery": null,
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_12045831.pdf_77"
+  }
+]

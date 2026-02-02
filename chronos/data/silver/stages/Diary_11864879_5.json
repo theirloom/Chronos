@@ -1,0 +1,104 @@
+[
+  {
+    "transcription_verbatim": "Tuesday 23: Jany 1770. Friendships state Hoppd thro a little, then\nto this Metropolitania state, Henshaw, where Gented with m: Hoster,\nContained along by reft Goth, and thro halfield fr into the Savanna\nCalled at m: Morriss; Went to m: Bucker, and Dined there, as did\nalso m: Megter, and m: Chamber, m: Gilbert Comed and drank Tea there\nin ye Evening rode home m: Wood and m: Dick also going with m: Megter to\nabarathe, we went in company to ye turning off of my Good.\nhad Jummy with me N.B. going we left Peter field a little on our\nright, and rode thro that part of Stock Marsh, where a new Good is intended\nto greenwitch state.\n\nMr. Buck gave me some Turnips, and Carted Sub:d: & m: Buck lent me\nThe Town and Country Magazine, or Universal Repository, for June July and\nAugust 1769.\n\nm: Joy observes, that to draw a Singwan fence Straight, that Wont\nPlanted upon a Bank, the best way, is to draw a Straight Parallel\nLine and Measure from it.\n\nWednesday 24th: Cumberland D:t: weeding the garden, of Dick and Hear.\n\nDrawing Singwans.\n\nSent m: The: Hoster some Gizzards from Hoster Seed.",
+    "transcription_normalized": "Tuesday 23: January 1770. [From] Friendship's Estate, hopped through a little, then\nto this Metropolitania Estate, Henshaw, where I visited with Mr. Hoster,\ncontinued along by [the] rest [of] Goth, and through Halfield [farm/field] into the Savanna.\nCalled at Mr. Morriss'; Went to Mr. Bucker, and dined there, as did\nalso Mr. Megter, and Mr. Chamber. Mr. Gilbert came and drank tea there\nin the evening. Rode home. Mr. Wood and Mr. Dick also going with Mr. Megter to\nAbarathe, we went in company to the turning off of my road.\nHad Jummy with me. N.B. Going, we left Peter Field a little on our\nright, and rode through that part of Stock Marsh, where a new road is intended\nto Greenwich Estate.\n\nMr. Buck gave me some turnips, and carted [something, possibly 'subscribed' or 'subsided' - context unclear]. And Mr. Buck lent me\nThe Town and Country Magazine, or Universal Repository, for June, July, and\nAugust 1769.\n\nMr. Joy observes, that to draw a Singwan fence straight, that [wasn't]\nplanted upon a bank, the best way is to draw a straight parallel\nline and measure from it.\n\nWednesday 24th: Cumberland District: weeding the garden, [belonging to/worked by] Dick and Hear.\n\nDrawing Singwans.\n\nSent Mr. Theophilus Hoster some gizzards from Hoster Seed.",
+    "people": [
+      {
+        "name_verbatim": "m: Hoster",
+        "name_normalized": "Mr. Hoster",
+        "role": "white person"
+      },
+      {
+        "name_verbatim": "m: Morriss",
+        "name_normalized": "Mr. Morriss",
+        "role": "white person"
+      },
+      {
+        "name_verbatim": "m: Bucker",
+        "name_normalized": "Mr. Bucker",
+        "role": "white person"
+      },
+      {
+        "name_verbatim": "m: Megter",
+        "name_normalized": "Mr. Megter",
+        "role": "white person"
+      },
+      {
+        "name_verbatim": "m: Chamber",
+        "name_normalized": "Mr. Chamber",
+        "role": "white person"
+      },
+      {
+        "name_verbatim": "m: Gilbert",
+        "name_normalized": "Mr. Gilbert",
+        "role": "white person"
+      },
+      {
+        "name_verbatim": "m: Wood",
+        "name_normalized": "Mr. Wood",
+        "role": "white person"
+      },
+      {
+        "name_verbatim": "m: Dick",
+        "name_normalized": "Mr. Dick",
+        "role": "white person"
+      },
+      {
+        "name_verbatim": "Jummy",
+        "name_normalized": "Jummy",
+        "role": "enslaved person"
+      },
+      {
+        "name_verbatim": "Mr. Buck",
+        "name_normalized": "Mr. Buck",
+        "role": "white person"
+      },
+      {
+        "name_verbatim": "m: Joy",
+        "name_normalized": "Mr. Joy",
+        "role": "white person"
+      },
+      {
+        "name_verbatim": "Dick",
+        "name_normalized": "Dick",
+        "role": "enslaved person"
+      },
+      {
+        "name_verbatim": "Hear",
+        "name_normalized": "Hear",
+        "role": "enslaved person"
+      },
+      {
+        "name_verbatim": "m: The: Hoster",
+        "name_normalized": "Mr. Theophilus Hoster",
+        "role": "white person"
+      }
+    ],
+    "geography": [
+      "Friendships state",
+      "Metropolitania state",
+      "Henshaw",
+      "Goth",
+      "halfield fr",
+      "Savanna",
+      "abarathe",
+      "Peter field",
+      "Stock Marsh",
+      "greenwitch state",
+      "Cumberland D:t:",
+      "Hoster Seed"
+    ],
+    "economy": [],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Jummy accompanied Thistlewood.",
+      "Dick and Hear were engaged in garden labor."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11864879.pdf_5"
+  }
+]

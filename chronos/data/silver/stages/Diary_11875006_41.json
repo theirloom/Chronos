@@ -1,0 +1,67 @@
+[
+  {
+    "transcription_verbatim": "Sunday 6th August 1780. X Wrote to Capth.\nJimmy: Who brings Ward, he is very ill,\nfor Robt., a bit.\n\nMr. Mr. Mr. More, & one of Mr. Robt.sons Son's, have a Shooting\nthey got a Coat or two.\nMr. Griffithall dined with me.\nMrs. Sarah Summitt Died to day about Noon, at her\nHouse in the Savanna.\n\nX Beyond Capth. Forgie, it is better, it is good for Stothing: Did it for a little.\nMr. Wilson Died at the District, with Mr. James Robt.son, Dr. a Sort\nof Frost.\n\nNear my young House, they along Mr. Brown this Evening, &\nhurt them very much. I thinking they suppose to be in Guina.\n\nMonday 7th. Did J. Young Watchman. X Lincoln fishing.\nMr. Lon Still is, or, if he Swelled Testicle, & Mr. Shibbok very ill, is a\nVisiting & Swearing.\n\nMr. Wilson Sent me his big Canoe, and Sent Dick, Jimmy, Stroy,\n& Caesar in her for Thatch, which one is.\n\nMr. Shibbok Still, made of Stotons, Mary, of it, Rebba with De Bottle.\n\nVanner Kendrick Maston.\n125",
+    "transcription_normalized": "Sunday 6th August 1780. Wrote to Captain Jimmy, who brings Ward. He is very ill for Robert, a bit. Mr. More and one of Mr. Robertson's sons had a shooting; they got a coat or two. Mr. Griffithall dined with me. Mrs. Sarah Summitt died today about noon at her house in the Savanna. Beyond Captain Forgie, it is better; it is good for stothing. Did it for a little. Mr. Wilson died at the District, with Mr. James Robertson, [died of] a sort of frost. Near my young house, they [went] along Mr. Brown this evening and hurt them very much. I am thinking they suppose [they are] to be in Guinea. Monday 7th. J. Young did watchman duty. Lincoln was fishing. Mr. Lon still has, or, if he has, a swelled testicle. Mr. Shibbok is very ill, visiting and swearing. Mr. Wilson sent me his big canoe and sent Dick, Jimmy, Stroy, and Caesar in her for thatch, which one is. Mr. Shibbok is still [there], made of Stotons. Mary, of it. Rebba with the bottle. Vanner Kendrick Maston.",
+    "people": {
+      "enslaved_people": [
+        "J. Young (Watchman)",
+        "Lincoln",
+        "Dick",
+        "Jimmy",
+        "Stroy",
+        "Caesar",
+        "Mary",
+        "Rebba"
+      ],
+      "white_overseers_owners": [
+        "Captain Jimmy",
+        "Ward",
+        "Robert",
+        "Mr. More",
+        "Mr. Robertson",
+        "Mr. Robertson's son",
+        "Mr. Griffithall",
+        "Mrs. Sarah Summitt",
+        "Captain Forgie",
+        "Mr. Wilson",
+        "Mr. James Robertson",
+        "Mr. Brown",
+        "Mr. Lon",
+        "Mr. Shibbok",
+        "Vanner Kendrick Maston",
+        "Thomas Thistlewood (implied 'me')"
+      ],
+      "family": []
+    },
+    "geography": [
+      "The Savanna",
+      "The District",
+      "my young House",
+      "Guinea"
+    ],
+    "economy": [
+      "They got a coat or two (from shooting, possibly a prize or sale)",
+      "Did it for a little (implies a small payment or effort for 'stothing')",
+      "Enslaved people sent for thatch (labor for materials)"
+    ],
+    "weather": [
+      "a sort of frost (possibly a medical condition or a rare cold spell)"
+    ],
+    "punishment": [
+      "hurt them very much (implies violence, likely against enslaved people)"
+    ],
+    "slavery": [
+      "J. Young performing watchman duty (a role often filled by enslaved people)",
+      "Enslaved people (Dick, Jimmy, Stroy, Caesar) sent for thatch (forced labor)",
+      "Implied escape attempt or desire to return to Africa by enslaved people ('I thinking they suppose to be in Guina')",
+      "Violence against enslaved people ('hurt them very much')"
+    ],
+    "sex_and_sexuality": [
+      "Mr. Lon's swelled testicle (medical condition)"
+    ],
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11875006.pdf_41"
+  }
+]

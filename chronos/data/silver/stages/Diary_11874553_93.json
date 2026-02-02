@@ -1,0 +1,58 @@
+[
+  {
+    "transcription_verbatim": "Friday Nov: 13: 1765. Mr. Jones Ridgen Persisted to go\naway, I wish to mr. Cope desiring him to Stop the 17.6\nMr. Jones Owes me out of his Wager: at Noon Jones outvoted\nand Would gladly have paid, but I would not tell him.\n\nFinishd hoeing over hyrnes Land: J. M. Supplying the upper\nCoffee ground & Gathd twice, and Cleening part of Do:\n\nJohnie & going Riding the Branch be twice.\n\n+ Nine of Conninghoms! Negroes as yesterday.\n\nMr. Lockett and Flondon repairing the Old Carts: Edward out\nto mr. Lockett the New Wheelwrights Tools, & Rundshaw and\na Sledge hammer: * Note I did in my rough work with mr. Lockett,\nand I did not Choose to take him into the great house.\n\n* Von a good deal, almost perfect Semen: Weakness of the parts,\nPosh Sublimated Hom, &c.\n\nEndeavoured to Dispose the Land mr. Sinior gave me yesterday.\n\n+ Begged for Catting Conc, + and London for letting Col: Hoskings Coffee\ncome by him over the Bridge and bat up, if young Comes in their Land.\n\nSaturday 14th: Johnie and going Riding the Branch be twice.",
+    "transcription_normalized": "Friday, November 13, 1765. Mr. Jones Ridgen persisted to go away. I wished to Mr. Cope, desiring him to stop the 17 shillings and 6 pence Mr. Jones owes me out of his wager. At noon, Jones was outvoted and would gladly have paid, but I would not tell him.\n\nFinished hoeing over Hyrnes' Land. J. M. supplying the upper coffee ground and gathered twice, and cleaning part of it.\n\nJohnie and [someone] going riding the branch twice.\n\nNine of Conninghom's Negroes [were working] as yesterday.\n\nMr. Lockett and Flondon repairing the old carts. Edward brought out to Mr. Lockett the new wheelwright's tools, and Rundshaw and a sledgehammer. Note: I did my rough work with Mr. Lockett, and I did not choose to take him into the great house.\n\nI had a good deal, almost perfect semen: weakness of the parts, possibly sublimated Hom, etc.\n\nEndeavored to dispose of the land Mr. Sinior gave me yesterday.\n\nI begged for Catting Conc, and London for letting Colonel Hoskings' coffee come by him over the bridge and be tied up, if young [people] come into their land.\n\nSaturday, 14th: Johnie and [someone] going riding the branch twice.",
+    "people": [
+      "Mr. Jones Ridgen",
+      "Mr. Cope",
+      "J. M.",
+      "Johnie",
+      "Conninghom",
+      "Mr. Lockett",
+      "Flondon",
+      "Edward",
+      "Rundshaw",
+      "Mr. Sinior",
+      "London",
+      "Col. Hoskings"
+    ],
+    "geography": [
+      "hyrnes Land",
+      "upper Coffee ground",
+      "the Branch",
+      "the great house",
+      "the Bridge",
+      "their Land"
+    ],
+    "economy": [
+      "17.6 (debt)",
+      "Wager",
+      "hoeing",
+      "Supplying",
+      "Gathd (gathering produce)",
+      "Cleening (cleaning produce/land)",
+      "repairing the Old Carts",
+      "New Wheelwrights Tools",
+      "Sledge hammer",
+      "Dispose the Land",
+      "Col: Hoskings Coffee (commodity)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Nine of Conninghoms! Negroes as yesterday.",
+      "Hoeing over hyrnes Land (labor likely by enslaved people)",
+      "J. M. Supplying the upper Coffee ground & Gathd twice, and Cleening part of Do: (labor likely by enslaved people)",
+      "Johnie & going Riding the Branch be twice. (labor likely by enslaved people)",
+      "Edward out to mr. Lockett the New Wheelwrights Tools (labor likely by enslaved people)",
+      "London for letting Col: Hoskings Coffee come by him over the Bridge (labor/trade likely by enslaved people)"
+    ],
+    "sex_and_sexuality": [
+      "Von a good deal, almost perfect Semen: Weakness of the parts, Posh Sublimated Hom, &c. (Thistlewood's self-assessment of sexual health/activity, including semen quality, physical weakness, and a cryptic note about 'Hom' which could imply homosexuality or other sexual/psychological states)"
+    ],
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11874553.pdf_93"
+  }
+]

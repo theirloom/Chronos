@@ -1,0 +1,70 @@
+[
+  {
+    "transcription_verbatim": "Monday May 10th: 1793. Lincoln fishing, & or afoul.\n15 Negroes at Newcastle, Sally gone with Vern.\nIn Back Sogs, that Corn Sold at 2:10 Sterling at home.\nCorn 2:6 orrency now is about equall, if the Leakage best\nextraordinary, that is, not above 10 D: Cent:\nA.H. Rode to Cabaritta Estate, Dined and Drank Sea with\nMr: and Mrs: Muster, and Mr: Dower, in ye Evening rode home.\nSold Mr: Muster 3 Cowr, and Calves, & 2 Shore, if Mr: Sogs, for \u00a350.3\nThe Dogs Catched a hog, in Irish Frough: and Lincoln & Jemmy\nBrought it home.\n\n23. of Mr: Sogs, Hiz: at Work.\nSunday 11th: Lincoln Do: + For Bread a bitt, & Salt Cosa 6 bitts:\n+25\nV. for Orranges 2 bitts, & Grocoli, 3 bitts = 350 bitts.\nAt Noon Fronte Came home Sick, from Newcastle got Mr: bled.\nSent Mr: Muster Some Shrimps by Self: + (Killed ye: hog Catched yesterday)\n79\n23 of Mr: Sogs, Hiz: at Work.",
+    "transcription_normalized": "Monday, May 10th, 1793. Lincoln fishing, and/or afoul.\n15 Negroes at Newcastle. Sally gone with Vern.\nIn Back Sogs, that corn sold at 2 shillings, 10 pence Sterling at home.\nCorn 2 shillings, 6 pence currency now is about equal, if the leakage is not extraordinary, that is, not above 10 percent.\nA.H. rode to Cabaritta Estate, dined and drank tea with Mr. and Mrs. Muster, and Mr. Dower. In the evening, rode home.\nSold Mr. Muster 3 cows and calves, and 2 sows, if Mr. Sogs, for \u00a350.3.\nThe dogs caught a hog in Irish Frough, and Lincoln and Jemmy brought it home.\n\n23 of Mr. Sogs's [people] at work.\nSunday, 11th. Lincoln [fishing/at work]. For bread, 1 bit, and salt cosa, 6 bits.\nV. for oranges, 2 bits, and grocoli, 3 bits = 350 bits.\nAt noon, Fronte came home sick from Newcastle. Got [Fronte] bled.\nSent Mr. Muster some shrimps by myself. Killed the hog caught yesterday.\n\n23 of Mr. Sogs's [people] at work.",
+    "people": {
+      "enslaved_people": [
+        "Lincoln",
+        "Sally",
+        "Jemmy",
+        "Fronte"
+      ],
+      "white_overseers_owners": [
+        "Vern",
+        "Mr. Muster",
+        "Mrs. Muster",
+        "Mr. Dower",
+        "Mr. Sogs"
+      ],
+      "family": []
+    },
+    "geography": [
+      "Newcastle",
+      "Back Sogs",
+      "Cabaritta Estate",
+      "Irish Frough"
+    ],
+    "economy": {
+      "transactions": [
+        "Corn sold at 2 shillings, 10 pence Sterling",
+        "Corn 2 shillings, 6 pence currency",
+        "Sold Mr. Muster 3 cows and calves, and 2 sows for \u00a350.3",
+        "Bread for 1 bit",
+        "Salt Cosa for 6 bits",
+        "Oranges for 2 bits",
+        "Grocoli for 3 bits (total 350 bits)"
+      ],
+      "prices": {
+        "Corn (Sterling)": "2:10",
+        "Corn (Currency)": "2:6",
+        "Livestock": "\u00a350.3",
+        "Bread": "1 bitt",
+        "Salt Cosa": "6 bitts",
+        "Oranges": "2 bitts",
+        "Grocoli": "3 bitts"
+      },
+      "debts": null,
+      "wagers": null,
+      "other_economic_notes": [
+        "Leakage not above 10 percent"
+      ]
+    },
+    "weather": null,
+    "punishment": null,
+    "slavery": {
+      "general_notes": [
+        "15 Negroes at Newcastle",
+        "Sally gone with Vern",
+        "Enslaved people (Lincoln, Jemmy, Fronte, Mr. Sogs's people) engaged in work/activities",
+        "Fronte came home sick from Newcastle"
+      ],
+      "resistance": null,
+      "purchases": null
+    },
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11872335.pdf_27"
+  }
+]

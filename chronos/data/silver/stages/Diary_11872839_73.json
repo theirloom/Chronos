@@ -1,0 +1,35 @@
+[
+  {
+    "transcription_verbatim": "&c. &c. &c. &c. &c. &c. &c. &c. &c. &c. &c\n\nFriday 6th (Cefor Jimmy & Harry Do:\n+ for ye Morning Shot 3 grey Ducks, & 2 Coots.\n\nNegroes weeding &c. in New garden. Finished Do:\n\n*Recd a Letter from Mr. Matthew Smith of New: 20th: Date\nwith one inclosed for Edward Goodman Cooper, at Mannings\nFree School Savanna la Mor: Paid Postage + bitts.\nSent it to him\n\nFor Food a bitt. a Bowl of Sope 2 bitts & Saltfish 2 Do:\n\n*Recd for a Wild Duck, 5 bitts. Oranges, 3 Do: Pears 2 Do:\n& Kidney beans, Do: = 1404 bitts\n\n+Planted a bed of Kidney beans in home garden.\nalso Peas, Kidney beans, Cochin China upland Paddy, & \nOchroes in New garden. State fellie appeared, in about 9 days.\n\n*The 1st. gold touch Hides Got in by Mr: Robertson is gone home\naut of both my grass they first faded then broke out on one side, then\n2181 blew out altogether",
+    "transcription_normalized": "Friday 6th. (Caesar Jimmy and Harry did [tasks]): For the morning, shot 3 grey ducks and 2 coots.\n\nNegroes were weeding, etc., in the New Garden. Finished that.\n\nReceived a letter from Mr. Matthew Smith, dated New [location, e.g., New York or New England] 20th, with one enclosed for Edward Goodman Cooper at Manning's Free School, Savanna-la-Mar. Paid postage [a few] bitts. Sent it to him.\n\nFor food: a bitt; a bowl of soup, 2 bitts; and saltfish, 2 bitts.\n\nReceived for a wild duck, 5 bitts; oranges, 3 bitts; pears, 2 bitts; and kidney beans, 2 bitts. Total recorded as 1404 bitts.\n\nPlanted a bed of kidney beans in the home garden. Also peas, kidney beans, Cochin China upland paddy, and ochroes in the New Garden. The plant 'State fellie' appeared in about 9 days.\n\nThe first gold-touched hides received by Mr. Robertson have gone home. Out of both my grass [hides], they first faded, then broke out on one side, then 2181 [of them] blew out altogether.",
+    "people": [
+      "Cefor Jimmy (enslaved)",
+      "Harry (enslaved)",
+      "Mr. Matthew Smith",
+      "Edward Goodman Cooper",
+      "Mr. Robertson"
+    ],
+    "geography": [
+      "New garden",
+      "Mannings Free School Savanna la Mor",
+      "home garden"
+    ],
+    "economy": [
+      "Paid postage, unspecified bitts.",
+      "Purchase of food: a bitt (unspecified item), a bowl of soup for 2 bitts, saltfish for 2 bitts.",
+      "Sales: a wild duck for 5 bitts, oranges for 3 bitts, pears for 2 bitts, kidney beans for 2 bitts. Total sales recorded as 1404 bitts.",
+      "Description of goods spoilage/loss: First gold-touched hides received by Mr. Robertson went home; out of Thistlewood's grass hides, they faded, broke out, and 2181 of them blew out altogether."
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Cefor Jimmy & Harry Do: (implies enslaved people performing tasks)",
+      "Negroes weeding &c. in New garden. (explicit mention of enslaved people working)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 4,
+    "entry_id": "Diary_11872839.pdf_73"
+  }
+]

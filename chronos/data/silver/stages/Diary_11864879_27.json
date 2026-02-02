@@ -1,0 +1,70 @@
+[
+  {
+    "transcription_verbatim": "Saturday 19th May 1790. I gave Cumberland today.\nDick & Shabe in the Garden: gave them the afternoon.\nQue: for Gunn 5 bills = 290 bills. State H. bills, Worth of\nTorny, Hother, & one bill, Worth of Salmon, Cabille, all Come back, No body\nWould buy them:\nHotsford a bill. a Hille of ordinary, Hour 2 bills. Com 4 bills.\nHad a fat Gonver for Dinner, in Mr. Chambers, and in Mr. John Hotsinde\nDined with me, and Staed the afternoon. in Mr. Chambers, that a Gia dove\nIn the Evening are: a State from Mr. The Mr. Hampsie, with bee &c. of\nNegroe Labour, by Dick \u2013 Write to Mr. Hayward.\n\nSunday, 20th. I Severd my Negroes 20 bills, & gave Compeford Johnie\neach a New hoe.\n\nHogg'd Nanny this Morning, for losing part Monday Forenoon, Healing\nPeggy, 2 bills. &c.\n\nHogg'd Jemmy, for getting crack last Night, burning a hole in my\nPiazza floor, Impudence, Laziness, Carelessness, lying &c. &c.\n\nVarious reports, Vizt: That Mr. Hornes has been Seen in Georgia\nMr. Shepherd the Drowning Master, has run away, and left his Wife.",
+    "transcription_normalized": "Saturday, 19th May 1790. I gave Cumberland today.\nDick and Shabe were in the Garden; I gave them the afternoon off.\nQuery: for Gunn, 5 bills, totaling 290 bills. State House bills, associated with Torny, Hother, and one bill associated with Salmon and Cabille, all came back unsold; nobody would buy them.\nHotsford received a bill. A 'Hille of ordinary' (unclear, possibly a type of bill or person) received 2 bills. Com received 4 bills.\nI had a fat 'Gonver' (possibly a type of fowl or animal) for dinner. Mr. Chambers and Mr. John Hotsinde dined with me and stayed the afternoon. In Mr. Chambers' presence, a 'Gia dove' (unclear) in the evening. There was a statement from Mr. The Mr. Hampsie, concerning the 'bee etc.' (possibly behalf or beef) of Negro labour, by Dick. I need to write to Mr. Hayward.\n\nSunday, 20th. I distributed 20 bills among my Negroes, and gave Compeford and Johnie each a new hoe.\n\nI severely whipped Nanny this morning for losing part of Monday forenoon. Peggy received 2 bills, possibly for healing services or as payment.\n\nI severely whipped Jemmy for getting 'crack' (possibly drunk or high, or causing damage) last night, burning a hole in my piazza floor, impudence, laziness, carelessness, lying, etc.\n\nVarious reports, namely: That Mr. Hornes has been seen in Georgia. Mr. Shepherd, known as the 'Drowning Master' (an unclear title, possibly a nickname or specific role related to water or drowning incidents), has run away and left his wife.",
+    "people": {
+      "enslaved_people": [
+        "Cumberland",
+        "Dick",
+        "Shabe",
+        "Gunn",
+        "Torny",
+        "Hother",
+        "Salmon",
+        "Cabille",
+        "Hour",
+        "Com",
+        "Nanny",
+        "Peggy",
+        "Jemmy",
+        "Compeford",
+        "Johnie"
+      ],
+      "white_overseers_owners": [
+        "Thomas Thistlewood",
+        "Mr. Chambers",
+        "Mr. John Hotsinde",
+        "Mr. Hampsie",
+        "Mr. Hayward",
+        "Mr. Hornes",
+        "Mr. Shepherd"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Garden",
+      "Piazza floor",
+      "Georgia"
+    ],
+    "economy": [
+      "5 bills = 290 bills (transaction for Gunn)",
+      "State H. bills (type of currency/bill)",
+      "Worth of Torny, Hother, & one bill, Worth of Salmon, Cabille, all Come back, No body Would buy them (failed sale of enslaved people)",
+      "Hotsford a bill (payment/receipt)",
+      "a Hille of ordinary, Hour 2 bills. Com 4 bills (payments/receipts)",
+      "I Severd my Negroes 20 bills (distribution of currency to enslaved people)",
+      "gave Compeford Johnie each a New hoe (provision of tools)",
+      "Healing Peggy, 2 bills (payment to Peggy)"
+    ],
+    "weather": null,
+    "punishment": [
+      "Hogg'd Nanny this Morning, for losing part Monday Forenoon (severe whipping for lost labor)",
+      "Hogg'd Jemmy, for getting crack last Night, burning a hole in my Piazza floor, Impudence, Laziness, Carelessness, lying &c. &c. (severe whipping for various offenses)"
+    ],
+    "slavery": [
+      "I gave Cumberland today (provision/assignment)",
+      "Dick & Shabe in the Garden: gave them the afternoon (labor assignment, time off)",
+      "Worth of Torny, Hother, & one bill, Worth of Salmon, Cabille, all Come back, No body Would buy them (attempted sale of enslaved people, failed)",
+      "Negroe Labour, by Dick (report on labor)",
+      "I Severd my Negroes 20 bills (distribution of money to enslaved people)",
+      "gave Compeford Johnie each a New hoe (provision of tools to enslaved people)",
+      "Hogg'd Nanny... for losing part Monday Forenoon (punishment for lost labor)",
+      "Hogg'd Jemmy... for getting crack last Night, burning a hole in my Piazza floor, Impudence, Laziness, Carelessness, lying &c. &c. (punishment for various offenses, including property damage and perceived insubordination)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11864879.pdf_27"
+  }
+]

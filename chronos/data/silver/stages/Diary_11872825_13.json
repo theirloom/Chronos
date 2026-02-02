@@ -1,0 +1,47 @@
+[
+  {
+    "transcription_verbatim": "Monday 25th Febry. 1776. X Colon fishing X\nlaid us home & ac in at D. Drommond\n13 Negroes at Glen Glay Estate.\n# I Shot 2 small Glover, then 3 Do:\nTuesday 26th X Colon Do: X Tompey & Colon Do: gave\nthem each, a Word G. Gill.\nX Wrote to Mr: Cope, by Juming, and Sent 5 small Roons\na Mess of Cucolds, Enclosed 1 Dozen a large Mess of Sprouts, 14 Cowots\n12 Cucumbers, Asparagus, 6 Sweet Limes, a Water Melon\nSome very Pretty Dear Fruit, & Plenty of Flowers.\nX Wm. Cam abba mea Sup: for: in the Entrance, into the landing time after.\n+ gave Do: 2 Ditto.\nJohn Went to Paradise to say to See Mr: Camberner &c\nRecd: a Note from Mr: Hayward, by G.Hd, returned an answer.\nX his Excellency, Sir Joseph Huth, & dined at Paradise\nto day.\nIn his Sight a He Comb.",
+    "transcription_normalized": "Monday 25th February 1776. Colon fishing. Laid us home and accounted in at D. Drummond. 13 Negroes at Glen Glay Estate. I shot 2 small 'Glover' (game birds), then 3 Ditto. Tuesday 26th. Colon fishing. Tompey and Colon fishing. Gave them each a word [from] G. Gill. Wrote to Mr. Cope, by Juming, and sent 5 small 'Roons' (game birds), a mess of 'Cucolds' (vegetables), enclosed 1 dozen large mess of Sprouts, 14 'Cowots' (vegetables), 12 Cucumbers, Asparagus, 6 Sweet Limes, a Water Melon, some very pretty 'Dear Fruit', and plenty of flowers. William Cam [unclear phrase, possibly 'abode me supplies for'] in the entrance, into the landing sometime after. Gave [William Cam] 2 Ditto. John went to Paradise to see Mr. Camberner etc. Received a note from Mr. Hayward, by G. Head, returned an answer. His Excellency, Sir Joseph Huth, dined at Paradise today. In his sight, a 'He-Comb' (game bird).",
+    "people": {
+      "enslaved": [
+        "Colon",
+        "Tompey",
+        "Juming"
+      ],
+      "white_overseers_owners": [
+        "D. Drommond",
+        "G. Gill",
+        "Mr. Cope",
+        "Wm. Cam",
+        "John",
+        "Mr. Camberner",
+        "Mr. Hayward",
+        "G.Hd",
+        "Sir Joseph Huth"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Glen Glay Estate",
+      "Paradise",
+      "Entrance",
+      "landing"
+    ],
+    "economy": [
+      "Sent 5 small Roons, a Mess of Cucolds, 1 Dozen a large Mess of Sprouts, 14 Cowots, 12 Cucumbers, Asparagus, 6 Sweet Limes, a Water Melon, Some very Pretty Dear Fruit, & Plenty of Flowers (items sent to Mr. Cope, likely a gift or part of a transaction)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "13 Negroes at Glen Glay Estate",
+      "Colon fishing (labor)",
+      "Tompey & Colon fishing (labor)",
+      "Juming (messenger)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11872825.pdf_13"
+  }
+]

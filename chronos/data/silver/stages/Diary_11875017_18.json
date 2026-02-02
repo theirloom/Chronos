@@ -1,0 +1,95 @@
+[
+  {
+    "transcription_verbatim": "Saturday 4th June 1793 x gave the Nigroes the Day\nJ.M. in Scotland to be logget to see Mr. & Misson: Soon returned.\nSunday 5th: Sowd 25: D: Sally to bitts.\nFor 190 Ointment 1 bitts. & For 800 of Wheat 6/0\nBegan to lift one of the Flues off lookets, upon my Bed.\nIn the Morning rode to the Way, Sowd into: Gaywood\nNigroes returned.\nIn the Morning Mr. Scott went to Cayfield &c.\nHad: 3 Hice Swogen, & 2 Diddle roobs from Mr. Cobbetts.\nalso 3 things off shifts for Cook and Sidy, from Mr. E: Lewis,\n& Horton She also went toothed my a feet how long I shall well\nProsper.\nI planted a sultant Coffee tat, in Glace, & Sowd Haddock Seed\nin Two goods, Both Side of the Middle Walk.\nGone out all Day with Strong, to see buying Montons, he did\nhim get away from him.\n108.\nMonday 9th: x Shorton Mary Still away\nCochin & Young Watchman\nCohr & Sally Sich\nNigroes Winding Montons &c.\nWent to Mr. Ebber: Still at Whimsettle by 10 oClock: & babalor, for to finish\nMr. Chyke: 10:\nTo half one of Flour, I bought of Mr. Ebber, Won: Pretty good\nWhen opened, for 5 or 6 Inches down, but loose & light, then\nold, musty, full of Wood, & I say are in my Bed Garden, be\na very great Cheat. Mr. Anderson Remove the Same.\nFruit Shteter & chien Vietsicht, by Shiftel.\nMr. Mr. rode to See Mr. Simpson, He is much Better.\nSunday 10th: x Nigroes &c: x x had a fight & fightin:\nMr. Mr. in Scotland, Chalybes, rode over, he is a meddling\nMan from West Hook\n109",
+    "transcription_normalized": "Saturday 4th June 1793: gave the Negroes the day off.\nJ.M. in Scotland to be lodged to see Mr. and Misson. Soon returned.\nSunday 5th: Sowed 25 D. Sally to bitts.\nFor 190 [units of] Ointment, 1 bitts. And for 800 [units] of Wheat, 6 shillings.\nBegan to lift one of the flues off lookouts, upon my bed.\nIn the morning, rode to the Way, sowed into Gaywood.\nNegroes returned.\nIn the morning, Mr. Scott went to Cayfield, etc.\nHad 3 'Hice Swogen' and 2 'Diddle roobs' from Mr. Cobbett's.\nAlso 3 things off shifts for Cook and Sidy, from Mr. E. Lewis.\nAnd Horton. She also went to attend to my feet, [perhaps to determine] how long I shall well prosper.\nI planted a 'sultant' coffee plant in Glace, and sowed Haddock seed in two plots, both sides of the Middle Walk.\nGone out all day with Strong, to see buying 'Montons' (likely muttons/sheep). He did him get away from him.\nMonday 9th: Shorton Mary still away.\nCochin and Young Watchman.\nCohr and Sally Sich.\nNegroes winding 'Montons' (likely muttons/sheep), etc.\nWent to Mr. Ebber. Still at Whimsettle by 10 o'clock, and 'babalor' for to finish Mr. Chyke: 10.\nTo half one of flour, I bought of Mr. Ebber. One: pretty good when opened, for 5 or 6 inches down, but loose and light, then old, musty, full of wood. And I say [it] is in my bed garden, be a very great cheat. Mr. Anderson removed the same.\nFruit 'Shteter' and 'chien Vietsicht', by Shiftel.\nMr. [Thistlewood] rode to see Mr. Simpson. He is much better.\nSunday 10th: Negroes, etc., had a fight and fighting.\nMr. [Thistlewood] in Scotland, Chalybes, rode over. He is a meddling man from West Hook.",
+    "people": {
+      "enslaved_people": [
+        "Sally",
+        "Cook",
+        "Sidy",
+        "Horton",
+        "Strong",
+        "Shorton Mary",
+        "Cochin",
+        "Young Watchman",
+        "Cohr",
+        "Sally Sich"
+      ],
+      "white_overseers_owners": [
+        "J.M.",
+        "Mr. Misson",
+        "Mr. Scott",
+        "Mr. Cobbett",
+        "Mr. E. Lewis",
+        "Mr. Ebber",
+        "Mr. Chyke",
+        "Mr. Anderson",
+        "Mr. Simpson",
+        "Chalybes"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Scotland",
+      "The Way",
+      "Gaywood",
+      "Cayfield",
+      "Glace",
+      "Middle Walk",
+      "Whimsettle",
+      "Bed Garden",
+      "West Hook"
+    ],
+    "economy": {
+      "transactions": [
+        "Sowd 25: D: Sally to bitts",
+        "For 190 Ointment 1 bitts",
+        "For 800 of Wheat 6/0",
+        "3 Hice Swogen from Mr. Cobbetts",
+        "2 Diddle roobs from Mr. Cobbetts",
+        "3 things off shifts for Cook and Sidy from Mr. E: Lewis",
+        "planted a sultant Coffee tat",
+        "Sowd Haddock Seed",
+        "buying Montons",
+        "bought half one of Flour of Mr. Ebber"
+      ],
+      "prices": [
+        "1 bitts (for 190 Ointment)",
+        "6/0 (for 800 of Wheat)",
+        "10 (Mr. Chyke, possibly a payment or quantity)"
+      ],
+      "goods": [
+        "Ointment",
+        "Wheat",
+        "Hice Swogen",
+        "Diddle roobs",
+        "shifts (clothing)",
+        "Coffee tat (plant)",
+        "Haddock Seed",
+        "Montons (muttons/sheep)",
+        "Flour",
+        "Fruit Shteter",
+        "chien Vietsicht"
+      ],
+      "debts": null,
+      "wagers": null,
+      "complaints": [
+        "Flour was old, musty, full of Wood, a very great Cheat"
+      ]
+    },
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "gave the Nigroes the Day (day off)",
+      "Nigroes returned",
+      "Shorton Mary Still away (absent/absconded)",
+      "Nigroes Winding Montons (working)",
+      "Nigroes had a fight & fightin"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11875017.pdf_18"
+  }
+]

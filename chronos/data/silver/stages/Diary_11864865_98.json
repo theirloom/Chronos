@@ -1,0 +1,30 @@
+[
+  {
+    "transcription_verbatim": "*Note! I have killed only One Squab Duek, & 2 Doughill\nFowler; Since I Come to the Inn\n\nThings Sold from ye: Inn this last year\n\n10\n12\n16\n26\n16\n49\n24\n59\n212\n\n[Back flyleaf recto]\n\n[Blank flyleaf verso]",
+    "transcription_normalized": "Note! I have killed only one squab duck, and 2 Doughill fowl; since I came to the Inn.\n\nThings sold from the Inn this last year:\n\n10\n12\n16\n26\n16\n49\n24\n59\n212",
+    "people": null,
+    "geography": [
+      "the Inn"
+    ],
+    "economy": [
+      "Things Sold from ye: Inn this last year",
+      "10",
+      "12",
+      "16",
+      "26",
+      "16",
+      "49",
+      "24",
+      "59",
+      "212"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": null,
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11864865.pdf_98"
+  }
+]

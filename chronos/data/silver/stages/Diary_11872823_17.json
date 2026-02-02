@@ -1,0 +1,65 @@
+[
+  {
+    "transcription_verbatim": "Me that to Sell (which I had my Goods out in this year) also\nSent A. D: of Johni Shoes to Sell, which are too little for him.\nalso Wrote to m: Henry Tucker, and rec: on hand: Wright\nof Salt Fish at 25 which money paid him on y: Gill: may, Vide the C:\nX W.M. recm Abba May Sup: for in Pasture, at bottom of the New\nGarden, New Side.\nX gave D: 2 bills.\nW.M. m: John Harry came here and brought Hoord Locke & Co\nNote: for \u00a350 for a New Negroe Wench for Sam: Hargrave Minor.\ngave him up his Note of hand, and on Acknowledgement for \u00a3: 4:14:4\nwhich it overpaid his Note. Vide rec: in y: book I have of m: S: Spain.\nW.M. rec: a Note from m: Hayward, with Combes's Remains, &\nmy Wrights & Sealer, for washing Money, also Same day, I gave her\nm: Little Font me for goose Same: Paid to m: Hayward, by Nelly.\nRec: a Note from m: Mc Donald, by Thorp.",
+    "transcription_normalized": "I that to sell (which I had my goods out in this year) also sent A. D. of Johnny's shoes to sell, which are too little for him. Also wrote to Mr. Henry Tucker, and received on hand: Wright of salt fish at 25 [currency unit implied], which money paid him on the Gill of May, see the C. X W.M. received Abba May's supplies for in pasture, at the bottom of the New Garden, New Side. X gave D. two bills. W.M. Mr. John Harry came here and brought Hoord, Locke & Co. Note for \u00a350 for a new Negro wench for Samuel Hargrave Minor. Gave him up his note of hand, and an acknowledgement for \u00a34 14s 4d, which it overpaid his note. See record in the book I have of Mr. S. Spain. W.M. received a note from Mr. Hayward, with Combes's remains, and my Wrights and Sealer, for washing money. Also, the same day, I gave her Mr. Little [lent/found] me for goose [payment/meat]. Paid to Mr. Hayward, by Nelly. Received a note from Mr. McDonald, by Thorp.",
+    "people": {
+      "enslaved_people": [
+        "Abba May",
+        "Negro wench",
+        "Nelly"
+      ],
+      "white_overseers_owners": [
+        "A. D.",
+        "Johnny",
+        "Henry Tucker",
+        "Wright",
+        "D.",
+        "John Harry",
+        "Samuel Hargrave Minor",
+        "S. Spain",
+        "Mr. Hayward",
+        "Combes",
+        "Mr. Little",
+        "Mr. McDonald",
+        "Thorp"
+      ],
+      "family": null
+    },
+    "geography": [
+      "New Garden",
+      "New Side"
+    ],
+    "economy": [
+      "Selling goods",
+      "Selling shoes",
+      "Salt Fish at 25",
+      "Money paid",
+      "Supplies for Abba May",
+      "2 bills",
+      "Hoord Locke & Co Note for \u00a350",
+      "Purchase of a New Negroe Wench for \u00a350",
+      "Note of hand",
+      "Acknowledgement for \u00a34 14s 4d",
+      "Overpayment",
+      "Note from Mr. Hayward",
+      "Combes's Remains",
+      "Wrights & Sealer",
+      "Washing Money",
+      "Transaction for goose",
+      "Payment to Mr. Hayward",
+      "Note from Mr. McDonald"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Abba May (received supplies, likely enslaved)",
+      "Purchase of a New Negroe Wench for \u00a350 for Samuel Hargrave Minor",
+      "Nelly (paid Mr. Hayward, likely enslaved)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11872823.pdf_17"
+  }
+]

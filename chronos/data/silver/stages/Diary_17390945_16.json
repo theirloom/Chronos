@@ -1,0 +1,115 @@
+[
+  {
+    "transcription_verbatim": "for plitoming out a letter from Mr: David (motloch, by\nChilds Rich.\n\nTuesday 15: omberland d:st Negroes d:\nX H.M. Com Dolly, Ma: Virginia, in L: summate, to y: Lost:\nfor Ground 2 bitts. Flower 1 d:st. The: Comlinson d:st. d:st: died\nX Que: by Jimmy 2 bitts for Your. = 92 bitts in all.\nQue: for 6 handkerchiefs Sold, 24 bitts.\n\nHofie making Vegetable Sope, Some by boiling, & Some by Infutation.\n\nWednesday 16: omberland d:st: finished y: little frock.\n(adjoie &c d:st:\nX at Night Com Phiber\nCoobohi Childs Divia, died: had it buried.\n\nQue: for Peas 3 bitts, and Water Melon, 1 bitt, by Jimmy = 96 bitts\n\nThursday 17: omberland Making on Ironing Table: of With the\nMonk: & Mr: Comlinson is got of the offland. Mr: Watts to be brought to Mr:\nthrough Wallace. 20/1 Fatrick 400.\nTudjoe, Jimmy, Dolly, Viggy and Cooboh, in the garden.\n\nPut Mr: Lowch my last years English News Papers: Woodie to her.",
+    "transcription_normalized": "for plotting out a letter from Mr. David Motloch, by Child's Rich.\n\nTuesday 15th: Cumberland. Distributed Negroes.\nAssigned House Maid's Company: Dolly, Maid Virginia, in Lower Summate, to the lot.\nfor Ground 2 bitts. Flour 1 ditto. The Comlinson ditto. [An individual] died.\nAccount: by Jimmy, 2 bitts for [unclear]. = 92 bitts in all.\nAccount: for 6 handkerchiefs sold, 24 bitts.\n\nHofie making vegetable soap, some by boiling, and some by infusion.\n\nWednesday 16th: Cumberland. Finished the little frock.\nAdjoie etc. ditto.\nAt night, Company Phiber.\nCoobohi, child Divia, died. Had it buried.\n\nAccount: for peas 3 bitts, and water melon 1 bitt, by Jimmy = 96 bitts.\n\nThursday 17th: Cumberland. Making an ironing table.\nMonk and Mr. Comlinson have got off the offland. Mr. Watts to be brought to Mr. [unspecified] through Wallace.\n20/1 Patrick 400.\nTudjoe, Jimmy, Dolly, Viggy, and Cooboh, in the garden.\n\nPut Mr. Lowch my last year's English newspapers. Woodie to her.",
+    "people": [
+      {
+        "name": "Mr. David Motloch",
+        "status": "white"
+      },
+      {
+        "name": "Childs Rich",
+        "status": "white"
+      },
+      {
+        "name": "Dolly",
+        "status": "enslaved"
+      },
+      {
+        "name": "Virginia",
+        "status": "enslaved"
+      },
+      {
+        "name": "Mr. Comlinson",
+        "status": "white"
+      },
+      {
+        "name": "Jimmy",
+        "status": "enslaved"
+      },
+      {
+        "name": "Hofie",
+        "status": "enslaved"
+      },
+      {
+        "name": "Adjoie",
+        "status": "enslaved"
+      },
+      {
+        "name": "Phiber",
+        "status": "enslaved"
+      },
+      {
+        "name": "Coobohi",
+        "status": "enslaved"
+      },
+      {
+        "name": "Divia",
+        "status": "enslaved child"
+      },
+      {
+        "name": "Monk",
+        "status": "enslaved"
+      },
+      {
+        "name": "Mr. Watts",
+        "status": "white"
+      },
+      {
+        "name": "Wallace",
+        "status": "white"
+      },
+      {
+        "name": "Patrick",
+        "status": "ambiguous"
+      },
+      {
+        "name": "Tudjoe",
+        "status": "enslaved"
+      },
+      {
+        "name": "Viggy",
+        "status": "enslaved"
+      },
+      {
+        "name": "Mr. Lowch",
+        "status": "white"
+      },
+      {
+        "name": "Woodie",
+        "status": "enslaved"
+      }
+    ],
+    "geography": [
+      "Cumberland",
+      "Lower Summate",
+      "offland",
+      "garden"
+    ],
+    "economy": [
+      "Ground 2 bitts",
+      "Flour 1 ditto",
+      "2 bitts for Your",
+      "92 bitts in all",
+      "6 handkerchiefs Sold, 24 bitts",
+      "Peas 3 bitts",
+      "Water Melon 1 bitt",
+      "96 bitts",
+      "20/1 Patrick 400"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Negroes distributed/assigned",
+      "Assignment of Dolly and Maid Virginia to House Maid's Company in Lower Summate",
+      "Death of enslaved child Divia, buried",
+      "Hofie making vegetable soap",
+      "Tudjoe, Jimmy, Dolly, Viggy, and Cooboh working in the garden"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_17390945.pdf_16"
+  }
+]

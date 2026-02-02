@@ -1,0 +1,61 @@
+[
+  {
+    "transcription_verbatim": "Wednesday 29: July 1790. X A.M. Rode to Savanna\nthe Trompe of Some Hills from m: & W:m Foot returned home & fetched\nMoney: but Paid him \u00a3 210. Coming for which had a \u00a3 100.th\nStill Drawn in my Fav: & by W:m Husford & W:m Foot attorney to the\nTrustee on Other Husford Esq: at the house of m.r Husford\n& Jones Merchants in London.\nalso, One for \u00a3 50 Milling Drawn in Fav: Esq: W:m Foot & indorsed by\nhim by W:m Husford, on Horrington Husseyin Esq: Matt: London.\nPaid at m.r Hayward, in ye Evening rode home.\nIn delivering Jimmy returned, with Some Sensitive Seed.\n\nThursday 30th X Maria Hill paid up. at the hand, Langboy D:r.\n\nFriday 31: X Maria Hill paid up. at the hand D:r.\nFor a hat for John, & Hill.\nFor thread a little, Sent m.r Hayward Some Turnips.\nRec.d for Turnips, of Hill. by proroguer, D:r. Julian Hole & John D:r: = 070.\nM.r Jones Hornby, Says he has bought out John, Intention off his\nFather for \u00a3 20.\nM.r Jones (Goods) is in good, Was both upon the Essay yesterday\nEvening.\n\nViz. M.r Jones rode to Savanna by m.r Paid at m.r",
+    "transcription_normalized": "Wednesday, July 29, 1790. 10 A.M. Rode to Savanna.\nThe Trompe of some hills from Mr. and William Foot returned home and fetched\nmoney, but paid him \u00a3210. Coming, for which had a \u00a3100th\nstill drawn in my favor and by William Husford and William Foot, attorney to the\nTrustee on Other Husford Esq. at the house of Mr. Husford\nand Jones, Merchants in London.\nAlso, one for \u00a350 Milling drawn in favor of Esq. William Foot and endorsed by\nhim by William Husford, on Horrington Husseyin Esq., Matt., London.\nPaid at Mr. Hayward's. In the evening rode home.\nIn delivering, Jimmy returned with some sensitive seed.\n\nThursday, 30th. 10. Maria Hill paid up. At the hand, Langboy, Debtor.\n\nFriday, 31st. 10. Maria Hill paid up. At the hand, Debtor.\nFor a hat for John and Hill.\nFor a little thread. Sent Mr. Hayward some turnips.\nReceived for turnips, of Hill, by proroguer, Debtor. Julian Hole and John, Debtor: = 070.\nMr. Jones Hornby says he has bought out John, intention off his\nfather for \u00a320.\nMr. Jones (Goods) is in good [condition/spirits]. Was both upon the Essay yesterday\nevening.\n\nViz. Mr. Jones rode to Savanna by Mr. Paid at Mr.",
+    "people": {
+      "enslaved_people": [
+        "Jimmy",
+        "John"
+      ],
+      "white_overseers_owners": [
+        "W:m Foot (William Foot)",
+        "W:m Husford (William Husford)",
+        "Other Husford Esq.",
+        "m.r Husford (Mr. Husford)",
+        "Jones",
+        "Horrington Husseyin Esq.",
+        "m.r Hayward (Mr. Hayward)",
+        "Maria Hill",
+        "Langboy",
+        "Hill",
+        "Julian Hole",
+        "M.r Jones Hornby (Mr. Jones Hornby)",
+        "M.r Jones (Goods) (Mr. Jones)"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Savanna",
+      "London"
+    ],
+    "economy": [
+      "Paid \u00a3210",
+      "\u00a3100th (bill drawn)",
+      "Merchants (Husford & Jones)",
+      "\u00a350 Milling (bill drawn)",
+      "indorsed (financial term)",
+      "Paid at m.r Hayward",
+      "Maria Hill paid up",
+      "Langboy D:r (Debtor)",
+      "D:r (Debtor)",
+      "purchase of a hat for John & Hill",
+      "purchase of thread",
+      "Sent m.r Hayward Some Turnips (transaction)",
+      "Rec.d for Turnips (sale)",
+      "Julian Hole & John D:r (Debtor)",
+      "070 (amount)",
+      "bought out John, Intention off his Father for \u00a3 20 (purchase of an enslaved person's time/freedom/share)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Jimmy returned (implied labor by an enslaved person)",
+      "M.r Jones Hornby bought out John, Intention off his Father for \u00a3 20 (purchase related to an enslaved person, likely their labor or freedom)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11873957.pdf_43"
+  }
+]

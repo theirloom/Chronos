@@ -1,0 +1,129 @@
+[
+  {
+    "transcription_verbatim": "Saturday October 11th 1713. (continued)\nSent to: Wilson, a Incht of Jers.\nQui: for French Yers. 3 bits \u2013 1560 bits.\n\nSunday 19th x for Stationery, 6 bits.\nDid Jak. Donat. 30 bits for lost Combs, Water, &c. &c.\nTo Haber Donald for Cutting my hair, a Maccaroon (20)\na M. Lode to Liffey, Jund. M. for V. & return.\nComed Mr. Archer, Jund. that, in all States, in & Town,\nJund. fruit, wie Sied.\n\nMary & Milly Sick. sent for Jund. & Angelica, 201 bits.\nDined at Mr. Wilson, Sent home in the Evening.\nMonday 20th. x No tent of Shinden Mach.\nJompey Watchman Did nothing.\n\nZouksisch & dose of cetaphile, or she is Suspected to\nhave the Ver.\n193\n\n& Linila that a Mishite Willys Sock.\nNegroes Mending Gardens.\n\nX This is the Land for sold by John Scott, near the Cove\nthat the low end of Scotts. Went to Swallow y in the\nSea and Missfields Gully, Sent to a level Governa.\nfor Wood a bit. Nam 2 bits. Sport 2 bits.\n\nQui: for French Yers. 12 bits, Henry Bean, 3 bits, & Grange 6.0: \u2013 1501.\nBefore for Wingle Come & about Noon, took away 9 Cattle\nEight, Vizly Cow, Jeyma Cow, Silly Cow, Short horn Cow. White Horn.\nHelin Wilkin. 11:22 Helin Roman topus, before, & before 26. D\n\nA Letter came to Mr. Wilson, & came over & Dined with me,\n\nSat Mr. Bell (Jenny Bells Wife) a great Society of Flowers.\nJund. &c. by Mr. Wilson.\n\nIn the Evening a remarkable black Candy in Mr. East house\nlike a Curtain over, or rather on the Six Missfields, Cane.\nHad a very unusual appearance, its lower edge was so thick & black\nwas a grand of a Sport.\n194",
+    "transcription_normalized": "Saturday, October 11th, 1713. (continued)\nSent to Wilson, an interest of Jers.\nQuery for French Yams: 3 bits \u2013 1560 bits.\n\nSunday 19th, paid for stationery, 6 bits.\nPaid Jack Donald 30 bits for lost combs, water, etc.\nTo Haber Donald for cutting my hair, a Maccaroon (20 bits).\nA Master's load to Liffey, [joined/journaled] [Master/Money] for a visit and return.\nConversed with Mr. Archer, [joined/journaled] that, in all states, in and town, [joined/journaled] fruit, with seed.\n\nMary and Milly are sick. Sent for [a doctor/medicine] and Angelica, 201 bits.\nDined at Mr. Wilson's. Sent home in the evening.\nMonday 20th. No account of Shinden Machine.\nJompey, the watchman, did nothing.\n\nZouksisch and a dose of cetaphile, or she is suspected to have the venereal disease.\n\nAnd Linila, that a mishit Willy's sock.\nNegroes mending gardens.\n\nThis is the land for sale by John Scott, near the Cove that is the low end of Scott's [property]. Went to Swallow [something] in the sea and Missfield's Gully. Sent to a level government official for wood, a bit. [Named/Item] 2 bits. [Named/Item] 2 bits.\n\nQuery for French Yams: 12 bits, Henry Bean, 3 bits, and Grange 6.0: \u2013 1501.\nBefore [Wingle/someone] came, and about noon, took away 9 cattle. Eight, namely: Cow, Jeyma Cow, Silly Cow, Short horn Cow, White Horn [Cow]. Helin Wilkin. 11:22 Helin Roman topus, before, and before 26. D.\n\nA letter came to Mr. Wilson, and he came over and dined with me.\n\nSat [with] Mr. Bell (who is Jenny Bell's wife) a great society of flowers. [Joined/Journaled] etc. by Mr. Wilson.\n\nIn the evening, a remarkable black canopy/cloud in Mr. East's house/sky, like a curtain over, or rather on the Six Mile Fields, Cane. It had a very unusual appearance; its lower edge was so thick and black, it was a grand spectacle.",
+    "people": [
+      {
+        "name": "Wilson",
+        "role": "white acquaintance/associate"
+      },
+      {
+        "name": "Jak. Donat. / Jack Donald",
+        "role": "white, paid for services"
+      },
+      {
+        "name": "Haber Donald",
+        "role": "white, paid for services"
+      },
+      {
+        "name": "Mr. Archer",
+        "role": "white acquaintance"
+      },
+      {
+        "name": "Mary",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Milly",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Jompey",
+        "role": "enslaved watchman"
+      },
+      {
+        "name": "Linila",
+        "role": "likely enslaved person"
+      },
+      {
+        "name": "John Scott",
+        "role": "white, land seller"
+      },
+      {
+        "name": "Henry Bean",
+        "role": "white, involved in transaction"
+      },
+      {
+        "name": "Grange",
+        "role": "white, involved in transaction"
+      },
+      {
+        "name": "Wingle",
+        "role": "white, involved in cattle transaction"
+      },
+      {
+        "name": "Helin Wilkin",
+        "role": "likely cattle name or person associated with cattle"
+      },
+      {
+        "name": "Helin Roman topus",
+        "role": "likely cattle name or person associated with cattle"
+      },
+      {
+        "name": "Mr. Bell",
+        "role": "white acquaintance, identified as Jenny Bell's wife (implying Mr. Bell is a woman)"
+      },
+      {
+        "name": "Jenny Bell",
+        "role": "white, implied husband of Mr. Bell"
+      },
+      {
+        "name": "Mr. East",
+        "role": "white property owner"
+      },
+      {
+        "name": "Unnamed enslaved woman",
+        "role": "suspected of venereal disease"
+      },
+      {
+        "name": "Negroes",
+        "role": "collective of enslaved people"
+      }
+    ],
+    "geography": [
+      "Liffey",
+      "The Cove",
+      "Missfields Gully",
+      "Six Missfields / Six Mile Fields",
+      "Mr. East house",
+      "Town"
+    ],
+    "economy": [
+      "Incht of Jers (interest/share of commodity/currency)",
+      "French Yers (French Yams, commodity)",
+      "3 bits (currency)",
+      "1560 bits (currency)",
+      "6 bits (currency)",
+      "30 bits (currency)",
+      "20 bits (currency)",
+      "201 bits (currency)",
+      "12 bits (currency)",
+      "Maccaroon (coin)",
+      "lost Combs (item paid for)",
+      "Water (item paid for)",
+      "Cutting my hair (service paid for)",
+      "Stationery (goods purchased)",
+      "Land for sold by John Scott (land transaction)",
+      "Wood a bit (wood purchase)",
+      "9 Cattle (livestock transaction)",
+      "6.0 (currency/value)"
+    ],
+    "weather": [
+      "remarkable black Candy (canopy/cloud) in Mr. East house like a Curtain over, or rather on the Six Missfields, Cane. Had a very unusual appearance, its lower edge was so thick & black was a grand of a Sport (spectacle)."
+    ],
+    "punishment": null,
+    "slavery": [
+      "Mary & Milly Sick (health of enslaved people)",
+      "Jompey Watchman (role of enslaved person)",
+      "Negroes Mending Gardens (enslaved labor)",
+      "Unnamed enslaved woman suspected of venereal disease (health/condition of enslaved person)"
+    ],
+    "sex_and_sexuality": [
+      "Suspected to have the Ver. (Venereal disease, implying sexual activity/health concern)"
+    ],
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11875017.pdf_33"
+  }
+]

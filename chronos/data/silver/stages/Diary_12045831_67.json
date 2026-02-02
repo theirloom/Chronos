@@ -1,0 +1,55 @@
+[
+  {
+    "transcription_verbatim": "Friday, December 2d: 1785. X Negroes Tune hing & Joyning\na Plot in ye: old Garden, to Plant Cabbages in\nX A.M. Mr. Drummond Called to See that Small Done this.\n\nAbout 9 A.M. Mr: Wilson, Set off for Town\n+ London Shot 2 Swine, & 3 Fowl. & then 2 Fowl.\nRecd. for French Year, 9 bits. Barbados Gooseberry, 1 bit.\n5 Fowl & a Suck, 10 bits = 1935 bits.\n\nSent Wife, Bessie, pepper and a Barbados Gooseberry Tart\nand a Bottle from her.\n\nSaturday 3d: X Gave the Negroes the day.\n\nSent full Measure for Negroes Inoculated, 12 bits.\n\n+ Sent Jimmy Stewart, Thoy, Rose, to the New Hope.\n\nX Come off the Fast, Eat some Rice.\n\n+ About 1. P.M. Mr. Smith Called, but did not stay long.\n\n199\n+ to the Rice, 2 bits a fast.",
+    "transcription_normalized": "Friday, December 2nd, 1785. The Negroes Tunehing and joining a plot in the old garden to plant cabbages.\nIn the morning, Mr. Drummond called to see that small task done.\n\nAbout 9 AM, Mr. Wilson set off for town.\nLondon shot 2 swine and 3 fowl, and then 2 more fowl.\nReceived for French Year, 9 bits. Barbados Gooseberry, 1 bit.\n5 fowl and a suckling pig, 10 bits, totaling 1935 bits.\n\nSent to Wife, Bessie, pepper and a Barbados Gooseberry Tart and a bottle from her.\n\nSaturday 3rd: Gave the Negroes the day off.\n\nSent full measure for Negroes who were inoculated, 12 bits.\n\nSent Jimmy Stewart, Thoy, and Rose to the New Hope estate.\n\nCame off the fast, ate some rice.\n\nAbout 1 PM, Mr. Smith called, but did not stay long.\n\nTo the rice, 2 bits a fast.",
+    "people": {
+      "enslaved_people": [
+        "Tunehing",
+        "London",
+        "Bessie",
+        "Jimmy Stewart",
+        "Thoy",
+        "Rose"
+      ],
+      "white_overseers_owners": [
+        "Mr. Drummond",
+        "Mr. Wilson",
+        "Mr. Smith"
+      ],
+      "family": [
+        "Wife"
+      ]
+    },
+    "geography": [
+      "old Garden",
+      "Town",
+      "New Hope"
+    ],
+    "economy": [
+      "Recd. for French Year, 9 bits",
+      "Barbados Gooseberry, 1 bit",
+      "5 Fowl & a Suck, 10 bits",
+      "1935 bits (running total)",
+      "Sent full Measure for Negroes Inoculated, 12 bits",
+      "to the Rice, 2 bits a fast"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Negroes Tunehing and joining a plot (piece of land) in the old Garden to plant cabbages",
+      "London (enslaved person) shot 2 swine and 5 fowl",
+      "Gave the Negroes the day (off)",
+      "Sent full Measure for Negroes Inoculated (provision of medical care)",
+      "Sent Jimmy Stewart, Thoy, Rose (enslaved people) to the New Hope (estate)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": [
+      "Sent Wife, Bessie, pepper and a Barbados Gooseberry Tart and a Bottle from her"
+    ],
+    "religion": [
+      "Come off the Fast"
+    ],
+    "chunk_id": 0,
+    "entry_id": "Diary_12045831.pdf_67"
+  }
+]

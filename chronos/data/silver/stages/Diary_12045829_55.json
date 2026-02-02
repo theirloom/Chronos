@@ -1,0 +1,83 @@
+[
+  {
+    "transcription_verbatim": "Friday 15th October 1794. X Binding Transport\nFor Hull road, a bit. I sent them 3t. Pr. Groop, & She sent me\nto in the Morning, Lincoln & sent A Teal. & sent miss\nA.M. Rode to the Hay, returned to Dinner.\nPaid Mary, grande A Dollar, and Youngs Sally 1/2 bits\nfor 2 Weeks Wages attending Mary.\n\nMr. Wilson dined with me, and in the Evening, Mr. Hall,\nand Mr. Foxborow Called, & staid a While.\n\nPd: for kidney beans 7 bits, & French Peas, 3 d: = 125d. bits.\nPd: for Potatoes 2 bits = 66 in all Sold.\n\nSaturday 16th. X Mr. Gordon D: gave them the afternoon.\nA.M. I sent 2 Cools. & Grandmothers Sally, Washed once a day in Partit\nThat Lincoln that last Night, & once before, at Hair in\nWhite ground, but without effect. The Sattings from Mr: Youngson.\nRe: a Note from Mr: George Woodbine, Wrote an Answer.\n\nPd: for kidney beans, 4 bits = 126d. bits.\n\nSunday 17th. X For 1/2 Potatoes, 2 bits. X To offer A bits Mr. Hall D:\n& Sally D: X To Corn A D: X sent miss Sally a Teal\nA.M. I sent to (aba Teal, and 3 Cools. X for his Hire did\n165",
+    "transcription_normalized": "Friday 15th October 1794. X Binding Transport\nFor Hull road, a bit. I sent them three tons per group, and she sent me\nto in the Morning, Lincoln and sent a Teal. And sent Miss\nA.M. Rode to the Hay, returned to Dinner.\nPaid Mary, Grande a Dollar, and Young's Sally half a bit\nfor two weeks' wages attending Mary.\n\nMr. Wilson dined with me, and in the Evening, Mr. Hall,\nand Mr. Foxborough called, and stayed a while.\n\nPaid for kidney beans seven bits, and French Peas, three pence: equals 125 pence bits.\nPaid for Potatoes two bits: equals 66 in all sold.\n\nSaturday 16th. X Mr. Gordon dined, gave them the afternoon.\nA.M. I sent two Coolies and Grandmother's Sally, washed once a day in particular.\nThat Lincoln that last Night, and once before, at Hair in\nWhite ground, but without effect. The settings from Mr. Youngson.\nReceived a Note from Mr. George Woodbine, wrote an Answer.\n\nPaid for kidney beans, four bits: equals 126 pence bits.\n\nSunday 17th. X For half Potatoes, two bits. X To offer a bits Mr. Hall dined\nand Sally dined. X To Corn a dined. X sent Miss Sally a Teal\nA.M. I sent to (a ba Teal, and three Coolies. X for his hire did\n165",
+    "people": {
+      "enslaved_people": [
+        "Mary",
+        "Young's Sally",
+        "Lincoln",
+        "Grandmother's Sally",
+        "Sally",
+        "A Teal",
+        "aba Teal",
+        "Coolies"
+      ],
+      "white_overseers_owners": [
+        "Thomas Thistlewood",
+        "Mr. Wilson",
+        "Mr. Hall",
+        "Mr. Foxborough",
+        "Mr. Gordon",
+        "Mr. Youngson",
+        "Mr. George Woodbine",
+        "Miss A.M.",
+        "Miss Sally"
+      ],
+      "family": [
+        "Thistlewood's Grandmother"
+      ]
+    },
+    "geography": [
+      "Hull road",
+      "The Hay",
+      "White ground"
+    ],
+    "economy": {
+      "transactions": [
+        "Sent 3t. Pr. Groop (goods/transport)",
+        "Paid Mary, grande A Dollar",
+        "Paid Young's Sally 1/2 bits for 2 Weeks Wages attending Mary",
+        "Paid for kidney beans 7 bits",
+        "Paid for French Peas 3 pence",
+        "Paid for Potatoes 2 bits",
+        "Paid for kidney beans 4 bits",
+        "Paid for 1/2 Potatoes 2 bits",
+        "Payment for 'his Hire'"
+      ],
+      "prices": {
+        "Mary_wages": "A Dollar",
+        "Youngs_Sally_wages": "1/2 bits (for 2 Weeks)",
+        "kidney_beans_1": "7 bits",
+        "French_Peas": "3 pence",
+        "Potatoes_1": "2 bits",
+        "kidney_beans_2": "4 bits",
+        "Potatoes_2": "2 bits (for 1/2 quantity)"
+      },
+      "debts": null,
+      "wagers": null,
+      "totals_or_running_sums": [
+        "125 pence bits (related to kidney beans and French Peas)",
+        "66 in all Sold (related to Potatoes)",
+        "126 pence bits (related to kidney beans)"
+      ]
+    },
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Payment of wages to Mary and Young's Sally, likely enslaved or hired laborers, for attending Mary.",
+      "Lincoln receiving medical treatment, indicating care for an enslaved person.",
+      "Grandmother's Sally mentioned, indicating ownership or association with Thistlewood's grandmother.",
+      "Mr. Gordon 'gave them the afternoon', likely referring to enslaved people or laborers being granted time off.",
+      "Mention of 'Coolies' (likely enslaved or indentured laborers) being sent for tasks.",
+      "Reference to 'his Hire' for labor, possibly related to enslaved people hired out or free laborers."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": [
+      "Implied connection to Thistlewood's grandmother through 'Grandmother's Sally'."
+    ],
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_12045829.pdf_55"
+  }
+]

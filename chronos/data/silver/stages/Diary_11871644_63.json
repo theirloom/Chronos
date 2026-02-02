@@ -1,0 +1,93 @@
+[
+  {
+    "transcription_verbatim": "boot oft",
+    "transcription_normalized": "boot often",
+    "people": null,
+    "geography": null,
+    "economy": null,
+    "weather": null,
+    "punishment": null,
+    "slavery": null,
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11871644.pdf_63"
+  },
+  {
+    "transcription_verbatim": "Fotte again: at Night Won & Whitte at Cde. of Mr. Moodine\nam in bein enough\nFriday 14: In ye. Morning rode to Mr. Remenond: In\nye. foot boned\nI also Cutt off ye. Alters, viz, yt. had Flesh made by\nye. Coufitts\nrec'd: Some Letter from him & The Dis: dys! The glands are very much Tumified.\nFrom thence went to Savanna-ton-Mr. To ask Mr. Pace for to good of\nlong Cown for Cap. Bordern &c: got home before Noon\nat Night rode to Mr. Moodinen at Cribbidge a Bitte\nSaturday 15: At home all Day, in Pain. J.M: The: go out\nSunday 16: The: Come home about 9 AM. Then he went to\nSalt River, I Wrote to Mr. Norman for my Cloaths in ye. West\nAt Night The: Supporized me, about What Mr. Anderson\nhad after him, Which was Suspected before Mr. Moodiner, and him,\n& Croyed by a Nigrow, Suppose Joe.\nJemmy. Will not look this Night and to Night\nMonday 17: In Pain enough. Had 5 little Bills of Salt fixed\nto Bills, gave away one of them\nTuesday 18: Went to Mr. Remenonds in ye. Morning, got home\nWood Christian, Pintment, Tower, &c: The: say, my Bubas\nappear properly also gave me a Memorial fully to take\none every other Night\nfrom J. Smith for\nLining, was a Cost, Sitting on another Bitte.\n2 Bitte, To Mr. French\nfor a Silver hilted Sword\nAt Night Wine Sent to Mr.\nWednesday 19: At Night my\nCo, and I was nothing\nIn y. Love, & Right Come here, to See y. remainder of y. Trees gathered.\nRecd. from Honey, my 6 New Coper, & paid her 13 Bitte, for thread,\nand Washing. At Night Won off Mr. Mordines at Cribbidge, and\nor 14:42.\nThursday 20: At Night took a Memorial Bill: Unsafe with my Cost.\nFriday 21: Robt. go home this Morn.\n+ Hos Serttle to John Scott, at Sovannale, for Mor, 5. Bitte.\nSaturday 22: At Night took a Memorial Bill, unsafe enough.\nSunday 23: At home all Day.\nMonday 24: Recd. to J. Drummonds, viz: Come Cliffton & Pintment.\nRecd. from Thompson at J. Drummonds. For Brad 2 Bitte.\nRecd. from Jenny: At Night took a Memorial Bill.\nAt Night Mr. Brickhill, & Coppersmith, and Another, Called to Shatter from J. Bain.",
+    "transcription_normalized": "Fought again: At night, Won and White were at Mr. Moodine's cribbage.\nI am in pain enough.\nFriday 14: In the morning, rode to Mr. Rennock's. My foot was aching.\nI also cut off the ulcers, specifically those that had flesh made by the concoctions.\nReceived some letter from him, and the Doctor says, 'The glands are very much tumefied.'\nFrom thence, went to Savanna-la-Mar. To ask Mr. Pace for a good long gown for Captain Borden, etc. Got home before noon.\nAt night, rode to Mr. Moodine's for a game of cribbage, winning a bit.\nSaturday 15: At home all day, in pain. J.M. and Theophilus went out.\nSunday 16: Theophilus came home about 9 A.M. Then he went to Salt River. I wrote to Mr. Norman for my clothes in the West.\nAt night, Theophilus apprised me about what Mr. Anderson had said about him, which was suspected before Mr. Moodine and him, and reported by a Negro, supposedly Joe.\nJemmy will not watch this night and tonight.\nMonday 17: In pain enough. Had 5 little pills of salt fixed to pills, gave away one of them.\nTuesday 18: Went to Mr. Rennock's in the morning. Got home Wood Christian, ointment, tar, etc. Theophilus says my buboes appear properly. Also gave me a mercurial pill fully to take one every other night.\nFrom J. Smith for lining, which was a cost, sitting on another bit.\n2 bits to Mr. French for a silver-hilted sword.\nAt night, wine sent to Mr. [incomplete].\nWednesday 19: At night, my company, and I did nothing.\nMy Love and Right came here to see the remainder of the trees gathered.\nReceived from Honey my 6 new copper [coins/items], and paid her 13 bits for thread and washing. At night, won off Mr. Moodine's at cribbage, and [won] 14 shillings, 4 pence, and 2 farthings.\nThursday 20: At night, took a mercurial pill. Unwell with my condition.\nFriday 21: Robert went home this morning.\nPlus, a horse saddle to John Scott at Savanna-la-Mar for more, 5 bits.\nSaturday 22: At night, took a mercurial pill, unwell enough.\nSunday 23: At home all day.\nMonday 24: Received from J. Drummonds, namely: some Clifton and ointment.\nReceived from Thompson at J. Drummonds. For bread, 2 bits.\nReceived from Jenny. At night, took a mercurial pill.\nAt night, Mr. Brickhill, and Coppersmith, and another, called to settle from J. Bain.",
+    "people": {
+      "enslaved_people": [
+        "Won",
+        "Whitte",
+        "Theophilus",
+        "Joe",
+        "Jemmy",
+        "Honey",
+        "Jenny",
+        "Love",
+        "Right"
+      ],
+      "white_overseers_owners": [
+        "Mr. Moodine",
+        "Mr. Remenond (Rennock)",
+        "Mr. Pace",
+        "Cap. Bordern (Borden)",
+        "Mr. Norman",
+        "Mr. Anderson",
+        "J.M.",
+        "J. Smith",
+        "Mr. French",
+        "Robt. (Robert)",
+        "John Scott",
+        "Thompson",
+        "J. Drummonds",
+        "Mr. Brickhill",
+        "Coppersmith",
+        "J. Bain"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Salt River",
+      "West (Westmoreland)",
+      "Savanna-ton (Savanna-la-Mar)"
+    ],
+    "economy": {
+      "transactions": [
+        "2 Bitte, To Mr. French for a Silver hilted Sword",
+        "paid her 13 Bitte, for thread, and Washing",
+        "Hos Serttle to John Scott, at Sovannale, for Mor, 5. Bitte",
+        "For Brad 2 Bitte"
+      ],
+      "prices_of_goods": [
+        "2 Bitte for a Silver hilted Sword",
+        "13 Bitte for thread and Washing",
+        "5 Bitte for a horse saddle",
+        "2 Bitte for bread"
+      ],
+      "debts": null,
+      "wagers": [
+        "at Cribbidge a Bitte",
+        "Won off Mr. Mordines at Cribbidge, and or 14:42"
+      ]
+    },
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Croyed by a Nigrow, Suppose Joe (enslaved person reporting information)",
+      "Jemmy. Will not look this Night and to Night (enslaved person's duty or potential resistance)",
+      "The: Supporized me, about What Mr. Anderson had after him (enslaved person relaying information)"
+    ],
+    "sex_and_sexuality": [
+      "The: say, my Bubas appear properly (buboes often indicate venereal disease)",
+      "gave me a Memorial fully to take one every other Night (mercurial pills were a common treatment for syphilis)",
+      "In y. Love, & Right Come here, to See y. remainder of y. Trees gathered (suggestive of sexual encounters with enslaved women, 'Love' and 'Right' likely being their names)"
+    ],
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 4,
+    "entry_id": "Diary_11871644.pdf_63"
+  }
+]

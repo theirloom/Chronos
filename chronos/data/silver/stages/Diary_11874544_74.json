@@ -1,0 +1,83 @@
+[
+  {
+    "transcription_verbatim": "1771\nWent to Mr. Primer: went from a bate of\nWater to Mr. Jones, & Roger, & then got\nsome good in Seeds, & stuff'd others &c.\nWent to Mr. Foskester, Junr. & Coft Cloth\nGet a pint in garden Howse to Dorrish, made\nsuch a Noise at Night, I Coft 2s.\nfor all I Could say to him, About Midnight was obliged\nto get up and turn him out of Johns Howse, me took him in\nWednesday 3d. I went to\nMidleth Sex, monday 7th.\nEmploy'd about Mr. Leech's &c.\n+ Messing was Justification much in before: In Mr. Morning's &c.\nThursday 4th. Employ'd on\nMidleth Sex, driving Just in mint.\n+ Mr. huttle said he did not\ntell her bookes from Conwardshy.\nBetter say I did drink it\ndrink it at Night in Mr. Glovers in Johns\nhe lost all the 2 Hills out of 9/6 one Pound, Twelve & Sixpence, Paid him\nyesterday by Mr. Cox, the Jefferson, the Mr. Morning's &c.\n220",
+    "transcription_normalized": "1771\nWent to Mr. Primer: went from a boat of water to Mr. Jones, and Roger, and then got some good in seeds, and stuffed others, etc.\nWent to Mr. Foskester, Junior, and bought cloth. Got a pint in the garden house for Dorrish. Made such a noise at night, I paid 2 shillings despite all I could say to him. About midnight was obliged to get up and turn him out of John's house; I took him in.\nWednesday 3rd. I went to Middleth [place name].\nMonday 7th. Employed about Mr. Leech's, etc.\nMessing was much in justification before, in Mr. Morning's, etc.\nThursday 4th. Employed on Middleth [place name], driving just in [unclear context].\nMr. Huttle said he did not tell her books from Conwardshy.\nBetter say I did drink it at night in Mr. Glover's in John's. He lost all the two [unclear items/amounts] from 9 shillings 6 pence. One pound, twelve shillings and sixpence was paid to him yesterday by Mr. Cox, Mr. Jefferson, Mr. Morning's, etc.",
+    "people": [
+      {
+        "name": "Mr. Primer",
+        "type": "white_associate"
+      },
+      {
+        "name": "Mr. Jones",
+        "type": "white_associate"
+      },
+      {
+        "name": "Roger",
+        "type": "white_associate"
+      },
+      {
+        "name": "Mr. Foskester, Junr.",
+        "type": "white_associate"
+      },
+      {
+        "name": "Dorrish",
+        "type": "white_associate"
+      },
+      {
+        "name": "John",
+        "type": "white_associate"
+      },
+      {
+        "name": "Mr. Leech",
+        "type": "white_associate"
+      },
+      {
+        "name": "Messing",
+        "type": "white_associate"
+      },
+      {
+        "name": "Mr. Huttle",
+        "type": "white_associate"
+      },
+      {
+        "name": "Mr. Glover",
+        "type": "white_associate"
+      },
+      {
+        "name": "Mr. Cox",
+        "type": "white_associate"
+      },
+      {
+        "name": "Mr. Jefferson",
+        "type": "white_associate"
+      },
+      {
+        "name": "Mr. Morning",
+        "type": "white_associate"
+      }
+    ],
+    "geography": [
+      "garden Howse",
+      "Johns Howse",
+      "Midleth Sex",
+      "Conwardshy",
+      "Mr. Morning's"
+    ],
+    "economy": [
+      "Coft Cloth",
+      "I Coft 2s.",
+      "he lost all the 2 Hills out of 9/6",
+      "one Pound, Twelve & Sixpence, Paid him yesterday by Mr. Cox"
+    ],
+    "weather": null,
+    "punishment": [
+      "turn him out of Johns Howse"
+    ],
+    "slavery": null,
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11874544.pdf_74"
+  }
+]

@@ -1,0 +1,86 @@
+[
+  {
+    "transcription_verbatim": "Plant between St your hedges, 2 in a hole, & 12 holes in a Row\n(3 feet apart.\nFetchd bit. Com Shebe [?] Syer: back under Shed, in New garden. x gave D: 2 bits.\nFor Good a bit. x & Recd: for Asparagus to bite = 562 bits.\nRecd: a Letter from Mr: Robts: Graham, from Arch: Patrick Holt Holts\nSt Jones, by them who brought me 2 Momme Sopola Seeds.\na few Seeds of a Species of Cinchona, or Jesuit's Bark, which grows\nWild by ye Sea Side in St. Thomas; & a few of the Barked\nImperial Lemon Seed, from Mr: Robins. x gave the Boy, 2 bits.\n\nMr: Brown over at my House in the Evening.\n\nSaturday 10th: x Wrote to Mr: Robts: Graham by Mr: Holt, Sent\nhim Some Cuttings of the African Tea, & Lemon Tree.\n\nNegroes hoeing in old garden, dug over 2 Guinea grass Bed, &c.\ngave them the afternoon. & Plenty of Guinea grass to Sell.\n\nReturned Mr: Wilson Shimes of Land he Sent me: in Sept: last, & the\n[?] of Smith.\n\nRecd for Cochi: 5 dollars, a Flour Barrel full, Pretty Good.\n[?] from Cow hor got a full Calf.\n\n+ A young Cotton Tree, about 3 feet high, in Bed in largest boiling house, Good, in [?] Defenset.\nAnother young One about 6 feet high, upon the bank South of it: very [?]\ngood way towards Mr: Wilson.\n76",
+    "transcription_normalized": "Plant between [?] your hedges, 2 in a hole, and 12 holes in a row (3 feet apart).\nFetched a bit. Come Shebe [?] Syer: back under the Shed, in the New Garden. I gave D: 2 bits.\nFor Good, a bit. I also received for Asparagus, 562 bits.\nReceived a letter from Mr. Roberts Graham, from Arch: Patrick Holt, Holts St. Jones, by those who brought me 2 Momme Sopola Seeds.\nA few seeds of a species of Cinchona, or Jesuit's Bark, which grows wild by the seaside in St. Thomas; and a few of the Barked Imperial Lemon Seed, from Mr. Robins. I gave the boy, 2 bits.\n\nMr. Brown was over at my house in the evening.\n\nSaturday 10th: I wrote to Mr. Roberts Graham by Mr. Holt, sent him some cuttings of the African Tea, and Lemon Tree.\n\nEnslaved people hoeing in the old garden, dug over 2 Guinea grass beds, etc.\nGave them the afternoon. And plenty of Guinea grass to sell.\n\nReturned Mr. Wilson's Shimes of land he sent me in September last, and the [?] of Smith.\n\nReceived for Cochi: 5 dollars, a flour barrel full, pretty good.\n[?] from cow, who got a full calf.\n\nA young Cotton Tree, about 3 feet high, in a bed in the largest boiling house, good, in [?] Defenset.\nAnother young one about 6 feet high, upon the bank south of it: very [?] good way towards Mr. Wilson.",
+    "people": {
+      "enslaved_people": [
+        "Shebe Syer",
+        "D",
+        "Good",
+        "the Boy",
+        "Negroes"
+      ],
+      "white_overseers_owners": [
+        "Mr. Roberts Graham",
+        "Arch: Patrick Holt",
+        "Mr. Robins",
+        "Mr. Brown",
+        "Mr. Wilson"
+      ],
+      "family": [],
+      "unclear_role": [
+        "Smith"
+      ]
+    },
+    "geography": [
+      "New garden",
+      "Shed",
+      "Holts St. Jones",
+      "Sea Side in St. Thomas",
+      "old garden",
+      "largest boiling house",
+      "bank South"
+    ],
+    "economy": {
+      "transactions": [
+        "gave D: 2 bits",
+        "For Good a bit",
+        "Recd: for Asparagus to bite = 562 bits",
+        "gave the Boy, 2 bits",
+        "Sent him Some Cuttings of the African Tea, & Lemon Tree",
+        "Plenty of Guinea grass to Sell",
+        "Returned Mr: Wilson Shimes of Land",
+        "Recd for Cochi: 5 dollars"
+      ],
+      "goods_and_assets": [
+        "Asparagus",
+        "Momme Sopola Seeds",
+        "Cinchona",
+        "Jesuit's Bark",
+        "Barked Imperial Lemon Seed",
+        "African Tea (cuttings)",
+        "Lemon Tree (cuttings)",
+        "Guinea grass",
+        "Cochi",
+        "Flour Barrel",
+        "Land",
+        "Cow",
+        "Calf",
+        "Cotton Tree"
+      ],
+      "currency": [
+        "bits",
+        "dollars"
+      ],
+      "debts_wagers": []
+    },
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Shebe Syer (likely enslaved, given a task)",
+      "D (likely enslaved, given 2 bits)",
+      "Good (likely enslaved, given a bit)",
+      "the Boy (likely enslaved, given 2 bits)",
+      "Negroes hoeing in old garden (labor of enslaved people)",
+      "gave them the afternoon (granting time off to enslaved people)",
+      "Plenty of Guinea grass to Sell (enslaved people selling produce)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": [
+      "Jesuit's Bark (reference to a religious order in a plant name)"
+    ],
+    "chunk_id": 0,
+    "entry_id": "Diary_11872855.pdf_26"
+  }
+]

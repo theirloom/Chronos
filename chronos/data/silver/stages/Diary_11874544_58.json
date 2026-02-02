@@ -1,0 +1,62 @@
+[
+  {
+    "transcription_verbatim": "Monday 6th. b.M. & Look\nmuch of: Road to di: Vine.\nEmploy'd weeding of: Cotton Fine Vines, over Cabatte Bridge.\nb.M. Road to of: Boy, Sent it Emptions a Hille of: for\nfor a Drink of: Sopo\nto D.d. Hyres are now in of: Scott, Which Col: Willm. Regnand.\nare to be intended.\nTwo Coper Sent as Some Lime Grains, &c\n# of: I. coming brought ate to the Hyres, got 115. Toopins\nSome Adjist. housing down the Negroes of: Forato, Who State they?\nBillie, one of: John fields, gave him Toopins, &c and let him be gone\nMatt in my hall\nTuesday 7: Employ'd weeding on yesterday. b.M. & Road of: Long Coried out.\nFinished a good deal. b.M. Road to of: Boy to Canesife, got asufied: Sent 2 Hille.\n* gave Phil: Tomlinson Din? Yes: the following gordon\nFine Reading Vines. Road &c.\nCoper, Cabbage, Gristly, Primrose, London\nRalph. Richardson\nCabbage, Lettice, Lemon, Sweet\nRoger, Long, the Cabbage, from\nSweet Seaborn\n1774\ngave John Grimes a A. Brood Cotton Hanches, Sweet me, one of: this made by green",
+    "transcription_normalized": "Monday 6th. Before midday, I looked much on the road to the Vine.\nI was employed weeding cotton and fine vines, over Cabatte Bridge.\nBefore midday, I rode to [send] a boy. I sent him [with] empties to a hill for a drink of Sopo.\nDavid Hires are now in [the employ of] Scott, which Colonel William Regnand intends to oversee.\nTwo Coopers were sent, as were some lime grains, etc.\nI, coming, brought [something] to the Hires, and got 115 Toopins.\nSome adjusted housing was put down for the Negroes of Forato. Who state they [are/were]?\nBillie, one of John Field's [enslaved people], I gave him Toopins, etc., and let him be gone.\nMatt is in my hall.\nTuesday 7th. I was employed weeding yesterday. Before midday, I rode, and Long carried out [a task].\nI finished a good deal. Before midday, I rode to [send] a boy to Caneside. I got [something] as usual. I sent 2 [units/items].\nI gave Phil Tomlinson dinner. Yes, the following [people from the] garden:\nFine weeding vines, road, etc.\nCoper, Cabbage, Gristly, Primrose, London, Ralph Richardson, Cabbage, Lettice, Lemon, Sweet, Roger, Long, the Cabbage, from Sweet Seaborn.\n1774.\nI gave John Grimes a broad cotton handkerchief. Sweetme, one of these, was made by Green.",
+    "people": {
+      "enslaved_people": [
+        "Billie",
+        "Matt",
+        "Coper",
+        "Cabbage",
+        "Gristly",
+        "Primrose",
+        "London",
+        "Lettice",
+        "Lemon",
+        "Sweet",
+        "Roger",
+        "Long",
+        "Sweetme",
+        "Green"
+      ],
+      "white_overseers_owners": [
+        "Scott",
+        "Colonel William Regnand",
+        "Phil Tomlinson",
+        "Ralph Richardson",
+        "John Field",
+        "Forato",
+        "John Grimes"
+      ],
+      "family": null,
+      "ambiguous_other": [
+        "David Hires"
+      ]
+    },
+    "geography": [
+      "The Vine",
+      "Cabatte Bridge",
+      "Caneside",
+      "Thistlewood's hall"
+    ],
+    "economy": [
+      "received 115 Toopins",
+      "gave Toopins (to Billie)",
+      "gave John Grimes a broad cotton handkerchief"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Negroes of Forato",
+      "Billie, one of John Field's (enslaved people)",
+      "adjusted housing for Negroes",
+      "let Billie be gone (implying control)",
+      "list of names likely referring to enslaved laborers"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11874544.pdf_58"
+  }
+]

@@ -1,0 +1,57 @@
+[
+  {
+    "transcription_verbatim": "Friday 28th: October 1768. x Cumberland Dix: Higman D:\nFor Heard 3 bills. For Mustish to London 2 bills\nMr. Hortade sent me a fine Neelin and Some Shrimps:\nDoctor John Jones, Gorse, Mr. Hindon, Mr. Hugh Duncan, Mr. Batty\nMorris, Colonel John Cope, Mr. Jones, widdow and Mr. Jn: Gothlie\nDined with me.\nDinner. Roast Beef, green Geese, Cucumber. a Roast Turkey D.H.\na boiled rabbit, boiled roby, Shrimps. 2. Roast Teal.\na boiled Pudding. Hazel\nPunch, grog, Porter in French Brandy.\nThey Went away about 5 P.M. Batty, Mary\nx your m. Cope a groffling Wife.\nSaturday 29: x Cumberland D: finished the quint home.\n+ your m. Higman Today. London set out with Billy young Mary\nfor Richmond &c. &c.\nx set for green Peas out of the ground 5 bills 333.\nD: set in the Home 3 Cucumbers.\n190\nA.M. Rode to Caballa Bridge, where Mr. D: Graham and agreed\nto build up us with Stones.",
+    "transcription_normalized": "Friday, October 28th, 1768. [Mark] Cumberland, Dix, Doctor Higman. For Heard, 3 bills. For Mustish to London, 2 bills. Mr. Hortade sent me a fine Neeling and some shrimps. Doctor John Jones, Gorse, Mr. Hindon, Mr. Hugh Duncan, Mr. Batty Morris, Colonel John Cope, Mr. Jones, a widow, and Mr. John Gothlie dined with me. Dinner: Roast beef, green geese, cucumber, a roast turkey (D.H.), a boiled rabbit, boiled roby, shrimps, 2 roast teal, a boiled pudding, hazel. Punch, grog, porter in French brandy. They went away about 5 post meridiem. Batty, Mary. [Mark] Your Mistress Cope, a grovelling wife. Saturday, 29th: [Mark] Cumberland, D: finished the quint home. [Mark] Your Mistress Higman today. London set out with Billy, young Mary, for Richmond, et cetera, et cetera. [Mark] Set for green peas out of the ground, 5 bills 333. D: set in the home 3 cucumbers. Ante meridiem, rode to Caballa Bridge, where Mr. D: Graham and I agreed to build up [something for] us with stones.",
+    "people": {
+      "enslaved_people": [
+        "Heard",
+        "Mustish",
+        "London",
+        "Billy",
+        "young Mary"
+      ],
+      "white_overseers_owners": [
+        "Cumberland",
+        "Dix",
+        "Higman",
+        "Mr. Hortade",
+        "Doctor John Jones",
+        "Gorse",
+        "Mr. Hindon",
+        "Mr. Hugh Duncan",
+        "Mr. Batty Morris",
+        "Colonel John Cope",
+        "Mr. Jones",
+        "Mr. John Gothlie",
+        "Batty",
+        "Mary",
+        "Mr. D: Graham"
+      ],
+      "family": []
+    },
+    "geography": [
+      "London",
+      "Richmond",
+      "Caballa Bridge",
+      "Home"
+    ],
+    "economy": [
+      "For Heard 3 bills",
+      "For Mustish to London 2 bills",
+      "5 bills 333 (for green peas)",
+      "agreed to build up us with Stones"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Transaction involving Heard (3 bills)",
+      "Transaction/movement of Mustish to London (2 bills)",
+      "London set out with Billy young Mary for Richmond (implying movement of enslaved people/servants)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_17390945.pdf_63"
+  }
+]

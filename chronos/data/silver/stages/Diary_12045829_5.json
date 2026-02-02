@@ -1,0 +1,61 @@
+[
+  {
+    "transcription_verbatim": "Thursday 22: January 1784. x. High. Je. Mr. P. D:\nWent over and Breakfasted at Mr. Wilsons, and Did also\nJoe Williams, Sorrell & Jack Copes.\n\n+ About 3. P.M. (Coffee Brought Harbours Mary) from out\nof Lucrea Goel. for Whom I paid \u00a3.2.10.1\u00bd had\na note also gave Coffee & bit to bear his expences.\nRecd: a Note from Mr. Edwin Lewis.\nHandcuffd Mary & Heard her in the Cellar.\n\nA.M. (Started my English Peas, in New Garden. they\nare alive, but have been kept in too hot a place, or\nSeveral of them were in Coffee, in White, in Snow almost\nand Some in Houssons. their Shoots were like Thistle Seed.\n\nSaw the Comet again in the Evening: Starts 55\u00b0 S. D. alt: 24\u00b0\nVariation allowed.\n\nFriday 23: x. High. Do. x Mr. P. D:\nWent Mr. Wilson a High. by Riding Stone, I saw Aunt Hulley.\n15",
+    "transcription_normalized": "Thursday 22: January 1784. [Code: x. High. Je. Mr. P. D:]\nWent over and breakfasted at Mr. Wilson's, and did also\nJoe Williams, Sorrell, and Jack Copes.\n\nAbout 3 P.M. (Coffee brought Harbours Mary) from out\nof Lucrea Gaol. For whom I paid \u00a32 10s 1\u00bdd. Had\na note, also gave Coffee and a bit to bear his expenses.\nReceived a note from Mr. Edwin Lewis.\nHandcuffed Mary and housed her in the cellar.\n\nA.M. Started my English peas in New Garden. They\nare alive, but have been kept in too hot a place, or\nseveral of them were in Coffee, in White, in Snow almost,\nand some in Houssons. Their shoots were like thistle seed.\n\nSaw the comet again in the evening: Starts 55\u00b0 S. D. altitude: 24\u00b0\nVariation allowed.\n\nFriday 23: [Code: x. High. Do. x Mr. P. D:]\nWent with Mr. Wilson a High. by Riding Stone, I saw Aunt Hulley.",
+    "people": {
+      "enslaved": [
+        "Joe Williams",
+        "Sorrell",
+        "Jack Copes",
+        "Harbours Mary",
+        "Mary",
+        "Coffee",
+        "White",
+        "Snow",
+        "Houssons"
+      ],
+      "white_overseers_owners": [
+        "Mr. Wilson",
+        "Mr. Edwin Lewis"
+      ],
+      "family": [
+        "Aunt Hulley"
+      ]
+    },
+    "geography": [
+      "Mr. Wilsons",
+      "Lucrea Goel (Gaol)",
+      "New Garden",
+      "Cellar",
+      "Riding Stone"
+    ],
+    "economy": [
+      "Paid \u00a32.10.1\u00bd for Harbours Mary",
+      "Gave Coffee & bit to bear his expences"
+    ],
+    "weather": [
+      "x. High. Je. Mr. P. D:",
+      "Saw the Comet again in the Evening: Starts 55\u00b0 S. D. alt: 24\u00b0 Variation allowed.",
+      "x. High. Do. x Mr. P. D:"
+    ],
+    "punishment": [
+      "Handcuffd Mary",
+      "Heard her in the Cellar"
+    ],
+    "slavery": [
+      "Joe Williams, Sorrell & Jack Copes mentioned as enslaved individuals",
+      "Coffee Brought Harbours Mary from out of Lucrea Goel",
+      "Paid \u00a3.2.10.1\u00bd for Harbours Mary",
+      "Gave Coffee & bit to bear his expences (Coffee is an enslaved person)",
+      "Handcuffd Mary & Heard her in the Cellar",
+      "Peas kept in Coffee, in White, in Snow almost and Some in Houssons (referring to enslaved people's quarters/care)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": [
+      "I saw Aunt Hulley"
+    ],
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_12045829.pdf_5"
+  }
+]

@@ -1,0 +1,65 @@
+[
+  {
+    "transcription_verbatim": "Doris, to Schenck Rittle Misen, to ditto Roger, to Cynthia,\nHerod's, to Finch. Youes, to Prince's \u2013 Isaacoo's, to Hope.\nHogats, to Ellis & Tharpers \u2013 Old Sybolls, to Congo Tom \u2013 Justhelbo, to Plago Ginny.\nHyde & Magrine has with Philibbah in Justhel ground,\nat Night gave ye Negroes all 2 Shade each\nFriday 17th. Apollo, a Negro Boy, from Salt River Come for di: Price\nChose, let him have it\nYor both of dury had out upon Di: Price\nLondon Watching ye Fire as before\nEmploy'd houghing ye Capok Tree Piece as before\nat Night Cum Philis:\nat Night, Shot 3 Whistling Ducks in J. great Pond, by ye\nRight off a Creblight Torch gave Whiles one of them\nSaturday 18th: In ye Morning Shot a Small Snipes, or rather Sea Rocks,\nin J. Great Pond\nat: 9 o'Clock A.M. Mr. Coper & Mr. Anderson Come in a hitteine\nRode to where ye Negroes at Work in ye Capok Tree Piece, and I Went\nwith them, they Did not Stay above an hour in all, viz: to\nMr. Coper a Whistle, to give amongst his Negroes.",
+    "transcription_normalized": "Doris, to Schenck Rittle Misen, to ditto Roger, to Cynthia,\nHerod's, to Finch. Youes, to Prince's \u2013 Isaacoo's, to Hope.\nHogats, to Ellis & Tharpers \u2013 Old Sybolls, to Congo Tom \u2013 Justhelbo, to Plago Ginny.\nHyde & Magrine has with Philibbah in Justhel ground,\nat Night gave the Negroes all 2 Shade each.\nFriday 17th. Apollo, a Negro Boy, from Salt River came for the price\nchosen, let him have it.\nYour both of duty had out upon the price.\nLondon watching the fire as before.\nEmployed hoeing the Capok Tree Piece as before.\nAt night came Philis.\nAt night, shot 3 Whistling Ducks in J.'s great Pond, by the\nlight of a Creblight Torch, gave Whiles one of them.\nSaturday 18th: In the morning shot a small Snipe, or rather Sea Rocks,\nin J.'s Great Pond.\nAt 9 o'clock A.M. Mr. Coper and Mr. Anderson came in a chaise.\nRode to where the Negroes were at work in the Capok Tree Piece, and I went\nwith them; they did not stay above an hour in all, namely: [gave] to\nMr. Coper a whistle, to give amongst his Negroes.",
+    "people": {
+      "enslaved_people": [
+        "Doris",
+        "Schenck Rittle Misen",
+        "Roger",
+        "Cynthia",
+        "Herod",
+        "Finch",
+        "Youes",
+        "Prince",
+        "Isaacoo",
+        "Hope",
+        "Hogats",
+        "Ellis",
+        "Tharpers",
+        "Old Sybolls",
+        "Congo Tom",
+        "Justhelbo",
+        "Plago Ginny",
+        "Philibbah",
+        "Apollo",
+        "London",
+        "Philis"
+      ],
+      "white_overseers_owners": [
+        "Mr. Coper",
+        "Mr. Anderson",
+        "Thistlewood (implied 'I')",
+        "Whiles"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Justhel ground",
+      "Salt River",
+      "Capok Tree Piece",
+      "J. great Pond"
+    ],
+    "economy": [
+      "gave ye Negroes all 2 Shade each (distribution/payment)",
+      "Apollo, a Negro Boy, from Salt River Come for di: Price Chose, let him have it (purchase of an enslaved person)",
+      "Yor both of dury had out upon Di: Price (related to transaction/price)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "List of enslaved people and their assignments/pairings (Doris, Schenck Rittle Misen, etc.)",
+      "Distribution of '2 Shade each' to Negroes",
+      "Purchase of 'Apollo, a Negro Boy'",
+      "Enslaved person 'London Watching ye Fire'",
+      "Enslaved people 'Employ'd houghing ye Capok Tree Piece'",
+      "Observation of 'ye Negroes at Work in ye Capok Tree Piece'",
+      "Mr. Coper given 'a Whistle, to give amongst his Negroes' (tool for managing enslaved labor)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11871650.pdf_38"
+  }
+]

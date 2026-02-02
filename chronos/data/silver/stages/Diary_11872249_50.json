@@ -1,0 +1,77 @@
+[
+  {
+    "transcription_verbatim": "Ithnic and gong as beffose. + I. London as usual.\n+ M. Mercy, The Mason, Died with me.\n1787\nWrote to D. Widdowburn (Y. Neptune, and I. Doyfing, &c.\nThursday 26th. Employed Utling as usual: gave the Men as beffose.\nJohnic & gong finished Buding the upper House & Sott. paid.\nLondon as usual. + gave 2: Min\u00dfer a New You.\n+ pooing bhood a Cition of Sander to Wash, Which I had sooved,\na few days ago made for the Jiggers, but some warm water to it\nand as ye: fermentation is over, took it of to day, and got\nTwelve Jons of low wines from it.\n++ Y.M. Com Phib: Sup: Int: in 912 Jons, Mag: Jons:\nFor Hired a Utter to Sander trouble some this Evening.\nFriday 27th. Utling as usual, gave the Men Whilops, & as beffose.\nJohnic and gong Buding the Siminto Tree, and home Cataboth.\nFree Quier, gave them some Whilops.\n+ Hosannas Child died, at Paradiso.\nLondon as beffore.\n+ Utling from to day, got 6 Jons: gave Job and Thomas the Sott for\nye: Kom between them. Both yt: bring house Sott, and fall be\u00dfide.\n1211 Jons: got up in all this year, quite about 5680 Jott: be\u00dfide what used so\n148",
+    "transcription_normalized": "Ithnic and Gong as before. + I. London as usual.\n+ Mr. Mercy, The Mason, died with me.\n1787\nWrote to D. Widdowburn (Y. Neptune, and I. Doyfing, etc.\nThursday 26th. Employed Utling as usual: gave the men as before.\nJohnic & Gong finished budding the upper house & Sott. Paid.\nLondon as usual. + Gave two Minster a New Year.\n+ Pouring blood, a portion of sander to wash, which I had saved,\na few days ago made for the jiggers, but some warm water to it\nand as the fermentation is over, took it off today, and got\nTwelve gallons of low wines from it.\n++ Y.M. Com Phib: Sup: Int: in 912 gallons, Mag: gallons:\nFor hired a Utter to Sander, troublesome this evening.\nFriday 27th. Utling as usual, gave the men whiplashes, & as before.\nJohnic and Gong budding the Siminto Tree, and home Cataboth.\nFree Quier, gave them some whiplashes.\n+ Hosanna's child died, at Paradiso.\nLondon as before.\n+ Utling from today, got 6 gallons: gave Job and Thomas the Sott for\nthe rum between them. Both that bring house Sott, and fall beside.\n1211 gallons: got up in all this year, quite about 5680 gallons: beside what used so\n148",
+    "people": {
+      "enslaved_people": [
+        "Ithnic",
+        "Gong",
+        "London",
+        "Utling",
+        "Johnic",
+        "Job",
+        "Thomas",
+        "Hosanna",
+        "Hosanna's child",
+        "the Men",
+        "Free Quier"
+      ],
+      "white_overseers_owners": [
+        "M. Mercy",
+        "D. Widdowburn",
+        "Y. Neptune",
+        "I. Doyfing"
+      ],
+      "family": [],
+      "other_free_people": [
+        "Minster",
+        "Utter",
+        "Sander"
+      ]
+    },
+    "geography": [
+      "Paradiso",
+      "upper House",
+      "home Cataboth",
+      "Siminto Tree"
+    ],
+    "economy": {
+      "transactions": [
+        "Sott. paid.",
+        "gave 2: Minster a New Year",
+        "Hired a Utter",
+        "gave Job and Thomas the Sott for the rum"
+      ],
+      "goods_and_prices": [],
+      "debts": [],
+      "wagers": [],
+      "production_quantities": [
+        "Twelve gallons of low wines",
+        "912 gallons",
+        "6 gallons",
+        "1211 gallons",
+        "5680 gallons"
+      ]
+    },
+    "weather": null,
+    "punishment": [
+      "gave the Men Whilops",
+      "gave them some Whilops"
+    ],
+    "slavery": [
+      "Employment of enslaved people (Utling, Johnic, Gong, Job, Thomas) for tasks like 'budding' and general labor.",
+      "Regular rations/allowances given to enslaved men ('gave the Men as beffose').",
+      "The term 'Sott' appears to refer to a payment or ration for enslaved labor, including for rum.",
+      "Production of 'low wines' (first distillation of rum), likely by enslaved labor.",
+      "Death of an enslaved child ('Hosanna's Child died').",
+      "Physical punishment ('Whilops') inflicted on enslaved men and a group referred to as 'Free Quier', indicating their subjugated status despite the 'free' designation."
+    ],
+    "sex_and_sexuality": [
+      "I. London as usual (implied regular sexual encounters with an enslaved woman named London)"
+    ],
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11872249.pdf_50"
+  }
+]

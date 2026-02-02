@@ -1,0 +1,43 @@
+[
+  {
+    "transcription_verbatim": "Seohee her. Widder. Heo Grabe. Ton. Ihr Gende. Altilles\n4. 22.\n6\n2:11. 13.0\n02.\n86.\n76\n162\n80\n82 Remains.\n2. 28. 3; 4; 7:\n81.\n65.\n146.\nSubtere & wit\nInt to and. Mochronn 3.\nWit: 15.\n65\nIrie is a Or, uns 3 Verent\nPretty a Rort sh\n2\n2\nwrb\n2\nalb\n2\n6.\nPerbez\nin\n15h\n150\n81.",
+    "transcription_normalized": "Seohee her. Widow. He grabbed. Ton. Her gender. Altilles.\n4. 22.\n6\n2:11. 13.0\n02.\n86.\n76\n162\n80\n82 Remains.\n2. 28. 3; 4; 7:\n81.\n65.\n146.\nSubterfuge and wit.\nInterest to and. Mochronn 3.\nWitness: 15.\n65\nIrie is a, or, once three went.\nPretty a short.\n2\n2\nwrb\n2\nalb\n2\n6.\nPerhaps\nin\n15 hours\n150\n81.",
+    "people": [
+      {
+        "name": "Seohee",
+        "role": "Unspecified individual, possibly enslaved woman"
+      },
+      {
+        "name": "Widow",
+        "role": "Descriptive term for a woman"
+      },
+      {
+        "name": "Mochronn",
+        "role": "Unspecified individual"
+      },
+      {
+        "name": "Irie",
+        "role": "Unspecified individual, possibly enslaved person"
+      }
+    ],
+    "geography": null,
+    "economy": [
+      "Interest to and. Mochronn 3."
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Potential references to enslaved individuals (Seohee, Irie)",
+      "\"82 Remains\" could refer to the mortality of enslaved people."
+    ],
+    "sex_and_sexuality": [
+      "\"Her gender\"",
+      "\"He grabbed\" (often implies sexual interaction or violence in Thistlewood's diaries)",
+      "Mentions of women (Seohee, Widow, Irie) often relate to sexual encounters in this context."
+    ],
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_10187105.pdf_27"
+  }
+]

@@ -1,0 +1,99 @@
+[
+  {
+    "transcription_verbatim": "Bond, ond Throwing\nWette to Mr. Cope, Gr. Patrick May, lathing Employ.\nIn the Moming Selwind 2 Tinen Sugar to the Inoving Jaches\nCaptr. Nathanael Haulkners Boat, Molds,\nf\n161634\nE C 24 to for. 7 Ab Me\n1.12.2.0.112\n2.12.3.0.113\n25.1.0.225.\nRut: Signid\nJohn Sett.\n+ gave Moll a New Will.\nst Night Com Ph: Sor: Est, in yellow Room, May: denir\nThursday 10: about 25 Catter in y: Field. 2 Catter as usual.\nDovie, &c as usual. Justhings Spoll to Night.\nRun oft a Cistern; and St 2 Cisterns.\n# K.M. Itst on Wigaton in the Nior Stype, by Steltidge\non the North Side, with Small Set, Lincoln holded him\nout: Long & Fict 2 Inches & one Smith, girth 16 Inches.\ngave him Chibbah. To Mr. Robert & Mr. W. Eddin at Doralsly Inn\n* Wette to Mr. Anthony Morris, Gr: Justhing, and Sent in our Cose,\n2. Bundh: Rum.\n1793. 5. 113\n6. 111\n}\ngall. t. 224.\n(D: Holyn)\n340.1\n340.2\nRut: Signid Nath. Morris.\nRut: Bode by Gr: Conor 5 Wonder Wood hoops, & 2 empty Bundh:\nRut: a Itst from Mr. Cope, this Evening, by Patrick May, hind at A-30\nGr. on: as on: as on: as on:\n12",
+    "transcription_normalized": "Bond, and Throwing.\nWrote to Mr. Cope, Greeted Patrick May, regarding his lathing employment.\nIn the Morning, sold two hogsheads of Sugar to the loading [or 'moving'] Jacks [or 'Jaches'] on Captain Nathanael Haulkner's Boat, Molds.\nAccount entries/measurements: 161634 E C 24 to for. 7 Ab Me 1.12.2.0.112, 2.12.3.0.113, 25.1.0.225.\nReceived: Signed John Sett.\nAnd gave Moll a new will.\nLast Night, Company Philip Sorrell, etc., in the yellow Room. May: dined.\nThursday 10: about 25 cattle in the field. 2 cattle as usual.\nDovie, etc. as usual. Justhings [?] Spoil [?] tonight.\nRan off a Cistern; and set 2 Cisterns.\nK.M. [?] Tested on Wigaton in the North Stripe, by Steltidge on the North Side, with Small Set. Lincoln held him out: Length & Feet 2 Inches & one Smith, girth 16 Inches. Gave him Chibbah. To Mr. Robert & Mr. W. Eddin at Doralsly Inn.\nWrote to Mr. Anthony Morris, Greeted Justhing, and Sent in our Case, 2 Puncheons Rum. 1793. 5. 113, 6. 111. Total gallons 224. (D: Holyn) 340.1, 340.2.\nReceived: Signed Nath. Morris.\nReceived: Bought by Greeted Conor 5 Winder Wood hoops, & 2 empty Puncheons.\nReceived: a letter from Mr. Cope, this Evening, by Patrick May, hired at A-30.\nGreeted [?] on: as on: as on: as on: 12.",
+    "people": [
+      {
+        "name": "Mr. Cope",
+        "role": "business contact"
+      },
+      {
+        "name": "Patrick May",
+        "role": "hired laborer/messenger"
+      },
+      {
+        "name": "Captain Nathanael Haulkner",
+        "role": "boat owner/captain"
+      },
+      {
+        "name": "John Sett",
+        "role": "signatory"
+      },
+      {
+        "name": "Moll",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Philip Sorrell",
+        "role": "guest/company"
+      },
+      {
+        "name": "Dovie",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Justhings",
+        "role": "person mentioned, possibly a business contact"
+      },
+      {
+        "name": "Steltidge",
+        "role": "person involved in animal measurement"
+      },
+      {
+        "name": "Lincoln",
+        "role": "person involved in animal measurement"
+      },
+      {
+        "name": "Mr. Robert Eddin",
+        "role": "business/social contact"
+      },
+      {
+        "name": "Mr. W. Eddin",
+        "role": "business/social contact"
+      },
+      {
+        "name": "Mr. Anthony Morris",
+        "role": "business contact"
+      },
+      {
+        "name": "Nath. Morris",
+        "role": "signatory"
+      },
+      {
+        "name": "Conor",
+        "role": "buyer"
+      }
+    ],
+    "geography": [
+      "Molds (likely a location near the boat)",
+      "yellow Room (specific room)",
+      "the Field (on the estate)",
+      "Wigaton (location or animal's name)",
+      "North Stripe (specific area)",
+      "North Side (specific area)",
+      "Doralsly Inn (establishment)"
+    ],
+    "economy": [
+      "Bond (financial instrument or agreement)",
+      "lathing Employ (employment/wage for Patrick May)",
+      "Sold 2 hogsheads Sugar",
+      "Account entries/measurements (161634 E C 24 to for. 7 Ab Me 1.12.2.0.112, 2.12.3.0.113, 25.1.0.225.)",
+      "2 Puncheons Rum (total 224 gallons)",
+      "Bought 5 Winder Wood hoops",
+      "Bought 2 empty Puncheons",
+      "Patrick May hired at A-30 (wage/rate)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Moll (enslaved person, given a 'new will' - potentially a significant instruction, personal item, or legal document related to her status, which is unusual for enslaved people)",
+      "Dovie (enslaved person, mentioned as part of daily routine)",
+      "Jaches/Jacks (potentially enslaved laborers involved in loading sugar)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11995937.pdf_18"
+  }
+]

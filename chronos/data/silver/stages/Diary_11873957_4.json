@@ -1,0 +1,98 @@
+[
+  {
+    "transcription_verbatim": "Berthie & bit, wtis gave Habe. If he de Groming, Mr. Bell Celluden\nRu: for a P. of Tea & a Whittingh, Juch, 6 bitte = 30 bitte.\nX Rode to Savanna la Ma. othert.d Mr. 2.d. I. Iefsons, in Mr. Lee\nGafield. In Mr. Entobor, Mr. Ephraim Dunn, in Mr. Stanj: to Mr. Blake my\n-self. finished about 1. P.M. Chifley, bitte, Mr. Howell agt.st me.\nOrtoton & Ortoton agt.st Howell, Mr. new Sums Juncas, &c.\nThe Court up Common. The Court up till to - Exorton.\nI dinid at Mr. Haywards, in the Evening, to de home.\nWednesday 11th. X Sick, & D.d. by Ingram, D: finished totting down di: bufor.\nHad my Juasco - Fingers, & Fanger, dug in old garden.\nX B.M. Con. Frombe/mea & Pige, Stree, under Shed, in Hus garden. tizard di: 2 bitte.\nFor Shaved a bitte: & Returned Mr. Washington Toliverol on shilling.\nTo Abbe for a Capon, 4 bitte.\nMr. Hill returned adventur off a Jesuit, sent him Habenan Latt.\nX Planted in a Bed in Hus garden, Nine Double Haberse root.\nAnd in another Bed, 2 Glass of Byle kernel, & Oats & Giddle/meus.\nKurdoch Ind. Then Sea Kole. Humble Plant, Sue Plant, Balm off giliad.\nMarjoram = 3 Youngs, & flat Seed, & Seed from long Pod.\nX The Earthquake about 9 o'Clock this Evening, Shook my House door, &c.\n\n12",
+    "transcription_normalized": "Berthie and bit, which gave Habe. If he did grooming, Mr. Bell Celluden.\nReceived for a pound of tea and a Whittingham jug, 6 bits = 30 bits.\nRode to Savanna-la-Mar. Attended Mr. Second's lessons, in Mr. Lee's\nGaffield. In Mr. Entobor, Mr. Ephraim Dunn, in Mr. Stanj: to Mr. Blake myself.\nFinished about 1 P.M. Chifley, bit, Mr. Howell against me.\nOrtoton and Ortoton against Howell, Mr. new Sums Juncas, etc.\nThe Court up Common. The Court up till to - Exorton.\nI dined at Mr. Hayward's, in the evening, to go home.\nWednesday 11th. Sick, and dressed by Ingram. D: finished totting down the books for.\nHad my Juasco - Fingers, and Fanger, dug in old garden.\nB.M. Con. Frombe/mea and Pige, Stree, under Shed, in Hus garden. Tizard the 2 bits.\nFor Shaved a bit: and returned Mr. Washington Toliver one shilling.\nTo Abbe for a capon, 4 bits.\nMr. Hill returned adventure of a Jesuit, sent him Habenan Latt.\nPlanted in a bed in Hus garden, nine double Haberse roots.\nAnd in another bed, 2 glass of Byle kernel, and oats and Giddle/meus.\nKurdoch Ind. Then Sea Kale. Humble Plant, Sue Plant, Balm of Gilead.\nMarjoram = 3 youngs, and flat seed, and seed from long pod.\nThe earthquake about 9 o'clock this evening, shook my house door, etc.",
+    "people": {
+      "enslaved_people": [
+        "Berthie",
+        "Habe",
+        "Ingram",
+        "Juasco",
+        "Fingers",
+        "Fanger",
+        "Hus",
+        "Tizard",
+        "Abbe"
+      ],
+      "white_overseers_owners": [
+        "Mr. Bell",
+        "Mr. Second",
+        "Mr. Lee",
+        "Mr. Entobor",
+        "Mr. Ephraim Dunn",
+        "Mr. Stanj",
+        "Mr. Blake",
+        "Chifley",
+        "Mr. Howell",
+        "Ortoton",
+        "Mr. Juncas",
+        "Mr. Hayward",
+        "Mr. Washington Toliver",
+        "Mr. Hill"
+      ],
+      "family": null,
+      "other": [
+        "Jesuit"
+      ]
+    },
+    "geography": [
+      "Savanna la Ma (Savanna-la-Mar)",
+      "Gafield (Gaffield)",
+      "old garden",
+      "Hus garden",
+      "Shed"
+    ],
+    "economy": {
+      "transactions": [
+        "Received for a P. of Tea & a Whittingh, Juch",
+        "Returned Mr. Washington Toliverol on shilling",
+        "To Abbe for a Capon"
+      ],
+      "prices": [
+        "6 bitte = 30 bitte (for tea and jug)",
+        "2 bitte (Tizard)",
+        "on shilling (returned)",
+        "4 bitte (for a Capon)"
+      ],
+      "debts": null,
+      "wagers": [
+        "Chifley, bitte",
+        "Mr. Howell agt.st me",
+        "Ortoton & Ortoton agt.st Howell"
+      ],
+      "goods": [
+        "P. of Tea",
+        "Whittingh, Juch (Whittingham Jug)",
+        "Capon",
+        "Haberse root",
+        "Byle kernel",
+        "Oats",
+        "Giddle/meus",
+        "Sea Kole (Sea Kale)",
+        "Humble Plant",
+        "Sue Plant",
+        "Balm off giliad (Balm of Gilead)",
+        "Marjoram"
+      ]
+    },
+    "weather": [
+      "The Earthquake about 9 o'Clock this Evening, Shook my House door, &c."
+    ],
+    "punishment": null,
+    "slavery": [
+      "Berthie & bit, wtis gave Habe. If he de Groming (Habe performing grooming task)",
+      "D.d. by Ingram (Ingram providing personal service)",
+      "Had my Juasco - Fingers, & Fanger, dug in old garden (Juasco, Fingers, Fanger performing agricultural labor)",
+      "in Hus garden (implies an enslaved person named Hus has a garden)",
+      "tizard di: 2 bitte (Tizard involved in a financial transaction)",
+      "To Abbe for a Capon, 4 bitte (Abbe providing goods for sale)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": [
+      "Mr. Hill returned adventur off a Jesuit, sent him Habenan Latt (mention of a Jesuit)"
+    ],
+    "chunk_id": 0,
+    "entry_id": "Diary_11873957.pdf_4"
+  }
+]

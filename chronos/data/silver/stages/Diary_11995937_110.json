@@ -1,0 +1,81 @@
+[
+  {
+    "transcription_verbatim": "Friday 30th: December 1763. In ye: Morning D: Robinson Went home, Cutting Cyper Wood as before. Had 26 foot, and home = 50. Stender and Humphrey as yesterday. + Wrote to mr: Cope & T: Prince: and rec: 2 Letters to Buy Stontons, &c for the Estates &c. + Mr: Hayward Come and Din'd with me, He returnd Brownes history of Jamaica, Allingflects Tracts & Reynard the Fox. I hat from Newmans Chemistry. Find Negroes as yesterday. D.M. Mr: Hayward, Come but home Sick. * Tom Fwrish, md very ill. + Saturday 31: Cutting Cyper-Wood or before. Stender, Humphrey, Driver Johnie, and 12 other Negroes fetching out Staves and heading, from the Marsh, bringing 329. in the Canoe, and Throwing of these in the Pasture, 2000 heading, Come 2400 Staves. *Hondre, Humphreys, Tower, Johnie, and 12 other Negroes in the Old mor, and Throwing there in the Pasture, 2000 Trading, Cond 2400 Haves. + Recd. m:. Tomlinson Flonders, Just, equally 43 days this Week and 217 days in all. + Worth to m:. Tomlinson. + Eight of m:. Hayward's Negroes have equally 43 days this Week, and 583\u00bd days in all. + Worth to m:. Hayward: (Richmond Godfry, Bristol Register. + In gl. Lening (on Magerme, Supr: Flour, Pork: Tom. + gave 8. 2 Hitts. Ifanna Come home from Wardie: also Zumina Achilles & Larsing, as they Can't find a Cotton Free Will so far a Come. + Gave our Field Negroes a Jarr of Rum amongst them the 2 Drivers and Flonders 2 Bottles each, and Humphrey One.",
+    "transcription_normalized": "Friday, December 30th, 1763. In the morning, Doctor Robinson went home. [We were] cutting Cyper Wood as before. [We] had 26 feet, and home = 50. Stender and Humphrey [worked] as yesterday. Wrote to Mr. Cope and T. Prince, and received 2 letters to buy Stontons, etc., for the estates, etc. Mr. Hayward came and dined with me. He returned Browne's History of Jamaica, Allingflect's Tracts, and Reynard the Fox. I had [a book] from Newman's Chemistry. [We] found Negroes [working] as yesterday. D.M. Mr. Hayward came but went home sick. Tom Fwrish, made very ill. Saturday, 31st. Cutting Cyper-Wood as before. Stender, Humphrey, Driver Johnie, and 12 other Negroes fetching out staves and heading from the Marsh, bringing 329 [items] in the canoe, and throwing these in the pasture. 2000 heading came, 2400 staves. Hondre, Humphreys, Tower, Johnie, and 12 other Negroes in the Old Moor, and throwing there in the pasture. 2000 [items of] heading, 2400 [items of] staves. Received Mr. Tomlinson's Flonders, just, equally 43 days this week and 217 days in all. Wrote to Mr. Tomlinson. Eight of Mr. Hayward's Negroes have equally 43 days this week, and 583 and a half days in all. Wrote to Mr. Hayward. (Richmond Godfry, Bristol Register.) In general, lending on [?] Superfine Flour, Pork: Tom. Gave 8. 2 Hitts. Ifanna came home from Wardie; also Zumina, Achilles, and Larsing, as they can't find a Cotton Free Will so far to come. Gave our Field Negroes a jar of rum amongst them, the 2 Drivers and Flonders 2 bottles each, and Humphrey one.",
+    "people": {
+      "enslaved_people": [
+        "Stender",
+        "Humphrey",
+        "Tom Fwrish",
+        "Driver Johnie",
+        "Hondre",
+        "Tower",
+        "Flonders",
+        "Ifanna",
+        "Zumina",
+        "Achilles",
+        "Larsing",
+        "Cotton Free Will (potential person)",
+        "our Field Negroes",
+        "the 2 Drivers",
+        "12 other Negroes",
+        "Eight of Mr. Hayward's Negroes"
+      ],
+      "white_overseers_owners": [
+        "D. Robinson",
+        "Mr. Cope",
+        "T. Prince",
+        "Mr. Hayward",
+        "Mr. Tomlinson"
+      ],
+      "family": [],
+      "ambiguous": [
+        "Tom (with Pork)"
+      ]
+    },
+    "geography": [
+      "Jamaica",
+      "Marsh",
+      "Pasture",
+      "Old mor (Old Moor/Marsh)",
+      "Wardie",
+      "Bristol"
+    ],
+    "economy": [
+      "Cutting Cyper Wood (labor/resource extraction)",
+      "Buy Stontons (transaction)",
+      "Staves (goods/materials)",
+      "heading (goods/materials)",
+      "2000 heading",
+      "2400 Staves",
+      "Flour (goods)",
+      "Pork (goods)",
+      "Lending (on goods)",
+      "Rum (good, given as reward)",
+      "8. 2 Hitts (monetary amount or count)",
+      "43 days (labor accounting for Flonders)",
+      "217 days (labor accounting for Flonders)",
+      "43 days (labor accounting for Hayward's Negroes)",
+      "583\u00bd days (labor accounting for Hayward's Negroes)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Enslaved labor (cutting Cyper Wood)",
+      "Enslaved labor (fetching staves and heading)",
+      "Enslaved labor (in Old mor)",
+      "Health of enslaved person (Tom Fwrish, very ill)",
+      "Labor accounting for enslaved people (Tomlinson's Flonders, Hayward's Negroes)",
+      "Role of 'Driver' among enslaved people",
+      "Movement of enslaved people (Ifanna, Zumina, Achilles, Larsing returning from Wardie)",
+      "Search for 'Cotton Free Will' (possibly a specific type of laborer or free person)",
+      "Distribution of rum as a reward/incentive to enslaved people",
+      "Richmond Godfry, Bristol Register (possible origin/registry note for enslaved people)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11995937.pdf_110"
+  }
+]

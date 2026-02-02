@@ -1,0 +1,72 @@
+[
+  {
+    "transcription_verbatim": "V Mr Turner & 3 hands. V Mr Saunders & 3 hands.\nD.M. Indebted to the honble: Grymes, and Sent to\nHenry, Lincoln, Tolson, & Jimmy, at Turn-out finies in\nto Providence Estate for Sugars.\nAlso Sent Mr: Gryme, a Still & Some Freetown\nGroon bills.\n\nFriday 31st: X Attending the Masonry, Screwing & Carrying Since pft.\nV Mr Turner & 3 hands. V Mr Saunders & 3 hands.\na Stray Mare, & Colt in my Pasture this Morning.\n+\nproves to be Mr: Cope Fronker.\nAbout 2 O.M. Recd: a letter from the honble: John Gryme,\n(Wherein he Acknowledges to have recd: Agreement for the\nSugar, and 304 \u214c off Macowda Sugar, for Which Paid\n3 \u00a3. Hundred.\n9.0.0.\n\n100",
+    "transcription_normalized": "Visited Mr. Turner and three hands. Visited Mr. Saunders and three hands.\nDebit/Debtor. Indebted to the Honorable Grymes, and sent Henry, Lincoln, Tolson, and Jimmy to Turn-out finishes in Providence Estate for sugars.\nAlso sent Mr. Gryme a still and some Freetown 'Groon' bills.\n\nFriday 31st: Attending the masonry, screwing, and carrying since performed/perfect.\nVisited Mr. Turner and three hands. Visited Mr. Saunders and three hands.\nA stray mare and colt in my pasture this morning.\nIt proves to be Mr. Cope Fronker's.\nAbout 2 o'clock in the afternoon, received a letter from the Honorable John Gryme,\nwherein he acknowledges to have received agreement for the sugar, and 304 pounds of Macowda sugar, for which [I] paid 3 pounds per hundredweight.\n[Total cost:] 9 pounds, 0 shillings, 0 pence.\n[Quantity/Reference:] 100.",
+    "people": [
+      {
+        "name": "Mr Turner",
+        "role": "white overseer/owner"
+      },
+      {
+        "name": "Mr Saunders",
+        "role": "white overseer/owner"
+      },
+      {
+        "name": "Henry",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Lincoln",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Tolson",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Jimmy",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Honorable Grymes",
+        "role": "white owner/merchant"
+      },
+      {
+        "name": "Mr Cope Fronker",
+        "role": "white owner"
+      },
+      {
+        "name": "Honorable John Gryme",
+        "role": "white owner/merchant"
+      }
+    ],
+    "geography": [
+      "Turn-out finies",
+      "Providence Estate",
+      "Freetown",
+      "my Pasture"
+    ],
+    "economy": [
+      "Indebted to the honble: Grymes",
+      "Sent... for Sugars",
+      "Sent Mr: Gryme, a Still & Some Freetown Groon bills",
+      "Agreement for the Sugar",
+      "304 \u214c off Macowda Sugar",
+      "Paid 3 \u00a3. Hundred.",
+      "9.0.0.",
+      "100"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "3 hands (referring to enslaved laborers)",
+      "Henry, Lincoln, Tolson, & Jimmy (named enslaved people sent on a task)",
+      "Work on Providence Estate for Sugars (enslaved labor in sugar production)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_12030322.pdf_34"
+  }
+]

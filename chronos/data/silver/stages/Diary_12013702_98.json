@@ -1,0 +1,34 @@
+[
+  {
+    "transcription_verbatim": "1765.\nNovember Saturday 2d. M. Tomina. a Pair of Chosel Fell Ducks.\nSund: 3th. M. Tom. Sal. Pair of White Jelly Ducks.\nSat: 16th. M. Tom. a Pair of White Jelly Ducks.\nSund: 24th. M. Tom. a Pair of Cuba Teal.\n\nDecember. Sund: 12th. M. Tomba. a Wigeon.\nSund: 22d. M. Tom. a Whistling Duck.\nSund: 29th. M. Tom. a Pair of White Jelly Ducks.\n\n291",
+    "transcription_normalized": "1765.\nNovember Saturday 2nd. Met Tomina. A pair of Chosel Fell Ducks.\nSunday 3rd. Met Tom and Sal. A pair of White Jelly Ducks.\nSaturday 16th. Met Tom. A pair of White Jelly Ducks.\nSunday 24th. Met Tom. A pair of Cuba Teal.\n\nDecember. Sunday 12th. Met Tomba. A Wigeon.\nSunday 22nd. Met Tom. A Whistling Duck.\nSunday 29th. Met Tom. A pair of White Jelly Ducks.",
+    "people": [
+      {
+        "name": "Tomina",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Tom",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Sal",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Tomba",
+        "role": "enslaved person"
+      }
+    ],
+    "geography": null,
+    "economy": null,
+    "weather": null,
+    "punishment": null,
+    "slavery": "The entries indicate interactions with enslaved individuals (Tomina, Tom, Sal, Tomba) who provided game birds, suggesting their role in provisioning the household.",
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_12013702.pdf_98"
+  }
+]

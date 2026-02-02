@@ -1,0 +1,67 @@
+[
+  {
+    "transcription_verbatim": "Thursday 7: Cutting Thatch at\nas before, nu: Home & Conce\nloads.\n** Last Night Was With Magarine, Sup: Honke Floor, Made Nothing out.\nA.M. Com Yuck, Sup: For: home Broadnut, Face Come D: gave Yuck a little.\n* Communds and Corundes Continued. In y Evening Mr Cope Come home.\nFinished Willing the Pasture, and Weeding of Plum Tree Come Dille.\nRec: a Note from Mr Will: Post, return on Answer.\nFetched home Some Red Mongrove Mill Swamps, &c &c.\nSent Jackie to get a Bed Stuff in Sattel Twins Stonewalls With\nStontone Trash, For y White People: at Night he brought it home.\nSaturday 8: Gave y Negros To=day. (Mr Cope Went out & did Nife\nRec: a Letter from Mr B: Crookshanks, Sent on Answer.\nSamuel Matthews Went to Paradise, Staied all Night.\n# In y Evening Angled in y River, by y Old Boreadin, got 7 Snapper, One\nof them 11\u00bd Inches long. Mr Mediner and his People Went home.\nSunday 9: Benjomen and Dover have To=day. Little Lusher and Mr: Saponch\nhelped to look after y Cattle. # Angled in y River, got 10 Snapper, & Drummer.\nFor Stontone For D. Gibbes, & Lincoln & Vitts.\n* In y Evening Tom: Matthews Come home, and Thomas Fooks Come again, Dille.\nMonday 10: Rec: a Note from Mr Richard Hungerford, by Tuggy.\n#",
+    "transcription_normalized": "Thursday 7: Cutting thatch as before, new home and concealed loads.\nLast night was with Magarine, supped on Honke Floor, made nothing out.\nIn the morning, came Yuck, supped for home Broadnut. Face came D, gave Yuck a little.\nCommands and Corundes continued. In the evening, Mr. Cope came home.\nFinished tilling the pasture and weeding of Plum Tree. Came Dille.\nReceived a note from Mr. Will Post, returned an answer.\nFetched home some red mangrove mill swamps, etc.\nSent Jackie to get bed stuffing in Sattel Twins Stonewalls with Stontone trash for the white people. At night, he brought it home.\nSaturday 8: Gave the Negroes today. Mr. Cope went out and did knife.\nReceived a letter from Mr. B. Crookshanks, sent an answer.\nSamuel Matthews went to Paradise, stayed all night.\nIn the evening, angled in the river by the Old Boreadin, got 7 snapper, one of them 11\u00bd inches long. Mr. Mediner and his people went home.\nSunday 9: Benjomen and Dover have today. Little Lusher and Mr. Saponch helped to look after the cattle. Angled in the river, got 10 snapper and drummer.\nFor Stontone for D. Gibbes, and Lincoln & Vitts.\nIn the evening, Tom Matthews came home, and Thomas Fooks came again. Dille.\nMonday 10: Received a note from Mr. Richard Hungerford, by Tuggy.",
+    "people": {
+      "enslaved_people": [
+        "Magarine",
+        "Yuck",
+        "Face",
+        "Jackie",
+        "Benjomen",
+        "Dover",
+        "Little Lusher",
+        "Tuggy"
+      ],
+      "white_overseers_owners": [
+        "Mr Cope",
+        "Mr Will: Post",
+        "Mr B: Crookshanks",
+        "Samuel Matthews",
+        "Mr Mediner",
+        "Mr: Saponch",
+        "D. Gibbes",
+        "Lincoln",
+        "Vitts",
+        "Tom: Matthews",
+        "Thomas Fooks",
+        "Mr Richard Hungerford"
+      ],
+      "family": []
+    },
+    "geography": [
+      "Honke Floor",
+      "Broadnut",
+      "Plum Tree",
+      "Red Mongrove Mill Swamps",
+      "Sattel Twins Stonewalls",
+      "Stontone",
+      "Paradise",
+      "the River",
+      "Old Boreadin"
+    ],
+    "economy": [
+      "Made Nothing out (implies lack of success in a venture or transaction)",
+      "Gave y Negros To=day (implies an allowance or day off, with economic implications for labor management)",
+      "got 7 Snapper, One of them 11\u00bd Inches long (fishing for food/sale)",
+      "got 10 Snapper, & Drummer (fishing for food/sale)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Cutting Thatch (labor of enslaved people)",
+      "Sent Jackie to get a Bed Stuff... For y White People (labor of enslaved people for the benefit of white people)",
+      "Gave y Negros To=day (management of enslaved labor, possibly a day off or allowance)",
+      "Mr Mediner and his People Went home (refers to Mediner's enslaved people)",
+      "Benjomen and Dover have To=day (management of enslaved labor, possibly a day off or allowance)",
+      "Little Lusher and Mr: Saponch helped to look after y Cattle (labor of enslaved people)"
+    ],
+    "sex_and_sexuality": [
+      "Last Night Was With Magarine, Sup: Honke Floor, Made Nothing out (implies a sexual encounter or attempt with an enslaved woman, Magarine, that was unsuccessful or unsatisfying)"
+    ],
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11874014.pdf_2"
+  }
+]

@@ -1,0 +1,73 @@
+[
+  {
+    "transcription_verbatim": "Wednesday ye 16th. Binding the Mildwood Tree Due:\nEate London & Plate for Mr.\nSent Jochie & Josb. to Moreland, with 2 dozen Hilber of old Rum\nDue to the Corporation, Billions.\nCook: new Come, 2000 of Tiles again & of Tiles again & one\n(Chas: Reading, present\nbend with one: at the brooking of Canbury, setton\nat Ashmore\nfor 3 hamy Com: & 9 Nimber, Jupi: Let:\nW.M. Went to see Mr. Little & London Bell, granted that London\nBell, grown of full Celling, & grasp, & 4 London Trees, Due:\n+ that a Cost.\nWednesday ye. Binding Jude House Pond Due:\nfrom Caleb, by the full Price, with Coming home Due: Should best\nof Tiles again & one.\nCelling, home, over & all the Bridge.\nMr. W.M. sent Hungerford, one more Cope, where + 1/2 London on afual.\n2 Spades, a Cook, & 2 Chicken, Late to Mr. Cope in th. Season.\n+ for 3 Night Com: 2: 9 Nimber, Jupi: Lat: this / Com: on: Plate:\nThursday ye 17th. Binding the old Coming House Due: all that to him.\nW.M. Went to Mr. Boy, & that a Hilber, noting and London for Due,\nForest, davie, that ye alive in gibbeth, they gave\nhim, and grog, before he was twisted up.\n124",
+    "transcription_normalized": "Wednesday the 16th. Binding the Mildwood Tree is due. Ate London (a meal or dish) and plate for Mr. [unnamed]. Sent Jochie and Josb. to Moreland, with two dozen [units/bottles] of old rum. A debt is due to the Corporation, [amount/bills]. Cook: a new order, 2000 tiles again and one. Charles Reading was present. [Unclear action] at the brooking (breaking/clearing) of Canbury, [settled/set on]. At Ashmore. For 3 [hammy/hogshead] [common/commission] and 9 [number/timber], Jupiter [let/letter]. W.M. (likely Thistlewood) went to see Mr. Little and London Bell. It was granted that London Bell, having grown to full [size/selling capacity], and grasp, and 4 London Trees, are due. Plus that a cost. Wednesday [date unclear, but same day or next Wednesday]. Binding Jude House Pond is due. From Caleb, by the full price, with coming home due. Should best of tiles again and one. [Ceiling/Selling], home, over and all the bridge. Mr. W.M. sent Hungerford, one more [cope/coop], where plus 1/2 London on arrival. Two spades, a cook, and two chickens, delivered late to Mr. Cope in the season. Plus for 3 night [common/commission] 2: 9 [number/timber], Jupiter [latitude/late]: this / [common/commission] on: Plate. Thursday the 17th. Binding the old Coming House is due; all that to him. W.M. went to Mr. Boy, and that a [unit/hilber], noting and London for due. Forest, Davie, that he was alive in the gibbet; they gave him grog before he was twisted up.",
+    "people": {
+      "enslaved": [
+        "Jochie",
+        "Josb",
+        "Cook",
+        "Davie"
+      ],
+      "white_overseers_owners": [
+        "Mr.",
+        "Chas: Reading",
+        "W.M.",
+        "Mr. Little",
+        "London Bell",
+        "Caleb",
+        "Hungerford",
+        "Mr. Cope",
+        "Mr. Boy"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Moreland",
+      "Canbury",
+      "Ashmore",
+      "Jude House Pond",
+      "Forest"
+    ],
+    "economy": {
+      "transactions": [
+        "Sent Jochie & Josb. to Moreland, with 2 dozen Hilber of old Rum",
+        "Due to the Corporation, Billions.",
+        "new Come, 2000 of Tiles again & of Tiles again & one",
+        "for 3 hamy Com: & 9 Nimber, Jupi: Let:",
+        "granted that London Bell, grown of full Celling, & grasp, & 4 London Trees, Due:",
+        "that a Cost.",
+        "from Caleb, by the full Price, with Coming home Due: Should best of Tiles again & one.",
+        "Mr. W.M. sent Hungerford, one more Cope, where + 1/2 London on afual.",
+        "2 Spades, a Cook, & 2 Chicken, Late to Mr. Cope in th. Season.",
+        "for 3 Night Com: 2: 9 Nimber, Jupi: Lat: this / Com: on: Plate:",
+        "W.M. Went to Mr. Boy, & that a Hilber, noting and London for Due,"
+      ],
+      "prices_of_goods": null,
+      "debts": [
+        "Due to the Corporation, Billions.",
+        "Binding the Mildwood Tree Due:",
+        "Binding Jude House Pond Due:",
+        "Binding the old Coming House Due:"
+      ],
+      "wagers": null
+    },
+    "weather": null,
+    "punishment": [
+      "Forest, davie, that ye alive in gibbeth, they gave him, and grog, before he was twisted up."
+    ],
+    "slavery": {
+      "general_notes": [
+        "Sent Jochie & Josb. to Moreland, with 2 dozen Hilber of old Rum (task for enslaved people)",
+        "Forest, davie, that ye alive in gibbeth, they gave him, and grog, before he was twisted up. (execution of an enslaved person)"
+      ],
+      "slave_resistance": null,
+      "purchases": null
+    },
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11874544.pdf_42"
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "transcription_verbatim": "Turner finish'd the Walls of the Nursery, &\nput house, all to the Litter of the Partition Wall that is\nabove the Level of the Side Walls, Which Will be Done\nafter the Joists are up.\nThen We Paid out the Cook room, & Huthings, or Store house.\n\nFrench'd out a Cow Calf.\n\n14\n\nThursday 9th: January 1702.X. Negroes attending the Major,\ngetting out Wood for a Lime Kiln &c.\n\u2713 Mr. Turner and 3 hands at Work. he begon Cookroom & Scullery.\n\u2713 Will at Work, & Mr. Sanders from about 8 A.M.\n\nIn the forenoon rode to Mr. Asher's & Settled with him\nfor Mr. Hayward, Goods &c. Sold at Vendue & Paid me\n\u00a3 105.5.11. Which with the 110. recd. before = \u00a3 215.5.11\nTotal \u00a3 226.12. 6\u00bd Deduct 11:6:7\u00bd his Commission, 2\u00bd p Cent.\nequals \u00a3 215.5.11 on before Mentioned.\n\nRode to Mr. Bay, & Stayd a while; then Went home.\n\nRode over to Eggel, & Din'd with Mr. Honyon and Mr.\nGeorge William Howard, in the Evening Went home, very Unwell.\n\nFriday 10th: X Negroes attending the Major, getting Wood &c. as before.\n\u2713 Mr. Turner & 3 hands at Work. & Shifted broke the Milk bottle.\n\u2713 Mr. Sanders and 1 hand (Will) at Work.\n\n* I am very Unwell have the Fever &c. (God help &c.) &c.\n\n15",
+    "transcription_normalized": "Turner finished the walls of the nursery, and put the house, all except the litter of the partition wall that is above the level of the side walls, which will be done after the joists are up.\nThen we paid out the cook room, and hutchings, or storehouse.\n\nFrenched out a cow calf.\n\nThursday 9th: January 1702. Negroes attending the Major, getting out wood for a lime kiln etc.\nMr. Turner and 3 hands at work. He began the cookroom and scullery.\nWill at work, and Mr. Sanders from about 8 A.M.\n\nIn the forenoon rode to Mr. Asher's and settled with him for Mr. Hayward, goods etc. Sold at auction and paid me \u00a3105.5.11. Which with the \u00a3110 received before equals \u00a3215.5.11.\nTotal \u00a3226.12.6\u00bd. Deduct \u00a311.6.7\u00bd his commission, 2\u00bd percent.\nEquals \u00a3215.5.11 on before mentioned.\n\nRode to Mr. Bay, and stayed a while; then went home.\n\nRode over to Eggel, and dined with Mr. Honyon and Mr. George William Howard, in the evening went home, very unwell.\n\nFriday 10th: Negroes attending the Major, getting wood etc. as before.\nMr. Turner and 3 hands at work. And Shifted broke the milk bottle.\nMr. Sanders and 1 hand (Will) at work.\n\nI am very unwell, have the fever etc. (God help etc.)",
+    "people": [
+      "Turner",
+      "Major",
+      "Mr. Sanders",
+      "Mr. Asher",
+      "Mr. Hayward",
+      "Mr. Bay",
+      "Mr. Honyon",
+      "Mr. George William Howard",
+      "Will",
+      "Shifted",
+      "Negroes"
+    ],
+    "geography": [
+      "Nursery",
+      "Cook room",
+      "Huthings",
+      "Store house",
+      "Scullery",
+      "Eggel"
+    ],
+    "economy": [
+      "Paid out the Cook room, & Huthings, or Store house.",
+      "French'd out a Cow Calf.",
+      "Settled with him for Mr. Hayward, Goods &c. Sold at Vendue & Paid me \u00a3 105.5.11.",
+      "Which with the 110. recd. before = \u00a3 215.5.11 Total \u00a3 226.12. 6\u00bd Deduct 11:6:7\u00bd his Commission, 2\u00bd p Cent. equals \u00a3 215.5.11 on before Mentioned."
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Negroes attending the Major, getting out Wood for a Lime Kiln &c.",
+      "3 hands at Work.",
+      "Will at Work",
+      "Negroes attending the Major, getting Wood &c. as before.",
+      "Shifted broke the Milk bottle.",
+      "1 hand (Will) at Work."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": [
+      "(God help &c.)"
+    ],
+    "chunk_id": 7,
+    "entry_id": "Diary_12030322.pdf_5"
+  }
+]

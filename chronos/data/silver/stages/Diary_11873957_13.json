@@ -1,0 +1,84 @@
+[
+  {
+    "transcription_verbatim": "Sunday March 8th 1778). X To Mary for Provisions, 3 bitts.\nTo Johnson Shopping, 1/2/6, Cut laces, 2 bitts.\nTo Johnson for a Capon, 5 bitts? X For 150 Corn, 6 bitts.\nX Mr. M. Com 7: Motetto to Sophie, Sybil, Andr. Thid in New garden.\nViz: a Letter from Mr. Francis Scott of yesterdays Date.\nX Mr. Walton, Benfer of Albany, Estate, Dined with me.\nMonday 9th X Joe White, James: & Fanny Viss up by Collis.\nLincoln, Hilling. Cadie & Honny, Wathamin.\nX Employed falling, Chipping, & Logwood, Savard, Bild Shoe Free.\n+\nWrote to Mr. Dobson & Sent 4.16 of Ithage off gold that\nI promised to Spare him.\n\nWrote to Mr. James Robertson, & Sent him Proogens rational Carabin\nA Note. AND. VB. By Saml.\nX Mr. M. White Called, returned Yessy on of: Chaester, Dr. of Hanover.\nFor Wood, 2 bitts. X For 14 Eggs, 2 bitts. - 1/4 bitts.\n+\nFor 2 New Iron Ditts, 10 bitts. Gave one of them to Mary, the other to\nHil.\nYessy.\nMade up a bed in the home garden, Manured it & it will be with\nMore Gorlt, & Yessy dung, which dungd weed Blo with",
+    "transcription_normalized": "Sunday, March 8th, 1778. To Mary for provisions, 3 bitts.\nTo Johnson for shopping, 1 pound, 2 shillings, 6 pence. Cut laces, 2 bitts.\nTo Johnson for a capon, 5 bitts. For 150 [ears of] corn, 6 bitts.\nMr. M. Com [gave a] Motet to Sophie, Sybil, Andr. Thid in New Garden.\nNamely, a letter from Mr. Francis Scott of yesterday's date.\nMr. Walton, Benfer of Albany Estate, dined with me.\nMonday, 9th. Joe White, James, and Fanny were confined by Collis.\nLincoln, Hilling, Cadie, Honny, Wathamin.\nEmployed in falling, chipping, and [processing] logwood: Savard, Bild Shoe Free.\nWrote to Mr. Dobson and sent 4.16 ounces of gold that I promised to spare him.\nWrote to Mr. James Robertson, and sent him provisions, a rational carabine, a note. AND. VB. By Samuel.\nMr. M. White called. Returned Yessy on behalf of Chaester, Doctor of Hanover.\nFor wood, 2 bitts. For 14 eggs, 2 bitts, less 1/4 bitt.\nFor 2 new iron 'ditts' (items), 10 bitts. Gave one of them to Mary, the other to Hil.\nYessy.\nMade up a bed in the home garden, manured it, and it will be [fertilized] with more 'Gorlt' and Yessy's dung, which dunged ground will bloom with [it].",
+    "people": {
+      "enslaved": [
+        "Mary",
+        "Johnson",
+        "Sophie",
+        "Sybil",
+        "Andr. Thid",
+        "Joe White",
+        "James",
+        "Fanny Viss",
+        "Lincoln",
+        "Hilling",
+        "Cadie",
+        "Honny",
+        "Wathamin",
+        "Savard",
+        "Bild Shoe Free",
+        "Saml.",
+        "Yessy",
+        "Hil"
+      ],
+      "white_overseers_owners": [
+        "Mr. M. Com",
+        "Mr. Francis Scott",
+        "Mr. Walton",
+        "Benfer",
+        "Collis",
+        "Mr. Dobson",
+        "Mr. James Robertson",
+        "Mr. M. White",
+        "Chaester"
+      ],
+      "family": null
+    },
+    "geography": [
+      "New garden",
+      "Albany Estate",
+      "Hanover",
+      "home garden"
+    ],
+    "economy": {
+      "transactions": [
+        "Provisions: 3 bitts (paid to Mary)",
+        "Shopping: 1 pound, 2 shillings, 6 pence (paid to Johnson)",
+        "Cut laces: 2 bitts (paid to Johnson)",
+        "Capon: 5 bitts (paid to Johnson)",
+        "150 Corn: 6 bitts",
+        "Wood: 2 bitts",
+        "14 Eggs: 2 bitts (with a 1/4 bitt discount)",
+        "2 New Iron Ditts: 10 bitts (one given to Mary, one to Hil)"
+      ],
+      "debts_wagers": [
+        "Sent 4.16 ounces of gold to Mr. Dobson (promised payment/loan)"
+      ]
+    },
+    "weather": null,
+    "punishment": [
+      "Fanny Viss up by Collis (confined or punished by Collis)"
+    ],
+    "slavery": [
+      "Enslaved individuals (Mary, Johnson, Sophie, Sybil, Andr. Thid, Joe White, James, Fanny Viss, Lincoln, Hilling, Cadie, Honny, Wathamin, Savard, Bild Shoe Free, Saml., Yessy, Hil) are mentioned in various contexts, including labor, transactions, and disciplinary actions.",
+      "Johnson was involved in shopping and purchasing items for Thistlewood.",
+      "Sophie, Sybil, and Andr. Thid were present for a 'Motetto' in New Garden, possibly for instruction or performance.",
+      "Joe White, James, and Fanny Viss were 'up by Collis', indicating a form of confinement or punishment.",
+      "Lincoln, Hilling, Cadie, Honny, Wathamin are listed, likely as a group of enslaved laborers or for specific tasks.",
+      "Savard and Bild Shoe Free were employed in 'falling, chipping, & Logwood' (timber work).",
+      "Saml. was used for the delivery of letters and items.",
+      "Yessy was returned to Dr. Chaester of Hanover, indicating a transaction or transfer of an enslaved person.",
+      "Mary and Hil received new iron items from Thistlewood.",
+      "Yessy's dung was utilized for manuring the home garden, highlighting the use of enslaved labor and resources."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": [
+      "Mr. M. Com gave a 'Motetto' (a sacred musical composition) to Sophie, Sybil, and Andr. Thid in New Garden, suggesting a religious or musical instruction or performance."
+    ],
+    "chunk_id": 0,
+    "entry_id": "Diary_11873957.pdf_13"
+  }
+]

@@ -1,0 +1,66 @@
+[
+  {
+    "transcription_verbatim": "Sunday, November the 11th\nfor 12. 1791. & for 1795 Com. 7. Gilly.\nfor 12. Cobr, at bitts. Mr. Moffatt Sick of in inflamatory Fever.\nMr. Scott breakfasted with me, and Went away about 10. O'Clock: &\nhe is going to Dine at Strathmoor Dean, with Hob Forrest.\n\nMade Jimmy take away White Foot Dog, who was worthlessly\nSpoiled Lyon Dog. So Selly he would not Walk.\n\nLincoln Ake 3. P. of Fred. Mr. for them 9. bitts, gave Ake a\nbitts for her trouble. = 874 bitts. Then miss Dawson is gone a board Ship,\nfor England.\n\nMr. Wilson Come over & Set of ye Evening.\n\nMr. Cope, Miss Gilly & Miss Honah, Come over in ye Evening & Drank\nTea. & Went miss Cope & miss Honah, & Mr. Hatton, Partied Works.\n\nMonday 12th: Radin & Tompey Watchman. & Lincoln off his.\n\nPhabe at home in ye Garden. & 14 Hands at Egypt.\n\nLast Night herd of ye Cholic very bad, got better or no not. and much not\nWike to day. + b.M. J that a grey duck & a Shovel bill Duck.\n\nRecd for kidney beans 2 bitts. & I. Bill Duck 5. D: = 101 bitts.\nMr. Wilson & me rode to Egypt, & Din'd there, & in ye Evening rode home.\n182",
+    "transcription_normalized": "Sunday, November the 11th. [A note for] 12 [bitts?]. 1791. And for 1795, [a note concerning] Committee [or Common] 7, Gilly.\n[A note for] 12 [bitts?]. Cobr [a person or animal], at bitts [a wager or price]. Mr. Moffatt is sick with an inflammatory fever.\nMr. Scott breakfasted with me, and went away about 10 o'clock. He is going to dine at Strathmoor Dean with Hob Forrest.\n\nMade Jimmy take away White Foot Dog, who had worthlessly spoiled Lyon Dog. So Selly would not walk.\n\nLincoln Ake, 3 pounds of Fred [a product]. Mr. [Thistlewood] paid 9 bitts for them, and gave Ake a bitt for her trouble. Total = 874 bitts. Then Miss Dawson has gone aboard ship for England.\n\nMr. Wilson came over and stayed for the evening.\n\nMr. Cope, Miss Gilly, and Miss Honah came over in the evening and drank tea. Miss Cope, Miss Honah, and Mr. Hatton then parted ways.\n\nMonday 12th: Radin and Tompey were watchmen. And Lincoln was off his [duty/work].\n\nPhoebe was at home in the garden. And 14 hands [enslaved laborers] were at Egypt.\n\nLast night [I] suffered from the colic very badly, [but I'm not sure if I] got better or not. And [I'm] not very well today. [Plus, a note about] a grey duck and a shovel-bill duck.\n\nReceived for kidney beans 2 bitts. And one Bill Duck [sold for] 5 [bitts?]. Total = 101 bitts.\nMr. Wilson and I rode to Egypt, and dined there, and in the evening rode home.",
+    "people": {
+      "enslaved_people": [
+        "Jimmy",
+        "Selly",
+        "Lincoln",
+        "Ake",
+        "Radin",
+        "Tompey",
+        "Phoebe",
+        "Cobr"
+      ],
+      "white_overseers_owners": [
+        "Mr. Moffatt",
+        "Mr. Scott",
+        "Hob Forrest",
+        "Miss Dawson",
+        "Mr. Wilson",
+        "Mr. Cope",
+        "Miss Gilly",
+        "Miss Honah",
+        "Miss Cope",
+        "Mr. Hatton"
+      ],
+      "family": []
+    },
+    "geography": [
+      "Strathmoor Dean",
+      "England",
+      "Egypt"
+    ],
+    "economy": [
+      "for 12. 1791. & for 1795 Com. 7. Gilly (financial note/wager)",
+      "for 12. Cobr, at bitts (financial note/wager)",
+      "9 bitts (price for 'Fred')",
+      "a bitts for her trouble (payment to Ake)",
+      "874 bitts (total)",
+      "Recd for kidney beans 2 bitts (sale)",
+      "I. Bill Duck 5. D: (sale)",
+      "101 bitts (total)",
+      "kidney beans",
+      "grey duck",
+      "Shovel bill Duck",
+      "Bill Duck"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Made Jimmy take away White Foot Dog (task given to an enslaved person)",
+      "Selly he would not Walk (Selly, likely an enslaved person, refusing to walk or being unable to)",
+      "Lincoln Ake 3. P. of Fred. Mr. for them 9. bitts, gave Ake a bitts for her trouble (transaction involving enslaved people or their labor/produce)",
+      "Radin & Tompey Watchman (enslaved people performing duties)",
+      "Lincoln off his (enslaved person off duty)",
+      "Phabe at home in ye Garden (enslaved person working in the garden)",
+      "14 Hands at Egypt (direct reference to enslaved laborers)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11873957.pdf_60"
+  }
+]

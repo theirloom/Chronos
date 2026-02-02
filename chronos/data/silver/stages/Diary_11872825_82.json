@@ -1,0 +1,42 @@
+[
+  {
+    "transcription_verbatim": "1775.\nNegroe Labour at glen Hay Estate from Jany 29th to April 30:\n13 Weeks. 1003 & days = \u00a3 9A:0: 11/4\n\nNegroe Labour at the Retrieve Estate Commenced July 5: finished\nSepr: 16th: Earned. \u00a390:0:0\nbut test on abondance of time by Commence Sickness, &c.\nthey Were also at home part of the time.\n\nNegroe Labour performed for Mrs: Hundle & Jobson in October\nEarned. \u00a320:2:6\n\nBut ye extreme Wet Weather, has hurt them greatly.",
+    "transcription_normalized": "1775.\nNegro Labor at Glen Hay Estate from January 29th to April 30th:\n13 Weeks. 1003 and a quarter days = \u00a390:0:11\u00bc\n\nNegro Labor at the Retrieve Estate Commenced July 5th: finished\nSeptember 16th: Earned. \u00a390:0:0\nbut lost an abundance of time by commencing sickness, etc.\nThey were also at home part of the time.\n\nNegro Labor performed for Mrs. Hundle and Jobson in October\nEarned. \u00a320:2:6\n\nBut the extreme wet weather has hurt them greatly.",
+    "people": [
+      {
+        "name": "Negroe Labour",
+        "role": "enslaved people"
+      },
+      {
+        "name": "Mrs. Hundle & Jobson",
+        "role": "white employers"
+      }
+    ],
+    "geography": [
+      "glen Hay Estate",
+      "Retrieve Estate"
+    ],
+    "economy": [
+      "Earnings from Negroe Labour at Glen Hay Estate (Jan 29 - Apr 30, 13 weeks, 1003 & days): \u00a390:0:11\u00bc",
+      "Earnings from Negroe Labour at Retrieve Estate (July 5 - Sep 16): \u00a390:0:0",
+      "Earnings from Negroe Labour for Mrs. Hundle & Jobson (October): \u00a320:2:6",
+      "Loss of labor time due to sickness",
+      "Loss of labor time due to enslaved people being at home"
+    ],
+    "weather": [
+      "extreme Wet Weather"
+    ],
+    "punishment": null,
+    "slavery": [
+      "Economic value of enslaved labor ('Negroe Labour')",
+      "Deployment of enslaved labor to different estates and employers",
+      "Impact of sickness on enslaved labor productivity",
+      "Enslaved people being 'at home part of the time' (implying not working for hire)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11872825.pdf_82"
+  }
+]

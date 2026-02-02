@@ -1,0 +1,66 @@
+[
+  {
+    "transcription_verbatim": "March 24th 1789.\nCarry 4d. Pr. man Setting up Cuba.\nTo Mr. Josh. our hands. into 7/: Settle Susanna, and\nHow for a Montons Bill. for a Trial. I was with them.\n\n* I was better at Night. Josh. & Merry Bill.\n\nTuesday 25th. Wash. to our Comption and Sent him a Wastle.\nfor Lincoln. 17. 10.0\n4d. Pr. man Setting up Cuba.\n\nKing of Extra of liquor N. 17, and get 21 Small Jars of New Wines.\n\n* Folly Dose of Pills, Washd. Pretty Will.\n\nMany People gone by A. G. H. Hyslop, to Sovita Mon.\n\nSettle a Cash of Sugar aboard the Postmaster and G. Hear.\nX Ginger, Plate, Lusie, Jaru,\nE. C. N. C. 27.16. Fore.\n27.5.3.14.60\n4593 16. Hhd.\n433 Fore.\n45026\n433.\nMatts. Signed Bill in favor Marton.\n\n* Opened our Port. Arroll & Irvings. ? Josh. Frooke Sat me 3. Wither liquors.\nThe Kind. in 7/: Settle Susanna again. about 7/: Monton Bill.\n\nThe Ma. Cow Died. + My Last Writing.\n57\nS. Mr. Beatty. to our Hyslop, When to Wash, that 2\nalso Shot a Cuba Seal in 7/: good Land. that Josh. Frooke of: 2 Coats.",
+    "transcription_normalized": "March 24th, 1789.\nCarried 4 pence per man for setting up [work on] Cuba [field/plot].\nTo Mr. Josh. [and] our hands [enslaved laborers]. Into 7 shillings. Settle [account with] Susanna, and How for a Monton's Bill. For a trial. I was with them.\n\n* I was better at night. Josh. & Merry Bill.\n\nTuesday 25th. Wash. [went] to our Compton and sent him a Wastle [possibly a type of bread or a small gift].\nFor Lincoln. 17 pounds, 10 shillings, 0 pence.\n4 pence per man for setting up [work on] Cuba [field/plot].\n\nKing [received] extra liquor No. 17, and got 21 small jars of new wines.\n\n* Folly [received a] dose of pills. Washed Pretty Will.\n\nMany people gone by A. G. H. Hyslop, to Sovita Mon.\n\nSettled a cask of sugar aboard the Postmaster and G. Hear.\n[Items/people associated with the shipment]: Ginger, Plate, Lusie, Jaru.\nE. C. N. C. 27.16. Fore.\n27.5.3.14.60\n4593 16 Hogsheads.\n433 Fore.\n45026\n433.\nMatts. signed a bill in favor of Marton.\n\n* Opened our port. Arroll & Irvings. ? Josh. Frooke sent me 3 wither liquors [possibly a type of drink or medicine].\nThe kind. In 7 shillings. Settle Susanna again. About 7 shillings. Monton's Bill.\n\nThe mare cow died. + My last writing.\n57\nSent Mr. Beatty. to our Hyslop, when to Wash, that 2 also shot a Cuba Seal [possibly an animal or a marker] in 7 shillings [worth of] good land. That Josh. Frooke [has] 2 coats.",
+    "people": [
+      "Mr. Josh. (white associate/overseer)",
+      "Susanna (enslaved person)",
+      "How (enslaved person)",
+      "Josh. (likely the same Mr. Josh.)",
+      "Merry Bill (enslaved person)",
+      "Wash. (enslaved person)",
+      "Lincoln (white associate/recipient)",
+      "King (enslaved person)",
+      "Folly (enslaved person)",
+      "Pretty Will (enslaved person)",
+      "A. G. H. Hyslop (white associate/merchant)",
+      "Postmaster (white associate/ship captain)",
+      "G. Hear. (white associate/merchant)",
+      "Lusie (enslaved person)",
+      "Jaru (enslaved person)",
+      "Matts. (white associate)",
+      "Marton (white associate)",
+      "Arroll (white associate)",
+      "Irvings (white associate)",
+      "Josh. Frooke (white associate)",
+      "Mr. Beatty. (white associate)",
+      "Hyslop (likely the same A. G. H. Hyslop)"
+    ],
+    "geography": [
+      "Cuba (field/plot of land)",
+      "Compton (estate/location)",
+      "Sovita Mon. (destination/location)",
+      "Port (shipping location)"
+    ],
+    "economy": [
+      "4d. Pr. man Setting up Cuba (wage/cost for labor)",
+      "7/: Settle Susanna (financial settlement)",
+      "Montons Bill (debt/invoice)",
+      "17. 10.0 (monetary value, 17 pounds, 10 shillings)",
+      "Extra of liquor N. 17 (transaction/provision)",
+      "21 Small Jars of New Wines (transaction/provision)",
+      "Settle a Cash of Sugar aboard the Postmaster (commercial transaction)",
+      "X Ginger, Plate, Lusie, Jaru, E. C. N. C. 27.16. Fore. 27.5.3.14.60 4593 16. Hhd. 433 Fore. 45026 433. (detailed sugar shipment accounting, likely for 16 hogsheads of sugar)",
+      "Matts. Signed Bill in favor Marton (debt/credit transaction)",
+      "Josh. Frooke Sat me 3. Wither liquors (transaction/gift)",
+      "7/: Settle Susanna again (financial settlement)",
+      "Monton Bill (debt/invoice)",
+      "Shot a Cuba Seal in 7/: good Land (value of land or item on land)",
+      "Josh. Frooke of: 2 Coats (possession of valuable items)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "\"our hands\" refers to enslaved laborers performing work on Cuba field.",
+      "Susanna, How, Merry Bill, Wash., King, Folly, Pretty Will, Lusie, and Jaru are identified as enslaved people.",
+      "Financial settlements and provisions (liquor, pills, washing) are noted for enslaved individuals (Susanna, King, Folly, Pretty Will).",
+      "Lusie and Jaru are listed in the context of a sugar shipment, suggesting they might be part of the cargo or accounted for as property.",
+      "\"Many People gone by A. G. H. Hyslop, to Sovita Mon.\" could refer to the movement or sale of enslaved people."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11874544.pdf_19"
+  }
+]

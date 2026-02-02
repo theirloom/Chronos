@@ -1,0 +1,21 @@
+---
+title: "Analysis 7: KWIC"
+---
+```{r kwic-analysis-code}
+# --- Analysis 7: The Language of Power ---
+tryCatch({
+  library(quanteda)
+
+  toks <- tokens(thistlewood_corpus)
+  
+  cat("--- Keyword in Context: 'flogged' ---\n")
+  flogged_kwic <- kwic(toks, pattern = "flogged", window = 5)
+  print(head(flogged_kwic, 10))
+  
+  cat("\n--- Keyword in Context: 'whipped' ---\n")
+  whipped_kwic <- kwic(toks, pattern = "whipped", window = 5)
+  print(head(whipped_kwic, 10))
+  
+}, error = function(e) {cat("ERROR in KWIC Analysis:", e$message, "\n")})
+```
+

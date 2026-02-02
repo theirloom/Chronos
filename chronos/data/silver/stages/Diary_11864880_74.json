@@ -1,0 +1,82 @@
+[
+  {
+    "transcription_verbatim": "+ In the Evening, I Hat a O: Teal.\nSaturday 7th: I Comping & A.M. I Hat a\nA.M. m: Walker rode over gave him to Cucumber.\nX Planted Turnip seed Celery, Lettuce, Horage, Hat Marygold and Radish\nSeed in the Garden also oiled Yorking Jud.\nHat m: Harriett a fine young Goose against Christmas, So Soon\nthat She may git her in Order by then.\n\nFor Hood a bill and Punt, 2 bits.\n+ Had for all Teal, 3 bits. Cabbage 2. Cucumber 3 d: = 908 bits.\nLucoo Hat another Howel in June half Shoulder Mother Side.\n\n+ In the Evening m: Frogs Come to the Some of St: Patrick St:\nto begin to fence against me. Where I Hat of J. Dent and Husd\nthem. X gave m: Frogs Some Flowers.\n\n220\n\nSunday Decr 5th 1771. X Served my Negroes 20 bitts.\n+ In the Morning I Shat a Gt. Teal recd. for him 3 bitts\u2014911 bitts.\n+ In the Morning 2 billguse in my Blords such Wind Side. I Sat at\nThe table but got mittent a bont & Bottle round in the Way. Safty\nI could only See their heads. And a little bitt of their fleeces.\n\nMr. Yosher Sent me Some Medick. X filled a Queck duck.\n+ Mr. Scott rode over from the Hebrice, Dined and Stopd all\nDay with me. He Set my Hogor, but keep my fences too bad.\n+ Mr. Lincoln Shot a grey duck. I gave it to house Franke\nWho is over here today.\n\nMonday 9th: X Wommy looking after the goats.\nSomfel in the Ribbon Come. Solon Hill Come.\n\n14 hand, at Mapmare.\n+ In the Morning I Shat a Caba Teal, then 3 Do:\nSent John to School this Morning, he takes his dinner with him\nAnd is to Come home every Evening: being now big enough.\n221",
+    "transcription_normalized": "In the evening, I shot a teal. Saturday 7th: I was [camping/combing] in the morning. I had a [missing text]. In the morning, Mr. Walker rode over; I gave him some cucumber. Planted turnip seed, celery, lettuce, borage, marigold, and radish seed in the garden. Also oiled Yorking Jud. I gave Mistress Harriett a fine young goose for Christmas, so soon that she may get her in order by then. For Hood, a bill and punt, 2 bits. I had for all teal, 3 bits. Cabbage, 2 [bits]. Cucumber, 3 pence. Total = 908 bits. Lucoo had another 'Howel' in June, half shoulder, mother's side. In the evening, Mr. Frogs came to the vicinity of St. Patrick Street to begin to fence against me. Where I had [or 'bought'] from J. Dent and housed them [or 'hustled them']. I gave Mr. Frogs some flowers. Sunday, December 5th, 1771. Served my Negroes 20 bits. In the morning, I shot a great teal. Received for him 3 bits. Total 911 bits. In the morning, 2 wild geese in my [unclear, possibly 'grounds'] on such a windy side. I sat at the table but got intermittent [view/comfort] from a bottle around in the way. Safely, I could only see their heads and a little bit of their fleeces. Mr. Yosher sent me some medick [a plant]. I filled a 'Queck duck' [a type of duck]. Mr. Scott rode over from the Hebrice, dined and stayed all day with me. He set my 'Hogor' [possibly 'hogs' or 'hog-trap'], but kept my fences too bad. Mr. Lincoln shot a grey duck. I gave it to house Franke, who is over here today. Monday 9th: Wommy looking after the goats. Somfel in the Ribbon came. Solon Hill came. 14 hands, at Mapmare. In the morning, I shot a 'Caba Teal', then 3 more. Sent John to school this morning. He takes his dinner with him and is to come home every evening, being now big enough.",
+    "people": {
+      "enslaved_people": [
+        "Yorking Jud",
+        "Lucoo",
+        "my Negroes",
+        "house Franke",
+        "Wommy",
+        "John"
+      ],
+      "white_overseers_owners": [
+        "m: Walker",
+        "m: Harriett",
+        "Hood",
+        "m: Frogs",
+        "J. Dent",
+        "Mr. Yosher",
+        "Mr. Scott",
+        "Mr. Lincoln"
+      ],
+      "family": [],
+      "other_unclear_status": [
+        "Somfel in the Ribbon",
+        "Solon Hill"
+      ]
+    },
+    "geography": [
+      "the Garden",
+      "St: Patrick St:",
+      "the Hebrice",
+      "Mapmare"
+    ],
+    "economy": {
+      "transactions": [
+        "For Hood a bill and Punt, 2 bits.",
+        "Had for all Teal, 3 bits.",
+        "Cabbage 2.",
+        "Cucumber 3 d:",
+        "Served my Negroes 20 bitts.",
+        "recd. for him 3 bitts"
+      ],
+      "goods_or_services": [
+        "bill and Punt",
+        "Teal",
+        "Cabbage",
+        "Cucumber",
+        "Goose",
+        "Flowers",
+        "Medick",
+        "Queck duck",
+        "grey duck",
+        "Caba Teal"
+      ],
+      "debts_or_wagers": [],
+      "total_values": [
+        "908 bits",
+        "911 bitts"
+      ]
+    },
+    "weather": [
+      "such Wind Side"
+    ],
+    "punishment": [],
+    "slavery": [
+      "oiled Yorking Jud (ambiguous: could be medical treatment or preparatory for punishment)",
+      "Served my Negroes 20 bitts (provisioning of enslaved laborers)",
+      "I gave it to house Franke (Franke is an enslaved person, likely a domestic servant)",
+      "Wommy looking after the goats (Wommy is an enslaved person performing labor)",
+      "Sent John to School this Morning (John is an enslaved boy being educated)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": [
+      "Sunday Decr 5th 1771 (mention of the day, but no religious activity)"
+    ],
+    "chunk_id": 2,
+    "entry_id": "Diary_11864880.pdf_74"
+  }
+]

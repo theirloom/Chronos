@@ -1,0 +1,41 @@
+[
+  {
+    "transcription_verbatim": "[Blank page]\n\n28 June 1788\nMr. & Mrs. Smith & Miss\nSmith came to see us. Mr.\nSmith & I took a walk to\nMr. Watsons. Mr. Watson\nwas not at home. I drank\nTea at home. Mr. Smith\n& his family drank Tea\nwith us. I spent the\nEvening at home. Mr.\nSmith & his family spent\nthe Evening with us.\nMr. Smith & his family\nwent away about 10 oClock.\nI went to bed about 11\noClock.",
+    "transcription_normalized": "[Blank page]\n\n28 June 1788\nMr. and Mrs. Smith and Miss Smith came to see us. Mr. Smith and I took a walk to Mr. Watson's. Mr. Watson was not at home. I drank tea at home. Mr. Smith and his family drank tea with us. I spent the evening at home. Mr. Smith and his family spent the evening with us. Mr. Smith and his family went away about 10 o'clock. I went to bed about 11 o'clock.",
+    "people": [
+      {
+        "name": "Thomas Thistlewood",
+        "role": "white overseer/owner"
+      },
+      {
+        "name": "Mr. Smith",
+        "role": "white visitor"
+      },
+      {
+        "name": "Mrs. Smith",
+        "role": "white visitor"
+      },
+      {
+        "name": "Miss Smith",
+        "role": "white visitor"
+      },
+      {
+        "name": "Mr. Watson",
+        "role": "white neighbor/owner"
+      }
+    ],
+    "geography": [
+      "Thistlewood's home",
+      "Mr. Watson's home"
+    ],
+    "economy": null,
+    "weather": null,
+    "punishment": null,
+    "slavery": null,
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11872855.pdf_1"
+  }
+]

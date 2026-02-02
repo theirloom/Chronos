@@ -1,0 +1,152 @@
+[
+  {
+    "transcription_verbatim": "Monday, August 13th 1791. Continued. In the Morning rode to\nMr: Murrays and he Signed the agreement, then to\nMr: Sharpe Signed it also. Went home to Dinner.\nRecd: for Asparagus 3 bits Indian Hole & Ockchoc 3 Do: = 4/6 bits.\nRecd: for cotton, over heated, which, they Could not eat, 16 bits:\n* Had the Fever about 3 oClock this Morning & Was very unwell.\n\nSunday 14th. Mary Still lies up.\nNegroes employed as yesterday.\n\nEgypt Merrielles, Wine, Grinding Corn for Mr: Cope.\n* About 10 A.M. Jmicola Come home, having let Doctor get away\nfrom him yesterday. X gave Jmicola a good flogging.\nRecd: a Letter from Mr: Saml. Dillos, by George, Sent on business.\nRecd: a Letter from Mr. James Hornby, for Payment for John\nCatin, Post year: But I luckily Gave Uninformed thro' both\nSurrections, Mr: Letter Hornby, Recd: to whom I paid \u00a32.6\nWrote to James Hornby.\n\n* Still at times, a little feverish.\n127\n\nWednesday 15th X Merry Vien a y.\nNegroes Bending New Garden, the Bradford time, then a yestinting of some again.\nA.M. Rode to the Hay Called at Mr: Chamberil, Mr: John Chambery\nis returned from Town, his Father, Mother, & Sister Safe.\nWent home to Dinner. Visited Mr: Charles Yonge, a body bow for a Statute while\nMr: Hayward gave him.\nHeard Mr: Cope left Coggs this Morning for good, She is gone to\nMr: Jennings. Mr: Robt: Langdon, & Mr: John Langdon both of Coggs.\n\nFor Shured, a bit. find Limes, a bit.\n\nQue: for Asparagus, 2 bits, Indian Hole & Cohorn, 3 Di: = 401 bits.\n\nMr: Will: Slade sent me a Manuscript of Oration in Verse of\nGeneral Wolfe, Wrote by Matts: Lewis, Willy Lewis of Cornwall!\nAnother. - think it is very ingenious & Well Wrote.\nHe is Said to be very Clean.\n\n* Had the head bled, and not Well.\n\nThis Evening, a Boat belonging to Willy Niel, having been to Hobins\nPoint for thatcht, returning, Was overset by that Swell off Calibretta\nor Bile Point, and a White Man & 2 Negroes Drowned, 2 Negroes\nescaped by Swimming ashore.\n128",
+    "transcription_normalized": "Monday, August 13th, 1791. Continued. In the morning, rode to Mr. Murray's and he signed the agreement, then to Mr. Sharpe, signed it also. Went home to dinner. Received for asparagus 3 bits, Indian Hole & Ockchoc 3 ditto, totaling 4 shillings 6 pence. Received for cotton, overheated, which they could not eat, 16 bits. Had the fever about 3 o'clock this morning and was very unwell.\n\nSunday 14th. Mary still lies up. Negroes employed as yesterday.\n\nEgypt, Merrielles, Wine, grinding corn for Mr. Cope. About 10 A.M. Jmicola came home, having let Doctor get away from him yesterday. I gave Jmicola a good flogging. Received a letter from Mr. Samuel Dillos, by George, sent on business. Received a letter from Mr. James Hornby, for payment for John Catin, past year. But I luckily gave [him] uninformed through both insurrections, Mr. Hornby's letter, received, to whom I paid \u00a32.6. Wrote to James Hornby.\n\nStill at times, a little feverish.\n\nWednesday 15th. [Unclear personal note]. Negroes bending New Garden, the Bradford time, then a [unclear word] of some again. A.M. Rode to The Hay. Called at Mr. Chamberil's. Mr. John Chambery is returned from town, his father, mother, and sister safe. Went home to dinner. Visited Mr. Charles Yonge, a body bow for a statute while Mr. Hayward gave him. Heard Mr. Cope left Coggs this morning for good. She is gone to Mr. Jennings. Mr. Robert Langdon and Mr. John Langdon both of Coggs.\n\nFor Shured, a bit. Find Limes, a bit.\n\nQuery: for asparagus, 2 bits, Indian Hole & Cohorn, 3 ditto, totaling 4 shillings 1 pence (likely a transcription error for 4/1 bits).\n\nMr. William Slade sent me a manuscript of an Oration in Verse of General Wolfe, wrote by Matthew Lewis, Willy Lewis of Cornwall! Another. I think it is very ingenious and well written. He is said to be very clean.\n\nHad the head bled, and not well.\n\nThis evening, a boat belonging to Willy Niel, having been to Hobins Point for thatch, returning, was overset by that swell off Calibretta or Bile Point, and a white man and 2 Negroes drowned. 2 Negroes escaped by swimming ashore.",
+    "people": [
+      {
+        "name": "Mr. Murray",
+        "type": "white associate"
+      },
+      {
+        "name": "Mr. Sharpe",
+        "type": "white associate"
+      },
+      {
+        "name": "Mary",
+        "type": "enslaved person"
+      },
+      {
+        "name": "Jmicola",
+        "type": "enslaved person"
+      },
+      {
+        "name": "Doctor",
+        "type": "enslaved person"
+      },
+      {
+        "name": "Mr. Samuel Dillos",
+        "type": "white associate"
+      },
+      {
+        "name": "George",
+        "type": "enslaved person"
+      },
+      {
+        "name": "Mr. James Hornby",
+        "type": "white associate"
+      },
+      {
+        "name": "John Catin",
+        "type": "white associate"
+      },
+      {
+        "name": "Mr. Chamberil",
+        "type": "white associate"
+      },
+      {
+        "name": "Mr. John Chambery",
+        "type": "white associate"
+      },
+      {
+        "name": "Mr. Charles Yonge",
+        "type": "white associate"
+      },
+      {
+        "name": "Mr. Hayward",
+        "type": "white associate"
+      },
+      {
+        "name": "Mr. Cope",
+        "type": "white associate"
+      },
+      {
+        "name": "Mr. Jennings",
+        "type": "white associate"
+      },
+      {
+        "name": "Mr. Robert Langdon",
+        "type": "white associate"
+      },
+      {
+        "name": "Mr. John Langdon",
+        "type": "white associate"
+      },
+      {
+        "name": "Mr. William Slade",
+        "type": "white associate"
+      },
+      {
+        "name": "General Wolfe",
+        "type": "historical figure"
+      },
+      {
+        "name": "Matthew Lewis",
+        "type": "white author"
+      },
+      {
+        "name": "Willy Lewis",
+        "type": "white author"
+      },
+      {
+        "name": "Willy Niel",
+        "type": "white associate"
+      },
+      {
+        "name": "White Man",
+        "type": "victim"
+      },
+      {
+        "name": "Negroes",
+        "type": "enslaved people"
+      }
+    ],
+    "geography": [
+      "Indian Hole",
+      "Ockchoc",
+      "Egypt",
+      "Merrielles",
+      "Wine",
+      "New Garden",
+      "The Hay",
+      "Town",
+      "Coggs",
+      "Hobins Point",
+      "Calibretta",
+      "Bile Point",
+      "Cornwall"
+    ],
+    "economy": [
+      "Received for Asparagus: 3 bits",
+      "Received for Indian Hole & Ockchoc: 3 bits",
+      "Total received for Asparagus, Indian Hole & Ockchoc: 4 shillings 6 pence",
+      "Received for overheated cotton: 16 bits",
+      "Payment for John Catin: \u00a32.6",
+      "For Shured: 1 bit",
+      "For Limes: 1 bit",
+      "Query for Asparagus: 2 bits",
+      "Query for Indian Hole & Cohorn: 3 bits",
+      "Total query for Asparagus, Indian Hole & Cohorn: 4 shillings 1 pence (interpreted from '401 bits')"
+    ],
+    "weather": [
+      "Swell off Calibretta or Bile Point"
+    ],
+    "punishment": [
+      "Gave Jmicola a good flogging"
+    ],
+    "slavery": [
+      "Mary Still lies up.",
+      "Negroes employed as yesterday.",
+      "Negroes grinding corn for Mr. Cope.",
+      "Jmicola let Doctor (an enslaved person) get away.",
+      "Jmicola received a flogging for allowing escape.",
+      "Negroes bending New Garden, the Bradford time, then a yestinting of some again.",
+      "2 Negroes drowned in a boat accident.",
+      "2 Negroes escaped by swimming ashore from a boat accident."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11875008.pdf_43"
+  }
+]

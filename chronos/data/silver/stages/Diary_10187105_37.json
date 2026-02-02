@@ -1,0 +1,83 @@
+[
+  {
+    "transcription_verbatim": "Looking at a Man of War Bind, from of\nWorradier, ye Wreals of ye borse gun burst, about\na Span from ye Touch hole, on ye Some Side,\nbut y no hurt. This ye I. Pine out, and so for but die.\nSaturday 14th: Hough Bridge at: SSW. at times Long.\n\nP.M. fair W: Burning Calm\nMr. Nathaniel Burning, Calo, he Com'd from\nBlack River, & did work there, & ye Horte, &c. very\nmuch Complaind \u2013 on Mr. Bennetts at Howard.\nWorradier quite Stated, and his Hoops lately\nWorched. Supposed to be lost.\n\nThe Wind have Come in first Vellow Sobs,\nand Bidents quite 50, 60, 70, or 80 yards Broads\nand put by more Moderate.\n\nThe Top of ye Orange Stuck at ye. NW. Corner\nof Goust house, all of Twiggs but broke, and\nthe Work all of\n\nThese words bbt Brown, & Stested\n\nTo Mitator Will for Shaving & Bitte\n\nSunday 15th: Nothing Extraordinary\n\nMonday 16th: Billy gave me a horn Ink Stand, and hate\na French groom which I refused.\n\nOs little before Dinner Walking in ye D.B.\nMr. Norfill offers me if I would delight to be over her\nof puppet Estate (he would give me 60 Pound P. Ann:\nWalkingly (unsteady, with one of ye.\nwith one and you see Some Puppet & Hall of a Spectacle along with one.) Billy Smith\nabt: 2 P.M. I Cut out for Egypt, on ye. Hooke Billy Smith\nby Pitt River I suppose. got there abt: 4. D.\n\nWent into ye Field found 42 Pigeons at Work Clearing\nye ground at ye Hill of Frost: Juncos & Morris mending\nye garden fence.\n\n269\n219. Nothing took at Trees way.",
+    "transcription_normalized": "Looking at a Man-of-War's gun carriage, from Worradier, the breech of the brass gun burst, about a span from the touch-hole, on the same side, but yet no hurt. This, I. Pine pointed out, and so forth, but it failed.\nSaturday 14th: Hough Bridge at South-South-West at times, long.\n\nPost meridiem, fair wind, burning calm.\nMr. Nathaniel Burning, Cale, he came from Black River, and did work there, and the horse, etc., very much complained about Mr. Bennett's at Howard.\nWorradier quite staved, and its hoops lately wrought. Supposed to be lost.\n\nThe wind came in first in yellow squalls and gusts quite 50, 60, 70, or 80 yards broad, and then became more moderate.\n\nThe top of the orange tree at the North-West corner of the guest house, all of twigs, but broke, and the work all of [incomplete].\n\nThese words burnt brown, and tested.\n\nTo Mr. Taylor Will for shaving and a bit.\n\nSunday 15th: Nothing extraordinary.\n\nMonday 16th: Billy gave me a horn ink stand, and offered a French groom which I refused.\n\nA little before dinner, walking in the dining-room.\nMr. Norfill offers me if I would like to be overseer of Popes Estate (he would give me 60 Pounds per annum).\nWalking unsteadily (with one of the [unclear], with one and you see some puppet and a hall of a spectacle along with one). Billy Smith. About 2 P.M. I set out for Egypt, on the Hooke with Billy Smith by Pitt River, I suppose. Got there about 4 P.M.\n\nWent into the field, found 42 enslaved people at work clearing the ground at the Hill of Frost. Juno and Morris mending the garden fence.\n\n269, 219. Nothing took at Trees Way.",
+    "people": [
+      {
+        "name": "I. Pine",
+        "role": "white, observer"
+      },
+      {
+        "name": "Mr. Nathaniel Burning",
+        "role": "white, traveler/worker"
+      },
+      {
+        "name": "Mr. Bennett",
+        "role": "white, owner/overseer"
+      },
+      {
+        "name": "Mr. Taylor Will",
+        "role": "white, service provider"
+      },
+      {
+        "name": "Billy",
+        "role": "white, acquaintance"
+      },
+      {
+        "name": "French groom",
+        "role": "status uncertain, likely enslaved or indentured"
+      },
+      {
+        "name": "Mr. Norfill",
+        "role": "white, potential employer"
+      },
+      {
+        "name": "Billy Smith",
+        "role": "white, travel companion"
+      },
+      {
+        "name": "Juno",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Morris",
+        "role": "enslaved person"
+      }
+    ],
+    "geography": [
+      "Hough Bridge",
+      "Black River",
+      "Howard",
+      "NW. Corner of Goust house (North-West corner of guest house)",
+      "Popes Estate",
+      "Egypt",
+      "Hooke",
+      "Pitt River",
+      "Hill of Frost",
+      "Trees Way"
+    ],
+    "economy": [
+      "Offer of 60 Pounds per annum for overseer position",
+      "Payment/service to Mr. Taylor Will for shaving and a bit"
+    ],
+    "weather": [
+      "SSW. (wind direction)",
+      "fair W: (fair wind)",
+      "Burning Calm (hot and still)",
+      "Vellow Sobs (yellow squalls/gusts)",
+      "Bidents (gusts/currents)",
+      "Wind becoming more Moderate"
+    ],
+    "punishment": null,
+    "slavery": [
+      "42 enslaved people (referred to as 'Pigeons') at work clearing ground",
+      "Juno and Morris (enslaved people) mending garden fence",
+      "Offer of a 'French groom' (likely an enslaved or indentured person) which was refused"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_10187105.pdf_37"
+  }
+]

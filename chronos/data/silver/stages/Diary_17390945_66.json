@@ -1,0 +1,67 @@
+[
+  {
+    "transcription_verbatim": "Also Font House one\nAnd Mr. Smallett 2 Co. of Cuba Seal, by Jummy.\n198-\n\nMr. Says Nine tent me a fine Shaddock, tent for Some Prorte\nStent: Vinevat it at Work at Mr. Says, Work again.\n# for she homing lincoln Shot 2 Cuba Seal.\nTuesday 8th: # In the Morning lincoln Shot 5 White belly darke\n# Also: buy Sompel for 5 White bellyd ducks 12 bills = 599.\nContained and my Negroes at Mr. bridge, d:d Mr. W.M. Worthy\nW.M. Cobe to Jos: La Mor and dined at Mr. Hayward, did\nalso Mr. Morris to: i: Batton & Willy Cock, had a short godedge.\nJosh age of Mr. Morris, a Cag of Milk Spirit 14 bills.\nhad my long gun New Touched by Mr. Hayward, Coffee with Copper\ngave Coffee 2 bills, for himself.\nMr. Hayward bent one the Gentlemen, Magazines for May June 1765.\nalso wrote that Captn: Covington who has long all So into by the Spener\nSowels, and his Wife, who is a daughter of Montague Jones, and doctor Cooper Wohsinger\non all burnt at Sea going to North America. The Vessel fired by lightning.\n199",
+    "transcription_normalized": "Also, Font House one. And Mr. Smallett, two [casks/crates] of Cuba Seal, by Jummy. Mr. Says Nine lent me a fine Shaddock, lent for some [produce/pork]. Sent [Vinevat/Vincent] it at work at Mr. Says' work again. For she homing, Lincoln shot two Cuba Seal. Tuesday 8th: In the morning, Lincoln shot five white-bellied dark [birds/animals]. Also: bought [some fowl/sample] for five white-bellied ducks, twelve bills = 599. Continued and my Negroes at Mr. Bridge's. Dined Mr. W.M. Worthy, W.M. Cobe to Jos: La Mor and dined at Mr. Hayward. Also Mr. Morris to [i.e.] Batton & Willy Cock, had a short [good-bye/goodage]. Joshua [or 'Just as'] of Mr. Morris, a cag of milk spirit, fourteen bills. Had my long gun newly touched by Mr. Hayward. Gave Coffee two bills for himself. Mr. Hayward lent one of The Gentleman's Magazines for May-June 1765. Also wrote that Captain Covington, who has long [been associated with/sailed with] the Spener Sowels, and his wife, who is a daughter of Montague Jones, and Doctor Cooper [Wohsinger], were all burnt at sea going to North America. The vessel was fired by lightning.",
+    "people": {
+      "enslaved_people": [
+        "Jummy",
+        "Vinevat (likely)",
+        "Lincoln",
+        "Coffee",
+        "my Negroes",
+        "Joshua (possibly enslaved, associated with Mr. Morris)"
+      ],
+      "white_overseers_owners": [
+        "Mr. Smallett",
+        "Mr. Says Nine",
+        "Mr. Bridge",
+        "Mr. W.M. Worthy",
+        "Mr. W.M. Cobe",
+        "Jos: La Mor",
+        "Mr. Hayward",
+        "Mr. Morris",
+        "Batton",
+        "Willy Cock",
+        "Captn: Covington",
+        "Spener Sowels",
+        "Montague Jones",
+        "Mrs. Covington (daughter of Montague Jones)",
+        "Doctor Cooper Wohsinger"
+      ],
+      "family": []
+    },
+    "geography": [
+      "Font House",
+      "Cuba",
+      "Mr. Says' (location)",
+      "Mr. Bridge's (location)",
+      "Mr. Hayward's (location)",
+      "North America (at sea)"
+    ],
+    "economy": [
+      "2 Co. of Cuba Seal (transaction)",
+      "lent a Shaddock (transaction)",
+      "buy Sompel for 5 White bellyd ducks 12 bills = 599 (transaction, price)",
+      "a Cag of Milk Spirit 14 bills (transaction, price)",
+      "gave Coffee 2 bills (payment/gift)",
+      "\"bills\" (currency)"
+    ],
+    "weather": [
+      "The Vessel fired by lightning."
+    ],
+    "punishment": null,
+    "slavery": [
+      "Jummy (delivering goods)",
+      "Vinevat (working at Mr. Says)",
+      "Lincoln (hunting/shooting animals)",
+      "my Negroes (working at Mr. Bridge's)",
+      "Coffee (receiving payment/gift)",
+      "Joshua (possibly enslaved, associated with Mr. Morris)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_17390945.pdf_66"
+  }
+]

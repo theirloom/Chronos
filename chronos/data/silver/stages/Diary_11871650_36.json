@@ -1,0 +1,73 @@
+[
+  {
+    "transcription_verbatim": "Employed Making Gabroalls alt: ye Amber ground, &c. the Fire there\nBurning very fierce, as well as again Coffee ground, &c.\n#A.M. I Catchd a Prethy large Pond, &c. as it was running\na Crop ye Road, on ye other Side of ye High Bridge, in Church\nye Water, or drove out of ye Marsh by ye fire.\nat Night ye Canoe Come again, viz: a Letters from Billy, by Philip.\n*gave ye Field Negroes 2 Shads each. *Filld a Black Incho.\nFriday 10th: gave Plate to dry in ye Room of Sunday.\nIn ye Morning filld 3 Hhds with Molasses, wrote to mr. Connell\nby Philip, Sent them and a Force of Sugar in ye Canoe.\n*Also Sent a Letters to mr. William Wallace ye Surveyor, or I\nPromised him, giving on Acct of Dr. Vacher Philadelphia.\n= Chorographical Chart of East Coast, which I advise him to\nFollow in Some Respects in his Maps of this County, he has\ngot 300 Reflets Subscribed but dont think it worth while\nwithout he Can make it up a Thousand: I Saw his Subscriptions\nwhen I was at Windsor.",
+    "transcription_normalized": "Employed making gabroalls at the Amber ground, etc. The fire there burning very fierce, as well as at Coffee ground, etc. In the morning I caught a pretty large pond, etc. as it was running across the road, on the other side of the High Bridge, in Church, the water, or driven out of the marsh by the fire. At night the canoe came again, namely: letters from Billy, by Philip. Gave the field Negroes 2 shads each. Filled a black incho. Friday 10th: Gave plate to dry in the room instead of Sunday. In the morning filled 3 hogsheads with molasses, wrote to Mr. Connell by Philip, sent them and a quantity of sugar in the canoe. Also sent letters to Mr. William Wallace the Surveyor, whom I promised, giving an account of Dr. Vacher, Philadelphia, a chorographical chart of the East Coast, which I advise him to follow in some respects in his maps of this county. He has got 300 'Reflets' subscribed but doesn't think it worthwhile without he can make it up to a thousand. I saw his subscriptions when I was at Windsor.",
+    "people": [
+      {
+        "name": "Billy",
+        "role": "correspondent",
+        "status": "white"
+      },
+      {
+        "name": "Philip",
+        "role": "messenger",
+        "status": "enslaved"
+      },
+      {
+        "name": "Field Negroes",
+        "role": "laborers",
+        "status": "enslaved"
+      },
+      {
+        "name": "Mr. Connell",
+        "role": "correspondent",
+        "status": "white"
+      },
+      {
+        "name": "Mr. William Wallace",
+        "role": "Surveyor, correspondent",
+        "status": "white"
+      },
+      {
+        "name": "Dr. Vacher",
+        "role": "mentioned in correspondence",
+        "status": "white"
+      }
+    ],
+    "geography": [
+      "Amber ground",
+      "Coffee ground",
+      "High Bridge",
+      "Church",
+      "Marsh",
+      "Philadelphia",
+      "East Coast",
+      "this County",
+      "Windsor"
+    ],
+    "economy": [
+      "Making Gabroalls (labor)",
+      "Catchd a Prethy large Pond (water management/resource)",
+      "gave ye Field Negroes 2 Shads each (food distribution/rations)",
+      "Filld a Black Incho (packaging/container)",
+      "filld 3 Hhds with Molasses (production/packaging of commodity)",
+      "Sent a Force of Sugar (shipment of commodity)",
+      "300 Reflets Subscribed (map subscriptions/sales)",
+      "target of 1000 subscriptions (business goal)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Employed Making Gabroalls (implies enslaved labor)",
+      "Philip (likely enslaved messenger/carrier)",
+      "Field Negroes (direct mention of enslaved people)",
+      "gave ye Field Negroes 2 Shads each (provisioning of enslaved people)",
+      "Philip transporting goods (molasses, sugar)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11871650.pdf_36"
+  }
+]

@@ -1,0 +1,76 @@
+[
+  {
+    "transcription_verbatim": "Reiffe of him for which said 2 bitts: He gave me a Ring-ling\nin the Evening rode home. Mr. Gilbert Wedderburn died.\nDelivered Mr. Says Will to Mr. Roden the Attorney to Carry up to\nTowny and gave him 3 Doubs: to push it thro' the Office.\n\n* About Noon Mr. Hayward Old Coffee returned from Montego Bay\nwith 10 Head Negroes, 9 Boys and a girl - \u00a3559 from Mr. Cake\nvery likely young Negroes indeed.\n\nSunday 3: x Killed a Fat kid.\n* At night (in this)\nMr. Hortha George, beggd me a dish of Fish, which gave him.\nx Served Cubbah 2 bitts or usual. x Also Served 14 Neg: 2 bitts each\nwho are going to work at the Castle &c. Write to James Wedderburn\nDo. by them: Hugh Lincoln, & Cubbah, at home to do Sundrys.\n\nx gave Colon Grabe & Printitta, each a New Will, & Mirtilla a New hoe.\nRecd a Note from Mr. Chazer Diner, write to be civil to her and Sent Some Sugar.\n\nMonday 4th: x Lincoln & Cubbah at home doing Sundry.\n14 Negroes, at James Wedderburn's Esqr: x Recd a Note from Mr. D. Downer.\n\n+ Nemes in the Morning rode to Jos: Hayward undertook to\nThen returnd. x Mr. George Yuley at work at Old Jinny, like\nWhich he has undertook to at Collars and make Better.\n2",
+    "transcription_normalized": "Reiffe [received something] from him, for which [I] mentioned 2 bits: He gave me a ring-ling.\nIn the evening [I] rode home. Mister Gilbert Wedderburn died.\n[I] delivered Mister Say's Will to Mister Roden, the Attorney, to carry up to Town and gave him 3 doubloons to push it through the Office.\n\nAbout noon, Mister Hayward Old Coffee returned from Montego Bay with 10 head of Negroes, 9 boys and a girl - \u00a3559 from Mister Cake; very likely young Negroes indeed.\n\nSunday 3: [I] killed a fat kid.\nAt night, Mister Hortha George begged me a dish of fish, which [I] gave him.\n[I] served Cubbah 2 bits as usual. Also, [I] served 14 Negroes 2 bits each, who are going to work at The Castle, et cetera. [I] wrote to James Wedderburn, ditto by them: Hugh Lincoln and Cubbah, at home to do sundries.\n\n[I] gave Colon Grabe and Printitta each a new bill, and Mirtilla a new hoe.\n[I] received a note from Mister Chazer Diner, [I] wrote to be civil to her and sent some sugar.\n\nMonday 4th: Lincoln and Cubbah at home doing sundry tasks.\n14 Negroes at James Wedderburn's Esquire. [I] received a note from Mister D. Downer.\n\nNemes in the morning rode to Joseph Hayward, [who] undertook to [do something].\nThen [Nemes] returned. Mister George Yuley at work at Old Jinny, like which he has undertaken to [work on] at collars and make better.",
+    "people": {
+      "enslaved_people": [
+        "Reiffe",
+        "Cubbah",
+        "Hugh Lincoln",
+        "Colon Grabe",
+        "Printitta",
+        "Mirtilla",
+        "Nemes",
+        "Old Jinny",
+        "10 Head Negroes (9 Boys and a girl)",
+        "14 Neg:"
+      ],
+      "white_overseers_owners": [
+        "Mr. Gilbert Wedderburn",
+        "Mr. Says Will",
+        "Mr. Roden",
+        "Mr. Hayward Old Coffee",
+        "Mr. Cake",
+        "Mr. Hortha George",
+        "James Wedderburn",
+        "Mr. Chazer Diner",
+        "Mr. D. Downer",
+        "Jos: Hayward",
+        "Mr. George Yuley"
+      ],
+      "family": []
+    },
+    "geography": [
+      "Montego Bay",
+      "Towny (Town, likely Spanish Town)",
+      "The Castle",
+      "James Wedderburn's Esqr:"
+    ],
+    "economy": {
+      "transactions": [
+        "2 bitts (payment/currency)",
+        "3 Doubs (payment/currency)",
+        "\u00a3559 (price for 10 enslaved people)",
+        "Note from Mr. Chazer Diner (debt/transaction related)",
+        "Sent Some Sugar (commodity transaction)",
+        "New Will (item given)",
+        "New hoe (item given)",
+        "Killed a Fat kid (resource/food)",
+        "Dish of Fish (resource/food)"
+      ],
+      "debts": [],
+      "wagers": []
+    },
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Purchase of 10 Head Negroes (9 Boys and a girl) for \u00a3559 from Mr. Cake, described as 'very likely young Negroes indeed.'",
+      "Provision/payment to Cubbah of 2 bitts.",
+      "Provision/payment to 14 Negroes of 2 bitts each for work at The Castle.",
+      "Hugh Lincoln and Cubbah assigned to do 'Sundrys' at home.",
+      "Colon Grabe and Printitta given a 'New Will' (likely a tool or document).",
+      "Mirtilla given a 'New hoe'.",
+      "Lincoln and Cubbah doing 'Sundry' tasks at home.",
+      "14 Negroes working at James Wedderburn's Esqr:.",
+      "Nemes sent on an errand, riding to Jos: Hayward.",
+      "Mr. George Yuley working at Old Jinny, undertaking to 'make Better' (implies improvement of an enslaved person or their skills/condition)."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": [
+      "Sunday 3 (observation of the day of the week)"
+    ],
+    "chunk_id": 0,
+    "entry_id": "Diary_11872335.pdf_2"
+  }
+]

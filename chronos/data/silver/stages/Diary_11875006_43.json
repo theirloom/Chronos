@@ -1,0 +1,63 @@
+[
+  {
+    "transcription_verbatim": "Monday Augt: 14th 1780. Continued. X In the Evening rode to Egypt.\nCame in the Cope, Cabbage, Savoy, Brocoli, Red Cabbage, Colliflowers,\nRed Parsley, Solmon Radish, Early Dutch Turnip, Carrot & Garden Seeds,\nSparages, & Egypt Seed, &c.\nMr. Cope Came home from Mr. Hay (Hay: H. Hay) & quita inefforite.\n\nSunday 15th X Solon at home on yesterday.\n1st hand, at Egypt.\n\nX This Morning Sowed in all the in the garden. Vizt: Marigold &\nAversacen, Chonist banned Kolgarten, Spanish Hwan, Double Jardin Gilly,\nWittle, Egypts, Double Goggle Stromonium.\nalso Stunted Spanish Hwan, & Chonist band: Kolgarten in Egypts Vats of\nBolt gardens.\n\n+ In the Evening rode into the Savanna, and Spoke with Free\nJimmy (formerly Mr. Hay) / about Valentine Roberts, Stutter,\nthen returned.\n\nWednesday 16th X Solon Do: 14 Negroes, at Egypt Do:\nMr. Wilson Sent one 3 bottles of Small Beer.\n\nPhilled a Gpon.\n\nSent Mr. Hayward Some Kidney Beans.\n131\nMr. Wilson Dined with me, gave him my Old Shoes.",
+    "transcription_normalized": "Monday August 14th, 1780. Continued. In the evening rode to Egypt.\nCame in the Cope, Cabbage, Savoy, Broccoli, Red Cabbage, Cauliflowers,\nRed Parsley, Salmon Radish, Early Dutch Turnip, Carrot & Garden Seeds,\nAsparagus, & Egypt Seed, etc.\nMr. Cope came home from Mr. Hay (Hay: H. Hay) and was quite inefficient (or ineffectual, original 'quita inefforite').\n\nSunday 15th. Solon was at home yesterday.\nFirst hand, at Egypt.\n\nThis morning sowed in all the garden. Namely: Marigold &\nAversacen, Chonist banned Kolgarten, Spanish Hwan, Double Jardin Gilly,\nWittle, Egypts, Double Goggle Stromonium.\nAlso stunted Spanish Hwan, & Chonist band: Kolgarten in Egypt's Vats of\nBolt gardens.\n\nIn the evening rode into the Savanna, and spoke with Free\nJimmy (formerly associated with Mr. Hay) about Valentine Roberts, Stutter,\nthen returned.\n\nWednesday 16th. Solon did the same; 14 Negroes, at Egypt did the same.\nMr. Wilson sent three bottles of Small Beer.\n\nFilled a Gpon (unclear item, possibly a specific container or tool).\n\nSent Mr. Hayward some Kidney Beans.\nMr. Wilson dined with me, gave him my old shoes.",
+    "people": [
+      {
+        "name": "Solon",
+        "type": "enslaved_person"
+      },
+      {
+        "name": "14 Negroes",
+        "type": "enslaved_person"
+      },
+      {
+        "name": "Mr. Cope",
+        "type": "white_overseer_owner"
+      },
+      {
+        "name": "Mr. Hay (H. Hay)",
+        "type": "white_overseer_owner"
+      },
+      {
+        "name": "Free Jimmy",
+        "type": "free_person_of_color",
+        "note": "formerly associated with Mr. Hay"
+      },
+      {
+        "name": "Valentine Roberts",
+        "type": "white_overseer_owner"
+      },
+      {
+        "name": "Stutter",
+        "type": "white_overseer_owner"
+      },
+      {
+        "name": "Mr. Wilson",
+        "type": "white_overseer_owner"
+      },
+      {
+        "name": "Mr. Hayward",
+        "type": "white_overseer_owner"
+      }
+    ],
+    "geography": [
+      "Egypt",
+      "Savanna",
+      "Bolt gardens"
+    ],
+    "economy": [
+      "gave him my Old Shoes (gift)",
+      "Sent three bottles of Small Beer (provision/gift)",
+      "Sent Mr. Hayward Some Kidney Beans (provision/gift)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": "Mentions enslaved individuals Solon and 14 Negroes working at Egypt. The mention of 'Free Jimmy (formerly Mr. Hay)' indicates a free person of color who was previously associated with an enslaver, implying a past state of enslavement or servitude.",
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11875006.pdf_43"
+  }
+]

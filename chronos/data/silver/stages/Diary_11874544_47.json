@@ -1,0 +1,70 @@
+[
+  {
+    "transcription_verbatim": "Monday Augst. 11th: 1760 Employed carrying of Earth onto\nColesby's Tree Dair, over Cabretto Bridge.\nRittle Jougher & young Deeding, in the Old Theyghen Draining.\nMason Jougher & Allman morning Cocks.\nJackie mending Old D. Diddi. (X Coffee & Zromina\nboned Toby.\nAbba Wanting Ant. Daniel to Tosh for hay.\nMr. Dondis Hizroat Come, mollow'd Jisting.\nLost Auch. Radix a Letter from Mr. Dondis of yestardays date.\nMr. Cope had 7: 8: Jacker 2 young ducks, 2 Chickens 6 ducks\n& 3 Fowl Eggs.\nJuesday 12th: Mr. She son of Old. Hizroat, as yesterday.\nHint of our how alling in ye: Colesby's of the Dair.\nRittle Jougher and young Deeding in the Old Theyghen Draining.\nMason Jougher and Allman morning Cocks, as yesterday.\nDat. Daniel mending Butchers, over ye: Conis.\nMr. Britton, Mr. Cope, Mr. Dat. by from Morellond, into ye: Drooma.\ngroes a pint of Salt.\nTownsend had 2 Coffee & out 12 load\non Malus: had: a Hott from",
+    "transcription_normalized": "Monday, August 11th, 1760. Employed carrying earth onto Colesby's Tree Dairy, over Cabretto Bridge. Rittle Jougher and young Deeding were in the Old Theyghen Draining. Mason Jougher and Allman were morning Cocks. Jackie was mending Old D. Diddi. (X Coffee and Zromina boned Toby. Abba wanted Anthony Daniel to Tosh for hay. Mr. Dondis Hizroat came, mellowed Jisting. Lost Auch. Radix a letter from Mr. Dondis of yesterday's date. Mr. Cope had 7:8 Jacker, 2 young ducks, 2 chickens, 6 ducks, and 3 fowl eggs. Tuesday, 12th. Mr. She, son of Old Hizroat, as yesterday. Hint of our how alling in the Colesby's of the Dairy. Rittle Jougher and young Deeding in the Old Theyghen Draining. Mason Jougher and Allman morning Cocks, as yesterday. Daniel was mending Butchers, over the Conis. Mr. Britton, Mr. Cope, Mr. Daniel came from Morellond, into the Drooma. Negroes received a pint of salt. Townsend had 2 Coffee and out 12 load on Malus: had: a Hott from",
+    "people": {
+      "enslaved": [
+        "Rittle Jougher",
+        "young Deeding",
+        "Mason Jougher",
+        "Allman",
+        "Jackie",
+        "D. Diddi",
+        "Coffee",
+        "Zromina",
+        "Toby",
+        "Abba",
+        "Daniel",
+        "Townsend",
+        "Malus",
+        "Negroes"
+      ],
+      "white_overseers_owners": [
+        "Mr. Dondis Hizroat",
+        "Mr. Cope",
+        "Mr. She",
+        "Mr. Britton"
+      ],
+      "family": [],
+      "other_individuals": [
+        "Auch. Radix",
+        "Jisting"
+      ]
+    },
+    "geography": [
+      "Colesby's Tree Dair",
+      "Cabretto Bridge",
+      "Old Theyghen Draining",
+      "Morellond",
+      "Drooma",
+      "Conis"
+    ],
+    "economy": [
+      "carrying of Earth",
+      "hay",
+      "7: 8: Jacker",
+      "2 young ducks",
+      "2 Chickens",
+      "6 ducks",
+      "3 Fowl Eggs",
+      "pint of Salt",
+      "2 Coffee",
+      "12 load"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Enslaved individuals (Rittle Jougher, young Deeding, Mason Jougher, Allman, Jackie, Coffee, Zromina, Toby, Abba, Daniel, Townsend, Malus) are mentioned by name and assigned tasks.",
+      "Tasks include carrying earth, draining, mending, and 'morning Cocks'.",
+      "Provisioning of enslaved people: 'Negroes a pint of Salt'.",
+      "The phrase 'X Coffee & Zromina boned Toby' is highly suggestive of sexual exploitation or violence within the enslaved community, a common theme in Thistlewood's diaries."
+    ],
+    "sex_and_sexuality": [
+      "\"X Coffee & Zromina boned Toby.\" This phrase, in the context of Thistlewood's diaries, often refers to sexual acts, which could be consensual, coerced, or exploitative, particularly involving enslaved individuals."
+    ],
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11874544.pdf_47"
+  }
+]

@@ -1,0 +1,61 @@
+[
+  {
+    "transcription_verbatim": "Friday, May 3: 1792. X Sichern getting Better, &c.\nA. Condi attending the Assizes. + A.M. D. Hill, & B.S. Kirkwood Called.\n\u2713 Mr. Turner & 3 hands. X Rec: a Letter from Mr. In: Graham\n\u2713 Mr. Saunders, 2 Negroes at Work.\n\nAbout half past 7 this Morning Set out on Prince Horse.\nJoe: Smith me, on Greyface / rode thro Rothfield, Hartford,\nthe Crawl & Williamsonfield to Gen: Jefferys / found Mr.\nThomson at home and he Signed that deed to off Negroe Labour.\nThen returned, but Called at Hartford on Mr. Southford, who is\ngoing to Dine at Unity-Hall, Mr. Hopleys / I invited me\nto go also, accordingly went, & Wm. Hill arrived.\nat Dinner, Mr. & Mrs. Hopley. Mr. & Mrs. Gill. Mr. I. & Mr.\nSouthford, and young Mr. Hay. a Mr. Senior, a Son of Thomas\nSenior, and myself. In the Evening rode home.\n\nMr. Southford Says, a New Horn in Diseased, and the\nArt of Making Gloche Malleable found out.\nMr. Says, the French Does not Coming home, that they dare\nNot, because all Europe Would take the Alarm, &c.\n81",
+    "transcription_normalized": "Friday, May 3: 1792. Sichern is getting better, etc.\nA. Condi is attending the Assizes. In the morning, D. Hill and B.S. Kirkwood called.\nMr. Turner and 3 hands. Received a letter from Mr. In: Graham.\nMr. Saunders, 2 Negroes at work.\n\nAbout half past 7 this morning, I set out on Prince, my horse.\nJoe Smith accompanied me, on Greyface. We rode through Rothfield, Hartford,\nthe Crawl, and Williamsonfield to General Jefferys'. I found Mr.\nThomson at home and he signed that deed to offset Negro Labour.\nThen I returned, but called at Hartford on Mr. Southford, who is\ngoing to dine at Unity-Hall, Mr. Hopley's. He invited me\nto go also, accordingly I went, and William Hill arrived.\nAt dinner were Mr. and Mrs. Hopley, Mr. and Mrs. Gill, Mr. I. and Mr.\nSouthford, and young Mr. Hay, a Mr. Senior, a son of Thomas\nSenior, and myself. In the evening, I rode home.\n\nMr. Southford says a new horn is diseased, and the\nart of making 'gloche' malleable has been found out.\nMr. [Southford] says the French are not coming home, that they dare\nnot, because all Europe would take the alarm, etc.",
+    "people": {
+      "enslaved_people": [
+        "Sichern",
+        "Prince (horse, often treated as a working 'hand')",
+        "Joe Smith",
+        "Greyface (horse)",
+        "3 hands (unnamed laborers)",
+        "2 Negroes (unnamed laborers)"
+      ],
+      "white_overseers_owners": [
+        "A. Condi",
+        "D. Hill",
+        "B.S. Kirkwood",
+        "Mr. Turner",
+        "Mr. In: Graham",
+        "Mr. Saunders",
+        "Gen: Jefferys",
+        "Mr. Thomson",
+        "Mr. Southford",
+        "Mr. Hopley",
+        "Mrs. Hopley",
+        "Mr. Gill",
+        "Mrs. Gill",
+        "Mr. I.",
+        "young Mr. Hay",
+        "Mr. Senior",
+        "Thomas Senior",
+        "Wm. Hill"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Rothfield",
+      "Hartford",
+      "the Crawl",
+      "Williamsonfield",
+      "Unity-Hall"
+    ],
+    "economy": [
+      "deed to off Negroe Labour"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Sichern getting Better (implies recovery of an enslaved person)",
+      "Mr. Turner & 3 hands (refers to enslaved laborers)",
+      "Mr. Saunders, 2 Negroes at Work (direct mention of enslaved labor)",
+      "Joe: Smith me (likely an enslaved person accompanying Thistlewood)",
+      "deed to off Negroe Labour (legal/economic transaction involving enslaved labor)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_12030322.pdf_27"
+  }
+]

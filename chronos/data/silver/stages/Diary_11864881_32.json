@@ -1,0 +1,80 @@
+[
+  {
+    "transcription_verbatim": "Friday 29th: X Pompey (d: x Cookah,\n& early Morning, breakfasted at Mr. Westont, but Could not sett\nout till near Nine o'Clock. Post thro Hatchittons Hall, Fatte Young,\nGreen River, Newfound River, Cockspring, Kendal, Nine borrow, or\nCeshnock, & Glosson, to the Valley Jasem (mrs. Parker) which is\nnear a Mile from Where it used to be kept: For a Howse of that\nbrroch Vandh, 6 bills. \u2014 then resting half on Hoor for longes\nkept on for the Celimoo, Where I got about 1 P.M. Did there\nor Did also mrs. row then: in the long rode home: note: Famine\nHorse, Seemed greatly fatigued: and Doubt did not touch long on\nWhen offered him. \u2014 The food, Sloppy, sort of & Sloppy, but\nnot very, yet. \u2014 The river Cocoa Flower in coming Savanna &c\nNow Istock on a More Wherear When be Come before April 18th\nthro' I saw none but was White ones: Home the ones, Dropped on\nBrown Sugar, Hand it Blue.\nI hired 12 of my Negroes at 6 bills a piece, at Mr. Westont, but gave\nLincoln & Shabe only 2 6 bills a piece, or I should ordered them to\nCome home on Sonday, first. \u2014 52 bills Agreed them.\nI expect Hylton, I sett out Post Saturday for Mr. Westont, to see\nShabe, but has not been there, or any thing to be heard of him.\n94",
+    "transcription_normalized": "Friday 29th: [Cross mark] Pompey (died: [cross mark] Cookah),\nand early morning, breakfasted at Mr. Weston's, but could not set\nout till near nine o'clock. Posted through Hatchittons Hall, Fatte Young,\nGreen River, Newfound River, Cockspring, Kendal, Nine Borrow, or\nCeshnock, and Glosson, to the Valley Jasem (Mrs. Parker's) which is\nnear a mile from where it used to be kept: For a house of that\n[unclear word: 'brroch Vandh'], 6 bills. \u2014 Then resting half an hour for longer\nkept on for the Celimoo, where I got about 1 P.M. Dined there\nor Dined also Mrs. Rowe then: In the long ride home: Note: Famine\nHorse, seemed greatly fatigued: and doubt did not touch long on\n[food] when offered him. \u2014 The food, sloppy, sort of and sloppy, but\nnot very, yet. \u2014 The river Cocoa Flower in coming Savanna etc.\nNow I stock on a more [unclear word: 'Wherear'] when [it] will come before April 18th,\nthough I saw none but white ones: Home the ones, dropped on\nbrown sugar, hand it blue.\nI hired twelve of my Negroes at 6 bills a piece, at Mr. Weston's, but gave\nLincoln and Shabe only two and six bills a piece, or I should have ordered them to\ncome home on Sunday, first. \u2014 52 bills agreed for them.\nI expect Hylton. I set out post-haste Saturday for Mr. Weston's, to see\nShabe, but he has not been there, or anything to be heard of him.",
+    "people": [
+      {
+        "name": "Pompey",
+        "role": "enslaved person",
+        "status": "deceased"
+      },
+      {
+        "name": "Cookah",
+        "role": "enslaved person",
+        "status": "deceased"
+      },
+      {
+        "name": "Mr. Weston",
+        "role": "white contact/owner"
+      },
+      {
+        "name": "Mrs. Parker",
+        "role": "white person"
+      },
+      {
+        "name": "Mrs. Rowe",
+        "role": "white person"
+      },
+      {
+        "name": "Lincoln",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Shabe",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Hylton",
+        "role": "white person"
+      },
+      {
+        "name": "my Negroes",
+        "role": "enslaved people",
+        "count": 12
+      }
+    ],
+    "geography": [
+      "Hatchittons Hall",
+      "Fatte Young",
+      "Green River",
+      "Newfound River",
+      "Cockspring",
+      "Kendal",
+      "Nine Borrow",
+      "Ceshnock",
+      "Glosson",
+      "Valley Jasem (Mrs. Parker's)",
+      "Celimoo",
+      "Cocoa Flower (river)",
+      "Savanna"
+    ],
+    "economy": [
+      "Cost for a house of 'brroch Vandh': 6 bills.",
+      "Hiring of 12 enslaved people: nominal rate of 6 bills per person. Lincoln and Shabe received '2 6 bills' each (a lower, ambiguous amount). The total agreed payment for the hiring was 52 bills.",
+      "Commodity mentioned: Brown Sugar."
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Deaths of enslaved people: Pompey and Cookah are noted as deceased.",
+      "Hiring out of enslaved labor: Thistlewood hired out 12 of his enslaved people.",
+      "Differential payment for enslaved labor: Lincoln and Shabe received a lower payment ('2 6 bills' each) compared to the nominal rate of '6 bills a piece' for others.",
+      "Threat of withdrawal of labor: Thistlewood implies he would have ordered Lincoln and Shabe home if they had not accepted the lower pay."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11864881.pdf_32"
+  }
+]

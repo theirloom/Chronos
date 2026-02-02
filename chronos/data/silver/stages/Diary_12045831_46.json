@@ -1,0 +1,43 @@
+[
+  {
+    "transcription_verbatim": "10.M.\nWent to see the wee\nCats book: gave me a dollar, the\ngot home before 10 at Night.\n135\nDonuts in the\npay for her, & Nelly.\n\nMr. Wilson Came over & Spent the Evening with me.\n\nSunday 21: x For 400 Corn 16 bits. For 17 alligator 1/2 a bit\n\"Rithe a Squab duck. I gathered a mess of English Peas.\n\nI. I. You of double Bonnel Youges, died on the\nyear: they an rather too little. Came S.H. Garber.\n\nMr. Wilson Sent over half a firkin Cheese, bought yesterday\n2 Ed. P. I. Pease, 4/7. uscombs. I gave Nelly a bit.\n\nMr. Wilson Sent me Sermons, by Joseph Main & D. C. &c. &c.\navo. Lond: 1796. 15 Sermons. 471 Pages.\n\nAbout Noon Mr. S. C. Gill Came, Sent for some Brandy\nDined with Mr. Wilson. Mr. James Hargrove there also.\nFor Rheumatic Pains, rub the Place well with a Mixture of the\nJuice of the Plant, and of Rum equal quantities. Layton Smith &c. &c.\n136\nfinest Hogshead in Great Amount.",
+    "transcription_normalized": "10 AM. Went to see the wee Cat's book; [someone] gave me a dollar. I got home before 10 at night. Payments for her and Nelly. Mr. Wilson came over and spent the evening with me. Sunday 21: For 400 [units of] corn, 16 bits. For 17 alligators, 1/2 a bit. I roasted a squab duck. I gathered a mess of English peas. I. I. You of double Bonnel Youges died this year; they are rather too little. S.H. Garber came. Mr. Wilson sent over half a firkin of cheese, bought yesterday. 2 Ed. P. I. Pease, 4/7. uscombs. I gave Nelly a bit. Mr. Wilson sent me sermons by Joseph Main and D. C., etc. Octavo, London, 1796. 15 sermons, 471 pages. About noon, Mr. S. C. Gill came, sent for some brandy. Dined with Mr. Wilson. Mr. James Hargrove was there also. For rheumatic pains, rub the place well with a mixture of the juice of the plant and of rum in equal quantities. Layton Smith, etc. The finest hogshead in great amount.",
+    "people": [
+      "Nelly (enslaved person)",
+      "Mr. Wilson (white associate)",
+      "Joseph Main (author)",
+      "D. C. (author)",
+      "S. H. Garber (white associate)",
+      "Mr. S. C. Gill (white associate)",
+      "Mr. James Hargrove (white associate)",
+      "Layton Smith (associated with remedy)",
+      "Thistlewood (diarist, implied owner)"
+    ],
+    "geography": [
+      "London"
+    ],
+    "economy": [
+      "dollar (currency)",
+      "16 bits (currency for corn)",
+      "1/2 a bit (currency for alligator)",
+      "4/7 (price for Pease)",
+      "payments for Nelly",
+      "half a firkin of cheese (bought)",
+      "brandy (sent for)",
+      "hogshead (value/asset)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Nelly (likely enslaved, receiving payments/gifts)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": [
+      "Sunday 21 (day of religious observance)",
+      "Sermons (received)"
+    ],
+    "chunk_id": 0,
+    "entry_id": "Diary_12045831.pdf_46"
+  }
+]

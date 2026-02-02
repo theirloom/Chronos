@@ -1,0 +1,58 @@
+[
+  {
+    "transcription_verbatim": "Mr. Volthe and him Went away about 4. P.M. 1740\n* Joseph Volthe, Born at Glentworth in Lincolnshire,\n16th February 1730-1\nRet a Mulatto Boy of Mr: Canfords Sleep here to Night.\n* At Night Come Philis: She Wint to Mr. Pigore house and\nWould not Come Near me, tho' I Sent Egger often, Still J.\nWent & with much ado Perswaid of her to Come Back:\nupon Mountain Reay's Part; She Being inform'd exactly.\nMr. Volthe left with me a Book in 8vo, Intitled An\nIntroduction to Astronomy and Geography, &c. By\nRobert Morden. London 1702.\nAlso a little Book Called ye. Accomplish'd Sea Man's delight\n&c. Lond: 1686.\nFriday 26: gave London, Susie & Jackie, to day in ye. Room\nof last Saturday. \u2013 Mr. Anderson's Sooth is gone home.\nMrs. Egger, old Shibbock and Hazelt are also away. Sick, & Mrs.\nat Home Sick, Jenny, Lucy, Ellin, Doll, Malia, Lydia, Hannah\nChild, and Mrs: P.M. Burton also Sick.\nNothing all Day, he is so Altered, that I should not know",
+    "transcription_normalized": "Mr. Volthe and he went away about 4 P.M. 1740.\nJoseph Volthe, born at Glentworth in Lincolnshire, 16th February 1730-1.\nRetained a Mulatto boy of Mr. Canford's to sleep here tonight.\nAt night Philis came. She went to Mr. Pigore's house and would not come near me, though I sent Egger often. Still, I went and with much ado persuaded her to come back, upon Mountain Reay's part, she being informed exactly.\nMr. Volthe left with me a book in octavo, entitled 'An Introduction to Astronomy and Geography, etc.' by Robert Morden, London 1702.\nAlso a little book called 'The Accomplished Seaman's Delight, etc.', London 1686.\nFriday 26: gave London, Susie, and Jackie today in the room of last Saturday. Mr. Anderson's Sooth is gone home.\nMrs. Egger, old Shibbock, and Hazelt are also away. Sick, and Mrs. at home sick. Jenny, Lucy, Ellin, Doll, Malia, Lydia, Hannah Child, and Mrs. P.M. Burton are also sick.\nNothing all day, he is so altered that I should not know.",
+    "people": {
+      "enslaved_people": [
+        "Mulatto Boy",
+        "Philis",
+        "Egger",
+        "London",
+        "Susie",
+        "Jackie",
+        "Jenny",
+        "Lucy",
+        "Ellin",
+        "Doll",
+        "Malia",
+        "Lydia",
+        "Hannah Child"
+      ],
+      "white_overseers_owners": [
+        "Mr. Volthe",
+        "Joseph Volthe",
+        "Mr. Canford",
+        "Mr. Pigore",
+        "Mountain Reay",
+        "Mr. Anderson",
+        "Mrs. Egger",
+        "old Shibbock",
+        "Hazelt",
+        "Mrs. P.M. Burton"
+      ],
+      "family": null,
+      "other_individuals": [
+        "Robert Morden"
+      ]
+    },
+    "geography": [
+      "Glentworth, Lincolnshire",
+      "Mr. Pigore house",
+      "London"
+    ],
+    "economy": null,
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Temporary lodging of an enslaved person: 'Ret a Mulatto Boy of Mr: Canfords Sleep here to Night.'",
+      "Resistance by an enslaved person: Philis 'Would not Come Near me' and had to be 'Perswaid of her to Come Back'.",
+      "Management of enslaved labor/allowances: 'gave London, Susie & Jackie, to day in ye. Room of last Saturday.'",
+      "Illness among enslaved people: 'Jenny, Lucy, Ellin, Doll, Malia, Lydia, Hannah Child' are sick."
+    ],
+    "sex_and_sexuality": "Thistlewood's interaction with Philis, an enslaved woman, where she initially avoids him ('Would not Come Near me') and he 'Perswaid of her to Come Back', strongly suggests an attempt at a sexual encounter or expectation, likely involving coercion given the power dynamics of slavery.",
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11871650.pdf_58"
+  }
+]

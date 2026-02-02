@@ -1,0 +1,68 @@
+[
+  {
+    "transcription_verbatim": "May 1764. ** at Night Com.\nDo: Weh. become Williams Bigfellow.\nThursday 16th. had Swin Rode of Song had out upon ye.\nImployd houghing in ye. Jospeth tree one Piece.\n\nIn ye Morning M: Emotton Calld to See me twice: M: Hagerman\nCombleton overser Salso Calld. A poor men also for refreshment.\nThe poor Jackie (from Salt River Calld) Mulatto Will Come to See\none Sick Negroes. M: Sam Fletcher Dind with us.\nBroth to M: Anderson, and Sent her a Whitting South for Magazin.\nRec: a Letter from M: John Cope Jun: of ye 14: Instant date.\none one from M: Tho: Tomkinson.\n\n* William Crookshanks, has Saild in ye Charming Molly with young M:\nPowell and has Sun M: Sulamson on Board at Bordeaux.\n\nP.M. I want to Sell (William with me) Ambo, Phillibah, and ye Mountain\nNegroes, gave them ground as follows.\nGeorge's, to Benjamin. Fidendars, to Punch. Cyders, to Rury.\nOld Molly, to Back. Wills, to Pero. 110. Shinnoth, to Beftibe.",
+    "transcription_normalized": "May 1764. [Entry incomplete/unclear] at Night. Commenced.\nDitto: Which became Williams Bigfellow.\nThursday 16th. had Swine rode of Song had out upon the.\nEmployed hoeing in the Joseph tree one piece.\n\nIn the Morning Mr. Emotton called to see me twice. Mr. Hagerman Combleton, overseer, also called. A poor man also for refreshment.\nThe poor Jackie (from Salt River called) Mulatto Will came to see one sick Negro. Mr. Sam Fletcher dined with us.\n[Sent] Broth to Mr. Anderson, and sent her a Whiting South for Magazine.\nReceived a letter from Mr. John Cope Junior of the 14th instant date. And one from Mr. Thomas Tomkinson.\n\n* William Crookshanks has sailed in the Charming Molly with young Mr. Powell and has seen Mr. Sulamson on board at Bordeaux.\n\nP.M. I want to sell (William with me) Ambo, Phillibah, and the Mountain Negroes. Gave them ground as follows:\nGeorge's, to Benjamin. Fidendars, to Punch. Cyders, to Rury.\nOld Molly, to Back. Wills, to Pero. 110. Shinnoth, to Beftibe.",
+    "people": {
+      "enslaved_people": [
+        "Williams Bigfellow",
+        "Jackie",
+        "Mulatto Will",
+        "Ambo",
+        "Phillibah",
+        "Mountain Negroes",
+        "Benjamin",
+        "Punch",
+        "Rury",
+        "Back",
+        "Pero",
+        "Beftibe"
+      ],
+      "white_overseers_owners": [
+        "M: Emotton",
+        "M: Hagerman Combleton (overseer)",
+        "M: Sam Fletcher",
+        "M: Anderson",
+        "M: John Cope Jun:",
+        "M: Tho: Tomkinson",
+        "William Crookshanks",
+        "young M: Powell",
+        "M: Sulamson",
+        "William (with me)"
+      ],
+      "family": null,
+      "other": [
+        "A poor men"
+      ]
+    },
+    "geography": [
+      "Jospeth tree (one Piece)",
+      "Salt River",
+      "Bordeaux",
+      "George's (ground plot)",
+      "Fidendars (ground plot)",
+      "Cyders (ground plot)",
+      "Old Molly (ground plot)",
+      "Wills (ground plot)",
+      "Shinnoth (ground plot)"
+    ],
+    "economy": [
+      "Intention to sell Ambo, Phillibah, and the Mountain Negroes",
+      "Sent M: Anderson a Whitting South for Magazin"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Mention of 'Williams Bigfellow' (possible status/role of an enslaved person)",
+      "Mulatto Will came to see sick Negroes (care for enslaved people)",
+      "Intention to sell enslaved people (Ambo, Phillibah, Mountain Negroes)",
+      "Enslaved people (Benjamin, Punch, Rury, Back, Pero, Beftibe) were given plots of ground (George's, Fidendars, Cyders, Old Molly, Wills, Shinnoth)",
+      "Mention of 'Mulatto Will' (racial classification)",
+      "Mention of 'Mountain Negroes' (group of enslaved people)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11871650.pdf_37"
+  }
+]

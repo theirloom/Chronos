@@ -1,0 +1,58 @@
+[
+  {
+    "transcription_verbatim": "Monday August 8th 1768. Comberland is come this Morning, Att\nhe had to making Jun Forts, Jr.\nNegroes imployed Monting Logwood against the S.W. ground, she\non Monday Morning may at 1st. Wash. # at Night on Oats;\nhad in London Magazine for March 1768. That in Jany 1767. The Water\nof his Workhouse to dine with him, Sisty\n21 Men and 181 Women, Which ages amounted to 27814. and in last Jany 40,\nVizt. 19 Men and 21 Women, Which ages amounted to 28005 years.\n\nTuesday 9th Comberland Do: & Negroes Do:\n\nMr. John Love m Underwood Bookkeeper, Dined with me\nhe tells me Mr. Joseph Roberts is gone to live at Mr. Young\nEstate at Montseratt at a great Sallery.\n\n& Mightly warm this afternoon on Sowing, Paid my Garden under\n-Water.\n\nWednesday 10th Comberland Do: & Negroes Do:\nMr. Anderson tells More, with a very large Wound thro' the\n\n& Mightily Harm, this\nThis afternoon ond Evening, Paid my Gardien onder\nWednesday 16th of Octoberland D. & Pigeon D.\nTommy from Willy More, with a very longe Bround then the\nHommet; Some think he will live, however had her drift, &c.\nThe greatest Part of D: God in my garden day, under Water,\nSo that every thing will be killed, Which is great Pity:\nabove 2060 Squar.d god, under Water, & Which fundt from\nFor I send 2 bills & Sign to op to of fra. 9: 2 and for\nMr. John Hartnole Sent me a stone quarter of the small Moth.\nWrote to him: ond Sent him Some ima Yeorns, by fom.\nWrote to Mr. Hayward by Jomary, ond Sent him Some ima\nYeorns: an: on Answer, With Some Biscuit m. Hayward Sent me.\nThe Price of a Negroe of Mr. Alston 2 bills for gaven Black Eyed Peas\nond one bill for friends Beams. = 369 bills.\nMr. from Mr. Joy, Wine, She good one from Torring Wine, a nice Cocoa Pod\n6 Inches ond a halff long. 9 Inches round in ye Middle, and Contained 21 Matts.",
+    "transcription_normalized": "Monday, August 8th, 1768. Comberland has come this morning. He had to make Jun Forts, etc.\nEnslaved people were employed mounting logwood against the southwest ground. She, on Monday morning, may at first wash, and at night on oats.\n[I] had in London Magazine for March 1768 that in January 1767, the Master of his Workhouse dined with him. Statistics showed 21 men and 181 women, whose ages amounted to 27,814 years. And in last January, forty, namely 19 men and 21 women, whose ages amounted to 28,005 years.\n\nTuesday 9th. Comberland did the same, and enslaved people did the same.\nMr. John Love, Mr. Underwood's bookkeeper, dined with me. He tells me Mr. Joseph Roberts is gone to live at Mr. Young's estate at Montserrat at a great salary.\nIt was mightily warm this afternoon while sowing. My garden was under water.\n\nWednesday 10th. Comberland did the same, and enslaved people did the same.\nMr. Anderson tells More, with a very large wound through the...\nAnd mightily warm this afternoon and evening. My garden was under water.\nWednesday 16th of October. [Note: This date and month are chronologically inconsistent with August 1768, likely a transcription error in the source text.] Comberland did the same, and Pigeon did the same.\nTommy, from Willy More, with a very long wound through the helmet. Some think he will live; however, he had her drift, etc.\nThe greatest part of the ground in my garden today was under water, so that everything will be killed, which is a great pity. Above 2060 square yards of ground under water, and which flooded from...\nFor I sent 2 bills and a sign to open to of [?] 9:2 and for...\nMr. John Hartnole sent me a stone quarter of the small moth. Wrote to him and sent him some [?] yarns, by [?].\nWrote to Mr. Hayward by [?] and sent him some [?] yarns and an answer, with some biscuit Mr. Hayward sent me.\nThe price of an enslaved person of Mr. Alston: 2 bills for given black-eyed peas and one bill for French beans, totaling 369 bills.\nMr. [received] from Mr. Joy, wine (a good one from Torring Wine), a nice cocoa pod 6 and a half inches long, 9 inches round in the middle, and contained 21 mats.",
+    "people": [
+      "Comberland",
+      "Mr. John Love",
+      "Mr. Underwood",
+      "Mr. Joseph Roberts",
+      "Mr. Young",
+      "Mr. Anderson",
+      "More",
+      "Tommy",
+      "Willy More",
+      "Mr. John Hartnole",
+      "Mr. Hayward",
+      "Mr. Alston",
+      "Mr. Joy",
+      "Thistlewood"
+    ],
+    "geography": [
+      "S.W. ground",
+      "London",
+      "Montserrat",
+      "my Garden",
+      "Torring Wine"
+    ],
+    "economy": {
+      "salary_mr_roberts": "great Sallery",
+      "transaction_unclear": "2 bills & Sign to op to of fra. 9: 2",
+      "price_of_enslaved_person": "369 bills (paid with 2 bills for Black Eyed Peas and 1 bill for friends Beams)",
+      "goods_received": [
+        "Wine from Mr. Joy",
+        "Cocoa Pod from Mr. Joy",
+        "Biscuit from Mr. Hayward"
+      ]
+    },
+    "weather": [
+      "Mightly warm this afternoon on Sowing",
+      "Paid my Garden under -Water",
+      "Mightily Harm, this This afternoon ond Evening (likely 'warm')",
+      "Paid my Gardien onder",
+      "The greatest Part of D: God in my garden day, under Water, So that every thing will be killed, Which is great Pity: above 2060 Squar.d god, under Water, & Which fundt from"
+    ],
+    "punishment": null,
+    "slavery": [
+      "Negroes imployed Monting Logwood",
+      "Comberland Do: & Negroes Do:",
+      "Tommy from Willy More, with a very longe Bround then the Hommet; Some think he will live, however had her drift, &c.",
+      "The Price of a Negroe of Mr. Alston"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_17390945.pdf_46"
+  }
+]

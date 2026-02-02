@@ -1,0 +1,69 @@
+[
+  {
+    "transcription_verbatim": "Monday 27th: May 1771. x Compoy Winding the goats.\nDiggy Reaping for Crab. yawr git. West Weeding in the Garden:\nIn the Morning a Gentleman rode to my house, taking a horse.\nSent the Sample of painted Stuff in my Matter, by Lincoln\nDich & Solon, to Savonna la Mod, and Mr: Joseph Hargitet,\nfor a good One. Mr: Douglas gave me a age of dryed\nApples. x Begunnd the Stuff again Directly to work.\n\nMr. Note to Savonna la Wer, but returned to Dinner.\nPaid Mr: Richardson for Ride April 11th: for Apostles, Which\nCost hum \u00a31:10:9. Austing \u00a32:3:9. Corney\nWhich is little more than the same Cost.\n\nTuesday 28th: x Compoy and Negroes. D: for Sund, a bitt.\nIn the Morning on Abbe Ma: Supt: + gave D: 2: bitts.\nWrote to Mr: Wise: Washer boy Jimmy.\n97.\n\nWrote to M\u00b2: Wise & Dather, by\n97\n*A.M. M: Froncis Scott Called to See me, having been\non Board the Henry.\nRec: a Letter from M: Jon: Hughes, Sent in Answer.\nat Night, gave Martha \u2013 Marriat & Will, or Will and Night.\n\nWednesday 29: X\n*I Montre a shoe thath in a gorden, a fair Red Stock from\nthe Cutreve that I began to make a New dung tray.\nWrote to M: Robert Hakey and me: a Kingston Almanack.\n\nTook off oobanks Collor & Chain: her I at took\nTook up the naion barrow foot and adjusted Some.\n\nWrote to M: John Dattan and Sent him 4 Sheets of\nImperial Paper. Rec: in Answer, Both 12 ready made pens.\n*my left Side hurts me git Especially in the Night.\n\n98",
+    "transcription_normalized": "Monday 27th: May 1771. Compoy winding the goats.\nDiggy reaping for Crab. [unclear: yawr git]. West weeding in the garden.\nIn the morning a gentleman rode to my house, taking a horse.\nSent the sample of painted stuff in my [material], by Lincoln,\nDich, and Solon, to Savanna-la-Mar, and Mr. Joseph Hargitet,\nfor a good one. Mr. Douglas gave me a [bag] of dried\napples. Began the stuff again directly to work.\n\nMr. Note [likely a person] to Savanna-la-Mar, but returned to dinner.\nPaid Mr. Richardson for [a service/item] April 11th: for Apostles [likely books or prints], which\ncost him \u00a31:10:9. Austing \u00a32:3:9. Corney\nwhich is little more than the same cost.\n\nTuesday 28th: Compoy and Negroes. [Drink] for [Sundries], a bit.\nIn the morning on [unclear: Abbe Ma: Supt:] and gave [them] 2 bits.\nWrote to Mr. Wise: Washer boy Jimmy.\n\nWrote to Mr. Wise and Dather, by [unclear: messenger/means].\nA.M. Mr. Francis Scott called to see me, having been\non board the Henry.\nReceived a letter from Mr. John Hughes, sent in answer.\nAt night, gave Martha, Marriat, and Will, or Will and [Night, possibly a person's name].\n\nWednesday 29:\nI [measured/mounted] a [unclear: shoe thath] in a garden, a fair red stock from\nthe [unclear: Cutreve] that I began to make a new dung tray.\nWrote to Mr. Robert Hakey and me: a Kingston almanac.\n\nTook off Oobanks' collar and chain: her I also took\nTook up the [iron] barrow foot and adjusted some.\n\nWrote to Mr. John Dattan and sent him 4 sheets of\nImperial paper. Received in answer, both 12 ready-made pens.\nMy left side hurts me, especially in the night.",
+    "people": {
+      "enslaved": [
+        "Compoy",
+        "Diggy",
+        "West",
+        "Lincoln",
+        "Dich",
+        "Solon",
+        "Jimmy",
+        "Martha",
+        "Marriat",
+        "Will",
+        "Oobanks"
+      ],
+      "white_overseers_owners": [
+        "Gentleman",
+        "Mr. Joseph Hargitet",
+        "Mr. Douglas",
+        "Mr. Note",
+        "Mr. Richardson",
+        "Austing",
+        "Corney",
+        "Mr. Wise",
+        "Dather",
+        "Mr. Francis Scott",
+        "Mr. John Hughes",
+        "Mr. Robert Hakey",
+        "Mr. John Dattan"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Garden",
+      "Savonna la Mod (Savanna-la-Mar)",
+      "Savonna la Wer (Savanna-la-Mar)",
+      "The Henry (ship)",
+      "Kingston"
+    ],
+    "economy": [
+      "Paid Mr. Richardson for Apostles, Which Cost hum \u00a31:10:9",
+      "Austing \u00a32:3:9",
+      "Corney Which is little more than the same Cost",
+      "gave D: 2: bitts",
+      "Sent him 4 Sheets of Imperial Paper",
+      "Rec: in Answer, Both 12 ready made pens"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Compoy Winding the goats",
+      "Diggy Reaping for Crab",
+      "West Weeding in the Garden",
+      "Lincoln Dich & Solon carrying samples",
+      "Compoy and Negroes working",
+      "Washer boy Jimmy",
+      "gave Martha \u2013 Marriat & Will",
+      "Took off oobanks Collor & Chain"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11864880.pdf_33"
+  }
+]

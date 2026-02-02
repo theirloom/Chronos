@@ -1,0 +1,65 @@
+[
+  {
+    "transcription_verbatim": "Juroce repaired, The Little house, Water room, & John's room & floor with\nJuroce.\n\nFor 100 Com to titts.\nXX for Might Com to titts.\nD.M. Miss Polly, & Miss Fanny Jones Come over, & Drank Tea.\nMr. Vast desolved over & Sit to Sewing.\n\nMonday 14th. X Judine & Company Wathman. X Lincola Siffing.\n+ Sukey at home Come up the boil on her bum. X Whobet at home\nher Child being ill of a Sore Mouth. X Sent Things to Hallhead Inn.\n12 hands at Egypt. X A.M. Sent to the Tea, very Strong & Harsh.\n\nIn ye. Morning Mr. Wilson Come over & Staid a While.\n\nFor Thread a little. X gave Mr. Hayward Some Asparagus.\nRecd. for Asparagus 2 titts. 60ft titts.\nWhat I sow of White Kidney Beans & 4 off yellow do:\n\nSunday 15th. X fagon to Bear. P. Thor Mr. 2 again, Mr. 1 being quite\nWar Tout.\n\nSukey & Whobet at home. X Things at Hallhead Inn.\nIn ye. Morning Mr. Cox & Miss Wilson, Come over & Drank Tea gave them to\nShodoets. X heard Egypt Company did this business.\nas the Wind has been Northerly today, am afraid of bad weather following.\n\n156",
+    "transcription_normalized": "Juroce repaired The Little House, Water Room, and John's Room and floor with Juroce.\n\nFor 100 [units of] Com [commodity/corn] to [titts - a unit of currency or value].\n[XX - unknown abbreviation] for Might [unknown] Com [commodity/corn] to [titts].\n[D.M. - unknown abbreviation] Miss Polly and Miss Fanny Jones came over and drank tea.\nMr. Vast [desolved - possibly 'dined' or 'resolved'] over and sat to sewing.\n\nMonday 14th. Judine and Company [Wathman - unknown activity]. Lincola [Siffing - unknown activity].\nSukey was at home; a boil came up on her buttocks. Whobet was at home, her child being ill with a sore mouth. Things were sent to Hallhead Inn.\n12 enslaved laborers were at Egypt [estate/field]. In the morning, [I] sent to the tea, [it was] very strong and harsh.\n\nIn the morning, Mr. Wilson came over and stayed a while.\n\nFor a little thread. [I] gave Mr. Hayward some asparagus.\nReceived for asparagus 2 titts. 60 [feet or units of] titts.\nWhat I sowed of white kidney beans and 4 [rows/units] of yellow [kidney beans].\n\nSunday 15th. [fagon to Bear - obscure activity]. [P. Thor Mr. 2 again, Mr. 1 being quite War Tout - obscure, possibly a game or reference to individuals/animals].\n\nSukey and Whobet were at home. Things [were sent/taken] to Hallhead Inn.\nIn the morning, Mr. Cox and Miss Wilson came over and drank tea; [I] gave them [Shodoets - unknown item]. [I] heard Egypt Company did this business.\nAs the wind has been northerly today, I am afraid of bad weather following.\n\n[Page number] 156",
+    "people": {
+      "enslaved_people": [
+        "Juroce",
+        "Judine",
+        "Lincola",
+        "Sukey",
+        "Whobet",
+        "Whobet's Child",
+        "12 hands"
+      ],
+      "white_overseers_owners": [],
+      "family": [],
+      "visitors": [
+        "Miss Polly Jones",
+        "Miss Fanny Jones",
+        "Mr. Vast",
+        "Mr. Wilson",
+        "Mr. Hayward",
+        "Mr. Cox",
+        "Miss Wilson"
+      ]
+    },
+    "geography": [
+      "The Little house",
+      "Water room",
+      "John's room",
+      "Hallhead Inn",
+      "Egypt"
+    ],
+    "economy": {
+      "transactions": [
+        "100 Com to titts",
+        "XX for Might Com to titts",
+        "Recd. for Asparagus 2 titts.",
+        "60ft titts.",
+        "Egypt Company did this business"
+      ],
+      "goods": [
+        "Com",
+        "Thread",
+        "Asparagus",
+        "White Kidney Beans",
+        "yellow Kidney Beans",
+        "Tea"
+      ],
+      "currency_units": [
+        "titts"
+      ],
+      "debts": null,
+      "wagers": null
+    },
+    "weather": "as the Wind has been Northerly today, am afraid of bad weather following.",
+    "punishment": null,
+    "slavery": "Juroce repaired rooms; Judine & Company, and Lincola were working; Sukey was at home due to a boil; Whobet was at home due to her child's illness; 12 enslaved laborers ('hands') were working at Egypt.",
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11873957.pdf_52"
+  }
+]

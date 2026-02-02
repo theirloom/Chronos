@@ -1,0 +1,165 @@
+[
+  {
+    "transcription_verbatim": "Monday July 9th: 1792. Continued. X Sent a Letter by Mr. Paquet\nof this days date to my Brother, & Read Postages to Town, vizt:\nAlso a Letter to Mr. Henry Rust of the 25th July date, with\nthe Accot: of Sundries Issued out & unfixed, also the first of 3 bills\nye Exch: on Henry Jackson for \u00a3120.0.3. on Henry Jackson for\nLondon. (Drawn by John Wedderburn. For - \u00a3 120.0.3.\nJohn Wedderburn, in my Favr: on Joseph Fotheringham Esqr:\nLondon. For. 124. 0.0\u00bd\n\nGeorge Murray, in my Favr: on Mr. James Willan & Co:\nLondon. For. 232.2.0\nMr. Ditto Paquet, Paid to bill Postage to Town. \u00a3 476. 2.3\u00bd\nMr. Scott & me Dined at Mr. Wilson. X Mr. Turner Called\n& Dined with Mr. Saunders.\n\nTuesday 10th X Negrows D:\nCompany at Work.\nX Moved the Piazza Posts about 5 Inches further out, to make roome\nfor the Gutter.\n\nThis Morning Mr. Wilson & me rode to Epping, & Walked 3 Miles beyond,\n& Which Mr. Kenyon has Sold to Mr. White. Vizt: Jones 110\nThom 95 \u00a3305\nHunt 100.\nThen rode home.\n\nX Gave Mr. Tucker, a Bill of Sale. 161\n\nX gave Mr. Tucker, a Pint off Jutter 161\n+ Encoln Stat 2 Focs.\nRec: a Letter from Mr. S. sorber, Sent an Answer.\nV Mr. Saunders, & 5 bond, so be adb. digit.\nX Mr. Mr. Com July Morn, Sup: For: in Dunsfold, Mr. Jone Gelin,\nbeyond Cove holy.\nX gave D: 2 bits.\nWrote to Mr. John Minor Junr: and m: On behan.\n+ The guided Setting, a at Work out Ship.\nal first coming your off Ship all day, very half hour. Their\nupon the Hook, to View-d: the sever-alls, & when the\nabout a mile from the Shore.\nJ.M. Minuti your paid from on Board a Ship at Sovanna be\nnoon, for the Death of Mr. Edward Samuels, Who Died yesterday\nEvening, at Higriel Spots. aged 37.\nWednesday the X Negroes D: X Jamping D:\nV Mr. Saunders & A. Rond: after breakfast he went to Mr. Samuel Maffitt.\n+ Encoln Stat a Whistling Jack. X Killed a Fat Brother.\nFour hands Digging Past sides, behind the New hot house for\nto Planting, a Turkey Junck or Gooft.\n162",
+    "transcription_normalized": "Monday, July 9th, 1792. Continued. Sent a letter by Mr. Paquet of this day's date to my brother, and read postages to town, namely: Also a letter to Mr. Henry Rust of the 25th July date, with the account of sundries issued out and unfixed, also the first of three bills of exchange on Henry Jackson for \u00a3120.0.3. on Henry Jackson for London. (Drawn by John Wedderburn. For - \u00a3120.0.3. John Wedderburn, in my favour, on Joseph Fotheringham Esquire, London. For \u00a3124.0.0\u00bd. George Murray, in my favour, on Mr. James Willan & Company, London. For \u00a3232.2.0. Mr. Paquet, paid to bill postage to town. Total \u00a3476.2.3\u00bd. Mr. Scott and I dined at Mr. Wilson's. Mr. Turner called and dined with Mr. Saunders.\n\nTuesday, 10th. Negroes [at work/done]. Company at work. Moved the piazza posts about 5 inches further out, to make room for the gutter.\n\nThis morning Mr. Wilson and I rode to Epping, and walked 3 miles beyond, and which Mr. Kenyon has sold to Mr. White. Namely: Jones 110, Thom 95, Hunt 100. Total \u00a3305. Then rode home.\n\nGave Mr. Tucker a bill of sale. 161.\n\nGave Mr. Tucker a pint of Jutter. 161.\nEnclosure Statute 2 Fences.\nReceived a letter from Mr. S. Sorber, sent an answer.\nVisited Mr. Saunders, and 5 bond [people or documents], so be advised, [unclear abbreviation].\nMr. [unclear, possibly 'Commander'] July Morning, had supper in Dunsfold, Mr. Jone Gelin, beyond Cove Holy.\nGave [unclear person] 2 bits.\nWrote to Mr. John Minor Junior and Mr. [unclear] on behalf.\nThe guided setting, at work out ship.\nAt first coming off ship all day, very half hour. Their [ship] upon the hook, to viewed the severals, and when about a mile from the shore.\nJ.M. Minuti your paid from on board a ship at Savannah before noon, for the death of Mr. Edward Samuels, who died yesterday evening, at Higriel Spots, aged 37.\n\nWednesday, the [unclear day]. Negroes [at work/done]. Jamping [at work/done].\nVisited Mr. Saunders and A. Rond. After breakfast he went to Mr. Samuel Maffitt.\nEnclosure Statute a Whistling Jack. Killed a fat [animal, possibly a pig or steer].\nFour hands digging past sides, behind the new hot house for planting a Turkey Junck or Gooft.\n162",
+    "people": [
+      {
+        "name": "Mr. Paquet",
+        "role": "white associate/merchant"
+      },
+      {
+        "name": "my Brother",
+        "role": "Thistlewood's family"
+      },
+      {
+        "name": "Mr. Henry Rust",
+        "role": "white associate/merchant"
+      },
+      {
+        "name": "Henry Jackson",
+        "role": "white merchant"
+      },
+      {
+        "name": "John Wedderburn",
+        "role": "white merchant"
+      },
+      {
+        "name": "Joseph Fotheringham Esqr",
+        "role": "white merchant"
+      },
+      {
+        "name": "George Murray",
+        "role": "white merchant"
+      },
+      {
+        "name": "Mr. James Willan & Co",
+        "role": "white merchant firm"
+      },
+      {
+        "name": "Mr. Scott",
+        "role": "white associate"
+      },
+      {
+        "name": "Mr. Wilson",
+        "role": "white associate"
+      },
+      {
+        "name": "Mr. Turner",
+        "role": "white associate"
+      },
+      {
+        "name": "Mr. Saunders",
+        "role": "white associate"
+      },
+      {
+        "name": "Negrows",
+        "role": "enslaved people"
+      },
+      {
+        "name": "Mr. Kenyon",
+        "role": "white landowner/associate"
+      },
+      {
+        "name": "Mr. White",
+        "role": "white landowner/associate"
+      },
+      {
+        "name": "Jones",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Thom",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Hunt",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Mr. Tucker",
+        "role": "white associate"
+      },
+      {
+        "name": "Mr. S. Sorber",
+        "role": "white associate"
+      },
+      {
+        "name": "Mr. Jone Gelin",
+        "role": "white associate"
+      },
+      {
+        "name": "D:",
+        "role": "unclear, possibly an enslaved person or group"
+      },
+      {
+        "name": "Mr. John Minor Junr",
+        "role": "white associate"
+      },
+      {
+        "name": "J.M. Minuti",
+        "role": "white associate"
+      },
+      {
+        "name": "Mr. Edward Samuels",
+        "role": "white associate, deceased"
+      },
+      {
+        "name": "A. Rond",
+        "role": "white associate"
+      },
+      {
+        "name": "Mr. Samuel Maffitt",
+        "role": "white associate"
+      },
+      {
+        "name": "Jamping",
+        "role": "unclear, possibly an enslaved person or group"
+      },
+      {
+        "name": "Four hands",
+        "role": "enslaved laborers"
+      }
+    ],
+    "geography": [
+      "Town (unspecified)",
+      "London",
+      "Epping",
+      "Dunsfold",
+      "Cove holy",
+      "Savannah",
+      "Higriel Spots",
+      "New hot house"
+    ],
+    "economy": [
+      "Letter postages to Town",
+      "Account of Sundries Issued out & unfixed",
+      "Bill of Exchange on Henry Jackson for \u00a3120.0.3",
+      "Bill of Exchange on Joseph Fotheringham Esqr for \u00a3124.0.0\u00bd",
+      "Bill of Exchange on Mr. James Willan & Co for \u00a3232.2.0",
+      "Total bill postage to Town: \u00a3476.2.3\u00bd (sum of bills and postage)",
+      "Sale of Jones (110), Thom (95), Hunt (100) for a total of \u00a3305",
+      "Bill of Sale (given to Mr. Tucker)",
+      "Gave D: 2 bits (small payment)",
+      "J.M. Minuti paid for death of Mr. Edward Samuels",
+      "Killed a Fat Brother (likely an animal for consumption)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "\"Negrows D:\" (implies enslaved people are working or accounted for)",
+      "\"Company at Work.\" (likely enslaved people)",
+      "Sale of Jones, Thom, Hunt (implies purchase/sale of enslaved people)",
+      "\"5 bond\" (possibly 5 enslaved people)",
+      "\"Gave D: 2 bits.\" (payment to an enslaved person or group)",
+      "\"Negroes D: X Jamping D:\" (implies enslaved people working or accounted for)",
+      "\"Four hands Digging\" (refers to enslaved laborers)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": [
+      "Sent a Letter ... to my Brother"
+    ],
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_12030322.pdf_54"
+  }
+]

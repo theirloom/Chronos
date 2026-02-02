@@ -1,0 +1,46 @@
+[
+  {
+    "transcription_verbatim": "Friday May 3: 1765\n10. Tohwell. Dark Brown and White. upper Yart of\nhis Tail, &c. Coverd with a Black Wattch, lower Yart White.\nEggs White. Inch Black. a Dark Brown face with a tittle White\nand a White Mugle.\n\n11. Silver. Light Cream Colour, Shining like Satten.\n\n12. Buch. Light Cream Colour, near the Same as the last, only\nyellowerish on the ridge off ye: Neck & Back, and not so large a letter.\n\nSent m. Cope a Pair of Cuba Teal, by M.for Zuchtie.\n\nhear m. Mc:be. In Mary is gone from Long Pond, and that\nm. Mc: Arthur is about leaving Melville State.\n\nSaturday 4th: Hon of a Cition & Jago in, the garden\n2: doll as usual. M. Alex: & Goldie now living at Goodbys State.\n\nFound the Supplying the Old Nigroe house Quice, and begun to\nSupply the Old Sheep Pen Quice: Cambo & gong Building as before.\n\n101",
+    "transcription_normalized": "Friday May 3: 1765\n10. Tohwell. Dark Brown and White. Upper part of\nhis tail, etc. Covered with a black patch, lower part white.\nEars white. Inch black. A dark brown face with a little white\nand a white muzzle.\n\n11. Silver. Light cream color, shining like satin.\n\n12. Buch. Light cream color, near the same as the last, only\nyellowerish on the ridge of the neck and back, and not so large a letter.\n\nSent Mr. Cope a pair of Cuba Teal, by Mr. Zuchtie.\n\nI hear Mr. Mc:be [reports that] Mary is gone from Long Pond, and that\nMr. Mc: Arthur is about leaving Melville Estate.\n\nSaturday 4th: Hone of a citron and Jago in the garden\n2 dollars as usual. Mr. Alex: and Goldie now living at Goodbys Estate.\n\nFound the supplying of the Old Negro house [quarters/provisions], and begun to\nsupply the Old Sheep Pen [quarters/provisions]: Cambo and Gong building as before.",
+    "people": {
+      "enslaved_people": [
+        "Old Nigroe",
+        "Cambo",
+        "Gong"
+      ],
+      "white_overseers_owners": [
+        "Mr. Cope",
+        "Mr. Zuchtie",
+        "Mr. Mc:be",
+        "Mary",
+        "Mr. Mc: Arthur",
+        "Mr. Alex:",
+        "Goldie"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Long Pond",
+      "Melville State",
+      "Goodbys State",
+      "garden"
+    ],
+    "economy": [
+      "Pair of Cuba Teal",
+      "2: doll as usual",
+      "Supplying the Old Nigroe house Quice",
+      "Supply the Old Sheep Pen Quice"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Old Nigroe house",
+      "Cambo & gong Building"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_12013702.pdf_34"
+  }
+]

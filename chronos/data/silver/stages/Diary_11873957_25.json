@@ -1,0 +1,50 @@
+[
+  {
+    "transcription_verbatim": "Yorke's Chymistry for 1779. Do. Do.\nfor 1770. 12mo. Manning Chronicles for 1779. 3\nAugt. 22. D. Tho. Henry, from Mr. Slater.\nDomestick Medicine, by Dr. Buchan. M. D. 5th Ed: Lond: 1776. 8vo.\nAdvice to the People, in general, Translated from the French D:\nof Tissot, upon the People, 8vo. By J. Fitzpatrick M. D.\n4th Ed: 8vo. Lond: 1771.\n\nOneism: By Mr. Tissot, M. D. translated from the last Paris\nEdition, By A. Hume, M. D. F.R.S. Ed: 1771. 12mo.\na Catalogue of Chymicals, Galenicals, & Drugs, Small 12mo. Stilted in Marble.\n\nSaturday 2: X gave my Negroes today.\nten Loin of Mutton & a Lamb.\n\nWent Mr. Wilson, Some Turnips, Radish, Cabbage, Broccoli, Savoy,\n& some Parsley, & some Sed.\n\nSunday 3: X To Mary to buy her Provisions, 3 bills.\nMr. In. Mr. Wilson Walked over & Staied a While. Then I went over\n& Din'd with him. X Had a Note from Captn. Richardson\nMr. In. Mr. More come to my house, & we observed Saturn's\nRing & his 4th Satellite.\n76\nX God bless us & Smile.",
+    "transcription_normalized": "Yorke's Chemistry for 1779. Ditto. Ditto.\nfor 1770. Duodecimo. Manning Chronicles for 1779. August 22. Delivered to Thomas Henry, from Mr. Slater.\nDomestic Medicine, by Dr. Buchan. Doctor of Medicine. 5th Edition: London: 1776. Octavo.\nAdvice to the People, in general, Translated from the French Doctor\nof Tissot, upon the People, Octavo. By J. Fitzpatrick Doctor of Medicine.\n4th Edition: Octavo. London: 1771.\n\nOnanism: By Mr. Tissot, Doctor of Medicine. Translated from the last Paris\nEdition, By A. Hume, Doctor of Medicine, Fellow of the Royal Society. Edition: 1771. Duodecimo.\nA Catalogue of Chemicals, Galenicals, and Drugs, Small Duodecimo. Stitched in Marble.\n\nSaturday 2: I gave my Negroes today.\nTen loins of mutton and a lamb.\n\nMr. Wilson went, [taking/receiving] some turnips, radish, cabbage, broccoli, savoy,\nand some parsley, and some seed.\n\nSunday 3: I went to Mary to buy her provisions, 3 bills.\nMr. [Initial] Mr. Wilson walked over and stayed a while. Then I went over\nand dined with him. I had a note from Captain Richardson.\nMr. [Initial] Mr. More came to my house, and we observed Saturn's\nring and its 4th satellite.\nGod bless us and smile.",
+    "people": {
+      "enslaved_people": [
+        "my Negroes"
+      ],
+      "white_overseers_owners": [
+        "Tho. Henry",
+        "Mr. Slater",
+        "Dr. Buchan",
+        "J. Fitzpatrick",
+        "Mr. Tissot",
+        "A. Hume",
+        "Mr. Wilson",
+        "Captn. Richardson",
+        "Mr. More"
+      ],
+      "family": [],
+      "other": [
+        "Mary"
+      ]
+    },
+    "geography": [
+      "Lond:",
+      "Paris"
+    ],
+    "economy": [
+      "D. Tho. Henry, from Mr. Slater.",
+      "gave my Negroes today. ten Loin of Mutton & a Lamb.",
+      "Went Mr. Wilson, Some Turnips, Radish, Cabbage, Broccoli, Savoy, & some Parsley, & some Sed.",
+      "To Mary to buy her Provisions, 3 bills."
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "gave my Negroes today. ten Loin of Mutton & a Lamb."
+    ],
+    "sex_and_sexuality": [
+      "Oneism"
+    ],
+    "family_matters": null,
+    "religion": [
+      "God bless us & Smile."
+    ],
+    "chunk_id": 0,
+    "entry_id": "Diary_11873957.pdf_25"
+  }
+]

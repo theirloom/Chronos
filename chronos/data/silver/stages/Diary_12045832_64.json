@@ -1,0 +1,39 @@
+[
+  {
+    "transcription_verbatim": "Tuesday 7th & Nigers Unduch New Garden\nRecd a Letter from Mr. Philips, Staten, Dated May 15th 1796\nRecd of the Postage.\n\nTo Linden Hall to White Alleyd, Ducker, & a Jole\nRecd from Mr. White Alleyd, Duck, 10 bits. 1751 bits.\n\nMary Gurney sent me Some Cakes, gave Ime, a bit.\nX Bathed, inted I was very ill, yet to better.\n\nWednesday 8th X Nigers.\nRecd to the Co. of New Yorking Bills. Bills have also.\nX Bathed, inted exceedingly by the Doses of Laudannum.\n\nThursday 9th X Nigers.\nRecd. Mr. D. White home?\n\nRecd a Letter from Mr. Ray. Sent him Cont. for wines 41: 57. 58 & 59.\n\nTo Linden Hall 3 Fowl & a roasted Shelly. I offer a White\nAlley, & a Fowl, 14 bits. 1755 bits.\n\nX Bathed; I was frighted, inted but poorly.\n189",
+    "transcription_normalized": "Tuesday 7th. The enslaved people were working in New Garden.\nReceived a letter from Mr. Philips, Staten, dated May 15th, 1796.\nReceived the postage.\n\nTo Linden Hall, to White Alley, Ducker, and a jowl.\nReceived from Mr. White Alley, duck, 10 bits. Total 1751 bits.\n\nMary Gurney sent me some cakes; I gave her a bit.\nBathed. I felt I was very ill, yet hoped to get better.\n\nWednesday 8th. The enslaved people were working.\nReceived from the Company of New York bills. Bills also received.\nBathed. I felt exceedingly affected by the doses of laudanum.\n\nThursday 9th. The enslaved people were working.\nReceived Mr. D. White at home?\n\nReceived a letter from Mr. Ray. Sent him content for wines 41, 57, 58, and 59.\n\nTo Linden Hall, 3 fowl and a roasted shelly. I offered a white alley and a fowl, 14 bits. Total 1755 bits.\n\nBathed. I was frightened, and felt but poorly.",
+    "people": [
+      "Mr. Philips",
+      "Mr. White Alleyd",
+      "Ducker",
+      "Mary Gurney",
+      "Mr. D. White",
+      "Mr. Ray",
+      "Enslaved people"
+    ],
+    "geography": [
+      "New Garden",
+      "Staten",
+      "Linden Hall",
+      "New York"
+    ],
+    "economy": [
+      "Postage",
+      "10 bits (for duck)",
+      "1751 bits (transaction/total)",
+      "a bit (given to Mary Gurney)",
+      "New Yorking Bills",
+      "Cont. for wines (41, 57, 58, 59)",
+      "14 bits (for White Alley & Fowl)",
+      "1755 bits (transaction/total)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": "Mentions of \"Nigers\" on three consecutive days (Tuesday 7th, Wednesday 8th, Thursday 9th), indicating their presence and likely labor, specifically in \"New Garden\" on Tuesday.",
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_12045832.pdf_64"
+  }
+]

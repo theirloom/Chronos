@@ -1,0 +1,40 @@
+[
+  {
+    "transcription_verbatim": "Wednesday November 12: 1766. Continued. * Had\nyesterday tate from m: William Monelly, returned on business.\n+ Shot a Cuba Teal, in the Pond back of my house.\ngood Venison, a Grey Duck, and Frouke Fronke one.\n\n* Fint m: Gee by Frouke Fronke, Yackeus, & a p: of\nWhite Hilled Ducks, & a Pair of Cuba Teal. also 21\nGuinea Hens, & 4 Chickens, & 13 Eggs.\n\nFint m: Hayward a Grey Duck & a Cuba Teal, by L: Jon.\n\nA.M. and D.M. Was at ye Pond. My Negroes Hocking up\nand enclosing ye Valley before that door. * A.M. mowing a\ngun fired in my Marsh Duck Pond. Dined with my Negro Simon\nand Sorvinged a Negro Man Shooting these Wild Patrick Dimes\nhe made his escape, but Shoud down his Wild fowl, which we\ngot Viz: a D: Cuba Teal. a D: White Hilled Ducks, & a Pair\nof Grey Ducks.\n\n* D.M. my Cobale brought to bed of a girl at Goodie Watts.\n\n279\n* Wreeing in my next Land.",
+    "transcription_normalized": "Wednesday, November 12, 1766. Continued. Had yesterday tea from Mr. William Monelly, returned on business. Shot a Cuba Teal in the pond back of my house. Good venison, a Grey Duck, and Frouke Fronke one. Sent Mr. Gee, by Frouke Fronke and Yackeus, a pair of White-Hilled Ducks and a pair of Cuba Teal. Also 21 Guinea Hens, 4 Chickens, and 13 Eggs. Sent Mr. Hayward a Grey Duck and a Cuba Teal, by L. Jon. In the morning and afternoon, was at the pond. My Negroes were hoeing up and enclosing the valley before that door. In the morning, a gun fired in my Marsh Duck Pond. Dined with my Negro Simon and was serving a Negro man shooting these wild fowl, Patrick Dimes. He made his escape, but shot down his wild fowl, which we got, namely: a Duck Cuba Teal, a Duck White-Hilled Ducks, and a pair of Grey Ducks. In the afternoon, my Cobale was brought to bed of a girl at Goodie Watts's. Weeding in my next land.",
+    "people": {
+      "enslaved_people": [
+        "Frouke Fronke",
+        "Yackeus",
+        "L: Jon",
+        "Simon",
+        "Patrick Dimes",
+        "Cobale"
+      ],
+      "white_overseers_owners": [
+        "Mr. William Monelly",
+        "Mr. Gee",
+        "Mr. Hayward"
+      ],
+      "family": null,
+      "other": [
+        "Goodie Watts"
+      ]
+    },
+    "geography": [
+      "Pond back of my house",
+      "Valley before that door",
+      "Marsh Duck Pond",
+      "my next Land"
+    ],
+    "economy": null,
+    "weather": null,
+    "punishment": null,
+    "slavery": "Mentions Thistlewood's 'Negroes Hocking up and enclosing ye Valley', 'my Negro Simon', and 'a Negro Man Shooting these Wild Patrick Dimes he made his escape'. Also, 'my Cobale brought to bed of a girl', indicating an enslaved woman giving birth.",
+    "sex_and_sexuality": "The entry 'my Cobale brought to bed of a girl' implies a sexual relationship between Thistlewood and an enslaved woman, resulting in a child.",
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_12016953.pdf_91"
+  }
+]

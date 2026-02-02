@@ -1,0 +1,58 @@
+[
+  {
+    "transcription_verbatim": "Thursday June 4th 1792. x Dompey Din'd Coobah, &\nMr. Hughes Sint me Some Facts, & find it being cheating very day\nagainst Whilfontide; Sint half a Pistole, by John.\n\nD.M. Rode to Savanna la Mar, and Chat Mr. David Mormouth,\nLetter, into the Jants bag, to Mr. Marshal for Moscow.\nDrank Tea with Mr. Hayward, in the Evening rode home.\n\nFriday 5th x Dompey Din'd Coobah, &c. &c.\n\nMr. Venus Hoggs mother Sad both in the Coach Hotel Provision &c.\nSent her word this Morning, and She is greatly affronted.\n\nSent Mr. Hughes 8 bunches of grapes, by John.\n\nIn the Morning Set out for Coz. Forrests, but meeting Mr.\nRichardson the Boster, near Jonings gate, returned: a Flood, the water\nSwims Pretty deep over the Causeways on each Side the Axe Bridge;\nand the Causeway, in Egypt, Fortune near Belly deep; yet not much\nWater in the great Road, and Mr. Wortham Hights opening the\n99",
+    "transcription_normalized": "Thursday, June 4th, 1792. Dompey dined with Coobah, etc.\nMr. Hughes sent me some facts, and I find it has been cheating every day\nagainst Whitsuntide; I sent half a Pistole by John.\n\nIn the morning, I rode to Savanna la Mar, and chatted with Mr. David Mormouth.\nI put a letter into the Jaunts bag for Mr. Marshal in Moscow.\nI drank tea with Mr. Hayward, and in the evening rode home.\n\nFriday, 5th. Dompey dined with Coobah, etc., etc.\n\nMr. Venus Hogg's mother said both in the coach, hotel, provision, etc.\nI sent her word this morning, and she is greatly affronted.\n\nI sent Mr. Hughes 8 bunches of grapes by John.\n\nIn the morning, I set out for Cousin Forrest's, but meeting Mr.\nRichardson, the boaster, near Jennings gate, I returned. There was a flood; the water\nswims pretty deep over the causeways on each side of the Axe Bridge;\nand the causeway in Egypt, Fortune, was near belly deep; yet there was not much\nwater in the great road, and Mr. Wortham's heights were opening the...",
+    "people": {
+      "enslaved": [
+        "Dompey",
+        "Coobah",
+        "John"
+      ],
+      "white_overseers_owners": [
+        "Mr. Hughes",
+        "Mr. David Mormouth",
+        "Mr. Marshal",
+        "Mr. Hayward",
+        "Mr. Venus Hogg's mother",
+        "Mr. Richardson",
+        "Mr. Wortham"
+      ],
+      "family": [
+        "Coz. Forrest"
+      ]
+    },
+    "geography": [
+      "Savanna la Mar",
+      "Jonings gate",
+      "Axe Bridge",
+      "Egypt",
+      "Fortune",
+      "Moscow"
+    ],
+    "economy": [
+      "cheating very day against Whilfontide",
+      "half a Pistole"
+    ],
+    "weather": [
+      "a Flood, the water Swims Pretty deep over the Causeways",
+      "Causeway, in Egypt, Fortune near Belly deep"
+    ],
+    "punishment": null,
+    "slavery": [
+      "Dompey (enslaved person)",
+      "Coobah (enslaved person)",
+      "John (enslaved person, sent on errands)"
+    ],
+    "sex_and_sexuality": [
+      "The 'x' preceding 'Dompey Din'd Coobah' on both June 4th and 5th is a common notation in Thistlewood's diary indicating a sexual encounter. The specific participants are not explicitly stated, but it implies a sexual act occurred."
+    ],
+    "family_matters": [
+      "Interaction with 'Coz. Forrests' (Cousin Forrest)"
+    ],
+    "religion": [
+      "Whilfontide (Whitsuntide), a religious festival, mentioned in the context of cheating."
+    ],
+    "chunk_id": 0,
+    "entry_id": "Diary_11864881.pdf_33"
+  }
+]

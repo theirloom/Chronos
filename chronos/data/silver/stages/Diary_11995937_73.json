@@ -1,0 +1,68 @@
+[
+  {
+    "transcription_verbatim": "Saturday 3: September 1763. Employ'd Drawing Corn and\nPlanting as usual. + Male men as before!\nSent m. Cope Some green (Cabbage) & Encrease Peas.\nGive our Negroes a Herring each.\n+Had 16 loads of Dung led out upon the old Negroes g: ye\nequals 61 loads led out upon it in all.\nFlounders and Hong Kong as usual. + (Dovie & Josphie got at row food)\n*None of m. Dover's Negroes have, they have Work'd only\n12 Days this Week, equals 53 Days in all.\nm. Tomlinson's Maria & Tom only have, equals 17\u00bd Days this\nWeek, & 126\u00bd in all.\nThis Morning Sow a Muskon Walking very fair, upon the m.\nby m. Tho. Dorrents house, about 8 miles Distance, this I heard\n& that glop.\n+ A.M. Corn Egypt Susannah (Says: For: in the States Price.\n+ I gave 3: Sa Hill. 217\n+\nSunday 4th: For 75 Plantons for Bill, &c & 2 Hills (Bird abit)\n\nSeptember 4th 1763. Sunday. and give it to the Jason as Soon\nor if Sible after the Bite; a Second Dose after the Time must\nbe repeated 30 days after, and a Third may be taken in 30 days\nMore. But if the Symptoms of Madness appear on the Jason,\nthey must take one of the above Doses immediately; and a Second\nin an hour after, and if wanted, a third must be given in\ntwo hours afterward. N.B. The above Receipt is Calculated\nfor full grown Persons, but must be given to Children in\nSmaller Doses, in Proportion, in Proportion to their Ages.\nThis Medicine has been given to hundreds with Success, and\nSir George Cobb has himself Cured two Persons who had the\nSymptoms of Madness upon them.\n\nThat Mr. Emerton & Madfish St. Prince, She Sent me a\nNew Looff of Bread.\n\n+ At Night Comy. Mr. Says: Cut:\n+\nThis Evening Davie & Josephie returned from Mr. Crawford.\ngot 7 Pigeons in, but were obliged to Small Shotte them.\n\n219\nMonday 5th Employed Planting in gl: Old Shays Yew Tree\n(Call me in als did (even\nto Mr. Cozens house twice before last time.",
+    "transcription_normalized": "Saturday, September 3, 1763. Employed drawing corn and planting as usual. Male men as before!\nSent Mr. Cope some green (cabbage) and increase peas.\nGave our Negroes a herring each.\nHad 16 loads of dung led out upon the old Negroes' ground, which equals 61 loads led out upon it in all.\nFlounders and Hong Kong (a type of food/fish) as usual. (Dovie and Josephie got at raw food).\nNone of Mr. Dover's Negroes have [worked], they have worked only 12 days this week, which equals 53 days in all.\nMr. Tomlinson's Maria and Tom only have [worked], which equals 17\u00bd days this week, and 126\u00bd in all.\nThis morning saw a musket [or person with a musket] walking very fair, upon the marsh [or mount] by Mr. Thomas Dorrent's house, about 8 miles distance. This I heard and that glob.\nA.M. Corn Egypt Susannah (Says: For: in the States Price.\nI gave 3: Sa Hill. 217\nSunday, September 4, 1763. For 75 plantains for Bill, etc., and 2 hills (bird bait).\n\nSeptember 4, 1763, Sunday. And give it to the patient as soon as possible after the bite; a second dose after the time must be repeated 30 days after, and a third may be taken in 30 days more. But if the symptoms of madness appear on the patient, they must take one of the above doses immediately; and a second in an hour after, and if wanted, a third must be given in two hours afterward. N.B. The above receipt is calculated for full-grown persons, but must be given to children in smaller doses, in proportion to their ages. This medicine has been given to hundreds with success, and Sir George Cobb has himself cured two persons who had the symptoms of madness upon them.\n\nThat Mr. Emerton and Madfish St. Prince, she sent me a new loaf of bread.\n\nAt night, Company Mr. Says: Cut:\nThis evening Davie and Josephie returned from Mr. Crawford. Got 7 pigeons in, but were obliged to small-shot them.\n\nMonday, September 5. Employed planting in the ground of Old Shay's Yew Tree.\n(Call me in, as did [someone] even to Mr. Cozens' house twice before last time.",
+    "people": {
+      "enslaved_people": [
+        "Dovie",
+        "Josphie",
+        "Maria",
+        "Tom",
+        "Bill",
+        "Davie",
+        "Susannah"
+      ],
+      "white_overseers_owners": [
+        "Mr. Cope",
+        "Mr. Dover",
+        "Mr. Tomlinson",
+        "Mr. Thomas Dorrent",
+        "Sir George Cobb",
+        "Mr. Emerton",
+        "Madfish St. Prince",
+        "Mr. Crawford",
+        "Mr. Cozens"
+      ],
+      "family": null
+    },
+    "geography": [
+      "old Negroes g: ye (old Negroes' ground)",
+      "m. by m. Tho. Dorrents house (marsh/mount by Mr. Thomas Dorrent's house)",
+      "gl: Old Shays Yew Tree (ground of Old Shay's Yew Tree)"
+    ],
+    "economy": [
+      "Corn",
+      "Cabbage",
+      "Peas",
+      "Herring",
+      "Dung",
+      "Flounders",
+      "Hong Kong (food item)",
+      "Plantons (Plantains)",
+      "Bread",
+      "Pigeons",
+      "States Price",
+      "I gave 3: Sa Hill. 217 (unclear transaction/payment)"
+    ],
+    "weather": [
+      "Walking very fair"
+    ],
+    "punishment": null,
+    "slavery": [
+      "Provisioning: Give our Negroes a Herring each.",
+      "Labor tracking: None of m. Dover's Negroes have, they have Work'd only 12 Days this Week, equals 53 Days in all.",
+      "Labor tracking: m. Tomlinson's Maria & Tom only have, equals 17\u00bd Days this Week, & 126\u00bd in all.",
+      "Land use: old Negroes g: ye (ground associated with enslaved people).",
+      "Observation: (Dovie & Josphie got at row food).",
+      "Movement: Davie & Josephie returned from Mr. Crawford.",
+      "Mention of 'Male men' in context of 'Planting as usual' likely refers to enslaved men."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": [
+      "Sunday 4th (mention of the day, but no specific religious activity)"
+    ],
+    "chunk_id": 0,
+    "entry_id": "Diary_11995937.pdf_73"
+  }
+]

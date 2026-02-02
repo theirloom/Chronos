@@ -1,0 +1,61 @@
+[
+  {
+    "transcription_verbatim": "Wednesday June 16th 1779. * gave out John 91:1 of his News\nDonza or Thoes. That out this year.\nNegroes Do. ft hear\ndead. Did test last Sunday.\n\nForr Wood a bill.\n633 bills.\n\nRecd a letter from Mr. Matthew Smith of 16th Instant date of Postage a bill.\n* Mr. Antrim on board Fowler, Capt did see\nI. M. Rose to\nI. I. hobos to Certificide for\n2 Quarts of Gillon, White Edward Cox & Lawrence & he Signed my bills\nof Lodging on. Sent a Letter of the 15th Instant date to my Brother.\n\nIn the Army (at) George Richardson on a Court at Mr. Henry Hewitt off\nThe 15th Instant date with a bill of Loding inclosed & a List of things I sent out\nalso one of the 16th Instant date, to Mr. Philip Hales, Druggist\nLondon, both by the Mary Gordin, (at) Mr. Nathaniel Lawrence\nLikewise one of the 15th Instant date, by the Dorothy, Captn.\nJohn White to Edward Long Esqr.\n\nRecd. to Mr. Rose on Mr. Hanford Court, Mr. Inynie, Son\nDined with Mr. Sytton, & Mr. Jacob Whittle of Elidgetown, at Mr.\nGordins house ver Savanna la Mar Court house. 99 In disloming not at home.",
+    "transcription_normalized": "Wednesday, June 16th, 1779. [I] gave out John 91:1 of his News, Donza or Thoes. That [is] out this year. Negroes, I hear, are dead. [They] did test last Sunday.\n\n[I paid] for Wood a bill.\n633 bills.\n\nReceived a letter from Mr. Matthew Smith of the 16th instant date, [with] postage a bill.\nMr. Antrim on board Fowler, Captain [I] did see.\nI. M. Rose to I. I. hobos to certificate for 2 quarts of Gillon. White Edward Cox and Lawrence, and he signed my bills of lodging on. Sent a letter of the 15th instant date to my Brother.\n\nIn the Army, [I saw] George Richardson on a Court at Mr. Henry Hewitt, of the 15th instant date, with a bill of lading enclosed and a list of things I sent out.\nAlso one of the 16th instant date, to Mr. Philip Hales, Druggist, London, both by the Mary Gordin, [at] Mr. Nathaniel Lawrence.\nLikewise one of the 15th instant date, by the Dorothy, Captain John White, to Edward Long Esqr.\n\nReceived [a letter] to Mr. Rose on Mr. Hanford Court, Mr. Inynie, Son.\nDined with Mr. Sytton, and Mr. Jacob Whittle of Elidgetown, at Mr. Gordin's house near Savanna-la-Mar Courthouse. 99 [people] in dislodging not at home.",
+    "people": {
+      "enslaved_people": [
+        "Negroes"
+      ],
+      "white_overseers_owners": [
+        "Mr. Matthew Smith",
+        "Mr. Antrim",
+        "Fowler (Captain)",
+        "I. M. Rose",
+        "I. I. hobos",
+        "Gillon",
+        "White Edward Cox",
+        "Lawrence",
+        "George Richardson",
+        "Mr. Henry Hewitt",
+        "Mr. Philip Hales",
+        "Mr. Nathaniel Lawrence",
+        "Captain John White",
+        "Edward Long Esqr.",
+        "Mr. Hanford",
+        "Mr. Inynie",
+        "Mr. Sytton",
+        "Mr. Jacob Whittle",
+        "Mr. Gordin"
+      ],
+      "family": [
+        "My Brother"
+      ]
+    },
+    "geography": [
+      "London",
+      "Elidgetown",
+      "Savanna-la-Mar Courthouse"
+    ],
+    "economy": [
+      "bill (for Wood)",
+      "633 bills",
+      "Postage a bill",
+      "bills of Lodging",
+      "bill of Loding (lading)",
+      "2 Quarts of Gillon"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Negroes, I hear, are dead.",
+      "99 [people] in dislodging not at home (possibly referring to enslaved people absent from quarters)."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": [
+      "Sent a Letter of the 15th Instant date to my Brother."
+    ],
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11872855.pdf_33"
+  }
+]

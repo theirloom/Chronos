@@ -1,0 +1,30 @@
+[
+  {
+    "transcription_verbatim": "17012\nDecember 2: a The Lamb & roget.\nX 6th Killed a young Ewe.\n7th Killed old Ham\n9th a young He Sold for food & eat\n12th to Lamb food & eat\n19: a The Lamb & roget\n26th a The Lamb & roget\n26th a Lamb & roget\n31: 2-d Hom 1. Ewe 61. The Lambe 9. Biddens 20. young d:7. 90\n\nKilled in 17012: 11 Biddens\n5 young lives,\n6 The Lambe.",
+    "transcription_normalized": "In 17012:\nDecember 2: a The Lamb and roget.\nDecember 6th: Killed a young Ewe.\nDecember 7th: Killed old Ham.\nDecember 9th: A young male animal sold for food and eaten.\nDecember 12th: Lamb for food and eaten.\nDecember 19: a The Lamb and roget.\nDecember 26th: a The Lamb and roget.\nDecember 26th: a Lamb and roget.\nDecember 31: 2 dead Hogs, 1 Ewe, 61 [unspecified items], The Lamb (9), Biddies (20), young dead (7), total 90.\n\nKilled in 17012: 11 Biddies, 5 young animals, 6 The Lamb.",
+    "people": null,
+    "geography": null,
+    "economy": [
+      "Sold for food (young He)",
+      "Lamb food & eat",
+      "2 dead Hogs (Dec 31 tally)",
+      "1 Ewe (Dec 31 tally)",
+      "61 [unspecified items] (Dec 31 tally)",
+      "9 The Lamb (Dec 31 tally)",
+      "20 Biddens (Dec 31 tally)",
+      "7 young dead (Dec 31 tally)",
+      "Total 90 (Dec 31 tally)",
+      "11 Biddens (killed in 17012)",
+      "5 young lives (killed in 17012)",
+      "6 The Lambe (killed in 17012)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": null,
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_12030322.pdf_83"
+  }
+]

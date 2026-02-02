@@ -1,0 +1,103 @@
+[
+  {
+    "transcription_verbatim": "Tuesday May 30th 1790. X Sollen Stile paid gr.\nto Mr. Alaker or Gesson\n\nWrote to Mr. Jones, Abbotson, by Jos. X Sent to Mr. Hallmon Some\nJasmine Flower. X Returnd in Hayward, & felt sorry only\nof hission.\n\nRecd: a Note from Mr. Blake, by Joseph, with a bottle off Butter\n= Milk. Wrote on Osborn, & Sent for Some flowers.\n\nBegun to use a New House Coffe.\nHaving Sent Joe to the Joy, at 4. Past 7. this Morning for the\nfrom, & Chapel, &c. and not Coming home at Noon, Sent Tommy to\nlook for him. Says he met him by the Chapel, got home a little\nbefore 2. P.M. Brought a Note from Mr. Robertson, & a New graffton\nbele Jr. Which he planted, to Grave Maidstone, but as he\nWorks a Common Poretice of doing so, had him flogged.\n\nX about 7. P.M. my Caroline Casket, & the Striking Watch, &\nExamine the Cool Cotton board. I put a New Cone to agood.\n\nWednesday 31. X Sollen D: X the hand at Mr. Alaker.\n\nI put Down a Dogwood, & a green heart Post, to hang my New Jessamine\non, by the fowl house end.\n\nFor a Bottle of Viniger 2 bits. X Recd: a Letter for Barrager, 2 bits, & 140 Coffe\nCyder, 4 bits = 623 bits. Sent Mr. Pringle Some Change.\n85\n\nX Gave got a C.D. & much got lule.\nThursday June 1st: 1790. X Sollen at Mr. Jones.",
+    "transcription_normalized": "Tuesday, May 30th, 1790. Sollen Stile paid ground rent to Mr. Alaker or Gesson.\n\nWrote to Mr. Jones, Abbotson, by Joseph. Sent to Mr. Hallmon some Jasmine flowers. Returned in Hayward, and felt sorry only of his mission.\n\nReceived a note from Mr. Blake, by Joseph, with a bottle of buttermilk. Wrote on Osborn, and sent for some flowers.\n\nBegan to use a new house coffee.\nHaving sent Joe to the [unclear: Joy/Job?], at 7:15 this morning for the [unclear: from?], and Chapel, etc., and not coming home at noon, sent Tommy to look for him. [Tommy] says he met him by the Chapel. [Joe] got home a little before 2 P.M. [Joe] brought a note from Mr. Robertson, and a new grafting bell junior (or 'graft on a young tree') which he planted, to Grave Maidstone. But as he works a common practice of doing so [i.e., being late or disobedient], had him flogged.\n\nAbout 7 P.M., [I examined] my Caroline's casket, and the striking watch, and examined the cool cotton board. I put a new cone to a good [one].\n\nWednesday, 31st. Sollen [Day/Duty? - unclear abbreviation] at Mr. Alaker.\n\nI put down a Dogwood, and a greenheart post, to hang my new Jessamine on, by the fowl house end.\n\nFor a bottle of vinegar, 2 bits. Received a letter for Barrager, 2 bits, and 140 units of coffee, cider, 4 bits. [Total] = 623 bits. Sent Mr. Pringle some change.\n\nGave [or got?] a C.D. and much got [unclear: lule].\nThursday, June 1st, 1790. Sollen at Mr. Jones.",
+    "people": [
+      {
+        "name": "Mr. Alaker",
+        "role": "white"
+      },
+      {
+        "name": "Gesson",
+        "role": "white"
+      },
+      {
+        "name": "Mr. Jones",
+        "role": "white"
+      },
+      {
+        "name": "Abbotson",
+        "role": "white"
+      },
+      {
+        "name": "Jos.",
+        "role": "enslaved"
+      },
+      {
+        "name": "Mr. Hallmon",
+        "role": "white"
+      },
+      {
+        "name": "Hayward",
+        "role": "white"
+      },
+      {
+        "name": "Mr. Blake",
+        "role": "white"
+      },
+      {
+        "name": "Joseph",
+        "role": "enslaved"
+      },
+      {
+        "name": "Osborn",
+        "role": "white"
+      },
+      {
+        "name": "Joe",
+        "role": "enslaved"
+      },
+      {
+        "name": "Tommy",
+        "role": "enslaved"
+      },
+      {
+        "name": "Mr. Robertson",
+        "role": "white"
+      },
+      {
+        "name": "Caroline",
+        "role": "enslaved"
+      },
+      {
+        "name": "Mr. Pringle",
+        "role": "white"
+      },
+      {
+        "name": "Barrager",
+        "role": "white"
+      }
+    ],
+    "geography": [
+      "Chapel",
+      "Grave Maidstone",
+      "fowl house end"
+    ],
+    "economy": [
+      "Sollen Stile paid ground rent to Mr. Alaker or Gesson",
+      "Purchase of a bottle of vinegar for 2 bits",
+      "Letter for Barrager, 2 bits (cost or value)",
+      "140 units of coffee (quantity)",
+      "Purchase of cider for 4 bits",
+      "Total amount of 623 bits",
+      "Sent Mr. Pringle some change"
+    ],
+    "weather": null,
+    "punishment": [
+      "Joe was flogged for being late and for his 'common practice' of disobedience."
+    ],
+    "slavery": [
+      "Joe and Tommy, enslaved individuals, were sent on errands.",
+      "Joe's unauthorized absence from duties.",
+      "Joe was flogged as punishment for his actions.",
+      "\"my Caroline\" indicates ownership of an enslaved woman."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": [
+      "Chapel mentioned as a destination for Joe."
+    ],
+    "chunk_id": 0,
+    "entry_id": "Diary_11875006.pdf_28"
+  }
+]

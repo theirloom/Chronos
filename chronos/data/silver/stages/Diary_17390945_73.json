@@ -1,0 +1,49 @@
+[
+  {
+    "transcription_verbatim": "Monday Decr. 5th: 1768. Continued. X. Yanke Lincoln from his Owners\nA Ship, and made him Bind with ye. rest of their Notorious, and\nStrong and roguish, &c.\n\nLast Night come Whibi, she habe Maym\nStayed in the Garden, Mach byd. Gror, Lima Hearn, Ochsre\nSmall, &c.\n\nTuesday 6th. X. Negroes Do: X. Cumberland Do:\nRecd: a Note from Mr: Hayward, &c. Cumberland, with Saml. Timothy\nGrose Sud, and 2 little Hoyles.\n\n+ in ye. Morning, That a ye. Cuba Seal, in ye. Dutch Pond.\n\nSent Mr. Pronterde Some green Pears, and 5 Cucumbers, by Jimmy.\n\nWrote to Mr: Hayward by Cumberland, and Sent 1:2: & the Not: of ye.\nthe Museum Bosticum. &c.\n\nWednesday 7th. X. Negroes Do: X. Cumberland Do: X. For Bread a little.\nRecd: for rice Papers, a little 706 bills.\nFinished that a little sigion.\n\n220\n\nThursday 8th. X. Negroes Do: X. Cumberland Do: X. in ye. Morning, come Whibi,",
+    "transcription_normalized": "Monday, December 5th, 1768. Continued. Examined Yanke Lincoln from his owners, a ship, and made him bind with the rest of their notorious, strong, and roguish [negroes], etc. Last night came Whibi; she had Maym. [They] stayed in the Garden, much by the Grog, Lima Hearn, Ochre Small, etc. Tuesday, 6th. Examined Negroes. Examined Cumberland. Received a note from Mr. Hayward, etc. Cumberland, with Samuel Timothy Grose Sud, and 2 little Hoyles. Also, in the morning, that a Cuba Seal was in the Dutch Pond. Sent Mr. Pronterde some green Pears, and 5 Cucumbers, by Jimmy. Wrote to Mr. Hayward by Cumberland, and sent 1:2: and the note of the Museum Bosticum, etc. Wednesday, 7th. Examined Negroes. Examined Cumberland. Examined for bread a little. Received for rice papers, a little 706 bills. Finished that a little sigion. Thursday, 8th. Examined Negroes. Examined Cumberland. In the morning, came Whibi.",
+    "people": {
+      "enslaved_people": [
+        "Yanke Lincoln",
+        "Whibi",
+        "Maym",
+        "Lima Hearn",
+        "Ochre Small",
+        "Cumberland",
+        "Samuel Timothy Grose Sud",
+        "2 little Hoyles",
+        "Jimmy"
+      ],
+      "white_overseers_owners": [
+        "Owners (of Yanke Lincoln)",
+        "Mr. Hayward",
+        "Mr. Pronterde"
+      ],
+      "family": null
+    },
+    "geography": [
+      "The Garden",
+      "The Dutch Pond"
+    ],
+    "economy": [
+      "Sent Mr. Pronterde Some green Pears, and 5 Cucumbers (transaction/gift)",
+      "Sent 1:2: (money or quantity)",
+      "Sent the Not: of ye. the Museum Bosticum (item)",
+      "Recd: for rice Papers, a little 706 bills (transaction)"
+    ],
+    "weather": null,
+    "punishment": [
+      "Yanke Lincoln was made to Bind with the rest of their Notorious, and Strong and roguish [negroes], implying forced labor or restraint as a consequence of his perceived character."
+    ],
+    "slavery": [
+      "Yanke Lincoln, described as 'Notorious, and Strong and roguish', was brought 'from his Owners A Ship' and made to 'Bind' with other enslaved people.",
+      "Repeated 'X. Negroes Do:' and 'X. Cumberland Do:' indicate regular examination or inspection of enslaved individuals.",
+      "Enslaved people (Jimmy, Cumberland) were used for delivery and communication."
+    ],
+    "sex_and_sexuality": "The phrase 'Last Night come Whibi, she habe Maym' is ambiguous; it could imply cohabitation or a sexual relationship between Whibi and Maym, or simply that Maym was present with Whibi.",
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_17390945.pdf_73"
+  }
+]

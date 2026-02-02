@@ -1,0 +1,57 @@
+[
+  {
+    "transcription_verbatim": "Friday 14th: April, 1786. X Ugreen D\u00ba:\nA.M. Josh 6 hands, & We run from the Hond Wilson\nto w: Bridge at Homes\nNW 39\u00bd 13 Chains, then SW 76 60 links, & to that SW\nAt would have been right. D.M? Wilson, M. Vrey done\nM. Songster, D.C. Smith & myself, Home\nall Dinid with one, & D.M. having measured Back 5 Chains\nalong goodins line, then run SE 41, 30 Chains, to uncompass\nSW Corner, fine Wish't the South bounding run, to the\nSW Corner, of Mortimer\nfinished hal hoop roof, not that the roof &\nfilled a Cesson, & begun upon D. Sam.\n\nThe: for Turneps 10 bits, Cabbage Sprouts, & bits, Sina\nBeans & bits, & abbay Meles 2 bits \u2013 1005 bits.\n\nM: We. I think rather exceeding in measuring 5 Chains, to be\nMeasured Back in goodins line, then in running SE 41, When\nin all I have Sun it is only 40, & then wanting the west SW\n97\u00bd instead off 86\u00bd. has a Suspicious appearance.\n\n63\n\nSaturday 15th: X Migren D.\nMr. Wilson, & Mr. Morgand breakfasted with me, Ham\ntook C. Negras, & we went to Mr. Hart Willer, to have\nbeyon, & run Slopg\u2019s\nSlopg\u2019s 1000. Slopg\u2019s 625 to Griddle off house & Corner\nto Make B.C.\nSlop 3 \u00bd 570 Slop 1k 500 Slop 10 \u00bd 1135 to Make A. Slop 69 \u00bd\n1120 to Paywin found and also from Make A Slop 2 1350\nto Corner of Mr. Wilson, high land.\nDone about 10 O\u2019Clock A.M.\n\nWm. D. Smith came, & dressed Wiggys hand.\n* Lyon Dog found Dead near Cattle pen, had him buried\nI saw him yesterday & he seemed very well, his eyes expressive\nand his Blen rather ailing sometime Worst.\nhe was very for he was good natured, & sensible, & Anchad\nno bad tricks.\nin the great hurricane.\nKilled a fat goose rom: 10.\n64",
+    "transcription_normalized": "Friday 14th: April, 1786. X Ugreen Ditto:\nA.M. Josh and 6 hands, and we run from Mr. Wilson\nto west Bridge at Homes.\nNorthwest 39.5 chains, then southwest 76 chains 60 links, and to that southwest.\nIt would have been right. Doctor/Ditto Mr. Wilson, Mr. Vrey, Mr. Songster, Doctor/Ditto Mr. C. Smith and myself, all dined at home with one another, and Doctor/Ditto Mr. [Wilson] having measured back 5 chains along Goodin's line, then run southeast 41 chains 30 links, to encompass the southwest corner, fine. Wished the South bounding run, to the southwest corner, of Mortimer.\nFinished half-hoop roof, not that the roof [was finished], and filled a cistern, and begun upon Doctor/Ditto Mr. Sam.\n\nThe [cost] for Turnips 10 bitts, Cabbage Sprouts, and bitts, China Beans and bitts, and Abbey Meals 2 bitts \u2013 1005 bitts.\n\nMr. We. I think [he was] rather exceeding in measuring 5 chains, to be measured back in Goodin's line, then in running southeast 41 [chains], when in all I have seen it is only 40, and then wanting the west southwest 97.5 instead of 86.5. [This] has a suspicious appearance.\n\nSaturday 15th: X Mr. Green Day.\nMr. Wilson, and Mr. Morgan breakfasted with me. Ham\ntook C. Negras, and we went to Mr. Hart Willer, to have\n[surveyed] beyond, and run Sloping's.\nSloping's 1000. Sloping's 625 to Griddle of house and corner\nto Make B.C.\nSlop 3.5 570 Slop 1000 500 Slop 10.5 1135 to Make A. Slop 69.5\n1120 to Paywin found and also from Make A Slop 2 1350\nto Corner of Mr. Wilson, high land.\nDone about 10 O\u2019Clock A.M.\n\nWilliam D. Smith came, and dressed Wiggy's hand.\n* Lion Dog found dead near Cattle pen, had him buried.\nI saw him yesterday and he seemed very well, his eyes expressive\nand his spleen/bowels rather ailing, sometime worse.\nHe was very [good], for he was good-natured, and sensible, and had\nno bad tricks.\n[He died] in the great hurricane.\nKilled a fat goose from [a flock of] 10.",
+    "people": [
+      "Thomas Thistlewood",
+      "Josh",
+      "Mr. Wilson",
+      "Mr. Vrey",
+      "Mr. Songster",
+      "D.C. Smith",
+      "D. Sam",
+      "Mr. We",
+      "Mr. Morgan",
+      "Ham",
+      "C. Negras",
+      "Mr. Hart Willer",
+      "William D. Smith",
+      "Wiggy"
+    ],
+    "geography": [
+      "Homes",
+      "west Bridge",
+      "Goodin's line",
+      "Mortimer",
+      "Paywin",
+      "Mr. Wilson's high land",
+      "Cattle pen"
+    ],
+    "economy": {
+      "items_and_prices": [
+        "Turnips 10 bitts",
+        "Cabbage Sprouts, and bitts",
+        "China Beans and bitts",
+        "Abbey Meals 2 bitts"
+      ],
+      "total_cost": "1005 bitts",
+      "transactions": [
+        "Killed a fat goose from 10"
+      ]
+    },
+    "weather": [
+      "great hurricane"
+    ],
+    "punishment": null,
+    "slavery": [
+      "Josh 6 hands (implies enslaved labor)",
+      "Ham took C. Negras (Ham likely an enslaved driver/foreman, C. Negras are enslaved people)",
+      "dressed Wiggy's hand (Wiggy likely an enslaved person or servant)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_12045832.pdf_22"
+  }
+]

@@ -1,0 +1,63 @@
+[
+  {
+    "transcription_verbatim": "Saturday 9th January 1762. Buding as yesterday. Had one on Staden or\nhad of: Willhook, and Will yard &c. Chund up. (Page finishd)\nFor thread a little of Rice: Some Suft from Mr. Hyndman, &:: Hinjaman.\nHad 10 load Copper Wood Red home, equals 60-Firs Rich, and 251 load, in all.\nBurned to agnos on a Jury Mon, at Mr. Sessions, Saw to Mar, not Sunday.\nSent to Herodise Mr. Berson 8 had of Brocoli. 54 Red Potatoes, and\nHills Cocoa made up without bennetto. + Sent Mr. Whittle 10 head, Brocoli.\nHad: a Letter from Mr. David Millen.\n\n+ Had: by Plate 200 Fathom of Moho Iques for the States use: (Cat 1: 0: 7\u00bd.\n+ Had: a Letter from Mr. Samuel Joy, with 2 Pieces of Lime, in return for\nShop 2 I lent him last year.\n* Continue to take Vairs of Vitriol, about 40 drops, &c. Joy, at twice.\nfind my Self better a good deal. a Small Vomiting Sometimes.\n\nSunday 10th: gave out Fiddles or fuel. + For 300 Clon: 9 little\n+ In gl: Morning. Not a Night Walker, and a diving in the z: Pond.\nFor a good and half of Cloth, to make Night Caps: 6 little.\n\nMonday 11th: finishd Buding East Side the Interval in Agnes Land, and\nbegun on ye: other Side.\n\nHad 12 load of Copper Wood Red home.\n\nCyren, Cabbenne, Heche, Peter & Bigdell in Mr. Settle house, also my Cobalt.",
+    "transcription_normalized": "Saturday 9th January 1762. Budding as yesterday. Had one on Staden or had of: Willhook, and Will yard etc. Churned up. (Page finished)\nFor thread, a little of Rice. Some supplies from Mr. Hyndman, and Mr. Hyndman.\nHad 10 loads of Copper Wood Red home, equaling 60 fir trees (rich quality), and 251 loads in all.\nBurned to ashes on a Jury Monday, at Mr. Sessions. Saw to March, not Sunday.\nSent to Herodise Mr. Berson 8 heads of Broccoli, 54 Red Potatoes, and Hills Cocoa made up without bennetto. Sent Mr. Whittle 10 heads of Broccoli.\nHad a letter from Mr. David Millen.\n\nHad by plate 200 fathoms of Moho Iques for the State's use (Cost 1 shilling, 0 pence, 7\u00bd farthings).\nHad a letter from Mr. Samuel Joy, with 2 pieces of Lime, in return for shop supplies I lent him last year.\nContinue to take vials of Vitriol, about 40 drops, etc., Mr. Joy, twice a day.\nFind myself better a good deal. A small vomiting sometimes.\n\nSunday 10th: Gave out fiddles or fuel. For 300 units of Clon: 9 small units of currency.\nIn general morning. Not a night walker, and a diving in the pond.\nFor a good quantity and a half of cloth, to make night caps: 6 small units of currency.\n\nMonday 11th: Finished budding the East Side of the Interval in Agnes Land, and began on the other side.\n\nHad 12 loads of Copper Wood Red home.\n\nCyren, Cabbenne, Heche, Peter & Bigdell in Mr. Settle's house, also my enslaved person Cobalt.",
+    "people": {
+      "enslaved_people": [
+        "Willhook",
+        "Will yard",
+        "Cyren",
+        "Cabbenne",
+        "Heche",
+        "Peter",
+        "Bigdell",
+        "Cobalt"
+      ],
+      "white_overseers_owners": [
+        "Mr. Hyndman",
+        "Mr. Berson",
+        "Mr. Whittle",
+        "Mr. David Millen",
+        "Mr. Samuel Joy",
+        "Mr. Sessions",
+        "Mr. Settle"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Staden",
+      "Herodise",
+      "Agnes Land",
+      "The Interval",
+      "Mr. Settle house",
+      "the pond"
+    ],
+    "economy": [
+      "Received a little rice for thread",
+      "Received some supplies from Mr. Hyndman",
+      "10 loads of Copper Wood Red brought home (equals 60 fir trees, rich quality, total 251 loads)",
+      "Sent 8 heads of broccoli and 54 red potatoes to Mr. Berson",
+      "Sent 10 heads of broccoli to Mr. Whittle",
+      "Received 200 fathoms of Moho Iques for the State's use, costing 1 shilling, 0 pence, 7\u00bd farthings",
+      "Received 2 pieces of lime in return for shop supplies lent last year to Mr. Samuel Joy",
+      "Cost of 300 Clon: 9 small units of currency",
+      "Cost of a good quantity and a half of cloth for night caps: 6 small units of currency",
+      "12 loads of Copper Wood Red brought home"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Enslaved people (Willhook, Will yard) assigned to 'Budding' work on Staden, and 'Chund up' (task or state)",
+      "Distribution of 'Fiddles or fuel' (provisions/tools) to enslaved people",
+      "Observation: 'Not a Night Walker' (referring to an enslaved person's movement)",
+      "Enslaved labor used for 'Budding' on Agnes Land",
+      "Listing of enslaved people (Cyren, Cabbenne, Heche, Peter, Bigdell, Cobalt) and their location in Mr. Settle's house",
+      "Reference to 'my Cobalt' indicating ownership of an enslaved person"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 3,
+    "entry_id": "Diary_11872249.pdf_3"
+  }
+]

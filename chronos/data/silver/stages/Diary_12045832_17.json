@@ -1,0 +1,61 @@
+[
+  {
+    "transcription_verbatim": "/6. 2/6. 2/6. 2/6. 2/6. 2/6. 2/6. 2/6. 2/6. 2/6. 2/6. 2/6. 2/6. 2/6. 2/6. 2/6. 2/6. 2/6. 2/6. 2/6. 2/6. 2/6. 2/6. 2/6. 2/6. 2/6. 2/6. 2/6. 2/6. 2/6. 2/6. 2/6. 2/6. 2/6. 2/6. 2/6. 2/6. 2/6. 2/6. 2/6. 2/6. 2/6. 2/6. 2/6. 2/6. 2/6. 2/6. 2/6. 2/6. 2/6. 2/6. 2/6. 2/6. 2/6. 2/6. 2/6. 2/6. 2/6. 2/6. 2/6. 2/6. 2/6. 2/6. 2/6. 2/6. 2/6. 2/6. 2/6. 2/6. 2/6. 2/6. 2/6. 2/6. 2/6. 2/6. 2/6. \n\nFriday 24th March, 1786. x 10 Negroes Di: Weten 50 days\nthan March, & 133 days in all, equals 24 bits. D: Day 532 bits,\nor \u00a316.12.6 earned off Miss Sophie Hower.\n\nx I shabel Winding or Ashford.\n\nDr. Haas & D: Smith dined with me, & how I chanced\nby the Rain till 7 o'Clock in ye Evening.\nDr. Wells returned, confessed a Hovel.\n\nSaturday 25th x gave my Negroes to day.\n\non ugly, despised Weather, died.\n\n* have the Rheumatism in my left Wrist badly.\n\nx Negroes say, that it is a Saint among them, but that\nye Some of the Cattle gall be shook about, to have Cattle\nFlood in Spittle, will prevent the Cattle from making the\nusual uproar, and go away quietly.\n\nMr. Leighton sent me, a large Piece of Sassafras root, to\nmake Tea of, as he promised he would.\n\n49",
+    "transcription_normalized": "Friday 24th March, 1786. Ten Negroes worked for Diana Weten for 50 days, and for 133 days in total, earning 24 bits. Daily earnings were 532 bits, or \u00a316.12.6, earned from Miss Sophie Hower.\n\nI shabel Winding or Ashford.\n\nDr. Haas and Dr. Smith dined with me, and I was delayed by the rain until 7 o'clock in the evening. Dr. Wells returned, confessed a hovel.\n\nSaturday 25th. I gave my Negroes their provisions today.\n\nOn ugly, despised weather, [someone/something] died.\n\nI have the rheumatism in my left wrist badly.\n\nNegroes say that it is a Saint among them, but that some of the cattle gall will be shaken about, to have cattle flood in spittle, which will prevent the cattle from making the usual uproar and make them go away quietly.",
+    "people": [
+      {
+        "name": "Negroes",
+        "role": "enslaved people"
+      },
+      {
+        "name": "Di: Weten",
+        "role": "white overseer/owner"
+      },
+      {
+        "name": "Miss Sophie Hower",
+        "role": "white owner"
+      },
+      {
+        "name": "Dr. Haas",
+        "role": "guest/acquaintance"
+      },
+      {
+        "name": "Dr. Smith",
+        "role": "guest/acquaintance"
+      },
+      {
+        "name": "Dr. Wells",
+        "role": "acquaintance"
+      },
+      {
+        "name": "Mr. Leighton",
+        "role": "acquaintance"
+      }
+    ],
+    "geography": null,
+    "economy": [
+      "24 bits earned",
+      "532 bits daily earnings",
+      "\u00a316.12.6 earned off Miss Sophie Hower",
+      "I shabel Winding or Ashford"
+    ],
+    "weather": [
+      "Rain till 7 o'Clock in ye Evening",
+      "ugly, despised Weather"
+    ],
+    "punishment": null,
+    "slavery": [
+      "10 Negroes Di: Weten 50 days",
+      "gave my Negroes to day",
+      "Negroes say, that it is a Saint among them",
+      "Negroes' belief about controlling cattle"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": [
+      "Negroes say, that it is a Saint among them"
+    ],
+    "chunk_id": 3,
+    "entry_id": "Diary_12045832.pdf_17"
+  }
+]

@@ -1,0 +1,91 @@
+[
+  {
+    "transcription_verbatim": "Saturday 18th December 1784. X gave the Negroes today.\nX very unwell all day.\n\nSunday 19th: X To G. Norton 2 bits. X To G. North J:\nBilled an accoun of To Son: Miller. Sent with the same father\nthe above accoun.\n\nX G. North. had g: of rum. & had cash. & \n\nMonday 20th: X had in & Gengay Watchmen: X for Watch the\nLogwood. X Duckett & Comp.\n\nCalling up New Things from J:\n\nX This Morning took a dose of Salts. Washed very well.\n\n+ Lincoln Shot 2 Coots.\n\nTuesday 21st: X Negroes Men, Withing Things, Gen: Mather.\nWomm, weeding the New garden. X the Night com: White.\n\nX A.M. Rode to D: Hay, returned to Dinner.\n\n203\n\nSome very good Goose, Weighing 15\u00bd \u2114 to levoir: in Gl. State,\nWhim made up, to day, with Ratto, (Weighed only 9\u00bd \u2114\nAnd the best Body 3'4 \u2114. What has beene of the\nrem aining of 4 \u2114! has it lost that Weight in roasting?\n\n* Turnips, & not well, took both\n\nWednesday 22: x Employed as yesterday\n\nWrote to Mr John Munroe Junr by Nelson, and\na Note from him, and 5 goll. of Rum, on a little over.\nfor Which Paid \u00a3 1.5.7\u00bd. had a little 2\u00bd botter.\n+ gave Jimmy, a New Knife. x for head, a bit.\n\nfor Kidney Beans 2 bits = 1606 bits.\n\nPaid: by 2 of Mr. Utterson's Hygron, & Read Spells to\nput Waters in to keep both from getting to the South\nWhale Judy and Town. They are about 6\u00bd Inches deep\n9\u00bd Inches Wide, & Weigh about 124 \u2114s. Downes.\n\n204",
+    "transcription_normalized": "Saturday 18th December 1784. [Thistlewood] gave [something to] the Negroes today. [Thistlewood was] very unwell all day.\n\nSunday 19th: [Thistlewood paid] G. Norton 2 bits. [Thistlewood paid] G. North J. Billed an account of [something] to Son Miller. Sent with the same father the above account.\n\n[Thistlewood and] G. North had a gill of rum and had cash.\n\nMonday 20th: [Thistlewood] had in Gengay Watchmen. [Thistlewood was] for watching the Logwood. [Thistlewood was with] Duckett & Company.\n\nCalling up new things from J.\n\nThis morning [Thistlewood] took a dose of Salts. [He] washed very well.\n\nLincoln shot 2 coots.\n\nTuesday 21st: [Thistlewood with] Negro men, [doing] 'Withing Things' (possibly 'witting' or working with withes), General Mather. Women weeding the new garden. [Thistlewood with] the night company White.\n\nIn the morning [Thistlewood] rode to D. Hay, returned to dinner.\n\nSome very good goose, weighing 15\u00bd pounds to 'levoir' (possibly 'deliver' or 'weigh out'): in general state, Whim made up today with Ratto, (weighed only 9\u00bd pounds and the best body 3\u00bc pounds). What has become of the remaining 4 pounds! Has it lost that weight in roasting?\n\nTurnips, and not well, took both.\n\nWednesday 22nd: [Thistlewood was] employed as yesterday.\n\nWrote to Mr. John Munroe Junior by Nelson, and [received] a note from him, and 5 gallons of rum, on a little over. For which [Thistlewood] paid \u00a31. 5s. 7\u00bdd. [He] had a little 2\u00bd bottles.\n[Thistlewood] gave Jimmy a new knife. [He paid] a bit for [his] head (possibly a small payment or for an item).\n\nFor kidney beans, 2 bits. [Total] = 1606 bits (possibly a running total).\n\nPaid by 2 of Mr. Utterson's 'Hygron' (possibly a type of container or tool), and read spells to put waters in to keep both from getting to the South Whale Judy and Town. They are about 6\u00bd inches deep, 9\u00bd inches wide, and weigh about 124 pounds. Downes.",
+    "people": {
+      "enslaved_people": [
+        "Negroes",
+        "Gengay Watchmen",
+        "Womm",
+        "Whim",
+        "Ratto",
+        "Jimmy",
+        "Judy"
+      ],
+      "white_overseers_owners": [
+        "G. Norton",
+        "G. North J.",
+        "Son Miller",
+        "father (of Son Miller)",
+        "Duckett & Comp.",
+        "Lincoln",
+        "Gen: Mather",
+        "White",
+        "D: Hay",
+        "Mr John Munroe Junr",
+        "Nelson",
+        "Mr. Utterson",
+        "Downes"
+      ],
+      "family": null
+    },
+    "geography": [
+      "New garden",
+      "South Whale Judy and Town"
+    ],
+    "economy": {
+      "transactions": [
+        "Paid G. Norton 2 bits",
+        "Billed an account to Son Miller",
+        "G. North had cash",
+        "G. North had a gill of rum",
+        "Watching the Logwood",
+        "Goose weighing 15\u00bd \u2114",
+        "Goose weighing 9\u00bd \u2114",
+        "Goose body 3'4 \u2114",
+        "Paid \u00a31.5.7\u00bd for 5 gallons of rum",
+        "Received 2\u00bd bottles (of rum)",
+        "Gave Jimmy a New Knife",
+        "Paid a bit for head",
+        "Kidney Beans 2 bits",
+        "Total 1606 bits",
+        "Paid by 2 of Mr. Utterson's Hygron",
+        "Objects weighing 124 \u2114s."
+      ],
+      "goods_and_prices": [
+        "2 bits",
+        "gill of rum",
+        "Logwood",
+        "Goose (15\u00bd \u2114, 9\u00bd \u2114, 3'4 \u2114)",
+        "Turnips",
+        "5 gallons of Rum",
+        "\u00a31.5.7\u00bd",
+        "2\u00bd bottles",
+        "New Knife",
+        "a bit",
+        "Kidney Beans",
+        "Hygron",
+        "Objects (6\u00bd Inches deep, 9\u00bd Inches Wide, 124 \u2114s.)"
+      ],
+      "debts_and_wagers": null
+    },
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "gave the Negroes today",
+      "Gengay Watchmen (likely enslaved or free black laborers)",
+      "Negroes Men, Withing Things",
+      "Womm (Negro women), weeding the New garden",
+      "Whim made up (goose) with Ratto",
+      "gave Jimmy, a New Knife",
+      "Judy (likely an enslaved person)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": [
+      "Read Spells"
+    ],
+    "chunk_id": 0,
+    "entry_id": "Diary_12045829.pdf_68"
+  }
+]

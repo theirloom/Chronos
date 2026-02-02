@@ -1,0 +1,58 @@
+[
+  {
+    "transcription_verbatim": "Tuesday 10: Sent a Letter to Mr. Coulson, that\nHoneydew the 10th July 1750.\nSir, Just night I rec: your Letter, and 25th June Johnstones,\nwhich were very Acceptable, I expect Mr. Hassell att of\nArriveing this week, and Shall State of Iconomence to\nhim, of knowing provisions from Such a Distance, if they\nMay be had, and hope he will Consider of Cons\nider our way, which would Save an Abundance of\ntrouble! Sent of Bagg Back by of. Day this Morning\nreturn you money Showder, and am,\nYour Most hble Servt.\nThomas Thistlewood.\n\nMr. Plaister Come here before Dinner.\nThe Negroes Imployd Cutting off Boughs, Hos. of.\nCattle, and Setting down posts and Rails, to mak\na private posture to y). S. offe of. house\nWas in many parts off of. ground.\nWednesday 11th: This Morning Killed a Yellow\nSnake above 2 yards long, Knotted him on of. head\nwith a white\nNote, have Boild goats Milk (which is very rich)\nevery Morning to Breakfast.\n# Altho we have had Such Abundance of\nRain in Westmorland before I left itt, and\nNow have a Vastly falls Daily Within 3 or 4 Miles\noff us, yett we Can git none, has been excessive\nDry many Months, Vegetables all Scorching.\nThe Chalida are Atrocious by of. Mountain.\nThe Negroes Setting down off posts, Setting Rough, &c.\nMr. Plaister gone out this Afternoon.\nIma. Cumming M. and Mr. Hassell Come to of. Nine\ngood, in their Riftinine, have also had hogs with\nthem, &c. Rec: out of of. Canal, & Worrelle off\nVouff, one of Herring, 2 of flower, Cage of Salt,\nfirkin of Butter, Bagg off 300 plantains, Canister\noff Sugar, and It Becketts off Wine.\nDi: Charles (and pay return)",
+    "transcription_normalized": "Tuesday 10: Sent a letter to Mr. Coulson, dated Honeydew, 10th July 1750.\nSir, Just last night I received your letter, and [the letter of] 25th June from Johnstone's, which were very acceptable. I expect Mr. Hassell to arrive this week, and shall state my inconvenience to him, regarding obtaining provisions from such a distance, if they may be had, and hope he will consider our way, which would save an abundance of trouble! Sent a bag back by the day this morning, returning you money [or powder], and am, Your Most humble Servant, Thomas Thistlewood.\n\nMr. Plaister came here before dinner.\nThe Negroes were employed cutting off boughs, housing cattle, and setting down posts and rails, to make a private enclosure to the south office of the house, which was in many parts of the ground.\nWednesday 11th: This morning killed a yellow snake above 2 yards long. Knotted him on the head with a white [object/material].\nNote: I have boiled goat's milk (which is very rich) every morning for breakfast.\nAlthough we have had such an abundance of rain in Westmorland before I left it, and now have vast falls daily within 3 or 4 miles of us, yet we can get none [here]. It has been excessively dry for many months, and vegetables are all scorching.\nThe Challida are atrocious by the mountain.\nThe Negroes were setting down posts, setting rough [materials/timber], etc.\nMr. Plaister gone out this afternoon.\nMr. Cumming and Mr. Hassell came to the Nine Good [or 'Nine Goods'], in their [Rifling time?]. They also had hogs with them, etc. Received from Canal and Worrelle (and Vouff): one [unit] of herring, two [units] of flour, a cask of salt, a firkin of butter, a bag of 300 plantains, a canister of sugar, and eight becketts of wine.\nDined [with] Charles (and paid in return).",
+    "people": [
+      "Mr. Coulson",
+      "Johnstone",
+      "Mr. Hassell",
+      "Thomas Thistlewood",
+      "Mr. Plaister",
+      "The Negroes",
+      "Mr. Cumming",
+      "Charles",
+      "Canal",
+      "Worrelle",
+      "Vouff"
+    ],
+    "geography": [
+      "Honeydew",
+      "Westmorland",
+      "Mountain",
+      "Nine Good"
+    ],
+    "economy": [
+      "Letter communication (business correspondence)",
+      "Provisions (supply chain issues)",
+      "Money (returned)",
+      "Goods received: Herring (1 unit)",
+      "Goods received: Flour (2 units)",
+      "Goods received: Salt (1 cask)",
+      "Goods received: Butter (1 firkin)",
+      "Goods received: Plantains (300 in a bag)",
+      "Goods received: Sugar (1 canister)",
+      "Goods received: Wine (8 becketts)",
+      "Payment/transaction with Charles"
+    ],
+    "weather": [
+      "Abundance of Rain in Westmorland (past)",
+      "Vastly falls Daily Within 3 or 4 Miles off us (current, nearby)",
+      "No rain at Thistlewood's location",
+      "Excessive Dry many Months",
+      "Vegetables all Scorching"
+    ],
+    "punishment": null,
+    "slavery": [
+      "Enslaved labor: Cutting off boughs",
+      "Enslaved labor: Housing cattle",
+      "Enslaved labor: Setting down posts and rails",
+      "Enslaved labor: Setting rough materials/timber",
+      "Potential resistance/threat: The Challida are atrocious by the mountain (possibly Maroons or runaway enslaved people)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_10187094.pdf_54"
+  }
+]

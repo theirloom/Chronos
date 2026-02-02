@@ -1,0 +1,101 @@
+[
+  {
+    "transcription_verbatim": "Monday Augt: 30th: 1773. X Lincoln Fissingk & Doing Sundays.\nNegroes getting Wattle for long grape Vine lba before d: door.\nWinding the New Garden &c. finished D:?\n\nWrite to Mr: Catharine Fumis, by by Negroe Man, Joe.\nYong in the Negroe house, yett. X Davie lett my he Combs my\nMr: Joys Negroes With Mr: James White.\nFlora Hite ded. Joshy Swelled legs & gave her Physick.\n\nSent Sancho with 2 advertisements the one to be Sutt up\nat Sheffield Town and the other at White house.\n\nWrote to Mr: William Turnbull and to Mr:?\nJemmison who heges White house. Their Mattutto Darwin, Mother is dead.\nand he sent this Pomage to Strasburg.\n\nTuesday 31: X Lincoln D: and Hicking the small beans in the New\ngarden. Negroes drawing Penguines and carrying them to the Watt.\nthe New bank East off D: Stone Cellar.\n\nThis Morning Mr: Hayward rode to my house, I lent him\nMantel's Spirit of Laws: 2 Vol: 12mo. at 2 rode with him\nto Savanna to Mr: Richd: David and Drank Tea With him, and in\n\nthe Evening rode home. Stuck up 2 Advertisements one in the\n159",
+    "transcription_normalized": "Monday August 30th, 1773. [Cross] Lincoln fishing and doing Sunday's work.\nNegroes getting wattle for a long grapevine arbor before the door.\nWinding the New Garden, etc., finished.\n\nWrote to Mr. Catharine Fumis, by Negro man, Joe.\n[Someone named] Yong in the Negro house yet. [Cross] Davie let me [or him] combs my [hair].\nMr. Joy's Negroes with Mr. James White.\nFlora Hite died. Joshy had swollen legs and I gave her physic.\n\nSent Sancho with two advertisements, one to be set up\nat Sheffield Town and the other at White House.\n\nWrote to Mr. William Turnbull and to Mr. Jemmison, who hedges White House. Their [Mr. Jemmison's] mother is dead.\nAnd he sent this message to Strasburg.\n\nTuesday 31st. [Cross] Lincoln [doing] and hoeing the small beans in the New\ngarden. Negroes drawing pineapples and carrying them to the wattle.\nThe new bank east of the Stone Cellar.\n\nThis morning Mr. Hayward rode to my house. I lent him\nMontesquieu's Spirit of Laws: 2 Volumes, duodecimo. At 2 [o'clock], rode with him\nto Savanna to Mr. Richard David and drank tea with him, and in\n\nthe evening rode home. Stuck up two advertisements, one in the\n[page number 159]",
+    "people": [
+      {
+        "name": "Lincoln",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Joe",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Yong",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Davie",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Flora Hite",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Joshy",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Sancho",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Mr. Catharine Fumis",
+        "role": "white associate"
+      },
+      {
+        "name": "Mr. Joy",
+        "role": "white associate"
+      },
+      {
+        "name": "Mr. James White",
+        "role": "white associate"
+      },
+      {
+        "name": "Mr. William Turnbull",
+        "role": "white associate"
+      },
+      {
+        "name": "Mr. Jemmison",
+        "role": "white associate"
+      },
+      {
+        "name": "Mattutto Darwin",
+        "role": "person mentioned (mother of Mr. Jemmison)"
+      },
+      {
+        "name": "Mr. Hayward",
+        "role": "white associate"
+      },
+      {
+        "name": "Mr. Richard David",
+        "role": "white associate"
+      }
+    ],
+    "geography": [
+      "New Garden",
+      "Negro house",
+      "Sheffield Town",
+      "White House",
+      "Strasburg",
+      "Stone Cellar",
+      "Savanna"
+    ],
+    "economy": [
+      "Advertisements (for business/sales)",
+      "Lending of Montesquieu's Spirit of Laws (2 Vol: 12mo)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Negroes getting wattle for grapevine arbor",
+      "Negro man Joe mentioned",
+      "Yong in the Negro house",
+      "Davie combs Thistlewood's hair",
+      "Mr. Joy's Negroes mentioned in context with Mr. James White",
+      "Flora Hite died",
+      "Joshy had swollen legs and was given physic",
+      "Sancho sent with advertisements",
+      "Negroes drawing pineapples and carrying them to the wattle"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": [
+      "Mr. Jemmison's mother (Mattutto Darwin) is dead"
+    ],
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11872335.pdf_54"
+  }
+]

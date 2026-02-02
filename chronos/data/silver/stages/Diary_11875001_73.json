@@ -1,0 +1,37 @@
+[
+  {
+    "transcription_verbatim": "1779 Corn &c. bought.\nJanuary. For 450 Corn . 16.\nFebruary. - 50 D:. . 2.\nMarch. - 100 D:. . 4.\nApril. - 370 D:. . 15.\nD:. 24th Re: 17 A. Apples. 160.\nJuly. - 225. . 9.\nOctr. - 100. . 4.\n210 biti.\n149 D:.\nout off Pocket 61 biti.\n\nStock Sold & Killed.\nJany 5th: a Fat goose killed. X\n16th: Re: for 2 good sheep (offted off). 14.\n31st: Killed 2 Guinea Hens. X\n\nFeby 10th: a Fat goose killed. X\n14th: Killed 2 Chickens. X\n\nMarch 1st: Re: for a Turkey Pullet. 13.\nRe: for Eggs. . 4.\n\nApril 11th: Killed a Capon. X\nRe: for 3 Wottles. . 6.\n13th: Killed a young Cock. X\n25th: Killed a young Cock. X\n\nMay 2th: Killed a Turkey Hen. X\n9th: Killed a Capon. . X\n\nJune 5th: Killed a Capon. X\n25th: Killed a Turkey Cock. X\n\nAugt: 25th: Re: for a Capon & A Wottle. 10.\n29th: Killed a Capon. X\n\nSept: 25th: Killed a Hen. X\nOctobr 3th: Re: for a Moscovia Duck. . 5.\n\nDecr: 21st: Killed a Capon. X\n22: Re: for 3 Turkey Hens. . 49.\n24th: Re: for a goose & Turkey Cock. 40.\nRe: for Eggs. . 7.\n\n219\nSold. 149",
+    "transcription_normalized": "1779 Corn etc. bought.\nJanuary. For 450 [units of] Corn, [cost] 16.\nFebruary. - 50 [units of] Do. [cost] 2.\nMarch. - 100 [units of] Do. [cost] 4.\nApril. - 370 [units of] Do. [cost] 15.\nApril 24th Received: 17 [units of] Apples, [cost] 160.\nJuly. - 225 [units of Corn], [cost] 9.\nOctober. - 100 [units of Corn], [cost] 4.\nTotal: 210 bits.\n149 Do. [received].\nOut of pocket: 61 bits.\n\nStock Sold & Killed.\nJanuary 5th: A fat goose killed. [For consumption].\n16th: Received for 2 good sheep (offered off). 14.\n31st: Killed 2 Guinea Hens. [For consumption].\n\nFebruary 10th: A fat goose killed. [For consumption].\n14th: Killed 2 Chickens. [For consumption].\n\nMarch 1st: Received for a Turkey Pullet. 13.\nReceived for Eggs. 4.\n\nApril 11th: Killed a Capon. [For consumption].\nReceived for 3 Wottles. 6.\n13th: Killed a young Cock. [For consumption].\n25th: Killed a young Cock. [For consumption].\n\nMay 2nd: Killed a Turkey Hen. [For consumption].\n9th: Killed a Capon. [For consumption].\n\nJune 5th: Killed a Capon. [For consumption].\n25th: Killed a Turkey Cock. [For consumption].\n\nAugust 25th: Received for a Capon & a Wottle. 10.\n29th: Killed a Capon. [For consumption].\n\nSeptember 25th: Killed a Hen. [For consumption].\nOctober 3rd: Received for a Muscovy Duck. 5.\n\nDecember 21st: Killed a Capon. [For consumption].\n22nd: Received for 3 Turkey Hens. 49.\n24th: Received for a goose & Turkey Cock. 40.\nReceived for Eggs. 7.\n\nSummary total: 219.\nSummary sold: 149.",
+    "people": null,
+    "geography": null,
+    "economy": [
+      "Purchase of 450 units of Corn for 16 [currency units] in January.",
+      "Purchase of 50 units of Corn for 2 [currency units] in February.",
+      "Purchase of 100 units of Corn for 4 [currency units] in March.",
+      "Purchase of 370 units of Corn for 15 [currency units] in April.",
+      "Purchase of 17 units of Apples for 160 [currency units] on April 24th.",
+      "Purchase of 225 units of Corn for 9 [currency units] in July.",
+      "Purchase of 100 units of Corn for 4 [currency units] in October.",
+      "Total expenditure (out of pocket): 61 bits.",
+      "Sale of 2 good sheep for 14 [currency units] on January 16th.",
+      "Sale of 1 Turkey Pullet for 13 [currency units] on March 1st.",
+      "Sale of Eggs for 4 [currency units] on March 1st.",
+      "Sale of 3 Wottles for 6 [currency units] in April.",
+      "Sale of 1 Capon and 1 Wottle for 10 [currency units] on August 25th.",
+      "Sale of 1 Muscovy Duck for 5 [currency units] on October 3rd.",
+      "Sale of 3 Turkey Hens for 49 [currency units] on December 22nd.",
+      "Sale of 1 goose and 1 Turkey Cock for 40 [currency units] on December 24th.",
+      "Sale of Eggs for 7 [currency units] on December 24th.",
+      "Killing of various livestock for consumption: 2 fat geese, 2 Guinea Hens, 2 chickens, 5 capons, 2 young cocks, 1 turkey hen, 1 turkey cock, 1 hen throughout the year.",
+      "Summary figures: 210 bits (total), 149 bits (received), 219 (general total), 149 (general sold total)."
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": null,
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11875001.pdf_73"
+  }
+]

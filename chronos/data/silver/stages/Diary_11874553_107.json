@@ -1,0 +1,110 @@
+[
+  {
+    "transcription_verbatim": "December 28th. 1767. Five wonds of Mr. Cooke at both here.\nMr. John Worthington and Mr. Richd. Preetts Dined with me,\nand that hilt, Center, Comit, Short, vom and Eggs, Berati,\nChup. - Wine and Punch.\n\nHut: 6. Hitts of mr. Worthington for a Hittle of Ruthing.\n* Hut: a Hitts from mr. Cope Esqr. Richard Lloyd a\nThoroughfare man, Whom hired as Driver at \u00a325. P. An:\n\n* Wels Injunction, fr.\n\nHuds by mr. Pet: Tomlinson Gent: Conoe, my new Mahogany\nDesk Black & bought of mr. John Bush Stendenz 7: Instant.\nThis Desk is English mode, inserted in Captain Darling.\nThe Drawer Long within 36 Inches and 6/10: Side within 19 Inches.\ngave mr. Tomlinson's Negro a Hitts.\n\nMr. John Worthington hurt me, The adventures of Sir\nJustices Grays Inn. The Baron Sided Comigion, and his\nSquire, The Learned Confessioner. a Comical, Heroical,\nHistorical, and Hudibrastical Satyr. 322.\nwith the Critiest Hitts and Historical observations of John\nForth a Drayman. To which is Subjoined the Curious\n\nPetition of Thomas Noblick, Robert & ander, Nehemiah\nFree\n3.",
+    "transcription_normalized": "December 28th, 1767. Five wounds of Mr. Cooke at both here.\nMr. John Worthington and Mr. Richard Preetts dined with me,\nand [we had] that hilt, Center, Comit, Short, vomit and Eggs, Berati,\nChup. - Wine and Punch.\n\nNote: Six hits from Mr. Worthington for a little of Ruthing.\nNote: A hit from Mr. Cope Esquire. Richard Lloyd, a\nThoroughfare man, whom [I] hired as a Driver at \u00a325 per annum.\n\nNote: Wells Injunction, from.\n\nNotes by Mr. Peter Tomlinson, Gentleman: Canoe, my new Mahogany\nDesk, black, bought of Mr. John Bush, St. Denis, 7th instant.\nThis desk is English mode, inserted in Captain Darling.\nThe drawer is 36 and 6/10 inches long within; the side is 19 inches within.\n[I] gave Mr. Tomlinson's Negro a hit.\n\nMr. John Worthington read to me from \"The Adventures of Sir\nJustices Grays Inn. The Baron Sided Comigion, and his\nSquire, The Learned Confessioner. A Comical, Heroical,\nHistorical, and Hudibrastical Satire.\" 322 pages.\nWith the critical hits and historical observations of John\nForth, a Drayman. To which is subjoined the curious\n\nPetition of Thomas Noblick, Robert & Ander, Nehemiah\nFree.",
+    "people": [
+      {
+        "name": "Mr. Cooke",
+        "role": "Acquaintance/Visitor",
+        "status": "white"
+      },
+      {
+        "name": "Mr. John Worthington",
+        "role": "Guest/Acquaintance",
+        "status": "white"
+      },
+      {
+        "name": "Mr. Richard Preetts",
+        "role": "Guest/Acquaintance",
+        "status": "white"
+      },
+      {
+        "name": "Mr. Cope Esqr.",
+        "role": "Acquaintance",
+        "status": "white"
+      },
+      {
+        "name": "Richard Lloyd",
+        "role": "Hired Driver",
+        "status": "white"
+      },
+      {
+        "name": "Mr. Peter Tomlinson Gent:",
+        "role": "Acquaintance",
+        "status": "white"
+      },
+      {
+        "name": "Mr. John Bush",
+        "role": "Merchant/Seller",
+        "status": "white"
+      },
+      {
+        "name": "Captain Darling",
+        "role": "Associated with desk design",
+        "status": "white"
+      },
+      {
+        "name": "Mr. Tomlinson's Negro",
+        "role": "Enslaved person",
+        "status": "enslaved"
+      },
+      {
+        "name": "Sir Justices Grays Inn",
+        "role": "Book character",
+        "status": "fictional"
+      },
+      {
+        "name": "The Baron Sided Comigion",
+        "role": "Book character",
+        "status": "fictional"
+      },
+      {
+        "name": "The Learned Confessioner",
+        "role": "Book character",
+        "status": "fictional"
+      },
+      {
+        "name": "John Forth",
+        "role": "Author/Commentator (Drayman)",
+        "status": "white"
+      },
+      {
+        "name": "Thomas Noblick",
+        "role": "Petitioner",
+        "status": "unknown"
+      },
+      {
+        "name": "Robert & Ander",
+        "role": "Petitioner",
+        "status": "unknown"
+      },
+      {
+        "name": "Nehemiah Free",
+        "role": "Petitioner",
+        "status": "unknown"
+      }
+    ],
+    "geography": [
+      "Grays Inn (London)",
+      "Stendenz (possibly St. Denis, a location for a shop)"
+    ],
+    "economy": [
+      "Hiring of Richard Lloyd as Driver at \u00a325 per annum (salary)",
+      "Purchase of a new Mahogany Desk from Mr. John Bush",
+      "6 Hitts of Mr. Worthington for a Hittle of Ruthing (possible payment/exchange)",
+      "A Hitts from Mr. Cope Esqr. (possible payment/exchange)",
+      "Gave Mr. Tomlinson's Negro a Hitts (possible payment/gift)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Hiring of a 'Driver' (Richard Lloyd), a role often associated with the management of enslaved labor.",
+      "Direct mention of an enslaved person: 'Mr. Tomlinson's Negro'."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11874553.pdf_107"
+  }
+]

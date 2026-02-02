@@ -1,0 +1,44 @@
+[
+  {
+    "transcription_verbatim": "January Inent of Shuge in 1770.\nFired wes 37. The Corder 3. Moms 1. Biddon 10. Totity Cbb. he Corder 2. 59\n2d: a Comb. She\n3d: a Comb. Drygt\nFebruary Fifth. Wished a Biddon, & an old how did\n10th a Comb Drygt\nX 15th: Killed at the Lamb\n17th: on two did\n19th: a Comb Drygt\n24th: on two did\n26th: a young Biddon found Dead\n28th: an old how they misfing\nMarch 9th: a Comb Drygt\n29th: a Comb Drygt\nApril X 13th: Killed a Biddon\n17th: a Comb Drygt\n18th: a Comb Drygt\n19th: a Comb Drygt\nX 29th: Killed a big She Lamb\nMay 2d: a Comb Drygt\nX 14th: Killed a big Lamb\n27th: a Comb Drygt\n29th: a pair of Comb Drygt\nJune 13th: the Biddon wanting Sergeant Holen\n19th: Brother of gone\nJuly 22d: a Comb Drygt\nX 25th: Killed a Biddon\n\nAugust 7th: a Comb Drygt\n\nJuly 22th: a Cow\nX 23th: Killed a Lamb\nAugust 14th: a Lamb Dyet.\nSeptember 2: a young Brooder died (Cat knew 2:)\n24th: a Lamb Dyet.\nOctober 19th: a Lamb Dyet, but gomet at Night, I suspect Witchery.\n26th: a Lamb Dyet.\n28th: a Lamb Dyet.\nNovember 4th: 3 Single Lambs & a Year Dyet\n5th: a Lamb Died.\n6th: a Lamb Died.\n8th: 4 Lamb Dyet.\n11th: 2 Lambs Dyet.\nX 25th: Killed a young Hen.\nX 29th: Killed a goose Hen.\nalso find 3 more Lambs Dyet, Since I have been Sick.\nDecember 6th: Killed a young Hen.\n7th: a Lamb Dyet, & a Brooder choked to Death.\n8th: a Lamb Died.\n10th: a Year of Lambs Dyet.\n12th: a Year of Lambs, one of them Black, the other White.\nX 15th: Killed a She Lamb.\nX 18th: Killed a young Ewe.\n(20th: Ready the Lambs for Cattle, thing for Corn Hit, and 22\n\" The Lambs Near Corn Dyet.",
+    "transcription_normalized": "January Inventory of Sugar in 1770.\nFound was 37. The Corder 3. Moms 1. Biddon 10. Total Cwt. the Corder 2.59.\n2nd: a Comb. She.\n3rd: a Comb. Dry weather.\nFebruary 5th: Washed a Biddon, and an old sow died.\n10th: a Comb. Dry weather.\n15th: Killed at the Lamb.\n17th: on two died.\n19th: a Comb. Dry weather.\n24th: on two died.\n26th: a young Biddon found dead.\n28th: an old sow they missing.\nMarch 9th: a Comb. Dry weather.\n29th: a Comb. Dry weather.\nApril 13th: Killed a Biddon.\n17th: a Comb. Dry weather.\n18th: a Comb. Dry weather.\n19th: a Comb. Dry weather.\n29th: Killed a big She Lamb.\nMay 2nd: a Comb. Dry weather.\n14th: Killed a big Lamb.\n27th: a Comb. Dry weather.\n29th: a pair of Comb. Dry weather.\nJune 13th: the Biddon wanting Sergeant Holen.\n19th: Brother is gone.\nJuly 22nd: a Comb. Dry weather.\n25th: Killed a Biddon.\n\nAugust 7th: a Comb. Dry weather.\n\nJuly 22nd: a Cow.\n23rd: Killed a Lamb.\nAugust 14th: a Lamb died.\nSeptember 2nd: a young Brooder died (Cat killed 2).\n24th: a Lamb died.\nOctober 19th: a Lamb died, but gone at night, I suspect Witchery.\n26th: a Lamb died.\n28th: a Lamb died.\nNovember 4th: 3 Single Lambs and a Yearling died.\n5th: a Lamb died.\n6th: a Lamb died.\n8th: 4 Lambs died.\n11th: 2 Lambs died.\n25th: Killed a young Hen.\n29th: Killed a goose Hen.\nalso found 3 more Lambs died, since I have been sick.\nDecember 6th: Killed a young Hen.\n7th: a Lamb died, and a Brooder choked to death.\n8th: a Lamb died.\n10th: a Yearling of Lambs died.\n12th: a Yearling of Lambs, one of them Black, the other White.\n15th: Killed a She Lamb.\n18th: Killed a young Ewe.\n20th: Ready the Lambs for Cattle, [something] for Corn, Hogs, and 22.\nThe Lambs Near Corn died.",
+    "people": [
+      {
+        "name": "Sergeant Holen",
+        "role": "white overseer/other"
+      },
+      {
+        "name": "Brother",
+        "role": "family"
+      }
+    ],
+    "geography": [
+      "the Lamb"
+    ],
+    "economy": [
+      "Inventory of Sugar in 1770",
+      "Corder (category/count)",
+      "Moms (category/count)",
+      "Biddon (category/count)",
+      "Total Cwt. (hundredweight)",
+      "Lambs for Cattle",
+      "Corn",
+      "Hogs",
+      "livestock counts (sows, lambs, hens, ewes, brooders)"
+    ],
+    "weather": [
+      "Dry weather"
+    ],
+    "punishment": null,
+    "slavery": null,
+    "sex_and_sexuality": null,
+    "family_matters": [
+      "Brother is gone"
+    ],
+    "religion": [
+      "I suspect Witchery"
+    ],
+    "chunk_id": 0,
+    "entry_id": "Diary_11873957.pdf_74"
+  }
+]

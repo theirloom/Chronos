@@ -1,0 +1,58 @@
+[
+  {
+    "transcription_verbatim": "M. Day October 2. 1794. x Solon fishing. & Fronke in y: Garden.\nSunday, October 16. 1794. continued x P.M. a bunch of\n17th fill Cocoa Huth, & fill Down from the\nFue Wint from y: See house. They young Son Limeburner, & made\na Match\nMulatto Davie, got opistence of my Negroe Min, bad fitched\nthe New onow into y: Pasture: thro the old fence, P.M.\nP.M. he minded some old Tables, &c.\nGave him 4 bills, for his Days Work.\n\n+ P.M. I that a Cook, a fowl and a Shovel bills Jack at once\nPercher le dark & Teal, 5 bills, and for Asparagus, a bill = 1330.\nMonday 17th x Solon fishing as usual. x Fronke & Habe, in the\ngarden. x Fanny Hill in y: Negroe houses with her Child?\n+ 13 Negroes at Machenare.\n\nx Sent a Letter of this Days Date, by the Post to John\nHodson Esqr: & and another to Mr. Matthew Smith.\n\nMulatto Davie, at Work, Planing the outside of the Canoe.\nhe Paid him 4 bills, for her Days Work.\n\nMr. White Sent me a fine Piece of Bacon, by Agnes Goucher.\n197",
+    "transcription_normalized": "Monday, October 2, 1794. Solon fishing, and Fronke in the Garden.\nSunday, October 16, 1794. Continued. In the afternoon, a bunch of\nOn the 17th, [they] filled Cocoa Huts, and [they] fell down from the [unclear 'Fue Wint'] from the Sea house. The young son, Limeburner, and made a match.\nMulatto Davie got assistance from my Negro Min, who had fetched the new cow into the Pasture through the old fence. In the afternoon,\nhe mended some old tables, etc.\nGave him 4 bills for his day's work.\n\nIn the afternoon, I [bought] a cook, a fowl, and a shovel, [totaling X] bills. Jack [bought] Perch, red dark, and Teal, 5 bills, and for Asparagus, a bill. Total = 1330.\nMonday 17th. Solon fishing as usual. Fronke and Habe in the garden. Fanny Hill in the Negro houses with her child.\n13 Negroes at Machenare.\n\nSent a letter of this day's date by the post to John Hodson Esquire, and another to Mr. Matthew Smith.\n\nMulatto Davie at work, planing the outside of the canoe. He paid him 4 bills for his day's work.\n\nMr. White sent me a fine piece of bacon by Agnes Goucher.",
+    "people": [
+      "Solon",
+      "Fronke",
+      "Limeburner",
+      "Mulatto Davie",
+      "Min",
+      "Jack",
+      "Habe",
+      "Fanny Hill",
+      "John Hodson",
+      "Matthew Smith",
+      "Mr. White",
+      "Agnes Goucher"
+    ],
+    "geography": [
+      "Garden",
+      "Cocoa Huts",
+      "Sea house",
+      "Pasture",
+      "Negro houses",
+      "Machenare"
+    ],
+    "economy": [
+      "Gave him 4 bills, for his Days Work.",
+      "I that a Cook, a fowl and a Shovel bills Jack at once Percher le dark & Teal, 5 bills, and for Asparagus, a bill = 1330.",
+      "He paid him 4 bills, for her Days Work.",
+      "Mr. White Sent me a fine Piece of Bacon",
+      "by the Post"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Solon fishing (enslaved labor)",
+      "Fronke in the Garden (enslaved labor)",
+      "Mulatto Davie got opistence of my Negroe Min (interaction, labor)",
+      "Negroe Min, bad fitched the New onow (enslaved labor)",
+      "Mulatto Davie ... minded some old Tables (labor by person of color)",
+      "Gave him 4 bills, for his Days Work (payment for labor to Mulatto Davie)",
+      "Jack at once Percher le dark & Teal (implies task/purchase by enslaved person)",
+      "Habe, in the garden (enslaved labor)",
+      "Fanny Hill in y: Negroe houses with her Child? (living conditions, family unit within slavery)",
+      "13 Negroes at Machenare (group enslaved labor)",
+      "Mulatto Davie, at Work, Planing the outside of the Canoe (labor by person of color)",
+      "he Paid him 4 bills, for her Days Work (payment for labor to Mulatto Davie; note 'her' in verbatim for a male)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": [
+      "Sunday, October 16. 1794. (mention of Sunday, but no religious activity)"
+    ],
+    "chunk_id": 0,
+    "entry_id": "Diary_11872823.pdf_66"
+  }
+]

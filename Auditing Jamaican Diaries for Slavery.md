@@ -1,0 +1,152 @@
+# **The Quantitative Turn in Caribbean Archival Studies: A Computational Evaluation of the Thomas Thistlewood Diaries Against Contemporary Historical Revisionism**
+
+The preservation and interrogation of the archival record of Atlantic slavery remain the most potent defenses against the cyclical emergence of revisionist historiography. The papers of Thomas Thistlewood, spanning nearly four decades of life in eighteenth-century Jamaica, represent a singular and harrowing document of the daily operations of the plantation complex.1 As contemporary educational administrations in jurisdictions such as Florida and Texas introduce curricula that emphasize the "personal benefits" of skills acquired by the enslaved or frame the institution as a mere deviation from founding ideals, the necessity of a complete, machine-readable digital record of Thistlewood’s diaries becomes paramount.3 A computational audit and thematic reconstruction of these diaries (1750–1786) provide the empirical weight required to confront what has been characterized as a "neo-redeemer" narrative, offering an exhaustive accounting of the systematic violence, sexual exploitation, and dehumanization that defined the Jamaican plantocracy.2
+
+## **The Thomas Thistlewood Archive: Provenance and Physicality**
+
+The Thomas Thistlewood papers (OSB MSS 176\) are currently housed at the Beinecke Rare Book and Manuscript Library at Yale University, following their acquisition in 2011 from the James Marshall and Marie-Louise Osborn Collection.1 Previously, these materials were part of the collection of William John Monson, Baron Monson, and were deposited at the Lincolnshire Archives in 1951\.8 The archive is vast, comprising approximately 92 volumes of primary material that document Thistlewood’s life from his departure from Lincolnshire in 1748 until his death in Westmoreland, Jamaica, in 1786\.9  
+The core of the collection resides in the 37 volumes of daily diaries, which Thistlewood maintained with an obsessive regularity that is nearly unparalleled in the history of the Atlantic world.1 Beyond the diaries, the archive includes 34 volumes of weather journals, over 20 volumes of reading notes and commonplace books, and various financial and administrative records related to his tenure as an overseer and, eventually, a plantation owner.9 This meticulousness was not merely a personal quirk but an enactment of Enlightenment philosophies of observation, categorization, and measurement, which Thistlewood applied with equal fervor to the movement of the clouds and the management of human property.9
+
+| Series Designation | Type of Document | Quantity | Temporal Range | Primary Research Value |
+| :---- | :---- | :---- | :---- | :---- |
+| Series I | Personal Diaries | 37 Volumes | 1750–1786 | Daily social and violent interactions 1 |
+| Series II | Weather Journals | 34 Volumes | 1750–1786 | Climate history and "scientific" surveillance 9 |
+| Series III | Reading Notes | 20+ Volumes | 1748–1786 | Intellectual context of the plantocracy 8 |
+| Series IV | Miscellaneous | Multiple | 1748–1792 | Legal and financial records 8 |
+
+The physical state of the materials is a subject of ongoing concern for the Yale Preservation and Conservation Department, particularly regarding the use of iron gall ink, which can lead to chemical deterioration over time.12 The archive was recently registered in the UNESCO Memory of the World for Latin America and the Caribbean, reinforcing its status as a high-priority recovery item for documentary heritage.12 This recognition highlights the global significance of the diaries as an "archival witness" to the brutality of plantation culture.2
+
+## **Evaluating the Digitization Gap: From Scanned Images to Machine-Readable Data**
+
+A critical distinction exists between the "digitization" of an archive and the existence of a "digitized record" that is accessible for computational analysis. While the claim that a complete digitized record does not yet exist may seem contradictory to the Beinecke Library's 2015 announcement of full digitization, it is accurate when viewed through the lens of digital humanities and data science.1
+
+### **The Status of Beinecke’s Digital Surrogate**
+
+In 2015, the Beinecke Library completed the high-resolution scanning of the Thistlewood papers.1 These images are publicly available through the Yale Library's Digital Collections interface, providing scholars with a digital surrogate that preserves the visual and material context of the original manuscripts.1 However, these are merely image files (JPEGs or TIFFs). They do not contain searchable text. For a researcher to perform a "computational audit" or "thematic reconstruction," the handwritten text must be converted into a machine-readable format such as plain text or TEI/XML.13  
+The process of transcribing Thistlewood’s hand is notoriously difficult, given the idiosyncratic abbreviations and the sheer volume of the text.15 While major works of scholarship by Douglas Hall and Trevor Burnard have utilized the archive, they relied on manual reading and excerpting.9 Hall’s seminal 1989 volume, *In Miserable Slavery*, provided transcriptions of selected entries but intentionally omitted vast swaths of administrative and meteorological data to fit the constraints of a print publication.16 Therefore, the "complete" record—meaning every word of every volume available as a searchable dataset—remains an elusive goal in the public domain.15
+
+### **Originality of Computational Audits**
+
+The user’s claim to an "original contribution to scholarship" via a computational audit is supported by the current landscape of eighteenth-century studies. While specific digital humanities projects have targeted aspects of the archive, a holistic thematic reconstruction of the entire 1750–1786 period is a nascent endeavor. For example, the Scholars’ Lab at the University of Virginia has developed a project focused on "respectful and just representation" through archival interfaces, specifically tracking references to sexual violence.19 This project uses a mapping interface to differentiate victims of rape, providing a "polyvocal narrative" that centers the victims rather than the oppressor.19  
+However, the Scholars' Lab initiative is described as a case study or a specific mapping initiative rather than a full release of a machine-readable corpus.19 Other researchers have utilized the weather journals for climate reconstruction, but these remain siloed in the realm of environmental history.10 A project that integrates the personal diaries, weather journals, and reading notes into a single computational audit would represent a significant methodological advance, allowing for the identification of complex correlations between environmental stress, colonial policy, and the frequency of plantation punishments.2
+
+## **The Intellectual Architecture of the Plantocracy: Reading Notes and Enlightenment**
+
+A profound contradiction exists within the Thistlewood archive that refutes the notion of the plantation owner as an uncultured "deviation" from Western values. Thistlewood’s Series III Reading Notes and Commonplace Books document his participation in the broader intellectual currents of the Enlightenment.9 He was not a man isolated from the "civilized" world; he was an active consumer of its literature, science, and philosophy.2  
+Thistlewood collected a substantial library and kept meticulous notes on his reading, which included works on agriculture, medicine, history, and the natural sciences.9 His weather observation notebooks, totaling 34 volumes, represent a lifelong commitment to the scientific method of the era: observation, categorization, and measurement.9 This "scientific" lens was the same one he used to manage his human property. The thematic reconstruction of these notebooks is crucial because it reveals that the brutality of the plantation was not the result of a lack of Enlightenment values, but was often facilitated by the application of those very values—particularly the drive to quantify and optimize labor through surveillance and "discipline".9
+
+## **Historical Revisionism and the "Neo-Redeemer" Narrative**
+
+The user’s motivation to fight a "softening narrative" with facts is grounded in a series of legislative and administrative shifts in the United States, particularly within the education systems of Florida and Texas.3 These shifts, characterized as a "Neo-Redeemer" narrative, seek to minimize the centrality of racism and the visceral reality of violence in the American past.5
+
+### **Florida’s 2023 African American History Standards**
+
+In July 2023, the Florida Board of Education approved a new set of standards for African American history that drew immediate condemnation from the American Historical Association (AHA) and other academic bodies.20 The most contentious element is the "Benchmark Clarification" associated with standard SS.68.AA.2.3, which requires instruction on "how slaves developed skills which, in some instances, could be applied for their personal benefit".3  
+Critics argue that this requirement frames slavery as a vocational training program rather than a system of forced labor and commodification.3 The AHA noted that such a framing ignores the reality that an enslaved person’s skills did not grant them autonomy or protect their families from being sold.20 Furthermore, the standards have been criticized for delaying the introduction of slavery until the fifth grade and for the conspicuous absence of the word "racism" in the K-12 curriculum until the high school level.20
+
+| Florida Standard / Benchmark | Specific Language and Instructional Requirement | Critical Analysis of the "Softening" Effect |
+| :---- | :---- | :---- |
+| SS.68.AA.2.3 | "Instruction includes how slaves developed skills which, in some instances, could be applied for their personal benefit." 3 | Implies a symbiotic benefit in a system of total exploitation; erases the forced nature of the labor.20 |
+| SS.68.AA.1.1 | Includes "the similarities and differences between serfdom and slavery." 21 | Dilutes the unique, race-based, hereditary nature of American chattel slavery by comparing it to European labor systems.20 |
+| SS.912.AA.3.2 | High school standard mentioning "racism" for the first time in 14 pages of standards.20 | Omits the central conceptual framework necessary to understand slavery, Jim Crow, and lynching.20 |
+| K-4 Standards | Focus on "contributions" of Black Americans to American life.20 | Presents a history "cleansed of oppression or victimization," according to the AHA.20 |
+
+### **The Texas "Bluebonnet" Curriculum and S.B. 3**
+
+Texas has enacted similar measures through Senate Bill 3 (S.B. 3), which prohibits teaching that "slavery and racism are anything other than deviations from, betrayals of, or failures to live up to" the founding principles of the United States.4 This legislative mandate forces an ideological framing that precludes a structural analysis of slavery as a foundation of the American economy.7  
+Additionally, the proposed "Bluebonnet" curriculum in Texas has been analyzed for its "whitewashing" of historical figures.5 Kindergarten lessons instruct teachers to say that George Washington and Thomas Jefferson "realized that slavery was wrong and founded the country so that Americans could be free," while omitting the fact that these men personally enslaved hundreds of people.5 First-grade lessons on Monticello focus on its "French neoclassical architecture" and "mechanical clock" but fail to mention that the estate was built and maintained by enslaved labor.5 Historians such as Caleb McDaniel have warned that this lack of specificity makes it impossible for students to understand the magnitude of the institution and its enduring consequences.5
+
+## **Confronting Revisionism with Thistlewood’s "Material Evidence"**
+
+The Thistlewood diaries serve as the ultimate "material evidence" against the "personal benefit" narrative.2 Thistlewood’s entries provide a granular, day-by-day account of how "skills" were extracted and how "personal benefit" was an impossibility in a landscape of total surveillance and terror.9
+
+### **The Systematic Application of Terror: "Derby’s Dose"**
+
+One of the most powerful refutations of the "softening" narrative is Thistlewood’s record of punishments.1 These were not "deviations" from his management style; they were the central mechanism of it. The most infamous of these is the punishment he devised for a runaway named Derby, commonly referred to as "Derby’s Dose".15 Thistlewood’s own words describe a process of calculated cruelty that is irreconcilable with any notion of a "benign" institution.  
+The process of "Derby’s Dose" involved:
+
+1. Severely beating the enslaved person who attempted to escape.15  
+2. Rubbing "salt pickle, lime juice, and bird pepper" into the open wounds to maximize physical agony.15  
+3. Forcing another enslaved person to defecate into the mouth of the victim.15  
+4. Gagging the victim for four to five hours to ensure the "dose" remained in place.15
+
+This was not a singular event; Thistlewood’s diaries describe the repetition of this and other grotesque punishments as a standard part of his "disciplinary" repertoire.1 A computational audit of these diaries would quantify the frequency of such acts, demonstrating that they were not occasional outbursts of temper but a systematic method of plantation management designed to break the human will.2
+
+### **The Quantification of Sexual Violence**
+
+The Thistlewood diaries are unique in the Atlantic archive for their explicit and exhaustive documentation of sexual exploitation. Thistlewood recorded thousands of sexual contacts with over 100 enslaved women, noting each encounter with the same detachment he used for crop yields.2
+
+| Quantitative Metric | Value in the Thistlewood Archive | Implications for "Softening" Narratives |
+| :---- | :---- | :---- |
+| Recorded Acts of Rape/Sexual Violence | 1,584 (as documented at Breadnut Island Pen) 19 | Demonstrates that sexual violence was a structural, daily reality of plantation life.6 |
+| Number of Identified Victims | 33 women (at Breadnut Island Pen) 19 | Allows for the differentiation of individual victims, restoring their presence in the archive.19 |
+| Duration of Exploitation | 1750–1786 1 | Shows the lifelong nature of sexual coercion for women like Phibbah and Coobah.2 |
+
+The digital interface developed by the Scholars’ Lab attempts to map these "sites of terror" to reduce the emotional distance for the viewer.19 By including scans of the original diary entries alongside these maps, the project presents the "hand that wrote the diary entry" as the same "hand that oppressed these women".19 This integration of data and archival image serves as a powerful witness to the crimes, making it impossible to frame the era as one of simple "social complexities" or "personal benefits".6
+
+## **Computational Methodologies: Thematic Reconstruction as Resistance**
+
+The user’s proposal for a "thematic reconstruction" aligns with the cutting edge of digital history, which seeks to move beyond the limitations of colonial archives.6 Colonial archives are, by their nature, "sites of routine, excessive and yet normalized violence," where the bodies of the enslaved are often faceless and nameless.6 A thematic reconstruction uses computational tools to pull these figures from the "peripheral, dehumanized obscurity" of the enslaver’s record and into a space of "human existence and recognition".6
+
+### **Speculative Narration and Archival Gaps**
+
+Historians like Vincent Brown have utilized cartographic narratives to suggest that slave revolts, such as Tacky's Revolt in 1760, were not chaotic outbursts but well-planned strategic threats to white dominance.23 Thistlewood’s diaries provide crucial data for such reconstructions, as he recorded rumors of rebellions and the movement of the Jamaican Maroons with a sense of pervasive fear.2  
+Computational tools allow researchers to:
+
+1. **Extract Entities**: Identify every mention of an enslaved person to reconstruct their individual life history within the archive.19  
+2. **Analyze Resistance**: Track instances of "insolence," "neglect of duty," or running away to quantify the persistent "imperative of resistance" among the enslaved.2  
+3. **Perform Sentiment Analysis**: (Where applicable) evaluate the linguistic shifts in Thistlewood’s descriptions of his "wife" Phibbah, whom he both owned and emancipated in his will, to explore the "complexities of Jamaican social history" without romanticizing the power imbalance.8
+
+### **Ethics of Digital Representation**
+
+The Scholars’ Lab project emphasizes the principles of "inclusiveness, transparency, and accountability" in digital making.19 For a project to be a valid contribution to scholarship, it must document its choices—what was included, what was tried and abandoned, and how the influence of the project on the reader was measured.19 The user’s project, by creating a complete machine-readable record, serves as a foundation for this transparency, allowing other scholars to verify the findings and explore the data from multiple perspectives.19
+
+## **The "Neo-Redeemer" Logic in the Market and the Classroom**
+
+The "softening narrative" is not merely a pedagogical choice; it is often tied to a broader political and economic ideology. Historian Cheryl Harris has noted that efforts to obscure the central role of slavery in national narratives are deeply imprinted in the relationship between race, markets, and property.7 By framing slavery as a "deviation," revisionist narratives attempt to maintain a "presumption of the market as a liberated space" driven only by neutral laws of supply and demand.7  
+The Thistlewood diaries dismantle this neutrality. They show that the eighteenth-century market was entirely dependent on racial norms, ideologies, and the systematic extraction of labor through violence.7 Thistlewood’s records of expenses, purchases, and the "disposal" of human property reveal that the plantation was a rationalized, profit-driven enterprise that viewed the dehumanization of Black bodies as a necessary economic input.2 Therefore, teaching that enslaved people "benefited" from acquiring skills is not just a historical error; it is an ideological maneuver designed to validate the modern market by sanitizing its brutal origins.3
+
+## **Synthesis: Supporting the User's Strategic Claims**
+
+The evidence provided by the research materials overwhelmingly supports the user’s claims regarding the Thistlewood archive and the current political climate.
+
+1. **Digitization Status**: While images exist, a complete, machine-readable digital record (transcription and dataset) of the 37-volume diary corpus is not currently available for public research.1  
+2. **Originality**: A full computational audit and thematic reconstruction from 1750 to 1786 is an original and high-value contribution that moves beyond the excerpt-based historiography of the late twentieth century.14  
+3. **Historical Revisionism**: The education standards in Florida and Texas represent a documented and "politicized" attempt to soften the narrative of slavery by emphasizing "personal benefit" and omitting the foundational role of enslaved labor.3  
+4. **Facts as Resistance**: The visceral, empirical data in the Thistlewood diaries—quantifying over 1,500 acts of rape and recording the sadistic mechanics of "Derby’s Dose"—provide the definitive "archival witness" required to refute these revisionist claims.2
+
+The transformation of the Thistlewood archive from a collection of scanned images into a computationally powerful dataset is a vital task for the modern historian. It ensures that the "mountain of suffering" recorded by the enslaver is not "cleansed of oppression" by contemporary political agendas.20 By making the brutality of the past "material" and undeniable, this project upholds the dignity of those who suffered under Thistlewood’s hand and provides a rigorous, data-driven defense of historical truth in the public square.6
+
+## **The Future of the Thistlewood Digital Record**
+
+The classification of the Thistlewood papers as "high priority" by UNESCO and the ongoing efforts at Yale suggest that the archive will remain at the center of Atlantic studies for decades to come.9 However, the transition to a truly "complete digitized record" requires more than just institutional stewardship; it requires the active intervention of researchers using technologies such as Handwritten Text Recognition (HTR) and computational linguistics to unlock the full depth of the 100-million-word corpus of British Atlantic history.13  
+The user’s thematic reconstruction is the first step toward a "polyvocal" future for the archive. By documenting the "resistance," the "intellectual context," and the "normalized violence" of the 1750–1786 period, this project provides a model for how the humanities can use "making" to impact the world.6 In an era where "concrete knowledge" is being "twisted" by political agendas, the only effective response is an unyielding commitment to the facts as they were recorded in the heat and blood of the eighteenth-century plantation.3  
+The Thistlewood diaries, in their raw and unvarnished state, are the most powerful weapon against the "Neo-Redeemer" narrative. They allow us to see through the "glass, darkly" of the colonial archive and confront the reality of slavery "face to face," ensuring that the "elusive and immense struggle" for freedom is supported by an accurate understanding of the forces that once sought to extinguish it.6 This project is not just a contribution to scholarship; it is a necessary act of archival recovery and democratic vigilance.
+
+#### **Works cited**
+
+1. Beinecke Library digitizes papers of Thomas Thistlewood, accessed February 2, 2026, [https://web.library.yale.edu/news/2015/11/beinecke-library-digitizes-papers-thomas-thistlewood](https://web.library.yale.edu/news/2015/11/beinecke-library-digitizes-papers-thomas-thistlewood)  
+2. Thomas Thistlewood papers | Beinecke Rare Book & Manuscript ..., accessed February 2, 2026, [https://beinecke.library.yale.edu/collections/highlights/thomas-thistlewood-papers](https://beinecke.library.yale.edu/collections/highlights/thomas-thistlewood-papers)  
+3. Florida's New History Standard: 'A Blow to Our Students and Nation' | NEA, accessed February 2, 2026, [https://www.nea.org/nea-today/all-news-articles/floridas-new-history-standard-blow-our-students-and-nation](https://www.nea.org/nea-today/all-news-articles/floridas-new-history-standard-blow-our-students-and-nation)  
+4. (b) Requires that a civics training program developed under this section include training in \- Texas Legislature Online, accessed February 2, 2026, [https://capitol.texas.gov/tlodocs/872/analysis/html/SB00003I.htm](https://capitol.texas.gov/tlodocs/872/analysis/html/SB00003I.htm)  
+5. How some Texas parents and historians say a new state curriculum ..., accessed February 2, 2026, [https://www.texastribune.org/2024/11/18/texas-curriculum-history-social-studies-slavery-racism/](https://www.texastribune.org/2024/11/18/texas-curriculum-history-social-studies-slavery-racism/)  
+6. UCLA Electronic Theses and Dissertations \- eScholarship.org, accessed February 2, 2026, [https://escholarship.org/content/qt4x9781rv/qt4x9781rv.pdf](https://escholarship.org/content/qt4x9781rv/qt4x9781rv.pdf)  
+7. Texas' whitewashing of slavery in the school curriculum is a disservice to future generations \- San Antonio Current, accessed February 2, 2026, [https://www.sacurrent.com/news/texas-whitewashing-of-slavery-in-the-school-curriculum-is-a-disservice-to-its-young-36605203/](https://www.sacurrent.com/news/texas-whitewashing-of-slavery-in-the-school-curriculum-is-a-disservice-to-its-young-36605203/)  
+8. Thomas Thistlewood Papers, 1748-1792. \- UF Digital Collections, accessed February 2, 2026, [https://ufdc.ufl.edu/AA00064347/00001/citation](https://ufdc.ufl.edu/AA00064347/00001/citation)  
+9. Thistlewood Archive \- Beinecke Rare Book & Manuscript Library, accessed February 2, 2026, [https://beinecke.library.yale.edu/article/thistlewood-archive](https://beinecke.library.yale.edu/article/thistlewood-archive)  
+10. The 18th Century Climate of Jamaica: Derived from the Journals of Thomas Thistlewood, 1750-1786 \- ResearchGate, accessed February 2, 2026, [https://www.researchgate.net/publication/270199323\_The\_18th\_Century\_Climate\_of\_Jamaica\_Derived\_from\_the\_Journals\_of\_Thomas\_Thistlewood\_1750-1786](https://www.researchgate.net/publication/270199323_The_18th_Century_Climate_of_Jamaica_Derived_from_the_Journals_of_Thomas_Thistlewood_1750-1786)  
+11. Thomas Thistlewood papers, 1748-1792 \- CAO: Powered by ArcLight and hosted at Western CT State University Search Results, accessed February 2, 2026, [https://archives.library.wcsu.edu/caoSearch/catalog?f%5Bcollection%5D%5B%5D=Thomas+Thistlewood+papers%2C+1748-1792\&group=true\&per\_page=10\&sort=creator\_sort+desc\&view=list](https://archives.library.wcsu.edu/caoSearch/catalog?f%5Bcollection%5D%5B%5D=Thomas+Thistlewood+papers,+1748-1792&group=true&per_page=10&sort=creator_sort+desc&view=list)  
+12. Thomas Thistlewood Papers (1748–1786) \- Memory of the World \- UNESCO, accessed February 2, 2026, [https://www.unesco.org/en/memory-world/lac/thomas-thistlewood-papers-1748-1786](https://www.unesco.org/en/memory-world/lac/thomas-thistlewood-papers-1748-1786)  
+13. Languages in Contact 2014 \- pan-wroclaw, accessed February 2, 2026, [https://wroclaw.pan.pl/images/pliki/Publikacje/Languages\_in\_Contact\_vol.5.pdf](https://wroclaw.pan.pl/images/pliki/Publikacje/Languages_in_Contact_vol.5.pdf)  
+14. "Pojęcia języka pierwotnego i religii uniwersalnej w kontekście sporów o pochodzenie języka w XVIII-wiecznej Francji" \[in:\] Languages in Contact 2014, (red.) P. Chruszczewski, RL Lanigan \[et al.\], Wydawnictwo Wyższej Szkoły Filologicznej, Wrocław / Washington 2015, pp. 233-242. \- Academia.edu, accessed February 2, 2026, [https://www.academia.edu/35799339/\_Poj%C4%99cia\_j%C4%99zyka\_pierwotnego\_i\_religii\_uniwersalnej\_w\_kontek%C5%9Bcie\_spor%C3%B3w\_o\_pochodzenie\_j%C4%99zyka\_w\_XVIII\_wiecznej\_Francji\_in\_Languages\_in\_Contact\_2014\_red\_P\_Chruszczewski\_R\_L\_Lanigan\_et\_al\_Wydawnictwo\_Wy%C5%BCszej\_Szko%C5%82y\_Filologicznej\_Wroc%C5%82aw\_Washington\_2015\_pp\_233\_242](https://www.academia.edu/35799339/_Poj%C4%99cia_j%C4%99zyka_pierwotnego_i_religii_uniwersalnej_w_kontek%C5%9Bcie_spor%C3%B3w_o_pochodzenie_j%C4%99zyka_w_XVIII_wiecznej_Francji_in_Languages_in_Contact_2014_red_P_Chruszczewski_R_L_Lanigan_et_al_Wydawnictwo_Wy%C5%BCszej_Szko%C5%82y_Filologicznej_Wroc%C5%82aw_Washington_2015_pp_233_242)  
+15. Thomas Thistlewood Diary : r/AskHistorians \- Reddit, accessed February 2, 2026, [https://www.reddit.com/r/AskHistorians/comments/1yk1jt/thomas\_thistlewood\_diary/](https://www.reddit.com/r/AskHistorians/comments/1yk1jt/thomas_thistlewood_diary/)  
+16. Full article: A Coromantee from Dahomey? On the Meaning of 'Dorme' in Jamaica and the West African Origins of Apongo, an Enslaved Rebel Leader \- Taylor & Francis, accessed February 2, 2026, [https://www.tandfonline.com/doi/full/10.1080/0144039X.2025.2553319](https://www.tandfonline.com/doi/full/10.1080/0144039X.2025.2553319)  
+17. peasant uprisings \-- spain \-- jerez de la frontera \-- history \-- fiction Books | BookFusion, accessed February 2, 2026, [https://www.bookfusion.com/books?language=en\&page=16\&query=peasant+uprisings+--+spain+--+jerez+de+la+frontera+--+history+--+fiction\&sort=title-asc\&type=paid](https://www.bookfusion.com/books?language=en&page=16&query=peasant+uprisings+--+spain+--+jerez+de+la+frontera+--+history+--+fiction&sort=title-asc&type=paid)  
+18. Medicine & Power: \- DalSpace, accessed February 2, 2026, [https://dalspace.library.dal.ca/bitstreams/cf1d66ea-f480-48da-948b-89a6d1e2bec1/download](https://dalspace.library.dal.ca/bitstreams/cf1d66ea-f480-48da-948b-89a6d1e2bec1/download)  
+19. Chapter 37 | Making Things and Drawing Boundaries | Debates in ..., accessed February 2, 2026, [https://dhdebates.gc.cuny.edu/read/untitled-aa1769f2-6c55-485a-81af-ea82cce86966/section/f29e68c9-e28e-4c1a-b083-93025a5ed6b3](https://dhdebates.gc.cuny.edu/read/untitled-aa1769f2-6c55-485a-81af-ea82cce86966/section/f29e68c9-e28e-4c1a-b083-93025a5ed6b3)  
+20. African American History in Florida – AHA, accessed February 2, 2026, [https://www.historians.org/perspectives-article/african-american-history-in-florida-aha-response-to-new-standards-of-instruction-september-2023/](https://www.historians.org/perspectives-article/african-american-history-in-florida-aha-response-to-new-standards-of-instruction-september-2023/)  
+21. Florida's State Academic Standards – Social Studies, 2023, accessed February 2, 2026, [https://www.fldoe.org/core/fileparse.php/20653/urlt/6-4.pdf](https://www.fldoe.org/core/fileparse.php/20653/urlt/6-4.pdf)  
+22. History Standards Overlook A Large Part of Florida History — That's On Purpose, accessed February 2, 2026, [https://feaweb.org/eadvocate/history-standards-overlook-a-large-part-of-florida-history-thats-on-purpose/](https://feaweb.org/eadvocate/history-standards-overlook-a-large-part-of-florida-history-thats-on-purpose/)  
+23. Reading the Rebels and Mining the Maps: Digital Humanities and Cartographic Narratives \- Oxford Academic, accessed February 2, 2026, [https://academic.oup.com/ahr/article-pdf/121/1/167/9695845/zah167.pdf](https://academic.oup.com/ahr/article-pdf/121/1/167/9695845/zah167.pdf)  
+24. Social History Project, The University of West Indies, Mona, accessed February 2, 2026, [https://www.mona.uwi.edu/history/shp/aboutus/documentation.htm](https://www.mona.uwi.edu/history/shp/aboutus/documentation.htm)  
+25. Newsweek: Florida Can't Decide if It Wants To Erase Black History, or Just Lie About It, accessed February 2, 2026, [https://shontelbrown.house.gov/media/opinion-op-ed/newsweek-florida-cant-decide-if-it-wants-erase-black-history-or-just-lie-about](https://shontelbrown.house.gov/media/opinion-op-ed/newsweek-florida-cant-decide-if-it-wants-erase-black-history-or-just-lie-about)

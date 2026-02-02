@@ -1,0 +1,23 @@
+[
+  {
+    "transcription_verbatim": "Scallions\n2\n237\nShad Docks\n2\nCaraway Seed\n/\nSweet Stalls\n\n1537 bith = \u00a341.0.7\u00bd\n\n238",
+    "transcription_normalized": "Scallions (quantity/price: 2)\n(Page/Entry number: 237)\nShad Docks (quantity/price: 2)\nCaraway Seed\nSweet Stalls\n\n1537 'bith' (an unknown unit or currency) is equivalent to 41 pounds, 0 shillings, and 7 and a half pence.\n\n(Page/Entry number: 238)",
+    "people": null,
+    "geography": "Shad Docks",
+    "economy": [
+      "Scallions (quantity/price: 2)",
+      "Shad Docks (quantity/price: 2)",
+      "Caraway Seed",
+      "Sweet Stalls",
+      "Valuation: 1537 'bith' = \u00a341.0.7\u00bd"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": null,
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11872855.pdf_80"
+  }
+]

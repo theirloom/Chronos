@@ -1,0 +1,83 @@
+[
+  {
+    "transcription_verbatim": "Jonday December 1st: 1765. J. Fontain gone into of. Virginia.\nFor 450 Mortars 18 Still to find my New Negroes.\nMr. Say and mr. Hayward Dined With me.\nGave Jenny and Mr. Cuny each a New Frie Cloth, brown\nyarna brigs 1/2 yards each.\nMonday 2: Killing the Pasture Hambo & gang Diding\nthe Old Negroes house Juice.\nTomlin & Vero, Crop Cutting and Stitting, Imhaviors first Slave, &c.\nGave my Negroes, 6 herrings each.\nWrote to mr. Emitton, of. Prince, and Sent Sally to Work With\nher Compaftion.\nWrote to mr. John Tomlison, of. Prince, recd: an Answer, and\n10 Youches of Onions for Which Paid 10 Still.\nThey recd to Weigh 5: each South, but Han't Done Such thing.\n* In the Asthouse. Hitte. Abigail. Sarency &c.\n265\n265\n* In the Asthouse. Hetty. Abigail. Fanny.\nJohsie. Tobey. Piggy. Phebe, Jess.\nMonk & Wife at Mr. Gunn.\nE. Winton as before.\nLondon Christing Maria to Mobe Young Forthly.\nIn ye Morning my Cabbeh & Mr. Chamberlaine, Jenny, Wonting, Cane\nat ye Square. Breakfast time, gave each a flogging.\ngave out to Whion a pail of ... to buy Com for ye: Fowles.\n# In ye Morning (that a qr. of White Jellyd Ducks in ye: Square.\n+ About Noon that a qr. of Cuba Teal, in the Marsh toward\nthe Cotton Tree.\nX Fought out the object glory of my Bloody Idleness, and\nChipped a piece from of ye: Thick one by accident.\nMr. Cope Cont me a Haddock, & Some Lotties, by E: Crue.\n266",
+    "transcription_normalized": "Sunday, December 1st, 1765. J. Fontain gone into Virginia.\nFor 450 mortars, 18 shillings still to find my new Negroes.\nMr. Say and Mr. Hayward dined with me.\nGave Jenny and Mr. Cuny each a new frieze cloth, brown yarn breeches, 1/2 yards each.\nMonday 2nd: Killing the pasture. Hambo and gang digging the old Negroes' house drainage/foundation.\nTomlin and Vero, crop cutting and splitting. Imhavior's first slave, etc.\nGave my Negroes 6 herrings each.\nWrote to Mr. Emitton, of Prince, and sent Sally to work with her companion.\nWrote to Mr. John Tomlison, of Prince, received an answer, and 10 bushels of onions for which I paid 10 shillings.\nThey received [orders] to weigh 5 [units] each [something], but haven't done such a thing.\nIn the Ash-house: Hetty, Abigail, Fanny, Johsie, Tobey, Piggy, Phebe, Jess.\nMonk and Wife at Mr. Gunn.\nE. Winton as before.\nLondon christening Maria to Mobe Young Forthly.\nIn the morning, my Cabbeh, Mr. Chamberlaine, Jenny, Wonting, [and] Cane were at the Square. At breakfast time, gave each a flogging.\nGave out to Whion a pail of ... to buy corn for the fowls.\nIn the morning, shot a quarter of white jellied ducks in the Square.\nAbout noon, shot a quarter of Cuba teal in the marsh toward the Cotton Tree.\nFought out the object glory of my bloody idleness, and chipped a piece from the thick one by accident.\nMr. Cope sent me a haddock and some lotties, by E. Crue.",
+    "people": {
+      "enslaved": [
+        "Jenny",
+        "Hambo",
+        "Tomlin",
+        "Vero",
+        "Sally",
+        "Hetty",
+        "Abigail",
+        "Fanny",
+        "Johsie",
+        "Tobey",
+        "Piggy",
+        "Phebe",
+        "Jess",
+        "Monk",
+        "Monk's Wife",
+        "E. Winton",
+        "London",
+        "Maria",
+        "Cabbeh",
+        "Wonting",
+        "Cane",
+        "Whion"
+      ],
+      "white_overseers_owners": [
+        "J. Fontain",
+        "Mr. Say",
+        "Mr. Hayward",
+        "Mr. Cuny",
+        "Mr. Emitton",
+        "Mr. John Tomlison",
+        "Mr. Gunn",
+        "Mr. Chamberlaine",
+        "Mobe Young Forthly",
+        "Mr. Cope",
+        "E. Crue"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Virginia",
+      "Pasture",
+      "Old Negroes house",
+      "Asthouse (Ash-house)",
+      "Prince",
+      "Square",
+      "Marsh",
+      "Cotton Tree"
+    ],
+    "economy": [
+      "450 Mortars for 18 shillings (implied cost for new Negroes or related supplies)",
+      "10 bushels of Onions for 10 shillings",
+      "New Frie Cloth, brown yarn breeches (1/2 yards each) given to Jenny and Mr. Cuny",
+      "6 herrings each given to Negroes",
+      "Corn purchased for fowls",
+      "Received a Haddock and some Lotties"
+    ],
+    "weather": null,
+    "punishment": [
+      "Flogging given to Cabbeh, Mr. Chamberlaine, Jenny, Wonting, and Cane"
+    ],
+    "slavery": [
+      "Acquisition of 'New Negroes' (ongoing process)",
+      "Enslaved labor: Hambo & gang digging, Tomlin & Vero crop cutting and splitting",
+      "Provisioning of enslaved people: herrings, frieze cloth, breeches",
+      "Assignment of enslaved people: Sally sent to work with companion, Monk & Wife at Mr. Gunn, E. Winton's status noted",
+      "List of enslaved people in the Ash-house: Hetty, Abigail, Fanny, Johsie, Tobey, Piggy, Phebe, Jess",
+      "Reference to 'Imhaviors first Slave'"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": [
+      "London christening Maria"
+    ],
+    "chunk_id": 0,
+    "entry_id": "Diary_12013702.pdf_89"
+  }
+]

@@ -1,0 +1,63 @@
+[
+  {
+    "transcription_verbatim": "January 1755 a Piece of Brown Holland, 36 yards,\n(29 Inches Wide\nTwo Pieces China Blue, 14 yards each, near 24 Inches Wide\n30 each Piece\n3:0:0\nAll equally 11:8:9\nJanuary 15th x Benjamin fetched my Things from Mr.\nGoodness, I gave him a Bill\nEmploy'd Carrying Trash into ye. Cattle Pen \u2013 &c\nAlso Thatched ye. South Side of ye. Sheep Pen Goodies\nPort Royal Leading home Scratch all day\nxx at Night Com White\nThe Penn Keeper took away ye. young Bull he brought\nSome time ago \u2013\nMatto fetched a Negroe with a Day full of Cane, he\nhad bought from Mr. Cornwood, Negroes / Tony our\nWatchman had both Whipt, took ye. Negro Will,\n10\n10",
+    "transcription_normalized": "January 1755, a piece of brown Holland, 36 yards, (29 inches wide). Two pieces of China Blue, 14 yards each, near 24 inches wide. 30 each piece. \u00a33:0:0. All equally \u00a311:8:9.\nJanuary 15th, Benjamin fetched my things from Mr. Goodness. I gave him a bill. Employed carrying trash into the cattle pen, etc. Also thatched the south side of the sheep pen. Goodies, Port Royal, leading home Scratch all day. At night, [I] came [with] White. The pen keeper took away the young bull he brought some time ago. Matto fetched a Negro with a day full of cane, he had bought from Mr. Cornwood. Negroes / Tony our watchman had both whipped. [He] took the Negro Will, [and gave him] 10 [lashes]. [He gave the other Negro] 10 [lashes].",
+    "people": {
+      "enslaved_people": [
+        "Benjamin",
+        "Goodies",
+        "Scratch",
+        "White",
+        "Matto",
+        "Tony (watchman)",
+        "Will",
+        "Unnamed Negro (whipped)"
+      ],
+      "white_overseers_owners": [
+        "Mr. Goodness",
+        "The Penn Keeper",
+        "Mr. Cornwood"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Cattle Pen",
+      "Sheep Pen",
+      "Port Royal"
+    ],
+    "economy": {
+      "goods_and_services": [
+        "Brown Holland (36 yards, 29 inches wide)",
+        "China Blue (2 pieces, 14 yards each, 24 inches wide)",
+        "Cane"
+      ],
+      "prices": [
+        "30 each Piece (of cloth)",
+        "\u00a33:0:0",
+        "\u00a311:8:9 (total)"
+      ],
+      "transactions": [
+        "Gave Mr. Goodness a Bill",
+        "Bought cane from Mr. Cornwood"
+      ],
+      "debts_wagers": null
+    },
+    "weather": null,
+    "punishment": [
+      "Tony (watchman) whipped two Negroes",
+      "Negro Will received 10 lashes",
+      "Another unnamed Negro received 10 lashes"
+    ],
+    "slavery": [
+      "Enslaved labor (carrying trash, thatching, leading home, fetching cane)",
+      "Enslaved people in specific roles (Tony as watchman)",
+      "Purchase of goods produced by enslaved labor (cane from Mr. Cornwood)",
+      "Punishment of enslaved people by another enslaved person (Tony whipping others)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11873958.pdf_3"
+  }
+]

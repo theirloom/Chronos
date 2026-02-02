@@ -1,0 +1,70 @@
+[
+  {
+    "transcription_verbatim": "Mr. George Songleht, from Philadelphia.\nWrote to Mr. Hayward returned a Dozen empty Bottles, and Sent\nhim 4 Cabbages & 14 forbidden fruit. Gave John, a bill.\nH.M. I shot a Pair of White bellyed Ducks.\n\nRec. for a C. Wild Duck, 5 bills. Offaragus, 3 bills. Indian Hole, fr. 2 bills.\nCabbage, 3 bills & Cucumber, 1 bill. = 16201 bills.\n\nSaturday 19th: Gave from he to day.\n\n* Frequently very uneasy, especially in the Evening, with\na Sort of Fainting. So that I cannot rest.\n\nIn the Morning I shot a Pair of Grey Ducks: and C.H. Do:\nRec. for Potatoes, a bill: and a C. Wild Duck, 5 bills = 1634.\n\nWe were So bad that the Could not live, So I cut her\nat her throat for the dogs.\n\nRec. for a C. Wild Duck, 5 bills, Cabbage, 2 bills. & Offaragus,\n2 bills. = 16 A1 bills. I killed a Muscovia Quab.\n\nMr. Vacher dined with me, and Mr. Young: Mr. Nichols, but we\nhad just done When he came: about 3 O.M. They Went away.\n\n+ Sent Nine, of forbidden fruit, by her Sally.\n222",
+    "transcription_normalized": "Mr. George Songleht, from Philadelphia.\nWrote to Mr. Hayward, returned a dozen empty bottles, and sent\nhim 4 cabbages and 14 forbidden fruit. Gave John a bill.\nH.M. I shot a pair of white-bellied ducks.\n\nReceived for a common wild duck, 5 bills. Asparagus, 3 bills. Indian Hole, from 2 bills.\nCabbage, 3 bills, and cucumber, 1 bill. Total = 16201 bills.\n\nSaturday 19th: Gave from him today.\n\n* Frequently very uneasy, especially in the evening, with\na sort of fainting. So that I cannot rest.\n\nIn the morning I shot a pair of grey ducks: and C.H. did:\nReceived for potatoes, a bill: and a common wild duck, 5 bills. Total = 1634.\n\n[Referring to an animal] We were so bad that she could not live, so I cut her\nat her throat for the dogs.\n\nReceived for a common wild duck, 5 bills, cabbage, 2 bills, and asparagus,\n2 bills. Total = 16 A1 bills. I killed a Muscovy Quab.\n\nMr. Vacher dined with me, and Mr. Young. Mr. Nichols [came], but we\nhad just done when he came: about 3 P.M. They went away.\n\n+ Sent nine of forbidden fruit, by her Sally.",
+    "people": [
+      {
+        "name": "Mr. George Songleht",
+        "role": "White individual"
+      },
+      {
+        "name": "Mr. Hayward",
+        "role": "White individual"
+      },
+      {
+        "name": "John",
+        "role": "Enslaved person"
+      },
+      {
+        "name": "Sally",
+        "role": "Enslaved person"
+      },
+      {
+        "name": "Mr. Vacher",
+        "role": "White individual"
+      },
+      {
+        "name": "Mr. Young",
+        "role": "White individual"
+      },
+      {
+        "name": "Mr. Nichols",
+        "role": "White individual"
+      }
+    ],
+    "geography": [
+      "Philadelphia",
+      "Indian Hole"
+    ],
+    "economy": [
+      "Returned a Dozen empty Bottles",
+      "Sent him 4 Cabbages & 14 forbidden fruit",
+      "Gave John, a bill",
+      "Rec. for a C. Wild Duck, 5 bills",
+      "Offaragus, 3 bills",
+      "Indian Hole, fr. 2 bills",
+      "Cabbage, 3 bills",
+      "Cucumber, 1 bill",
+      "Total: 16201 bills (account/running total)",
+      "Rec. for Potatoes, a bill",
+      "a C. Wild Duck, 5 bills",
+      "Total: 1634 (account/running total)",
+      "Rec. for a C. Wild Duck, 5 bills",
+      "Cabbage, 2 bills",
+      "Offaragus, 2 bills",
+      "Total: 16 A1 bills (account/running total)",
+      "Sent Nine, of forbidden fruit, by her Sally"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "John (likely enslaved, given a bill)",
+      "Sally (enslaved, referred to as 'her Sally', used to transport goods)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11872823.pdf_75"
+  }
+]

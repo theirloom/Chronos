@@ -1,0 +1,58 @@
+[
+  {
+    "transcription_verbatim": "Friday, April 2. 1784. Continued. Night in M. Looh, M.\nSimion, M. Stick: Callen, Maher and M. Amy: B. Maher.\nimagine there is 2 or 3 thousand Tons upon the Land\nhad M. C. & D: Drivin Dick with one gat back Especially\nto a M. Indited him = a little house at Strathbogie.\n\nM. Wilson Sent me a fine 2. of M. Mutton\nFu for grof 22 bits = 602 bits.\n\nSaturday 3: x M. Innes D: gave them then the afternoon\n& M. B: also M. Wilson's M.S: that grof out of my grof office.\nBottled of Howell of Morton, 137 bottles, 87 of 11 dozen\n& 6 bottles. Housed them in the Corner of Cellar, under\nmy Sleeping Room.\n\nWrote to M. Quick: Dobson, by Throp and recd from M.\nCharles Jayne a firkin of butter by the 20: Came to\n\u00a3 5. 11. 4. (Paid 4.3.9.) and had a letter, opened & began it.\n\nM. Innes rode over & Breakfasted with me.\nRecd letter, & I paid him \u00a341. 14. 5. in full off all\nDemands. M. Wilson also came over & staid a while.",
+    "transcription_normalized": "Friday, April 2, 1784. Continued. Spent the night with Miss Looh, Miss Simion, Miss Stick, Callen, Maher, and Miss Amy, and B. Maher. I imagine there are two or three thousand tons upon the land. I had Mr. C. and Driver Dick with one gate back, especially to a Mr. Indited him, a little house at Strathbogie.\n\nMr. Wilson sent me a fine two [pounds] of male mutton. Fuel for gross [weight] 22 bits, which equals 602 bits.\n\nSaturday 3: X. Mr. Innes D. gave them then the afternoon, and Mr. B. also Mr. Wilson's male slave [or servant] that grossed out of my gross office. Bottled from Howell of Morton, 137 bottles, 87 of which were 11 dozen and 6 bottles. Housed them in the corner of the cellar, under my sleeping room.\n\nWrote to Mr. Quick Dobson, by Throp, and received from Mr. Charles Jayne a firkin of butter by the 20th. It came to \u00a35 11s 4d. (Paid \u00a34 3s 9d.) And had a letter, opened and began it.\n\nMr. Innes rode over and breakfasted with me. Received a letter, and I paid him \u00a341 14s 5d in full of all demands. Mr. Wilson also came over and stayed a while.",
+    "people": {
+      "enslaved_people": [
+        "M. Looh",
+        "M. Simion",
+        "M. Stick",
+        "Callen",
+        "Maher",
+        "M. Amy",
+        "B. Maher",
+        "Drivin Dick",
+        "M. Wilson's M.S."
+      ],
+      "white_overseers_owners": [
+        "M. C.",
+        "M. Indited",
+        "M. Wilson",
+        "M. Innes",
+        "M. B.",
+        "Howell of Morton",
+        "M. Quick",
+        "Dobson",
+        "Throp",
+        "M. Charles Jayne"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Strathbogie",
+      "Morton",
+      "Cellar, under my Sleeping Room"
+    ],
+    "economy": [
+      "2 or 3 thousand Tons upon the Land (potential crop/commodity)",
+      "M. Mutton Fu for grof 22 bits = 602 bits (price of mutton/fuel)",
+      "firkin of butter by the 20: Came to \u00a3 5. 11. 4. (Paid 4.3.9.) (price and payment for butter)",
+      "I paid him \u00a341. 14. 5. in full off all Demands (debt payment)",
+      "Bottled of Howell of Morton, 137 bottles, 87 of 11 dozen & 6 bottles (goods inventory/transaction)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "D: Drivin Dick (likely an enslaved driver)",
+      "M. Wilson's M.S: (likely an enslaved male servant/slave)",
+      "The names listed after 'Night in' (M. Looh, M. Simion, M. Stick, Callen, Maher, M. Amy, B. Maher) are indicative of sexual encounters with enslaved women, highlighting their status and exploitation."
+    ],
+    "sex_and_sexuality": [
+      "Night in M. Looh, M. Simion, M. Stick: Callen, Maher and M. Amy: B. Maher (euphemism for sexual encounters, likely with enslaved women)"
+    ],
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_12045829.pdf_19"
+  }
+]

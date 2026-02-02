@@ -1,0 +1,107 @@
+[
+  {
+    "transcription_verbatim": "weto, & leloc Month, as Money on the\nfor Indian hole, a bill. Gras a bill. Grmadillon, a bill\nfor Bread a bill. for Sea Shish a bill.\nJ.M. Crawford the Taylor Calling at my house, got him to Cut A Inches\nand 3/10 of the bottom of my best Coat and Sous then Coming in again: Gowchin 2 bits.\nthe Night gave Cobah & Phil: each a Mur: Will.\n\nWednesday 12th: x Solon &: & Pompy &: x Nigroes building Honby home\n-hiln Provision ground. x moln one dish lopping the Cogwood, left against\nthe Moross, and Hond Cider. Last Night Hired my Nigroes Galt.\nUna had baking Cakes & Last Night gave Cobah a Mur: Will.\nVene quarrelled with my Nigroes, for taking my Wood from off Mr: Say ford:\nDischarged them from going there again, or I have a gorat Abandone.\n\nF.M. Lincoln Shot a Whistling Duck.\nMr. Hostnole gave me Some Sor, and on the bats throw many of\nPlants & Ques in the Garden, rubbed them with Sor, by way off Experiment:\nas the time Winter Sweet Willows, Thistle, & Virons, & fia Justicia.\nShaddock, Hoch Mulberregs, &\nSent Mr: Thombers, Willy, a few grapes, & 6 granadillos.\nRecd: a bill for Indian hole. for 3 bits. for a bottle of Rum 2 bits.\nMr. John Hopknote Dined with me.\nSent Mr. Nigroes by Jimmy, on Mackey bay, 6 fine bunches of grapes.\nand a Dozen. Mr. Nigroes Sent me a Dozen of sattint frish Halter.\n166",
+    "transcription_normalized": "Weto and leloc Month, as money on the account for Indian Hole, a bill. Grass, a bill. Granadilla, a bill. For Bread, a bill. For Sea Fish, a bill. J.M. Crawford, the tailor, calling at my house, I got him to cut 8 and 3/10 inches off the bottom of my best coat and trousers, then coming in again: Gowchin 2 bits. That night I gave Cobah and Phil each a Mur: Will.\n\nWednesday 12th: Solon and Pompy, Negroes, were building Honby Hill Provision ground. moln one dish lopping the Cogwood, left against the Morass, and handed Cider. Last night I hired my Negroes to Galt. Una had been baking cakes, and last night I gave Cobah a Mur: Will. Vene quarrelled with my Negroes for taking my wood from off Mr. Sayford's property. I discharged them from going there again, or I will have a great abandonment (loss).\n\nF.M. Lincoln shot a whistling duck. Mr. Hostnole gave me some Sorrel, and on the beds I threw many plants and quinces in the garden, rubbed them with Sorrel, by way of experiment: such as Winter Sweet Willows, Thistle, Virons, Justicia, Shaddock, and Hog Mulberries. I sent Mr. Thombers, Willy, a few grapes, and 6 granadillas. I received a bill for Indian Hole for 3 bits, and for a bottle of Rum 2 bits. Mr. John Hopknote dined with me. I sent Mr. Negroes, by Jimmy, on Mackey Bay, 6 fine bunches of grapes, and a dozen. Mr. Negroes sent me a dozen of satin fresh halters.",
+    "people": {
+      "enslaved_people": [
+        "Cobah",
+        "Phil",
+        "Solon",
+        "Pompy",
+        "Una",
+        "Vene",
+        "Jimmy"
+      ],
+      "white_overseers_owners": [
+        "J.M. Crawford",
+        "Galt",
+        "Mr. Sayford",
+        "F.M. Lincoln",
+        "Mr. Hostnole",
+        "Mr. Thombers",
+        "Willy",
+        "Mr. John Hopknote",
+        "Mr. Negroes"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Indian Hole",
+      "Honby Hill Provision ground",
+      "Morass",
+      "Mr. Sayford's",
+      "Mackey Bay"
+    ],
+    "economy": {
+      "transactions": [
+        "bill for Indian hole",
+        "bill for Gras",
+        "bill for Grmadillon",
+        "bill for Bread",
+        "bill for Sea Shish",
+        "Gowchin 2 bits",
+        "gave Cobah & Phil: each a Mur: Will.",
+        "Hired my Nigroes Galt",
+        "gave Cobah a Mur: Will.",
+        "Recd: a bill for Indian hole. for 3 bits.",
+        "Recd: a bill for a bottle of Rum 2 bits."
+      ],
+      "goods_or_services": [
+        "Indian hole (service/account)",
+        "Gras (grass/goods)",
+        "Grmadillon (granadilla)",
+        "Bread",
+        "Sea Shish (sea fish)",
+        "tailor services (cutting coat and trousers)",
+        "Negroes hired",
+        "Cakes (baked by Una)",
+        "Wood (taken from Mr. Sayford)",
+        "Sor (sorrel)",
+        "Plants",
+        "Ques (quinces)",
+        "Winter Sweet Willows",
+        "Thistle",
+        "Virons",
+        "Justicia",
+        "Shaddock",
+        "Hoch Mulberregs (hog mulberries)",
+        "grapes",
+        "granadillos",
+        "Rum",
+        "sattint frish Halter (satin fresh halter)"
+      ],
+      "debts": null,
+      "wagers": null
+    },
+    "weather": null,
+    "punishment": null,
+    "slavery": {
+      "enslaved_people_mentioned": [
+        "Cobah",
+        "Phil",
+        "Solon",
+        "Pompy",
+        "Una",
+        "Vene",
+        "Jimmy"
+      ],
+      "labor_performed": [
+        "building Honby home-hiln Provision ground",
+        "lopping the Cogwood",
+        "baking Cakes",
+        "taking Wood"
+      ],
+      "hiring_out_enslaved_people": "Hired my Nigroes Galt.",
+      "resistance_or_conflict": "Vene quarrelled with my Nigroes, for taking my Wood from off Mr: Say ford: Discharged them from going there again",
+      "rations_or_gifts": [
+        "gave Cobah & Phil: each a Mur: Will.",
+        "gave Cobah a Mur: Will."
+      ]
+    },
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11864879.pdf_56"
+  }
+]

@@ -1,0 +1,102 @@
+[
+  {
+    "transcription_verbatim": "Monday July 20th 1799. x For Provisions for Joe & 6 Atte.\nSent Mr. Cope by Jones, 12 Bunches of grozer, 12 Figs,\na Bunch of Asparagus, & Some Flowers.\n\nMem. I.M. Mr. F.H. Drove 7000 to my house, but I bid\nhim in ye Way, he went away again.\n\nMonday 21: x Lincoln Fishing. Peggy, Maria, Cesar, Jemmy &\nJoe & Daniel. Laid up.\n\n*While: also, Mr. Will gave him a Dose of Rhubarb.\n\n+Solon & Henry begon to trim ye Logwood in Gil. Cortars again\u017ft\nThe Marsh Side. The first Cleaning ye Cortars.\n\nHard pused a little. x This: for Asparagus, 3 Atte. Kidney Beans 9 d:\n& Indian Hole 2 d: - 746 Atte.\n\nx In ye Morning rode to Mr. Huckford, at Nastford. Had Jemmy\nwith me, in Brochey Who carried Mr. Huckford 12 Bunches of grozer,\n14 Figs, & Some Flowers.\n\n*He gave me Some geranium Cutting, which I planted, and 11 Jocky's Seed or\n121\nSeed.\nMr. Huckford gave me Atte, & Exchange for His Yard Seed August.",
+    "transcription_normalized": "Monday July 20th 1799. For provisions for Joe and 6 enslaved people.\nSent Mr. Cope by Jones, 12 bunches of gooseberries, 12 figs,\na bunch of asparagus, and some flowers.\n\nMemorandum. I.M. Mr. F.H. drove 7000 (likely a quantity of goods or currency) to my house, but I intercepted\nhim on the way, he went away again.\n\nMonday 21st: Lincoln Fishing. Peggy, Maria, Cesar, Jemmy,\nJoe, and Daniel. Laid up.\n\nMeanwhile: also, Mr. Will gave him a dose of Rhubarb.\n\nSolon and Henry began to trim the logwood in Gil. Cortars against\nThe Marsh Side. The first cleaning of the Cortars.\n\nHard pushed a little. This: for Asparagus, 3 enslaved people. Kidney Beans 9 pence:\nand Indian Hole 2 pence: - 746 enslaved people.\n\nIn the morning rode to Mr. Huckford, at Nastford. Had Jemmy\nwith me, in Brochey, who carried Mr. Huckford 12 bunches of gooseberries,\n14 figs, and some flowers.\n\nHe gave me some geranium cuttings, which I planted, and 11 Jocky's Seed or\n121\nSeed.\nMr. Huckford gave me Atte (likely a type of seed or plant), and exchange for his yard seed in August.",
+    "people": [
+      {
+        "name": "Joe",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Mr. Cope",
+        "role": "white individual"
+      },
+      {
+        "name": "Jones",
+        "role": "messenger"
+      },
+      {
+        "name": "I.M.",
+        "role": "white individual (initials)"
+      },
+      {
+        "name": "Mr. F.H.",
+        "role": "white individual (initials)"
+      },
+      {
+        "name": "Peggy",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Maria",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Cesar",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Jemmy",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Daniel",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Mr. Will",
+        "role": "white individual"
+      },
+      {
+        "name": "Solon",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Henry",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Mr. Huckford",
+        "role": "white individual"
+      },
+      {
+        "name": "Thomas Thistlewood",
+        "role": "diarist/owner"
+      }
+    ],
+    "geography": [
+      "my house",
+      "Lincoln Fishing",
+      "Gil. Cortars",
+      "The Marsh Side",
+      "Nastford",
+      "Brochey"
+    ],
+    "economy": [
+      "Provisions for Joe & 6 Atte.",
+      "Sent Mr. Cope by Jones, 12 Bunches of grozer, 12 Figs, a Bunch of Asparagus, & Some Flowers.",
+      "Mr. F.H. Drove 7000 to my house (ambiguous quantity, likely goods or currency)",
+      "Asparagus, 3 Atte. (implied cost or labor assignment)",
+      "Kidney Beans 9 d:",
+      "Indian Hole 2 d:",
+      "Carried Mr. Huckford 12 Bunches of grozer, 14 Figs, & Some Flowers.",
+      "He gave me Some geranium Cutting, which I planted, and 11 Jocky's Seed or 121 Seed.",
+      "Mr. Huckford gave me Atte (likely a type of seed/plant), & Exchange for His Yard Seed August."
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Joe & 6 Atte. (enslaved people)",
+      "Peggy, Maria, Cesar, Jemmy & Joe & Daniel. (enslaved people)",
+      "Solon & Henry (enslaved people)",
+      "Asparagus, 3 Atte. (3 enslaved people assigned to work)",
+      "746 Atte. (746 enslaved people, possibly a count or group)",
+      "Had Jemmy with me, in Brochey Who carried Mr. Huckford (Jemmy, an enslaved person, performing duties)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11872855.pdf_41"
+  }
+]

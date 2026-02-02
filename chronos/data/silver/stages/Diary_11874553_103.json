@@ -1,0 +1,75 @@
+[
+  {
+    "transcription_verbatim": "Friday 11th: December 1767. Employ'd Cutting Copper Wood.\nWorte in the Bank be Price Com. about 3 Cart loads.\n\nOrder'd Ivomina to Watch yl. Old Scottsh goosh Price Com.\nFlondre and Hero finish'd Sowing the Stover, &c.\n\n* Swirth and very indifferent. Morning Continues, and at\ntimes Somewhat Bloody, Cornicles inflam'd: a Pain &\nrather a Swelling in the groin, &c.\n\nhad 8 Loads of Copper Wood, had home.\n\nSaturday 12th: Employ'd as yesterday. Flondre away Diding.\n\nTold: Some Beef from Mr: Hyndman. Mr: Benjamin.\nFor Inad a Gitt. + She all headed Cloth in the Wash.\n\nJimmy return'd from Doradife. * Mattsh Thomas did not Thursday.\n\n* State had home 12 Loads of Copper Wood, quach, att:\n58 loads in all, including the Old Rails from the Downs.\n\nJob and Hero filling up the Hill roosh Cabrer, &c, &c.\n310",
+    "transcription_normalized": "Friday 11th: December 1767. Employed cutting copper wood.\nWorked in the bank by Price Common, about 3 cart loads.\n\nOrdered Ivomina to watch the old Scottish goose by Price Common.\nFlondre and Hero finished sowing the stover, etc.\n\nMy health is very indifferent. The morning condition continues, and at\ntimes somewhat bloody, cornicules inflamed: a pain and\nrather a swelling in the groin, etc.\n\nHad 8 loads of copper wood brought home.\n\nSaturday 12th: Employed as yesterday. Flondre away digging.\n\nSold some beef from Mr. Hyndman. Mr. Benjamin.\nFor Inad a gift. Plus she had all the cloth headed in the wash.\n\nJimmy returned from Doradife. Matthias Thomas did not work Thursday.\n\nThe estate had home 12 loads of copper wood, which makes\n58 loads in all, including the old rails from the Downs.\n\nJob and Hero filling up the hill near Cabrer, etc., etc.",
+    "people": [
+      {
+        "name": "Ivomina",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Flondre",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Hero",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Mr: Hyndman",
+        "role": "white merchant/neighbor"
+      },
+      {
+        "name": "Mr: Benjamin",
+        "role": "white merchant/neighbor"
+      },
+      {
+        "name": "Inad",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Jimmy",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Mattsh Thomas",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Job",
+        "role": "enslaved person"
+      }
+    ],
+    "geography": [
+      "Bank be Price Com.",
+      "Doradife",
+      "Downs",
+      "Hill roosh Cabrer"
+    ],
+    "economy": [
+      "Cutting Copper Wood",
+      "3 Cart loads",
+      "8 Loads of Copper Wood",
+      "Some Beef from Mr: Hyndman",
+      "12 Loads of Copper Wood",
+      "58 loads in all",
+      "Old Rails from the Downs"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Order'd Ivomina to Watch yl. Old Scottsh goosh Price Com.",
+      "Flondre and Hero finish'd Sowing the Stover",
+      "Flondre away Diding",
+      "For Inad a Gitt. + She all headed Cloth in the Wash.",
+      "Jimmy return'd from Doradife",
+      "Mattsh Thomas did not Thursday",
+      "Job and Hero filling up the Hill roosh Cabrer"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11874553.pdf_103"
+  }
+]

@@ -1,0 +1,51 @@
+[
+  {
+    "transcription_verbatim": "Saturday May 30th 1790. X gave my Pigeons today.\ngave John H. Cake today. X gave Miss Selly her Misceries.\nX A.M. Can John Mear to day; & sent Paid in New garden. X gave 12 dts.\nThe Turkey Capon Died, has been long Drooping.\n\nSunday 31: To Mary, 2 dts, & Peggy 2 d: to buy Provisions.\nMrs. Nancy Brown Come over, & Dinid home.\n\nD.M. Mr. Moore rode over in ye: Evening. Mrs. Dinid Paton.\nJohnston, & Nancy, &c. Then he went home.\n\nX I state the Lace Which Dropt the black Comb on Friday, has also another\nComb, without any black in it, but is White spotted or Spotted with\na yellowish brown. Both on Irish & Curly. X The black Comb is a Lace,\nThe other is a Shee Comb.",
+    "transcription_normalized": "Saturday, May 30th, 1790. I gave my pigeons today. I gave John H. cake today. I gave Miss Selly her miscellanies. In the morning, I called John Mear today; and sent Paid into the New Garden. I gave 12 pence. The turkey capon died, it has been long drooping.\n\nSunday, 31st: I gave Mary 2 pence and Peggy 2 pence to buy provisions. Mrs. Nancy Brown came over and dined at home.\n\nIn the afternoon, Mr. Moore rode over in the evening. Mrs. Paton, Johnston, and Nancy dined. Then he went home.\n\nI state that the lace which dropped the black comb on Friday also has another comb, without any black in it, but is white spotted or spotted with a yellowish brown. Both were found on Irish and Curly. The black comb is a lace comb, the other is a shell comb.",
+    "people": {
+      "enslaved_people": [
+        "John H.",
+        "Paid",
+        "Mary",
+        "Peggy",
+        "Irish",
+        "Curly"
+      ],
+      "white_overseers_owners": [],
+      "family": [],
+      "other_white_individuals": [
+        "Miss Selly",
+        "John Mear",
+        "Mrs. Nancy Brown",
+        "Mr. Moore",
+        "Mrs. Paton",
+        "Johnston",
+        "Nancy"
+      ]
+    },
+    "geography": [
+      "New garden"
+    ],
+    "economy": [
+      "gave 12 dts (pence)",
+      "To Mary, 2 dts (pence)",
+      "Peggy 2 d: (pence)",
+      "buy Provisions"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "John H. (receiving cake)",
+      "Paid (sent to New Garden)",
+      "Mary (given money for provisions)",
+      "Peggy (given money for provisions)",
+      "Irish (comb found on them)",
+      "Curly (comb found on them)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11873957.pdf_31"
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "transcription_verbatim": "to Mr Turner & Mr Hand, D. the best 3 hand, & Mr. Young his\nto Mr. Sender, & 3 hand.\n\nMy Eyes are much inflamed, Head ach, & I not to\nto do all Well.\n\nWednesday 27. X Negd: 4 hand attending the Masons,\nLost Night for fetched Sally in the root this Side Cabretta\nAndze: flogged, & sent him to Work.\n\nMr. Turner has 3 hands at Work. he Come here about Noon\nAnd after Dinner, Bent to my Wife.\nto Mr. Sender, & 3 hand at Work.\n\nWrote to Mr. Hett & Mason a bill for the Safajarella, at White Cliff.\nto Mr. Ducker, & Mr. up Seal.\n\nRecd: for a gift: a Duck, & Fowl 4 bits = 27/4 bits.\n\nRecd: on bet to agred Swarol Bats & Cooper of bets respecting Mason,\nSt. Jago de la Vega. 17012. Ato.\n\nMy Eyes So much inflamed, in Service See at all.\n\nThat by bigh in best Weischete\nIntelligene is arrived that the Spaniards are embarking their\nMen, to Invade this Island; on Account of the Militia is ordered up\n58 to Town",
+    "transcription_normalized": "To Mr. Turner and Mr. Hand, delivered the best three hands, and Mr. Young his.\nTo Mr. Sender, and three hands.\n\nMy eyes are much inflamed, head aches, and I am not able to do all well.\n\nWednesday 27. Ten Negroes: four hands attending the Masons.\nLast night fetched Sally in the hut this side of Cabretta.\nAndze was flogged, and sent him to work.\n\nMr. Turner has three hands at work. He came here about noon.\nAnd after dinner, went to my wife.\nTo Mr. Sender, and three hands at work.\n\nWrote to Mr. Hett and Mason a bill for the Sarsaparilla, at White Cliff.\nTo Mr. Ducker, and Mr. Up Seal.\n\nReceived for a gift: a duck and fowl, four bits. (Also noted: 27/4 bits).\n\nReceived on a bet, agreed with Swarol, Bats, and Cooper of bets respecting Mason,\nSt. Jago de la Vega. 17012. [Unclear abbreviation, possibly 'Account' or 'Amount'].\n\nMy eyes are so much inflamed, I am unable to see at all.\n\nThat by [unclear phrase]\nIntelligence has arrived that the Spaniards are embarking their men to invade this island; on account of which the militia is ordered up, 58 [men/units] to Town.",
+    "people": {
+      "enslaved_people": [
+        "Sally",
+        "Andze"
+      ],
+      "white_overseers_owners": [
+        "Mr. Turner",
+        "Mr. Hand",
+        "Mr. Young",
+        "Mr. Sender",
+        "Masons",
+        "Mr. Hett",
+        "Mr. Ducker",
+        "Mr. Up Seal",
+        "Swarol",
+        "Bats",
+        "Cooper"
+      ],
+      "family": [
+        "My Wife"
+      ]
+    },
+    "geography": [
+      "Cabretta",
+      "White Cliff",
+      "St. Jago de la Vega",
+      "This Island (Jamaica)",
+      "Town"
+    ],
+    "economy": [
+      "Delivery of 3 'hands' (laborers)",
+      "Bill for Sarsaparilla",
+      "Gift of a duck and fowl, valued at 4 bits",
+      "Monetary value: 27/4 bits",
+      "Received money on a bet",
+      "Account/Amount: 17012. Ato."
+    ],
+    "weather": null,
+    "punishment": [
+      "Andze: flogged"
+    ],
+    "slavery": [
+      "References to 'hands' (enslaved laborers): '3 hand', '4 hand', 'X Negd: 4 hand'",
+      "Enslaved people attending Masons",
+      "Sally being 'fetched' (retrieved)",
+      "Andze flogged and sent to work",
+      "Mr. Turner has 3 hands at work",
+      "Mr. Sender has 3 hands at work"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": [
+      "Bent to my Wife (Went to my wife)"
+    ],
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_12030322.pdf_20"
+  }
+]

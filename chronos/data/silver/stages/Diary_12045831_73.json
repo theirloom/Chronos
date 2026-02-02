@@ -1,0 +1,56 @@
+[
+  {
+    "transcription_verbatim": "Monday 26th December 1785. X Gave the Negroes to-day.\nSent m: Willson, a Basket of Cabbages.\n\nWent over to Mr: Willson & dined there: The way\nSame employed, as at My house yesterday.\nMr Smith came over to See Sammy.\n\nTuesday 27th X gave the Negroes to-day also.\nMr: Willson, Driver Tim, made me a present of half\na Dozen Nice Futtle fowls.\n\nBad & frightful flogging for Caging, & impudence.\n\nWednesday 28th X Negroes carrying Futtle fowls to bring\nFinishing in the Savanna. Lincoln Card says of the Futtle fowls.\nMrs. Wylie sent me a Spice Cake. Sent for Some\nColoured Pepper &c.\n\nSent Mrs. Gray Finishing Futtle (Caught 8.2. fowls.\n(The Sent me 2 Tarth.\n\nMr. Dr. Smith came over to See Sammy.\n\nCarried down to-day to Mark Winners 16.20 X 20=56",
+    "transcription_normalized": "Monday 26th December 1785. Christmas. Gave the Negroes today.\nSent Mr. Willson a basket of cabbages.\n\nWent over to Mr. Willson and dined there. The same way\nemployed as at my house yesterday.\nMr. Smith came over to see Sammy.\n\nTuesday 27th. Christmas. Gave the Negroes today also.\nMr. Willson's driver, Tim, made me a present of half\na dozen nice Futtle fowls.\n\nBad and frightful flogging for caging and impudence.\n\nWednesday 28th. Christmas. Negroes carrying Futtle fowls to bring\nfinishing in the Savanna. Lincoln Card says of the Futtle fowls.\nMrs. Wylie sent me a spice cake. Sent for some\ncoloured pepper, etc.\n\nSent Mrs. Gray finishing Futtle (caught 8.2 fowls).\nThey sent me 2 Tarth.\n\nMr. Dr. Smith came over to see Sammy.\n\nCarried down today to Mark Winners 16.20 x 20 = 56",
+    "people": {
+      "enslaved": [
+        "Negroes",
+        "Sammy",
+        "Driver Tim"
+      ],
+      "white_overseers_owners": [
+        "Mr. Willson",
+        "Mr. Smith",
+        "Mrs. Wylie",
+        "Mrs. Gray",
+        "Lincoln Card",
+        "Mr. Dr. Smith"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Savanna"
+    ],
+    "economy": {
+      "transactions": [
+        "Sent Mr. Willson a Basket of Cabbages (gift/exchange)",
+        "Driver Tim made me a present of half a Dozen Nice Futtle fowls (gift)",
+        "Mrs. Wylie sent me a Spice Cake (gift)",
+        "Sent for Some Coloured Pepper &c. (request/purchase)",
+        "Sent Mrs. Gray Finishing Futtle (Caught 8.2. fowls) (gift/exchange)",
+        "They Sent me 2 Tarth (gift/exchange)",
+        "Carried down to-day to Mark Winners 16.20 X 20=56 (record of a game, wager, or inventory)"
+      ],
+      "prices": null,
+      "debts": null,
+      "wagers": null
+    },
+    "weather": null,
+    "punishment": [
+      "Bad & frightful flogging for Caging, & impudence."
+    ],
+    "slavery": [
+      "Gave the Negroes to-day (Christmas allowance/gift)",
+      "gave the Negroes to-day also (Christmas allowance/gift)",
+      "Driver Tim (enslaved person in a supervisory role)",
+      "Negroes carrying Futtle fowls (enslaved labor)",
+      "flogging for Caging, & impudence (discipline of enslaved people)",
+      "Sammy (enslaved person, visited by Mr. Smith)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_12045831.pdf_73"
+  }
+]

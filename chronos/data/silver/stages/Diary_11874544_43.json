@@ -1,0 +1,82 @@
+[
+  {
+    "transcription_verbatim": "Monday 18: July 1780 + Almains in good Company yesterday\nHome Jands Cutting James. on\nJ.W. Maurice Von on away.\nM. Forster Jovie did yester: look Since Out up,\nmough this Morning at 4.\nSaturday 19: Still mending\nwent on B. Horley Yest: and\nI went to holm m. Yest: light\nand Bronge Sent Vines. +\nMildew with 3 days Sent: get they destroy the\nat Royal Colched with and Shortly shall\nCom: Yest: So forth, in good. Writing\nand at Night Com: in Yest: Lut: + I answered: 2. Letters\nA. Mr. Harry, Went Royal, Still up & Very doll wanting.\n+ gone Little Minton on a Abbington a Corbin Out:\nSunday 20: + gone mough\nMr. Tom: Hayward acquainted mr. J. Throwsbery, White,\nmr. Wether lately gone away: I went off Monday: + White man,\n129",
+    "transcription_normalized": "Monday 18: July 1780. Almains [foreigners, possibly German soldiers] in good company yesterday.\nHome. Jands cutting James. J.W. Maurice Von [went] away.\nM. Forster Jovie did yesterday look since out up,\nthough this morning at 4.\nSaturday 19: Still mending.\n[Someone] went on B. Horley yesterday, and\nI went to Holm Mill yesterday, light.\nAnd Bronge sent vines.\nMildew with 3 days [since it started?]. They destroy the [vines].\nAt Royal Colchester with and shortly shall [?].\nCompany yesterday, so forth, in good writing.\nAnd at night, company yesterday. Letter. I answered 2 letters.\nA. Mr. Harry, went Royal, still up & very dull wanting.\n[Someone] gone Little Minton on an Abbington, a Corbin out.\nSunday 20: Gone though.\nMr. Tom Hayward acquainted Mr. J. Throwsbery White.\nMr. Wether lately gone away. I went off Monday. [A] White man.",
+    "people": [
+      {
+        "name": "Almains",
+        "role": "foreigners/group"
+      },
+      {
+        "name": "James",
+        "role": "enslaved person"
+      },
+      {
+        "name": "J.W. Maurice Von",
+        "role": "individual"
+      },
+      {
+        "name": "M. Forster Jovie",
+        "role": "individual"
+      },
+      {
+        "name": "B. Horley",
+        "role": "individual"
+      },
+      {
+        "name": "Bronge",
+        "role": "individual"
+      },
+      {
+        "name": "Mr. Harry",
+        "role": "individual"
+      },
+      {
+        "name": "Mr. Tom Hayward",
+        "role": "individual"
+      },
+      {
+        "name": "Mr. J. Throwsbery White",
+        "role": "individual"
+      },
+      {
+        "name": "Mr. Wether",
+        "role": "individual"
+      },
+      {
+        "name": "Corbin",
+        "role": "individual (possible)"
+      },
+      {
+        "name": "White man",
+        "role": "unnamed individual"
+      }
+    ],
+    "geography": [
+      "Home (Thistlewood's residence)",
+      "Jands",
+      "Holm (likely Holm Mill)",
+      "Royal Colched (Royal Colchester)",
+      "Little Minton",
+      "Abbington"
+    ],
+    "economy": [
+      "Bronge sent Vines (delivery of goods)",
+      "Answered 2 Letters (business correspondence implied)"
+    ],
+    "weather": [
+      "light (weather condition)",
+      "Mildew (plant disease, often weather-related)"
+    ],
+    "punishment": null,
+    "slavery": [
+      "James (enslaved person)",
+      "cutting James (labor performed by enslaved person)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11874544.pdf_43"
+  }
+]

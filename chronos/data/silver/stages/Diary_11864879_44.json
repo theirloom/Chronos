@@ -1,0 +1,74 @@
+[
+  {
+    "transcription_verbatim": "*m: Cope has a young Hop\napple in his garden, about 4 or 5 Inches high\n12942\nWednesday August 5th Cont lincoln out after cobbach again, with a fitchet.\nNegroes at Compey, Colon, & D: gave out a full Cake of Hope.\n* Honesty the Hog died Which I gave Nonny 10 billis for a good While ago:\nNote: If I Eat the other (and it would have been better had I this also.\nSint m: Hayward 2 Inches of Grappen, by Jimmy, & get Minor Jud.\n* Gave for Walters Melon 2 billis Indian Kele a bill= 419 billis.\nX on Discerning of Hitting, about 3000 for 2 or 3 hours this Evening\nCommonly 6 or 7 and Sometimes 10 Flashes in a Minute: I know a good\nWay off: but Some of the Flashes of Hitting very large & flashed.\nThursday 9: X lincoln Tooking cobbach, and brought her take at Night.\nNegroes at Colon & Colon & D: her ditch is Floated give him the steel drink\nX This Forenoon fath out Suan Roots: Just Cumin, (ort 3 Hilling in Compey\nabout 33\u00bd Inches wide.\n777 Inches, length of first Shady doubled (ortwine 38\u00bd\n39 Inches, length of Newer doubled (ortwine 19\u00bd\n64 Inches, to each firsts Share had Broad Huckbord, and 3 Spells under the Rims, the Stells\n122\u00be Inches. not Something Such Broad over to be Cut off the Siding of the Shoes.\n10 fut, 2 Inches X 3 each first.\nXX at Night um (hib:\n*m: Says Negroes finished burning of the Flashes on my Land, Where he\nattends the Land.\n130",
+    "transcription_normalized": "Mr. Cope has a young hop apple in his garden, about 4 or 5 inches high.\nWednesday, August 5th. Continued Lincoln out after cobbach again, with a ferret.\nNegroes at Compey, Colon, and D: gave out a full cake of soap.\nHonesty the hog died, which I gave Nonny 10 billies for a good while ago.\nNote: If I eat the other (and it would have been better had I this also).\nSent Mr. Hayward 2 inches of grappen, by Jimmy, and get Minor Jud.\nGave for Walters' melon 2 billies, Indian kale a bill = 419 billies.\nOn discerning of lightning, about 3000 flashes for 2 or 3 hours this evening.\nCommonly 6 or 7 and sometimes 10 flashes in a minute. I know a good\nway off, but some of the flashes of lightning very large and flashed.\nThursday 9th. Lincoln tooking cobbach, and brought her take at night.\nNegroes at Colon and Colon and D: her ditch is floated. Give him the steel drink.\nThis forenoon, fetched out Suan roots: just coming, (or 3 hilling in Compey\nabout 33\u00bd inches wide.\n777 inches, length of first shady doubled (or twine 38\u00bd\n39 inches, length of newer doubled (or twine 19\u00bd\n64 inches, to each first's share had broad huckboard, and 3 spells under the rims, the stells\n122\u00be inches. Not something such broad over to be cut off the siding of the shoes.\n10 feet, 2 inches x 3 each first.\nAt night, him (hib:\nMr. says Negroes finished burning of the flashes on my land, where he\nattends the land.",
+    "people": {
+      "enslaved": [
+        "lincoln",
+        "Negroes",
+        "Nonny",
+        "Jimmy"
+      ],
+      "white_overseers_owners": [
+        "Cope",
+        "m: Hayward",
+        "Minor Jud",
+        "Walters",
+        "Thistlewood (implied)"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Cope's garden",
+      "Compey",
+      "Colon",
+      "D:",
+      "my Land"
+    ],
+    "economy": {
+      "transactions": [
+        "gave Nonny 10 billis for a hog",
+        "gave for Walters Melon 2 billis",
+        "Indian Kele a bill",
+        "Sint m: Hayward 2 Inches of Grappen"
+      ],
+      "prices": [
+        "10 billis (for a hog)",
+        "2 billis (for a melon)",
+        "a bill (for Indian Kele)"
+      ],
+      "debts": null,
+      "wagers": null,
+      "currency": [
+        "billis",
+        "bill"
+      ]
+    },
+    "weather": {
+      "meteorological_conditions": [
+        "lightning (Hitting)",
+        "3000 flashes for 2 or 3 hours",
+        "6 or 7 and Sometimes 10 Flashes in a Minute",
+        "Flashes of Hitting very large & flashed"
+      ],
+      "rainfall": null,
+      "storms": null,
+      "temperature_notes": null
+    },
+    "punishment": null,
+    "slavery": {
+      "general_notes": [
+        "enslaved people (lincoln, Negroes, Nonny, Jimmy) performing various tasks",
+        "provisioning of enslaved people (full Cake of Hope/soap, steel drink)",
+        "transaction involving an enslaved person (gave Nonny 10 billis)"
+      ],
+      "slave_resistance": null,
+      "purchases": null
+    },
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11864879.pdf_44"
+  }
+]

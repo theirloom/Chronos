@@ -1,0 +1,67 @@
+[
+  {
+    "transcription_verbatim": "Thursday 15: Augt: 1764. Some loads of Dung Carried into\nImploy'd hoeing. gave yt Negroes Some Melafses.\nThis Morning Mr: George Came to See William & our Negroes.\na White Man Call'd att: Noon, gave him Some food and Water,\nhe gave Coffee a little.\n\n*William Continues Bad yet. ** At Night Came Wade Wise.\nN.B: a Note from Mr: Cope, by Port Royal, also button, &\nMorris back again.\n\n+ C.M. Shott 2 Round Turth in yt: Minor Hya: not for from\nyt: Bridge, One Worth att: 3 little & yt: other one Do: -\nN.B: Some Whytfish for our little Negroes, &c and Something\nalso for William from Mr: George.\n\nFriday 16: Imploy'd hoeing \u2013 Four loads of Dung Carried out.\n*N.B: About 10 A.M. a Letter from Billy Would, by yt: hope.\n= Jochie in yt: Canoe, also a Tierce of Rice, 568 \u2013 and a\nBarrell of Flower: had Cattle of our hand home filling\nMelafses: Wrote to Mr: Dorrill and (att: 3 P.M.) Sent\n186",
+    "transcription_normalized": "Thursday 15: August 1764. Some loads of dung carried in.\n[We were] employed hoeing. Gave the Negroes some molasses.\nThis morning Mr. George came to see William and our Negroes.\nA white man called at noon, gave him some food and water.\nHe gave Coffee a little.\n\nWilliam continues bad yet. At night came Wade Wise.\nNote: A note from Mr. Cope, by Port Royal, also Button and\nMorris back again.\n\nC.M. shot 2 round turtles in the Minor Hyaena, not far from\nthe bridge. One was worth 3 [units of currency] and the other one ditto.\nNote: Some whitefish for our little Negroes, etc. and something\nalso for William from Mr. George.\n\nFriday 16: Employed hoeing. Four loads of dung carried out.\nNote: About 10 A.M. a letter from Billy Would, by the Hope [ship or messenger].\nJochie in the canoe, also a tierce of rice, 568 [pounds], and a\nbarrel of flour. Had cattle of our hand home filling\nmolasses. Wrote to Mr. Dorrill and (at 3 P.M.) sent [something].",
+    "people": {
+      "enslaved_people": [
+        "William",
+        "Coffee",
+        "button",
+        "Morris",
+        "Jochie",
+        "Negroes",
+        "little Negroes"
+      ],
+      "white_overseers_owners": [
+        "Mr. George",
+        "White Man",
+        "Wade Wise",
+        "Mr. Cope",
+        "C.M.",
+        "Billy Would",
+        "Mr. Dorrill"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Minor Hyaena",
+      "Bridge",
+      "Port Royal",
+      "home"
+    ],
+    "economy": {
+      "transactions": [
+        "turtles valued at 3 [units of currency] each",
+        "received a tierce of rice (568 pounds)",
+        "received a barrel of flour"
+      ],
+      "goods_and_services": [
+        "dung (carried)",
+        "molasses (given, filled)",
+        "food and water (given)",
+        "coffee (given)",
+        "turtles (shot)",
+        "whitefish (given)",
+        "rice",
+        "flour",
+        "hoeing (labor)",
+        "cattle (labor for filling molasses)",
+        "canoe (transport)"
+      ],
+      "debts_and_wagers": null
+    },
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Enslaved people (Negroes, William, Coffee, button, Morris, Jochie, little Negroes) engaged in labor (hoeing, carrying dung, canoe transport, filling molasses).",
+      "Provisioning of enslaved people (molasses, whitefish).",
+      "Concern for the health of an enslaved person: \"William Continues Bad yet.\"",
+      "Ownership of enslaved people: \"our Negroes\", \"our little Negroes\"."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11871650.pdf_63"
+  }
+]

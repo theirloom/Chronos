@@ -1,0 +1,53 @@
+[
+  {
+    "transcription_verbatim": "Thursday 15: about 1/4 tollers in the Field. One fort un employd.\nMr. Hambin, Jenny, Flomber, sovel & Coffee & to Night Corded the\nFood with Water.\nMy Negroe at gl: Ben o: & Colon, & vanburtand, &c.\n\nSent Mr. Anthrobes, on Eel & Some Muffith, by Jimmy.\nShe Sent me a piece of fine Cheeses.\n+ Wut about again before Sunsett this Morning.\n\n+ Not a Red headed Coot in gl: great Pond.\n\nRecd: a Note from Mr. Cope & V.M. vooc to Mr. Meybert in\nthe Sas: When drunk tatt & Maid & Drank Tea with\nMr. Meybert, in gl: Evening rooc/home. x agued, yt, Mr.\nMeyber & Holl, novc hove to Call a different French from\ntheir time, thro Mr. Copes Cont, but the Hyge Bridge & Soto\nthe Sea: that Mr. Cope Shall hove the Water from their\nMill in (oh they Should make a Water Work: & that Mr. Cope\nis to bet at 3 of ye: expence of the French Calling there tes\nond.",
+    "transcription_normalized": "Thursday 15: about one-quarter of the laborers in the field. One sort unemployed.\nMr. Hambin, Jenny, Flomber, Sovel, and Coffee, and tonight corded the food with water.\nMy Negroes at Great [Estate]: Ben O. and Colon, and Vanburtand, etc.\n\nSent Mr. Anthrobes an eel and some muffins by Jimmy.\nShe sent me a piece of fine cheese.\nWent about again before sunset this morning.\n\nNot a red-headed coot in Great Pond.\n\nReceived a note from Mr. Cope and V.M. Vooc to Mr. Meybert in\nthe Sas. When [I] drank toddy and [with a] maid, and drank tea with\nMr. Meybert, in the evening rode home. [It was] agreed that Mr.\nMeybert and Holl now have to call a different trench from\ntheir time, through Mr. Cope's contract, but the High Bridge and so to\nthe sea: that Mr. Cope shall have the water from their\nmill in (oh, they should make a water work): and that Mr. Cope\nis to bear one-third of the expense of the trench calling there to this\nend.",
+    "people": {
+      "enslaved_people": [
+        "Jenny",
+        "Flomber",
+        "Sovel",
+        "Coffee",
+        "Ben O.",
+        "Colon",
+        "Vanburtand",
+        "Jimmy",
+        "Maid"
+      ],
+      "white_overseers_owners": [
+        "Mr. Hambin",
+        "Mr. Anthrobes",
+        "Mr. Cope",
+        "Mr. Meybert",
+        "Holl"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Field",
+      "Great Estate",
+      "Great Pond",
+      "Sas",
+      "High Bridge",
+      "the Sea",
+      "Mill"
+    ],
+    "economy": [
+      "Cost-sharing agreement: Mr. Cope is to bear one-third of the expense for a water trench/work."
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Mention of enslaved laborers ('tollers') in the field, some unemployed.",
+      "Specific enslaved individuals (Jenny, Flomber, Sovel, Coffee) performing tasks ('corded the food with water').",
+      "Thistlewood's enslaved people (Ben O., Colon, Vanburtand) mentioned by name.",
+      "Enslaved person (Jimmy) running an errand.",
+      "Presence of an enslaved domestic worker ('Maid')."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11864865.pdf_7"
+  }
+]

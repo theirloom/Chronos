@@ -1,0 +1,94 @@
+[
+  {
+    "transcription_verbatim": "Thursday, August 8th 1779. X Sick Di. Hanny also, ysa Cold, the\nEmployed as yesterday. * Cat & filt Indigo this homing.\n* Last Night my left Side hurt me when I laid on it, & put it high\nup, & attended to my book, after body, & after the Lamb, & slept yesterday did.\n\nFriday 9th X Sick & Di. Hanny in ye Fields again.\nNegroes employed in home Garden, &c. X John Come home this homing again.\n\n* About 9 A. M. Drew off and beat, the Indigo, & sent 23/4 by Cuck.\nSent S. Dobston 16 Figs by Chabe. X For Good a bitt.\n\nRecd. for bespranger 4 bitts. Dear to Di. X. Kidney beans, & Di. = 036 bitts.\n\nIn the homing rode to Egypt, & met hard Cotton Face in old Shays.\n= Gen. Cox, & Joming with one, & Sat Silvening bitts, & Come there home.\n& Eat Some excellent hommine or other Corn Goye,\nWhich in Mr. Coxe made of Corn Flower, Milk, Hutter, &c.\n\n** At Night Can White.\n\n* At 4 P. M. Formbitts Thorn: & at SD, the & Cloudy afternoon.\n\nSaturday 10th X Gave my Negroes Clo. to day.\n\n*Kat. H. In. Hambit, Thorn: & at 20, that a Cloudy\nAfternoon.\n\nSaturday 7: X gave my Negroes to day.\nMiss Sally & Miss Hepzie Hawkins Come down & Breakfasted with me.\n\nRecd. for Negroes a bill = 137 bills.\n\nRecd. a Letter from Mr. Tho. Brodie with a Common inclosed\nto Mr. Suitt agt. Samuel Wister, or & to Wm. Sommells Deed.\nto wiste in answer.\n\nXX D.M. Can & Dole, Sojr. for: in Boston, by masfr. Side, New-myott.\ntrouble and. x gave D: a bill.\n\n*Had the old Rum filled Which I bought with my Ewer, Jars:\nthe Meat to Whist: and among my Negroes: he was in fine Order.\n\n+ I. Hilly rode over in the Evening, & young Mr. Chambers.\n\n*This said that Cajan Pepper, Sprinkled on ye. Floor of a Room, Where\nBeetles are going to come, as soon as they begin to Boom, distres\nAnd has such an effect upon the Women, Stifles them & Thos. Tolmats\nActs them mad, and cause to be Despatched. a Wicked trick indeed.",
+    "transcription_normalized": "Thursday, August 8th 1779. Sick Diana. Hanny also, with a cold. The [enslaved people were] employed as yesterday. Caught and filtered indigo this morning. Last night my left side hurt me when I lay on it, and I put it high up, and attended to my book, after getting into bed, and after the lamp, and slept as yesterday did.\n\nFriday 9th. Sick Diana. Hanny in the fields again. Negroes employed in the home garden, etc. John came home this morning again.\n\nAbout 9 A.M. Drew off and beat the indigo, and sent two and three-quarters units by Cuck. Sent S. Dobston 16 figs by Chabe. For Good, a bitt.\n\nReceived for bespranger 4 bitts. Due to Diana. Kidney beans, and Diana [totaled] 36 bitts.\n\nIn the evening rode to Egypt, and met Hard Cotton Face in old Shays. General Cox, and joining with one, and sat silvering bitts, and came there home. And ate some excellent hominy or other corn goose, which Mr. Coxe made of corn flour, milk, butter, etc.\n\nAt night, calm and clear.\n\nAt 4 P.M. Four bitts [for] Thorn: and at sundown, it was a cloudy afternoon.\n\nSaturday 10th. Gave my Negroes clothes today.\n\nKat. H. In. Hambit, Thorn: and at 8 PM, it was a cloudy afternoon.\n\nSaturday 7th: Gave my Negroes [clothes] today. Miss Sally and Miss Hepzie Hawkins came down and breakfasted with me.\n\nReceived a bill for Negroes = 137 bills.\n\nReceived a letter from Mr. Thomas Brodie with a summons enclosed to Mr. Suitt against Samuel Wister, or and to William Sommells' Deed, to write in answer.\n\nD.M. Can and Dole, soldier for: in Boston, by master's side, New-myott. [Caused] trouble and. Gave Diana a bill.\n\nHad the old rum filled which I bought with my ewer, jars: the meat for Whist: and among my Negroes: he was in fine order.\n\nI. Hilly rode over in the evening, and young Mr. Chambers.\n\nThis [person] said that Cajan pepper, sprinkled on the floor of a room where beetles are going to come, as soon as they begin to swarm, distresses [them] and has such an effect upon the women, stifles them and Thomas Tolmats makes them mad, and causes them to be dispatched. A wicked trick indeed.",
+    "people": {
+      "enslaved_people": [
+        "Di. Hanny",
+        "John",
+        "Cuck",
+        "Chabe",
+        "Good",
+        "Negroes"
+      ],
+      "white_overseers_owners": [
+        "S. Dobston",
+        "Gen. Cox",
+        "Mr. Coxe",
+        "Miss Sally Hawkins",
+        "Miss Hepzie Hawkins",
+        "Mr. Tho. Brodie",
+        "Mr. Suitt",
+        "Samuel Wister",
+        "Wm. Sommells",
+        "I. Hilly",
+        "Mr. Chambers",
+        "Thos. Tolmats",
+        "D.M. Can",
+        "Dole"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Egypt",
+      "home Garden",
+      "old Shays",
+      "Boston",
+      "New-myott"
+    ],
+    "economy": {
+      "transactions": [
+        "sent 23/4 units of Indigo by Cuck",
+        "Sent S. Dobston 16 Figs by Chabe",
+        "For Good a bitt",
+        "Recd. for bespranger 4 bitts",
+        "Recd. for Negroes a bill = 137 bills",
+        "gave D: a bill",
+        "bought old Rum with my Ewer, Jars"
+      ],
+      "prices_and_debts": [
+        "4 bitts (for bespranger)",
+        "36 bitts (due to Diana for Kidney beans)",
+        "4 bitts (for Thorn)",
+        "137 bills (for Negroes)",
+        "a bill (given to Diana)"
+      ],
+      "goods": [
+        "Indigo",
+        "Figs",
+        "Kidney beans",
+        "Corn Flower",
+        "Milk",
+        "Hutter (Butter)",
+        "Rum",
+        "Meat",
+        "Cajan Pepper"
+      ],
+      "wagers": null
+    },
+    "weather": [
+      "Cold",
+      "Can White (calm and clear)",
+      "Cloudy afternoon",
+      "Kat. H. In. Hambit, Thorn (unclear, possibly weather related)"
+    ],
+    "punishment": null,
+    "slavery": [
+      "Sick Di. Hanny also, ysa Cold (health of enslaved person)",
+      "Employed as yesterday (labor of enslaved people)",
+      "Sick & Di. Hanny in ye Fields again (health and labor of enslaved person)",
+      "Negroes employed in home Garden (labor of enslaved people)",
+      "John Come home this homing again (movement of enslaved person)",
+      "Drew off and beat, the Indigo (labor of enslaved people)",
+      "Gave my Negroes Clo. to day (provision of clothing to enslaved people)",
+      "Recd. for Negroes a bill = 137 bills (transaction involving enslaved people, possibly sale or payment for labor)",
+      "among my Negroes: he was in fine Order (general condition, possibly of an enslaved person or meat for them)",
+      "Cajan Pepper anecdote: 'This said that Cajan Pepper, Sprinkled on ye. Floor of a Room, Where Beetles are going to come, as soon as they begin to Boom, distres And has such an effect upon the Women, Stifles them & Thos. Tolmats Acts them mad, and cause to be Despatched. a Wicked trick indeed.' (Note on a 'wicked trick' causing distress, madness, and dispatch, potentially relevant to control/violence in the plantation context, especially concerning women)."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11872855.pdf_45"
+  }
+]

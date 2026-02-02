@@ -1,0 +1,70 @@
+[
+  {
+    "transcription_verbatim": "Mr. John Young, his Wife, & one Miss\nHeily send here. 1771.\nSent them London to help row them up to Soul Island.\nSave the Head Leek, and on Much fit well.\n+ For the House. Hetty, Melinda, Hizdoll, Jemina,\nSonah, Miss. &c &c\nHad a Note from Mr. Whit: goldie by James, and Sent a little\nSweet Oil, and loaf Sugar.",
+    "transcription_normalized": "Mr. John Young, his wife, and one Miss Heily sent here. 1771.\nSent them [the boat/person] London to help row them up to Soul Island.\nSave the head leek, and on much [land/area] it fits well.\nFor the house: Hetty, Melinda, Hizdoll, Jemina, Sonah, Miss.\nHad a note from Mr. Whitgoldie by James, and sent a little sweet oil and loaf sugar.",
+    "people": [
+      {
+        "name": "Mr. John Young",
+        "role": "white visitor"
+      },
+      {
+        "name": "His Wife",
+        "role": "white visitor"
+      },
+      {
+        "name": "Miss Heily",
+        "role": "white visitor"
+      },
+      {
+        "name": "Hetty",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Melinda",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Hizdoll",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Jemina",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Sonah",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Miss",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Mr. Whitgoldie",
+        "role": "white correspondent"
+      },
+      {
+        "name": "James",
+        "role": "enslaved person"
+      }
+    ],
+    "geography": [
+      "Soul Island"
+    ],
+    "economy": [
+      "Sweet Oil",
+      "loaf Sugar"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Enslaved people (Hetty, Melinda, Hizdoll, Jemina, Sonah, Miss, James) are mentioned as house staff and messengers.",
+      "Use of enslaved labor for transport (to help row them up to Soul Island)."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11998629.pdf_110"
+  }
+]

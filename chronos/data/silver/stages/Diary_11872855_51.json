@@ -1,0 +1,60 @@
+[
+  {
+    "transcription_verbatim": "Sunday 7th: Septembor 1779. x For Provisions for Joe\nLincoln Bought me a very large fine Veal, Suet &c?\nArtichokes or a present, by Sakiy.\n\n* Hogan to wear J. Double Channel Shoes N: 3. One of N: 2\nBeing already unrigged at J: Foe. Certainly Some great effect.\n\nFor 275 very indifferent Corn, 11 bills.\n\n+ Rode to Coggell, dined with Mr: & Mrs: Cozee & Miss Cozee,\ngot home at 9 in the Evening.\n\nMonday 8th: x Lincoln fishing. x Joe, Samfel, Piggy, & Maria.\nPaid up x Negroes angling fishing &c. Toward, the Wild Olive Tree.\n\nMr: Allwood Sent to buy Jerngen, had 2 good, but Sent her\nSome Such as I had. x Ash at Coggell again, this Week.\n\nFor Sund, a little x for Oranges, 2 bills. Judicious idle Behaviour &c.\nand Eggs, 3 D: = 957 bills. xx fat Night Con: bills.\n\nTuesday 9th: x Sick & D: Samfel's feet Sore in Town.",
+    "transcription_normalized": "Sunday 7th: September 1779. For provisions for Joe.\nLincoln bought me a very large, fine veal, suet, etc.\nArtichokes as a present, by Sakiy.\n\nHogan to wear J. Double Channel Shoes No. 3. One of No. 2\nbeing already unrigged at J. Foe. Certainly some great effect.\n\nFor 275 very indifferent corn, 11 bills.\n\nRode to Coggell, dined with Mr. and Mrs. Cozee and Miss Cozee,\ngot home at 9 in the evening.\n\nMonday 8th: Lincoln fishing. Joe, Samfel, Piggy, and Maria.\nPaid up Negroes angling, fishing, etc. Toward the Wild Olive Tree.\n\nMr. Allwood sent to buy Jerngen, had 2 good, but sent her\nsome such as I had. Ash at Coggell again, this week.\n\nFor sundry, a little for oranges, 2 bills. Judicious idle behaviour, etc.\nand eggs, 3 dozen = 957 bills. Fat night consumption bills.\n\nTuesday 9th: Sick and D. Samfel's feet sore in town.",
+    "people": {
+      "enslaved_people": [
+        "Joe",
+        "Sakiy",
+        "Hogan",
+        "Samfel",
+        "Piggy",
+        "Maria",
+        "Jerngen",
+        "Ash"
+      ],
+      "white_overseers_owners": [
+        "Lincoln",
+        "Mr. Cozee",
+        "Mrs. Cozee",
+        "Miss Cozee",
+        "Mr. Allwood"
+      ],
+      "family": []
+    },
+    "geography": [
+      "Coggell",
+      "J. Foe",
+      "Wild Olive Tree",
+      "Town"
+    ],
+    "economy": [
+      "Provisions for Joe",
+      "Bought veal",
+      "Bought suet",
+      "Bought artichokes",
+      "275 very indifferent Corn, 11 bills",
+      "Oranges, 2 bills",
+      "Eggs, 3 D: = 957 bills",
+      "fat Night Con: bills",
+      "Mr: Allwood Sent to buy Jerngen"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Provisions for Joe",
+      "Sakiy (enslaved person giving a present)",
+      "Hogan to wear J. Double Channel Shoes (provisioning an enslaved person)",
+      "Joe, Samfel, Piggy, & Maria (enslaved people mentioned)",
+      "Paid up Negroes angling fishing &c (enslaved people engaged in activities, possibly compensated)",
+      "Mr: Allwood Sent to buy Jerngen (attempted purchase of an enslaved person)",
+      "Ash at Coggell again, this Week (movement/location of an enslaved person)",
+      "Samfel's feet Sore in Town (health issue of an enslaved person)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11872855.pdf_51"
+  }
+]

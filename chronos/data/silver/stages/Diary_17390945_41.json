@@ -1,0 +1,54 @@
+[
+  {
+    "transcription_verbatim": "Saturday 16: July 1765. I. gone dix omberland &\nfor Quoad a bill.\n+ at Night from Shibboh\n+ D.M. Jimmy fild John home and he slept in y. Red Bed room.\n\nSunday 17: For 10 lb of Beef 10 bill.\nMr. John notinde dined with me; I.M. Be rodd to\nthe Yard. Drank Tea bill. Mr. Empson. For a Bottle of\nCyder 5 bill. At y: Sunne at 8.0: Hayward by then\nrode home. At his said in Mr. Sheppard and Mr. Bookly, not to be moord this thing.\n\nMonday 18: X omberland is not come, dont know of reason.\nI. Sent One of the Fowl house thatched, with the\nThatchet from Mr. Sayes.\nI. given billing boffen &c. + Sent she into of Savanna again.\nD.M. Wrote to Mr. Say by Jimmy m: on business. 124\n\n+ After Noon I. menced y. I one of my geese was gone, out of the\nback yard.",
+    "transcription_normalized": "Saturday 16: July 1765. I had gone to Cumberland and for Quoad a bill.\nAt night from Shibboh.\nDuring the Morning, Jimmy brought John home, and he slept in the Red Bedroom.\n\nSunday 17: For 10 pounds of Beef, 10 shillings.\nMr. John, I noted, dined with me; In the Morning, I rode to the Yard. Drank Tea, [costing] a shilling. Mr. Empson. For a Bottle of Cider, 5 shillings. At the Sun Inn at 8:00. Hayward by then rode home. At his [place], Mr. Sheppard and Mr. Bookly said not to be moved by this matter.\n\nMonday 18: Cumberland has not come, I don't know the reason.\nI sent one of the Fowl House [to be] thatched, with the Thatcher from Mr. Say's.\nI had given [something to] Billing Boffen, etc. Sent her into the Savanna again.\nDuring the Morning, I wrote to Mr. Say by Jimmy, my man, on business. 124\n\nAfter Noon, I noticed that one of my geese was gone out of the back yard.",
+    "people": {
+      "enslaved_people": [
+        "Jimmy",
+        "John",
+        "Billing Boffen",
+        "she"
+      ],
+      "white_overseers_owners": [
+        "Thomas Thistlewood"
+      ],
+      "acquaintances": [
+        "Quoad",
+        "Mr. John",
+        "Mr. Empson",
+        "Hayward",
+        "Mr. Sheppard",
+        "Mr. Bookly",
+        "Mr. Say",
+        "Cumberland"
+      ]
+    },
+    "geography": [
+      "Shibboh",
+      "Red Bed room",
+      "the Yard",
+      "the Sunne (Inn)",
+      "Savanna",
+      "Fowl house",
+      "back yard",
+      "Cumberland"
+    ],
+    "economy": [
+      "10 lb of Beef for 10 bill",
+      "Tea bill",
+      "Bottle of Cyder for 5 bill"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Jimmy fild John home",
+      "Sent she into of Savanna again",
+      "Wrote to Mr. Say by Jimmy m: on business"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_17390945.pdf_41"
+  }
+]

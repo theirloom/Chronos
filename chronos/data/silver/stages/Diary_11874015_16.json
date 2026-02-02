@@ -1,0 +1,38 @@
+[
+  {
+    "transcription_verbatim": "Mr. Thos. Hettwood\nTo Dickinson Richard & Company D.\n1757.\nNovember 30th to Sundry goods.",
+    "transcription_normalized": "Mr. Thomas Hettwood\nTo Dickinson Richard & Company, Debtor.\n1757.\nNovember 30th, to sundry goods.",
+    "people": [
+      "Thos. Hettwood",
+      "Dickinson Richard"
+    ],
+    "geography": null,
+    "economy": [
+      "Sundry goods",
+      "debt"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": null,
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11874015.pdf_16"
+  },
+  {
+    "transcription_verbatim": null,
+    "transcription_normalized": null,
+    "people": null,
+    "geography": null,
+    "economy": null,
+    "weather": null,
+    "punishment": null,
+    "slavery": null,
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 2,
+    "entry_id": "Diary_11874015.pdf_16"
+  }
+]

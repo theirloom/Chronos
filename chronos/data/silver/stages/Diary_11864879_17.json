@@ -1,0 +1,69 @@
+[
+  {
+    "transcription_verbatim": "Sunday April 1st: 1776.X I worked my Negroes 15 bitts, instead of\n32. for wont of Alar: So now Owe them 34 bitts: gave them 2 bringin\nGave Moria a New hoe. X Sent Mr: Yound Some French Yeams.\nX Hid Cusjoe, and Nony for Post Some off my Time that Deck.\nMr: John Hartnide Dined, and Drank Tea with me. X Killed a Chicken.\n\nX John Went to Church to be Catechized, &c.\nMonday 2: X This Morning my horses Could not be found\ntherefore at 10 Minutes Post 6. I Sat out and Walked to Sav:\nto Mar, Where got Coffee &c. Was upon the Jury, Mr: Howe, Mr: Cope\nand Mr: Kinloch Judges, the Assizes finished about 2.P.M. Dined with\nMr: Hayward and his Niece: my horses found, and James brought\nPost that in Dilwich I rode home. X Sold Mr: Golden an Old Story\nas an Instance in respect to a Negroe he gave Mr: Patman: he is Said\nto be near 100 years old. X Mr: Thorburg Post Mr: Hayward.\n\nX Cumberland Mailing Wattle, or laths, on good Gum hoops.\n+ 16 Negroes at Ground things or Usual. X Chub. 1/2 filling.\nSent John to School this Morning.\n\nTuesday 3: X Cumberland dit: X Rice for 201 Eggs, 4 bitts = 103 bitts.\nthis is about 6 Inches wide less or more the groppe Vines.",
+    "transcription_normalized": "Sunday April 1st: 1776. I worked my enslaved people for 15 bitts, instead of 32, for want of allowance. So now I owe them 34 bitts. I gave them 2 [bitts] for bringing [something]. I gave Moria a new hoe. I sent Mr. Yound some French yams. I hid Cusjoe and Nony for [some reason related to] posting some of my time that deck. Mr. John Hartnide dined and drank tea with me. I killed a chicken.\n\nJohn went to church to be catechized, etc.\nMonday 2: This morning my horses could not be found. Therefore, at 10 minutes past 6, I set out and walked to Savanna-la-Mar, where I got coffee, etc. I was upon the jury. Mr. Howe, Mr. Cope, and Mr. Kinloch were judges. The Assizes finished about 2 P.M. I dined with Mr. Hayward and his niece. My horses were found, and James brought [them]. After that, in Dilwich, I rode home. I sold Mr. Golden an old story as an instance in respect to an enslaved person he gave Mr. Patman; he is said to be near 100 years old. Mr. Thorburg [came] after Mr. Hayward.\n\nCumberland was making wattle, or laths, on good gum hoops.\n16 enslaved people were at ground provisions or their usual work. Chub was half filling [something].\nI sent John to school this morning.\n\nTuesday 3: Cumberland did the same. I acquired rice for 103 bitts. I also acquired 201 eggs for 4 bitts. This is about 6 inches wide, more or less, the grape vines.",
+    "people": {
+      "enslaved": [
+        "Negroes",
+        "Moria",
+        "Cusjoe",
+        "Nony",
+        "John",
+        "James",
+        "Cumberland",
+        "Chub"
+      ],
+      "white_overseers_owners": [
+        "Thomas Thistlewood",
+        "Mr. Yound",
+        "Mr. John Hartnide",
+        "Mr. Howe",
+        "Mr. Cope",
+        "Mr. Kinloch",
+        "Mr. Hayward",
+        "Mr. Hayward's Niece",
+        "Mr. Golden",
+        "Mr. Patman",
+        "Mr. Thorburg"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Savanna-la-Mar",
+      "Dilwich"
+    ],
+    "economy": [
+      "Worked Negroes 15 bitts, instead of 32",
+      "Owe them 34 bitts",
+      "Gave them 2 bitts for bringing",
+      "Gave Moria a New hoe",
+      "Sent Mr. Yound Some French Yeams",
+      "Killed a Chicken",
+      "Sold Mr. Golden an Old Story as an Instance in respect to a Negroe he gave Mr. Patman",
+      "Rice for 103 bitts",
+      "201 Eggs for 4 bitts",
+      "Bitts (currency unit)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Worked Negroes 15 bitts, instead of 32, for wont of Alar",
+      "Owe them 34 bitts",
+      "Gave them 2 bringin",
+      "Gave Moria a New hoe",
+      "Hid Cusjoe, and Nony for Post Some off my Time that Deck (control/management)",
+      "Discussion about a Negroe Mr. Golden gave Mr. Patman, said to be near 100 years old (transfer/value of enslaved person)",
+      "16 Negroes at Ground things or Usual (labor)",
+      "Cumberland Mailing Wattle, or laths, on good Gum hoops (specific labor)",
+      "Chub. 1/2 filling (specific labor)",
+      "Sent John to School this Morning (education/training of enslaved child)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": [
+      "John Went to Church to be Catechized"
+    ],
+    "chunk_id": 0,
+    "entry_id": "Diary_11864879.pdf_17"
+  }
+]

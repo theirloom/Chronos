@@ -1,0 +1,75 @@
+[
+  {
+    "transcription_verbatim": "up; they are all gone to buypt\n2.6. bitte for 2.6. Cuba Seal, Frander Add.\n1784\nA.M. Rode to Cartarthe Bridge, where a Male Mt me on the other\nSide. Went to buypt and Dined with Mr. Hortinde, as did also Mr.\nJohn Jones, Josse, Mr. Robert Usher, Custom Officer, Mr. Linden and Mr. Crowther.\nMr. Borrough, Dined, Mr. Hortinde, Mr. Castle, Mr. Tom Knockd up.\nin ye Evening We Went in Mr. Crowthers Canoe to the other Side\nor horses not in then all Went to ye Inn, and Dined Some Potatoes\nafter which they all Went away and I was forced to lie or much\nas I ever did lie in my Life, which has not been any Many Times.\n\nSaturday 22d: Comberland about ye. Hope Hattle\nNegroes fetching lime (Coals) &c. to put about ye Buildings, &c.\n# Lincoln, that a Grey fruck and a Pair of Cuba Seal.\nRu: for a Pr. of Fowls 3 bills, for Ockroe and Indian Plate fs\nbills, for Dumplins 1 bill, makes 8 bills = 527 bills.\nSent Mr. Crowther 2.6. of Cuba Seal, by Fronber.\n* Jon Sick all my Stomack, and much not Will all fodory.\nFor Fred 2 bills. Fanny Fatchard from home. Billy Crowther Come with him.\n185",
+    "transcription_normalized": "up; they are all gone to Bay P.\n2 shillings 6 pence (bit) for 2 shillings 6 pence Cuba Seal, Frander added.\n1784\nA.M. Rode to Cartarthe Bridge, where a mail met me on the other\nside. Went to Bay P and dined with Mr. Hortinde, as did also Mr.\nJohn Jones, Josse, Mr. Robert Usher, Custom Officer, Mr. Linden and Mr. Crowther.\nMr. Borrough, dined, Mr. Hortinde, Mr. Castle, Mr. Tom knocked up.\nIn the evening we went in Mr. Crowther's canoe to the other side\nor horses not in, then all went to the inn, and dined on some potatoes,\nafter which they all went away and I was forced to lie as much\nas I ever did lie in my life, which has not been many times.\n\nSaturday 22nd: Cumberland about the Hope Hattle.\nNegroes fetching lime (coals) etc. to put about the buildings, etc.\n# Lincoln, that a Grey frock and a pair of Cuba Seal.\nReceived for a pair of fowls 3 bills, for Okra and Indian Plate 4\nbills, for Dumplings 1 bill, makes 8 bills = 527 bills.\nSent Mr. Crowther 2 shillings 6 pence of Cuba Seal, by Fronber.\n* Jon sick all my stomach, and much not well all day.\nFor Fred 2 bills. Fanny Fatchard from home. Billy Crowther came with him.",
+    "people": {
+      "enslaved_people": [
+        "Josse",
+        "Negroes",
+        "Fronber",
+        "Jon",
+        "Fred",
+        "Fanny Fatchard",
+        "Billy Crowther"
+      ],
+      "white_overseers_owners": [
+        "Mr. Hortinde",
+        "Mr. John Jones",
+        "Mr. Robert Usher",
+        "Mr. Linden",
+        "Mr. Crowther",
+        "Mr. Borrough",
+        "Mr. Castle",
+        "Mr. Tom"
+      ],
+      "family": null
+    },
+    "geography": [
+      "buypt (Bay P)",
+      "Cartarthe Bridge",
+      "Comberland (Cumberland)",
+      "Hope Hattle",
+      "Lincoln",
+      "Inn"
+    ],
+    "economy": {
+      "transactions": [
+        "2.6. bitte for 2.6. Cuba Seal",
+        "Ru: for a Pr. of Fowls 3 bills",
+        "for Ockroe and Indian Plate fs bills",
+        "for Dumplins 1 bill",
+        "Sent Mr. Crowther 2.6. of Cuba Seal, by Fronber",
+        "For Fred 2 bills"
+      ],
+      "goods": [
+        "Cuba Seal",
+        "Fowls",
+        "Ockroe",
+        "Indian Plate",
+        "Dumplins"
+      ],
+      "prices_currency": [
+        "2.6.",
+        "bills",
+        "527 bills"
+      ],
+      "debts_wagers": null
+    },
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Negroes fetching lime (Coals) &c. to put about ye Buildings, &c.",
+      "Josse (present at dinner, likely serving)",
+      "Fronber (delivering goods)",
+      "Jon Sick all my Stomack (illness of an enslaved person)",
+      "For Fred 2 bills (transaction involving an enslaved person)",
+      "Fanny Fatchard from home (movement of an enslaved person)",
+      "Billy Crowther Come with him (movement of an enslaved person)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_17390945.pdf_62"
+  }
+]

@@ -1,0 +1,64 @@
+[
+  {
+    "transcription_verbatim": "Monday July 9th: 1791. Continued. X for Mr.\nH. Tomship Mr. Woods\nand Some of Egypt Negroes Compleat till off Mr. Copes Cattle\nCorn, Culver, Ruffin, &c. to run in my Pasture a few Weeks.\nMr. Morrell Was detained by the bad Weather till at\n8 O'Clock at Night, rained, & blew excessive hard.\nThompson is to look after the Cattle. paid him away Augt: 30 i.\n\nAs yesterday.\nTuesday 10th. X Martha Still Very op. X Ditto as yesterday.\nNegroes Cleaning round garden. I gave Jemmy a bit to buy thread.\nMrs. Wilson Spared me a 60 gallon Cask, Porter &c.\nthis year. Tom, made at Comy, Savanna: fitted it\nover, & Stowed it away. 3. Yds. gallon.\n\nMr. M. Hode to Gilkey, Was Qualified under the New\nCommission, and Fit. Mr. be Robert, Qualified, & D. Finlay,\n& Mr. G. B. Althe also Sworn. Adjourned till 2d Sessions\ntill To-morrow 10 O'Clock. By invitation of Messr.\nChambers, & Cruikshanks, Went to Money Harker, Vester.\nCollgreen's Daughter, and Dined there, a Most Excellent.\n105",
+    "transcription_normalized": "Monday, July 9th, 1791. Continued. A note for Mister H. Tomship, Mister Woods, and some of Egypt Negroes completed the task of taking off Mister Copes' cattle, corn, culver, ruffin, etc., to run in my pasture for a few weeks. Mister Morrell was detained by the bad weather until 8 o'clock at night. It rained and blew excessively hard. Thompson is to look after the cattle. I paid him on August 30th. (The previous day's entry is similar).\n\nTuesday, 10th. I had an encounter with Martha, who was still very occupied. (The previous day's entry is similar). Negroes were cleaning around the garden. I gave Jemmy a small amount of money to buy thread. Mistress Wilson provided me with a 60-gallon cask, porter, etc., this year. Tom, made at Common Savanna, fitted it over and stowed it away. 3 yards per gallon.\n\nMister M. Hode, along with Gilkey, was qualified under the new commission and found fit. Mister Robert was qualified, and D. Finlay and Mister G. B. Althe were also sworn in. The session was adjourned until the second session tomorrow at 10 o'clock. By invitation of Messrs. Chambers and Cruikshanks, I went to Money Harker, Vester, Collgreen's Daughter, and dined there; it was most excellent.",
+    "people": {
+      "enslaved_people": [
+        "Egypt Negroes",
+        "Martha",
+        "Jemmy",
+        "Tom",
+        "Negroes"
+      ],
+      "white_overseers_owners": [
+        "Mr. H. Tomship",
+        "Mr. Woods",
+        "Mr. Copes",
+        "Mr. Morrell",
+        "Thompson",
+        "Mrs. Wilson",
+        "Mr. M. Hode",
+        "Gilkey",
+        "Mr. Robert",
+        "D. Finlay",
+        "Mr. G. B. Althe",
+        "Messrs. Chambers",
+        "Messrs. Cruikshanks",
+        "Collgreen's Daughter"
+      ],
+      "family": null
+    },
+    "geography": [
+      "my Pasture",
+      "garden",
+      "Comy, Savanna",
+      "Money Harker, Vester"
+    ],
+    "economy": [
+      "paid Thompson on August 30th",
+      "gave Jemmy a bit to buy thread",
+      "Mrs. Wilson Spared me a 60 gallon Cask, Porter",
+      "3. Yds. gallon"
+    ],
+    "weather": [
+      "bad Weather",
+      "rained",
+      "blew excessive hard"
+    ],
+    "punishment": null,
+    "slavery": [
+      "Egypt Negroes Compleat till off Mr. Copes Cattle Corn, Culver, Ruffin, &c. to run in my Pasture a few Weeks (labor)",
+      "Martha Still Very op. (labor/occupied)",
+      "Negroes Cleaning round garden (labor)",
+      "I gave Jemmy a bit to buy thread (interaction, small allowance)",
+      "Tom, made at Comy, Savanna: fitted it over, & Stowed it away (skilled labor)"
+    ],
+    "sex_and_sexuality": [
+      "X Martha Still Very op. X Ditto as yesterday (sexual encounter with Martha)"
+    ],
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11875008.pdf_35"
+  }
+]

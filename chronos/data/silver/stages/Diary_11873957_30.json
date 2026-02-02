@@ -1,0 +1,48 @@
+[
+  {
+    "transcription_verbatim": "hirt in Wingerden, Ellich We beelte, webiet h\u00e4chter: gr\u00f6dstenthe oftenean.\n* About 11. O'Clock last Night, was Called up to Morra, found her\nin assist, geetttches & Her Feelte Sille ffert: applied Meerits of hatihna\nto her Nose, &c. but to Grogges, although Moved into y: ffine lin:\nto have tot bitter scheren, Doctor Croby\nor Some Such thing, had her Feelte Ifrend open, and got down\n6 grains of Bats Fate, then a little warm borter foil, d\nsttest guated, and os ser er Ste zu erz thing ge, was\nDine, Setelly better, her Feelte opened, She Drank off her Setelly, begon\nto get her Such, Dr. Ste Competeiend Setelly of Bus Sta\nabant 3 & in in the Manich I went It to bed again. Munday Mendezwitt with her ben\nBed der Hondend als el shiel, retlen wilt weren Vinger, hei\u00dfteten\nWent tment, br. twitt waren Nezeto-wined waters, Gl.\n\nfor live a bitte. & gave Ezzett Plate, a bitte. & gave I habe 3 bitte\nto buy her a Fyefloth. & Made for Efreeli, 2 bilts = 326 bite.\n\nThis Morning rode bo saboretta Bridge to Sie if the Fielter was Come\nWhen upon the Middle off the Bridge, Prince Rachel Started & his feet\nSlipped, & Setfell Down on his Near Side with me, I was Dertied ony\nWent, beber Gplie\u00df god w wage Bert.\n\n90",
+    "transcription_normalized": "The initial line 'hirt in Wingerden, Ellich We beelte, webiet h\u00e4chter: gr\u00f6dstenthe oftenean.' appears to be corrupted text, possibly German or OCR errors, and is unintelligible in context.\n\nAbout 11 o'clock last night, I was called up to Morra. I found her in a fit, [corrupted text, possibly German] & her [unintelligible] still [unintelligible]. Applied spirits of hartshorn to her nose, etc., but to no purpose, although she was moved into the fine linen to have [corrupted text, possibly German]. Doctor Croby, or some such thing, had her [unintelligible] open, and got down 6 grains of [unintelligible], then a little warm water [unintelligible]. [Corrupted text, possibly German]. She was presently better, her [unintelligible] opened. She drank off her [unintelligible], began to get her strength. Doctor [unintelligible] compounded [unintelligible] of [unintelligible] about 3 o'clock in the morning. I went to bed again. Monday [corrupted text, possibly German]. [Unintelligible] were [unintelligible] waters, [unintelligible].\n\nFor [unintelligible] a bit. And gave [unintelligible] a bit. And I gave 3 bits to buy her a Fyefloth. And made for Efreeli, 2 bits = 326 bits.\n\nThis morning I rode to Saboretta Bridge to see if the [unintelligible] was come. When upon the middle of the bridge, Prince Rachel started, and his feet slipped, and he fell down on his near side with me. I was only dirtied. [Corrupted text, possibly German].",
+    "people": [
+      {
+        "name": "Morra",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Doctor Croby",
+        "role": "white medical professional"
+      },
+      {
+        "name": "Efreeli",
+        "role": "enslaved person (likely)"
+      }
+    ],
+    "geography": [
+      "Wingerden (mentioned in corrupted text)",
+      "Saboretta Bridge"
+    ],
+    "economy": [
+      {
+        "transaction": "gave 3 bits to buy her a Fyefloth",
+        "currency": "bits",
+        "item": "Fyefloth"
+      },
+      {
+        "transaction": "Made for Efreeli, 2 bits = 326 bits",
+        "currency": "bits",
+        "note": "Unclear calculation or conversion"
+      }
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Medical treatment provided to Morra, an enslaved person.",
+      "Purchase of 'Fyefloth' for an unnamed enslaved person.",
+      "Making something for 'Efreeli', likely an enslaved person."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11873957.pdf_30"
+  }
+]

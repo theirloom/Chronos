@@ -1,0 +1,67 @@
+[
+  {
+    "transcription_verbatim": "Tuesday July 4th: 1769. Att a them. & Flondon as usual. & Louis Still.\nAbout 8 A.M. Finished Cutting ye: lower Coffee ground & other Juice.\nWhich yielded 12 Coggone of 8/2 & made 20 Botts of Sugar.\nDi: Hyson to Cut Old Negroe=house Dice & P. Watton's. Long Negroe & Camberford\n& This Morning Mr: Charles Cook came here Delivered to him his Vouchson off\nfrom Hillson\nfrom Hong. Proof, 106 galls: 8/14 at 2/3. his own Vouchson.\nA.M. I Rode to ye: Hong, to give in, but no Nothing, Mr: Jn: Kinloch, Joney,\nD. Sortum for Hand till Eleven O'Clock, but no Magistrate. I rode home to Dinner.\nD.W.Mourd 27 Botts of Sugar into ye: Curinghouse; equally 1431 in all.\nRode to Mr: Tho: Walker Cutting Cattle # 3:4:6 for Joseph Town.\nShipped May 7th: 1767. for Hanover 20 at 9/8, & Stock 2 a 9. had his Letter.\nMr: Chambern Joney, 5 of City, Minister, Negroes, and 8 of Mr: Butcher in the\nField. But Mr: Corifer comed her hand with a Knife & said up.\nWednesday 8th: Then off at them. & Flondon Dr: Johnes Still\nCart & Male then dist Employed Cutting on Gistore.\nMr: Chambern Joney, 5 of City, Minister, 5 Negroes & Mr: Butcher & Joney Come, but Mr: Corifer\nMy Negroes Employed as before. & Camberford dist. But on him Still to give him.\n167\nThis Morning Mr: Bollen took somed Flondon",
+    "transcription_normalized": "Tuesday, July 4th, 1769. Attended them and Flondon as usual, and Louis is still [present/working].\nAbout 8 A.M., finished cutting the lower coffee ground and other juice.\nWhich yielded 12 coggins of 8/2 [shillings/pence?] and made 20 bottles of sugar.\n[Directed] Hyson to cut [at the] Old Negro-house, Dice, and P. Watton's. Long Negro and Camberford [were also involved].\nThis morning, Mr. Charles Cook came here. Delivered to him his voucher off from Hillson, from Hong. Proof: 106 gallons, 8/14 [proof/strength] at 2/3 [price per gallon]. His own voucher.\nIn the afternoon, I rode to the Hong to give in [a report/information], but there was nothing [to report]. Mr. John Kinloch, Joney, [and] D. Sortum for [a] hand [were there] until eleven o'clock, but no magistrate [was present]. I rode home to dinner.\n[Directed] W. Mourd [to put] 27 bottles of sugar into the curing house; equaling 1431 in all.\nRode to Mr. Thomas Walker, cutting cattle #3:4:6 for Joseph Town.\nShipped May 7th, 1767, for Hanover: 20 [units?] at 9/8, and stock 2 at 9. Had his letter.\nMr. Chambern, Joney, 5 of City, Minister, Negroes, and 8 of Mr. Butcher were in the field. But Mr. Corifer came and cut her hand with a knife and said 'up'.\nWednesday, [July] 8th. Then off at them and Flondon. Dr. Johnes is still [present/working].\nCart and Male then distinctly employed cutting on Gistore.\nMr. Chambern, Joney, 5 of City, Minister, 5 Negroes, and Mr. Butcher and Joney came, but Mr. Corifer [was also there].\nMy Negroes employed as before, and Camberford distinctly. But on him still to give him [orders/something].\nThis morning, Mr. Bollen took some Flondon.",
+    "people": {
+      "enslaved": [
+        "Louis",
+        "Hyson",
+        "Dice",
+        "Long Negroe",
+        "Camberford",
+        "Negroes"
+      ],
+      "white_overseers_owners": [
+        "P. Watton",
+        "Mr. Charles Cook",
+        "Mr. Jn. Kinloch",
+        "Joney",
+        "D. Sortum",
+        "W. Mourd",
+        "Mr. Tho. Walker",
+        "Mr. Chambern",
+        "Minister",
+        "Mr. Butcher",
+        "Mr. Corifer",
+        "Dr. Johnes",
+        "Mr. Bollen"
+      ],
+      "family": []
+    },
+    "geography": [
+      "lower Coffee ground",
+      "Old Negroe-house",
+      "P. Watton's",
+      "Hillson",
+      "Hong",
+      "Curinghouse",
+      "Joseph Town",
+      "Hanover",
+      "City",
+      "Field",
+      "Gistore"
+    ],
+    "economy": [
+      "Cutting coffee ground and juice (labor/production)",
+      "Yielded 12 Coggone of 8/2 (production quantity/value)",
+      "Made 20 Botts of Sugar (production quantity)",
+      "Voucher for Mr. Charles Cook",
+      "Proof, 106 galls: 8/14 at 2/3 (quantity, quality, and price of spirits/rum)",
+      "27 Botts of Sugar into Curinghouse; equally 1431 in all (production quantity)",
+      "Cutting Cattle # 3:4:6 for Joseph Town (livestock management/sale)",
+      "Shipped May 7th, 1767, for Hanover 20 at 9/8, & Stock 2 a 9 (shipping, quantity, and price of goods/livestock)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Louis, Hyson, Dice, Long Negroe, Camberford, and other 'Negroes' are employed in various tasks such as cutting coffee ground, juice, and on Gistore.",
+      "Thistlewood directs his enslaved people ('My Negroes') in their work.",
+      "Mr. Corifer cut 'her hand' with a knife, an incident of potential violence or injury involving an enslaved person."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11864865.pdf_55"
+  }
+]

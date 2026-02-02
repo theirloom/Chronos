@@ -1,0 +1,74 @@
+[
+  {
+    "transcription_verbatim": "Sunday 13th March 1765. For Buying A bill.\nThibbah, Coolah, hand to day.\nU.M. Rode an Hor: on Mr: Buckers in ye: Town: immediately returned.\nMonday 14th: Cumberland about ye: Little House.\nGadjoe, Nanny, Peggy, & Sally, hoeing in ye: Garden.\nA.M. Myself, Thibbah, Jimmy, & Cumberland Walked an for or ye: Plantation\nin ye: Pamalas Behind my Morsh, Satha Good, and brought 2 Large\nBendben of ye: lower home. (Boy, Just on hear and holff out.)\nOld Hinsook Nailed oyndings, from my Sago. * V.M. in Mr: Hostude Called.\nRec'd a Letter from Mr: Joseph Underwood, twitt 1000 Supplichen Nails.\nRec'd a Letter from Mr: Hosker, of 13 of my Negroes at Mefimars.\nSent Mr: Cone a Water Melon by Stepheno.\n*\nIn ye: Evening rec'd a Letter from Mr: David Hitoch by Coolah Whife\nChilders Child.\n\nTuesday 15th Cumberland d'st Negroes d'st.\n*U.M. Con Sally, Mna, Augs: In ye: Evening, returned to ye: Boat: All men bine.",
+    "transcription_normalized": "Sunday 13th March 1765. For buying a bill.\nThibbah and Coolah were on hand today.\nBefore noon, [I] rode a horse on Mr. Buckers in the town; immediately returned.\nMonday 14th: Cumberland was about the Little House.\nGadjoe, Nanny, Peggy, and Sally were hoeing in the garden.\nAfternoon, myself, Thibbah, Jimmy, and Cumberland walked on for or to the plantation\nin the Pamalas behind my Marsh, [which was] Satha Good, and brought 2 large\nbend-bends from the lower home. (Boy, just on here and half out.)\nOld Hinsook nailed awnings, from my Sago. Before noon, Mr. Hostude called.\nReceived a letter from Mr. Joseph Underwood, with 1000 supplicant nails.\nReceived a letter from Mr. Hosker, concerning 13 of my Negroes at Mefimars.\nSent Mr. Cone a water melon by Stepheno.\nIn the evening, received a letter from Mr. David Hitoch by Coolah's wife's\nchild's child.\n\nTuesday 15th: Cumberland distributed Negroes.\nBefore noon, [I was] with Sally, Mna, Augs. In the evening, [I] returned to the boat. All men were gone.",
+    "people": {
+      "enslaved_people": [
+        "Thibbah",
+        "Coolah",
+        "Cumberland",
+        "Gadjoe",
+        "Nanny",
+        "Peggy",
+        "Sally",
+        "Jimmy",
+        "Hinsook",
+        "Stepheno",
+        "Mna",
+        "Augs",
+        "Coolah Whife Childers Child"
+      ],
+      "white_overseers_owners": [
+        "Mr. Buckers",
+        "Mr. Hostude",
+        "Mr. Joseph Underwood",
+        "Mr. Hosker",
+        "Mr. Cone",
+        "Mr. David Hitoch"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Town",
+      "Little House",
+      "Garden",
+      "Plantation",
+      "Pamalas",
+      "My Marsh",
+      "Mefimars",
+      "Boat"
+    ],
+    "economy": {
+      "transactions": [
+        "Buying A bill"
+      ],
+      "goods": [
+        "1000 Supplichen Nails",
+        "Water Melon",
+        "2 Large Bendben"
+      ],
+      "debts": null,
+      "wagers": null
+    },
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Thibbah, Coolah, hand to day (available for work)",
+      "Cumberland about ye: Little House (task/location)",
+      "Gadjoe, Nanny, Peggy, & Sally, hoeing in ye: Garden (task)",
+      "Myself, Thibbah, Jimmy, & Cumberland Walked an for or ye: Plantation (task/movement)",
+      "brought 2 Large Bendben of ye: lower home (task)",
+      "Old Hinsook Nailed oyndings (task)",
+      "13 of my Negroes at Mefimars (ownership/property)",
+      "Sent Mr: Cone a Water Melon by Stepheno (task/delivery)",
+      "Coolah Whife Childers Child (family relation among enslaved)",
+      "Cumberland d'st Negroes d'st (distribution of enslaved people for work)",
+      "Con Sally, Mna, Augs (interaction with enslaved people)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_17390945.pdf_15"
+  }
+]

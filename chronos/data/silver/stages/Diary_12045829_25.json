@@ -1,0 +1,70 @@
+[
+  {
+    "transcription_verbatim": "Sunday 9th May 1774. X. Fort Mr. Bilson given Jud.\nFor Provisions 2 bits. Corn A. To Capr. H. Hinton, Mary 3. D.\nServed Mr. P. Tally 12 bits, till Sunday 30th.\nGave Mr. James Ubatton Cabbage, Savoy, & Turnip Jud.\nGave to the Hay, Parved Mr. H. Viz: & returned.\nRecd. for bagglear, Roger 14 bits. X. sent Mr. Bilson all help of Franklins.\nCame at Mr. Wilsons, as Did also Mr. Hill, and Mr.\nScrimshaw, Confer at 3 Mile Cross.\n\nMonday 10th. X. Domsey, Batch, Negro ground. X. Capr. Yagnedon.\nMr. P. Higners Cutting Logwood on Mr. Goodinis, Jink.\nViz: employed Buding & Digging De. in New garden.\nMr. P. Dawning & Mr. Grovy went to the H. Avenue, to See if\nMr. Lusher Can be by Service to bring She get her.\nRecd. for French Pease 7 bits = 625 bits.\n\n75.",
+    "transcription_normalized": "Sunday, 9th May 1774. Cross. Fort. Mr. Bilson was given judgment.\nFor provisions, 2 bits. Corn account. To Captain H. Hinton, Mary, 3 days.\nServed Mr. P. Tally 12 bits, till Sunday 30th.\nGave Mr. James Ubatton Cabbage, Savoy, and Turnip judgment.\nGave to the Hay, provided Mr. H. (namely) and returned.\nReceived for 'bagglear' (possibly baggage or a specific item), Roger, 14 bits. Cross. Sent Mr. Bilson all help of Franklins (enslaved people).\nCame at Mr. Wilson's, as did also Mr. Hill, and Mr. Scrimshaw, conferred at 3 Mile Cross.\n\nMonday, 10th. Cross. Domsey, Batch, Negro ground. Cross. Captain Yagnedon.\nMr. P. Higners cutting logwood on Mr. Goodinis's (estate), Jink.\nNamely: employed Buding and Digging De. (likely an enslaved person) in the New Garden.\nMr. P. Dawning and Mr. Grovy went to the H. Avenue to see if Mr. Lusher can be of service to bring (or get) her.\nReceived for French Peas, 7 bits, totaling 625 bits.",
+    "people": {
+      "enslaved_people": [
+        "Mary",
+        "Roger",
+        "Franklins",
+        "Domsey",
+        "Batch",
+        "Jink",
+        "Buding",
+        "Digging De."
+      ],
+      "white_overseers_owners": [
+        "Mr. Bilson",
+        "Capr. H. Hinton",
+        "Mr. P. Tally",
+        "Mr. James Ubatton",
+        "Mr. H.",
+        "Mr. Wilsons",
+        "Mr. Hill",
+        "Mr. Scrimshaw",
+        "Capr. Yagnedon",
+        "Mr. P. Higners",
+        "Mr. Goodinis",
+        "Mr. P. Dawning",
+        "Mr. Grovy",
+        "Mr. Lusher"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Fort",
+      "3 Mile Cross",
+      "Negro ground",
+      "Mr. Goodinis (estate)",
+      "New garden",
+      "H. Avenue"
+    ],
+    "economy": [
+      "Provisions 2 bits",
+      "Served Mr. P. Tally 12 bits",
+      "Recd. for bagglear, Roger 14 bits",
+      "Cutting Logwood",
+      "Recd. for French Pease 7 bits = 625 bits"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Mary (enslaved person)",
+      "Roger (enslaved person)",
+      "Franklins (group of enslaved people)",
+      "Domsey (enslaved person)",
+      "Batch (enslaved person)",
+      "Negro ground (land for enslaved people's use)",
+      "Jink (enslaved person)",
+      "Buding (enslaved person)",
+      "Digging De. (enslaved person)",
+      "Sent Mr. Bilson all help of Franklins (deployment of enslaved labor)",
+      "Employed Buding & Digging De. in New garden (deployment of enslaved labor)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_12045829.pdf_25"
+  }
+]

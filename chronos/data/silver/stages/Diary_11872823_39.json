@@ -1,0 +1,69 @@
+[
+  {
+    "transcription_verbatim": "Que: a Note from Mr James White, Sent from a few Sugar Beans, Behowe\n8d to Stont.\n\nPaid m Abraham Tavares \u00a31:13:9 in full, rod his Que:\n\ngave Mr Joseph Underwood a Que: for \u00a314:4:3. being my\npart of Commissions due on \u00a3711:16:11, a Doubtfull debt. State of\nthe: Commission debt: is at ye same time due Mr Joseph Underwood.\nNote of hand for \u00a314:4:3 payable the 26th July 1775.\n\nPlanted 11 Rows of Cucholds, Canada Peas, in New garden\n\nFriday 17th Thorge, S:x Dick D:x Shabe D:x:\n\ngave Soton a dose of Falls. * Fortund, a bill.\n\nViz: for Asparagus 3 bills: Peas, a bill: Lima Beans, a bill: & India Kale & Ochroes\na bill = 712 bills. ** Fat Night on White:\n\nPlanted in New garden, 4 rows of English Peas, Which Mr Little gave me.\nalso in Belte garden, Some Indian onions, or Son Plant and Gethard their Sort.\n\nand a Bed Containing Hottsha English & Sugar loaf Cabbage. Green & yellow\nCaked Savoys. Cabbage & White Brocollie. & Cabbage. Colliflower. Mock Brocoli.\nCaked Sprout. Cosivechin Brocollie. Flowering Brocollie from Matta. common Greens.\n\nX Swarm of Bees 11th 14 are gone, although a good deal of Homb in it. * Look a little\nat ye Bees, I swarm lost all this years Stock full of Homb, but not much\nhoney, but a good many young Bees.\n116",
+    "transcription_normalized": "Query: a note from Mr. James White, sent from a few sugar beans, beholden\n8 pence to Stont.\n\nPaid Mr. Abraham Tavares \u00a31:13:9 in full, received his quittance.\n\nGave Mr. Joseph Underwood a quittance for \u00a314:4:3, being my\npart of commissions due on \u00a3711:16:11, a doubtful debt. State of\nthe commission debt: is at the same time due Mr. Joseph Underwood.\nNote of hand for \u00a314:4:3 payable the 26th July 1775.\n\nPlanted 11 rows of Cuckolds, Canada Peas, in New Garden.\n\nFriday 17th [month, possibly May or June]: [Enslaved people] Dick, Shabe.\n\nGave Soton a dose of Falls. * Fortun'd, a bill.\n\nNamely: for Asparagus 3 plants; Peas, a plant; Lima Beans, a plant; & India Kale & Okra\na plant = 712 plants. ** [Unclear, possibly \"Fat Night on White\" refers to a specific task or observation].\n\nPlanted in New Garden, 4 rows of English Peas, which Mr. Little gave me.\nAlso in Belte Garden, some Indian onions, or [unclear] Plant and Gethard their sort.\n\nAnd a bed containing Hotchpotch English & Sugar Loaf Cabbage. Green & yellow\nCaked Savoys. Cabbage & White Broccoli. & Cabbage. Cauliflower. Mock Broccoli.\nCaked Sprout. Cosivechin Broccoli. Flowering Broccoli from Matta. Common Greens.\n\nA swarm of Bees [on the] 11th [and] 14th are gone, although a good deal of honeycomb in it. * Looked a little\nat the Bees, one swarm lost all this year's stock full of honeycomb, but not much\nhoney, but a good many young Bees.",
+    "people": [
+      {
+        "name": "Mr James White",
+        "type": "white overseer/owner/merchant"
+      },
+      {
+        "name": "Stont",
+        "type": "unclear (possibly a person or entity owed money)"
+      },
+      {
+        "name": "Mr Abraham Tavares",
+        "type": "white overseer/owner/merchant"
+      },
+      {
+        "name": "Mr Joseph Underwood",
+        "type": "white overseer/owner/merchant"
+      },
+      {
+        "name": "Dick",
+        "type": "enslaved person"
+      },
+      {
+        "name": "Shabe",
+        "type": "enslaved person"
+      },
+      {
+        "name": "Soton",
+        "type": "enslaved person"
+      },
+      {
+        "name": "Fortund",
+        "type": "enslaved person"
+      },
+      {
+        "name": "Mr Little",
+        "type": "white person"
+      }
+    ],
+    "geography": [
+      "New garden",
+      "Belte garden",
+      "Matta"
+    ],
+    "economy": [
+      "Note from Mr James White indicating 8 pence owed to Stont.",
+      "Payment of \u00a31:13:9 in full to Mr Abraham Tavares.",
+      "Issuance of a quittance for \u00a314:4:3 to Mr Joseph Underwood, representing Thistlewood's share of commissions due on a \u00a3711:16:11 'doubtful debt'.",
+      "A note of hand for \u00a314:4:3 payable to Mr Joseph Underwood on July 26, 1775.",
+      "Inventory of agricultural stock: 3 asparagus plants, 1 pea plant, 1 lima bean plant, 1 India kale & okra plant, totaling 712 plants."
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Mention of enslaved individuals: Dick, Shabe, Soton, Fortund.",
+      "Notation 'S:x Dick D:x Shabe D:x:' likely refers to enslaved people and their status or presence.",
+      "Interaction with an enslaved person: 'gave Soton a dose of Falls' (possibly medical care).",
+      "Interaction with an enslaved person: 'Fortund, a bill' (possibly assigning a task or providing a note)."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11872823.pdf_39"
+  }
+]

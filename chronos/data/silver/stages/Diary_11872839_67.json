@@ -1,0 +1,45 @@
+[
+  {
+    "transcription_verbatim": "X Digonto kicar 6 G.W. Brown \u2013 GMond, fockett, werg Joch\nTuesday 12th in Octor, & Jummy, Jix & Cadine Jo:\n100\nDr. hand at Shaftesville.\n\nThis Morning Some body with Dog, killed a hog, on a very Near my\nRoad, to ye: Eastwood.\n\nServed with a Notice.\nAbout to Start to 10 A.M. a Jur from Hingston Code to my dor\nand Delivered me a Note directed to Mr. Shiftlewood Alloh to\nMr. Gomolle near Savanna la mer, (which Contained as follows)\nHingston Goal 3d: November 1796.\nSir\nTake Notice that I do intend to take the benefit of the Several\nbats of this Island made for the relief of Insolvent Debtor this\nensuing November Grand Court 1796.\nI am Sir\nTo\nMr. Shiftlewood\nyour &c &c\nNear Savanna la mer.\nMich: Solard.\nHome I wrote of my Whitting Ducks dead: So Now have only\nthe old Duck, & 5 young ones.\n\n#J.M. JC Shot a Tool.\n\n200",
+    "transcription_normalized": "X Digonto kicar 6 G.W. Brown \u2013 GMond, fockett, werg Joch\nTuesday 12th in October, and Jummy, Jix and Cadine Jo:\nDr. hand at Shaftesville.\n\nThis morning somebody with a dog killed a hog on a road very near my\nroad, to the Eastwood.\n\nServed with a notice.\nAbout to start at 10 A.M. a Juror from Hingston came to my door\nand delivered me a note directed to Mr. Thistlewood, addressed to\nMr. Gomolle near Savanna la Mar, (which contained as follows)\nHingston Gaol 3rd November 1796.\nSir,\nTake notice that I do intend to take the benefit of the several\nacts of this Island made for the relief of Insolvent Debtors this\nensuing November Grand Court 1796.\nI am Sir,\nTo\nMr. Thistlewood\nyour etc. etc.\nNear Savanna la Mar.\nMichael Solard.\nAt home I wrote of my Whitting Ducks dead: So now I have only\nthe old duck and 5 young ones.\n\nJ.M. J.C. shot a tool.",
+    "people": {
+      "enslaved_people": [
+        "Jummy",
+        "Jix",
+        "Cadine Jo"
+      ],
+      "white_overseers_owners": [
+        "Mr. Thistlewood"
+      ],
+      "family": [],
+      "other_individuals": [
+        "G.W. Brown",
+        "Mr. Gomolle",
+        "Michael Solard",
+        "J.M.",
+        "J.C."
+      ]
+    },
+    "geography": [
+      "Shaftesville",
+      "Eastwood",
+      "Hingston",
+      "Savanna la mer (Savanna la Mar)",
+      "this Island (Jamaica)"
+    ],
+    "economy": [
+      "Dr. hand at Shaftesville (implying a debt or financial entry)",
+      "Notice regarding an Insolvent Debtor",
+      "Benefit of acts for relief of Insolvent Debtors",
+      "November Grand Court 1796"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": null,
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11872839.pdf_67"
+  }
+]

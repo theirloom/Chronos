@@ -1,0 +1,56 @@
+[
+  {
+    "transcription_verbatim": "Wednesday 29th Novembr 1780. x Regnant.\n# Lincoln Shot D. Teal, and: for them 12 bits = 14\u00bd bits.\n* Took 2 doze of Solts this Morning, Resolved to ride upward, & Downward.\nHwift & very unwell.\n+ D.M. Mr. Wilson Sent one Some time, Sent from H. Elizabeth.\n\nThursday 30th x Nigroes die:\nSent Mr. Mighter 12 Forrings, by Mighter, & She Sent me 12 different.\nMr. Wilson Sent me a hind Qr. of fine Mutton: x I Sent him\n3 Wild Ducks, on Cel, and 20 enduing fine Forrings.\nSent him Samples to Cook for him: he keeps a Sort of H. Andrews today\nhis House being in better Condition than most.\n\n* Sent Mr. Wilson (Chair, Flowers, Hooker, Shey, Stoker, &c. She had only 7 strangers.\n# D.M. Took a doze of Salts. D.M. had Diague & Swore Visually.\nRecd: a Note from Mr. Joseph Williams, & Sent for my News Paper.\nx Mr. Hayward Came & Staid till this Evening with me, Sent Jimmy\nwith Prince House for him, & with him home: he is very Poorly.\nMr. Coxe Sent me a Quire of Fool Scap.",
+    "transcription_normalized": "Wednesday, 29th November 1780. x Regnant.\n# Lincoln shot D. Teal, and: for them 12 bits = 14\u00bd bits.\n* Took 2 doses of Salts this morning, resolved to ride upward and downward.\nSwift and very unwell.\n+ D.M. Mr. Wilson sent one some time, sent from H. Elizabeth.\n\nThursday, 30th. x Negroes die:\nSent Mr. Mighter 12 farthings, by Mighter, and she sent me 12 different.\nMr. Wilson sent me a hind quarter of fine mutton: x I sent him\n3 wild ducks, on celery, and 20 enduring fine farthings.\nSent him samples to cook for him: he keeps a sort of H. Andrews today\nhis house being in better condition than most.\n\n* Sent Mr. Wilson (Chair, Flowers, Hooker, Shey, Stoker, etc. She had only 7 strangers.\n# D.M. Took a dose of Salts. D.M. had diarrhea and swore visually.\nReceived a note from Mr. Joseph Williams, and sent for my newspaper.\nx Mr. Hayward came and stayed till this evening with me, sent Jimmy\nwith Prince House for him, and with him home: he is very poorly.\nMr. Coxe sent me a quire of foolscap.",
+    "people": {
+      "enslaved_people": [
+        "Lincoln",
+        "D. Teal",
+        "Mighter",
+        "Chair",
+        "Flowers",
+        "Hooker",
+        "Shey",
+        "Stoker",
+        "Jimmy",
+        "Prince House"
+      ],
+      "white_overseers_owners_acquaintances": [
+        "Thomas Thistlewood",
+        "Mr. Wilson",
+        "Mr. Mighter",
+        "Mr. Joseph Williams",
+        "Mr. Hayward",
+        "Mr. Coxe"
+      ],
+      "family": null,
+      "other_individuals": [
+        "H. Elizabeth",
+        "7 strangers"
+      ]
+    },
+    "geography": [
+      "H. Elizabeth"
+    ],
+    "economy": [
+      "12 bits = 14\u00bd bits",
+      "12 Forrings",
+      "hind Qr. of fine Mutton",
+      "3 Wild Ducks",
+      "20 enduing fine Forrings",
+      "Samples to Cook",
+      "Quire of Fool Scap"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Nigroes die:",
+      "Sending enslaved people for service (Chair, Flowers, Hooker, Shey, Stoker, Jimmy, Prince House)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11875006.pdf_63"
+  }
+]

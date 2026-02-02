@@ -1,0 +1,79 @@
+[
+  {
+    "transcription_verbatim": "Wednesday 25th June 1756. Mr. Mackdonald had 31 Negroes\nat Work on Buffore: We have mony Negroes Sick\n# In ye Evening Shot a Whistling Duck flying by ye House.\nEmployed Trenching as on yesterday: also Pickd Some Stones\nfrom off Coffee ground and threw them in ye: Morass to mend it.\nXX Att. A.M. Com Ryde, Supr: Sur: is Coffee ground by ye: Morass\nSido gave di: a little\n* Mut: by ye: Canoe from Salt River, 2 Killins of Butter,\nBomell of Wife Buff, 2 large fowls 8/1 and from ye: Bay\na Schoon of Cocoa\nTo Night I Feel very much out of Order\nThursday 26th XX D.M. Com Whitlock\nEmployed as yesterday: Harry Was a Calling last\nNight, Brought 31 / gave him To-day\n138\n\nNight, brought 31 / gave him to day.\n\nMr. Mackdonalds Negroes as before; att: Negroes Brush\n=Hart Time they finished Coffee ground Path\nDwell, and\nbegan Coffee ground.\n\n\u2021 payd Evening Shot a Road Furtth by Mr. Myre Bridge,\n\nMr. Gordon, Mr. Innesford, Mr. Cappege, Mr. Cappege, Higham\nMr. Smith a very sensible Scotchman, & Mr. Frazer all\ndin'd here.\n\nFriday 27: Mr. Mackdonalds Negroes as before,\nEmploy'd as yesterday.\n\nMr. Mackdonalds Negroes in y/e Fornoon, Mr. Warden and\nCapt: Hartley din'd here \u2013 a White man afoot call'd\n\nMr. Mould Supp'd here, &c.\n\nSaturday 28th: Mr. Mackdonalds Negroes Employ'd as before, att:\n5. O.M. they left Work, and Went home.\n\nEmploy'd as yesterday, finish'd by noon, P.M. Weeding Coffee\n=ground=Path=Lissel young Coffee. 139",
+    "transcription_normalized": "Wednesday, 25th June 1756. Mr. Macdonald had 31 Negroes at work on Buffore. We have many Negroes sick. In the evening, [I] shot a whistling duck flying by the house. [I was] employed trenching as on yesterday; also picked some stones from off Coffee Ground and threw them in the morass to mend it. Attended A.M. Common Ride. Supper: Survey is Coffee Ground by the Morass. Sido gave me a little. Mutton by the canoe from Salt River: 2 killins of butter, a bomell of beef, 2 large fowls (8 shillings, 1 pence), and from the Bay, a schooner of cocoa. Tonight I feel very much out of order.\nThursday, 26th. Attended D.M. Common Whitlock. Employed as yesterday. Harry was calling last night, brought 31 [shillings?]. Gave him today. Mr. Macdonald's Negroes as before; at Negroes Brush-Hart Time they finished Coffee Ground Path Dwell, and began Coffee Ground. Paid in the evening, shot a road further by Mr. Myre Bridge. Mr. Gordon, Mr. Innesford, Mr. Cappege, Mr. Cappege, Higham, Mr. Smith (a very sensible Scotchman), and Mr. Frazer all dined here.\nFriday, 27th. Mr. Macdonald's Negroes as before. Employed as yesterday. Mr. Macdonald's Negroes in the forenoon. Mr. Warden and Captain Hartley dined here. A white man afoot called. Mr. Mould supped here, etc.\nSaturday, 28th. Mr. Macdonald's Negroes employed as before. At 5 o'clock in the afternoon, they left work and went home. Employed as yesterday, finished by noon. P.M. Weeding Coffee Ground Path Lissel young Coffee.",
+    "people": {
+      "enslaved_people": [
+        "Negroes",
+        "Sido",
+        "Harry"
+      ],
+      "white_overseers_owners": [
+        "Mr. Mackdonald",
+        "Mr. Myre",
+        "Mr. Gordon",
+        "Mr. Innesford",
+        "Mr. Cappege",
+        "Higham",
+        "Mr. Smith",
+        "Mr. Frazer",
+        "Mr. Warden",
+        "Capt: Hartley",
+        "Mr. Mould",
+        "a White man afoot"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Buffore",
+      "ye House",
+      "Coffee ground",
+      "Morass",
+      "Salt River",
+      "ye: Bay",
+      "Com Ryde",
+      "Com Whitlock",
+      "Coffee ground Path Dwell",
+      "Mr. Myre Bridge",
+      "Coffee ground Path Lissel"
+    ],
+    "economy": {
+      "transactions": [
+        "Brought 31 / gave him To-day",
+        "payd Evening Shot a Road Furtth by Mr. Myre Bridge"
+      ],
+      "prices_of_goods": [
+        "2 large fowls 8/1"
+      ],
+      "goods": [
+        "2 Killins of Butter",
+        "Bomell of Wife Buff",
+        "2 large fowls",
+        "Schoon of Cocoa"
+      ],
+      "debts": null,
+      "wagers": null
+    },
+    "weather": null,
+    "punishment": null,
+    "slavery": {
+      "labor": [
+        "31 Negroes at Work on Buffore",
+        "Mr. Mackdonalds Negroes as before",
+        "att: Negroes Brush =Hart Time they finished Coffee ground Path Dwell, and began Coffee ground",
+        "Mr. Mackdonalds Negroes in y/e Fornoon",
+        "Mr. Mackdonalds Negroes Employ'd as before, att: 5. O.M. they left Work, and Went home."
+      ],
+      "health": [
+        "mony Negroes Sick"
+      ],
+      "resistance": null,
+      "purchases": null
+    },
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11873958.pdf_47"
+  }
+]

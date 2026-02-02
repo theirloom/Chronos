@@ -1,0 +1,86 @@
+[
+  {
+    "transcription_verbatim": "A. in the 2. passing, 9.\nto\nMr. Scott 2.\n* A. the Bull Man, 2.\nto\n2.\nFriday 10. Rode over y. Estate.\n\nJ. W. The Bull Man, James Atkinson, Calls, and\nStaid all Night with one.\nIn Soge; y. the Shoulder of y. Spokes, in Wheelbs,\nought always to be lett into y. Fellowes, which will\nConvent y. Spokes Splitting; and y. Vie had Sheet\nClouts, made with a ridge, as y. Din in Shebyard,\nand Scale Beams; which made his Waggon go Possessions\neasy, to admiration.\n\n+ Short a White Belly's Such, in y. great Pond.\n\n220\n\nMorning, y. Bull Man, with y.\nto\na little below.\n\nSaturday 11: In y: Morning, I. Will Man. Went for Northside.\nBM: & Stitt a Die dagger, in y: French a little below\ny: Caring house: D: Stitt a Shovell Will Duck, in y:\ngreat Pond.\n\n* at Night took a Mercurial Pill.\n\nSunday 12: BM: Rode over y: Stitt, and in y: Cotton Tree\nCreek Twice. Paradise, Catched a Negroe Stealing Come\nhe Susped me, that I made Seizure off his Bill, and a\nGrab. B: St: of Com: also of a Piece of his Fore Good.\n\nin y: Swamp, Stitt a Shovell in y: great Pond.\n\nMonday 13: + Will\n\nW: & BM: m: Stitt\n* Catched Combs, and beat the Will, Stitt, or Daggers. The.\nMoved my Good, on Stitt my\n221\n\nabout\nto land on:\n:\n=words\na very good Woz.\nIntertred\nVers Nightbears,\nto be w? Ferrie Parser, it ze rate of 35 p. An?\nfor y. first quater, then 40 if that agred\ngot home a\nSunder 18. This Morning Found a Rat dead in f. Sefe,\nwill enting Cocoa, and Sugar.\n\n222",
+    "transcription_normalized": "A. in the second passing, 9.\nto\nMr. Scott 2.\n* A. the Bull Man, 2.\nto\n2.\nFriday 10. Rode over the Estate.\n\nJ. W. The Bull Man, James Atkinson, calls, and\nstayed all night with one.\nIn [Soge?]; the shoulder of the spokes, in wheelbarrows,\nought always to be let into the felloes, which will\nprevent the spokes splitting; and the [Vie?] had sheet\nclouts, made with a ridge, as the [Din?] in [Shebyard?],\nand scale beams; which made his wagon go [Possessions?]\neasy, to admiration.\n\n+ Short a White Belly's [Such?], in the great Pond.\n\nMorning, the Bull Man, with the\nto\na little below.\n\nSaturday 11: In the Morning, I. Will Man. Went for Northside.\nBull Man: and Stitt a [Die dagger?], in the French a little below\nthe curing house: D: Stitt a Shovel Will Duck, in the\ngreat Pond.\n\n* at Night took a Mercurial Pill.\n\nSunday 12: Bull Man: Rode over the [Stitt?], and in the Cotton Tree\nCreek Twice. Paradise, caught a Negro stealing [Come?]\nhe suspected me, that I made seizure off his bill, and a\ngrab. B: St: of [Com?]: also of a piece of his [Fore Good?].\n\nin the Swamp, Stitt a shovel in the great Pond.\n\nMonday 13: + Will\n\nWill: & Bull Man: [m?]: Stitt\n* Caught Combs, and beat Will, Stitt, or Daggers. The.\nMoved my goods, on Stitt my\n\nabout\nto land on:\n:\n=words\na very good [Woz?].\nInterred\n[Vers Nightbears?],\nto be with [Ferrie Parser?], at the rate of 35 per annum\nfor the first quarter, then 40 if that agreed.\ngot home a\nSunday 18. This Morning found a rat dead in the safe,\nwhile eating cocoa and sugar.",
+    "people": [
+      {
+        "name": "Mr. Scott",
+        "role": "white"
+      },
+      {
+        "name": "James Atkinson",
+        "role": "white, The Bull Man"
+      },
+      {
+        "name": "Short",
+        "role": "unspecified"
+      },
+      {
+        "name": "Will Man",
+        "role": "enslaved"
+      },
+      {
+        "name": "Stitt",
+        "role": "enslaved"
+      },
+      {
+        "name": "Will Duck",
+        "role": "enslaved"
+      },
+      {
+        "name": "Negroe",
+        "role": "enslaved, individual caught stealing"
+      },
+      {
+        "name": "Combs",
+        "role": "enslaved"
+      },
+      {
+        "name": "Will",
+        "role": "enslaved"
+      },
+      {
+        "name": "Daggers",
+        "role": "enslaved"
+      }
+    ],
+    "geography": [
+      "Estate",
+      "Northside",
+      "French (area near curing house)",
+      "great Pond",
+      "Cotton Tree Creek",
+      "Paradise",
+      "Swamp",
+      "Stitt (possibly a place or field)"
+    ],
+    "economy": [
+      "rate of 35 p. An? (per annum)",
+      "rate of 40 (if agreed)",
+      "seizure of a Negroe's Bill and a Grab",
+      "seizure of a Piece of his Fore Good (from a Negroe)",
+      "Cocoa (good)",
+      "Sugar (good)"
+    ],
+    "weather": null,
+    "punishment": [
+      "beat the Will, Stitt, or Daggers"
+    ],
+    "slavery": [
+      "James Atkinson, The Bull Man, calls and stays overnight (interaction with a worker/enslaved person)",
+      "Will Man sent for Northside (enslaved person's task/movement)",
+      "Stitt working with a 'Die dagger' near the curing house (enslaved person's task)",
+      "Stitt and Will Duck shoveling in the great Pond (enslaved people's tasks)",
+      "Negroe caught stealing (enslaved resistance)",
+      "Seizure of a Negroe's property (bill, grab, 'Fore Good') after theft (owner's control/punishment)",
+      "Stitt shoveling in the great Pond and swamp (enslaved person's task)",
+      "Combs, Will, Stitt, or Daggers caught and beaten (violence against enslaved people)",
+      "Stitt moving goods (enslaved person's labor)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11871644.pdf_73"
+  }
+]

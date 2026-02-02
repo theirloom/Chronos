@@ -1,0 +1,84 @@
+[
+  {
+    "transcription_verbatim": "about 7 OClock Wint to boyet and dand there with\nm: Croady. m: Hartnide, but I Made to meet me at (Croathia Bridge)\nin y: Evening Wint home. & Wine, Sold, Money, &c\nWednesday 28: x Combolond Digging Post holer for & Hable, &c\nNigroes di: had also cuther & Hales, & & Sticked home for the\nHable. * Began Way of the boyet of m: Morris.\n# fa: I: Coming that a Whitting Such flying, between um: Silas and\nMord: Such & Yond, by the Mord: Side and Infintly after. 2 More\nWhitting Suchs flying, in S: Place also.\n\nThis Morning Wint Jimmy mo. eggy to Sawanna la Mor, (record\nbuy then I bills for guini (Sold, Viz: 5 bills Indian Hale & Cohose.\n2 bills Cucumbers, and 1 Pumphini. Also red: by oobah & bills for\nFish. 4 bills. A42 bills in all.\n\nThursday 29: x Combolond di: x Nigroes, having billed over the Hond\nStated the Plantation all except y: Old Nigroes ground. At them\nto Wind the New Planted ogwood Hince, against y: Silas ground.\n# A.M. that a Cuba Fiel, in Marsh over Yond.",
+    "transcription_normalized": "About 7 o'clock, went to Boyet and dined there with Mr. Croady, Mr. Hartnide. But I made to meet me at Croathia Bridge in the evening. Went home, and wine, sold, money, etc.\nWednesday 28th: Combolond digging post holes for the Hable, etc. Negroes did; had also cut other Hales, and stuck them home for the Hable. Began work of the Boyet of Mr. Morris.\nI saw a 'Whitting Such' flying between Mr. Silas and Mordecai Such and Yond, by Mordecai's side, and infinitely after, two more 'Whitting Suchs' flying in the same place also.\n\nThis morning, went Jimmy Mo. Eggy to Savanna-la-Mar, to record/buy then I bills for guinea (sold), viz: 5 bills Indian Hale & Cohose, 2 bills Cucumbers, and 1 Pumpkin. Also received by Oobah 4 bills for fish. 42 bills in all.\n\nThursday 29th: Combolond did. Negroes, having tilled over the land, surveyed the plantation all except the Old Negroes' ground. At them to wind the new planted logwood fence against Mr. Silas's ground.\nA.M. that a Cuba Field, in Marsh over Yond.",
+    "people": [
+      {
+        "name": "Croady",
+        "type": "white_overseer_owner"
+      },
+      {
+        "name": "Hartnide",
+        "type": "white_overseer_owner"
+      },
+      {
+        "name": "Morris",
+        "type": "white_overseer_owner"
+      },
+      {
+        "name": "Silas",
+        "type": "white_overseer_owner"
+      },
+      {
+        "name": "Mordecai Such",
+        "type": "white_overseer_owner"
+      },
+      {
+        "name": "Jimmy mo. eggy",
+        "type": "enslaved_person"
+      },
+      {
+        "name": "oobah",
+        "type": "enslaved_person"
+      },
+      {
+        "name": "Combolond",
+        "type": "enslaved_person"
+      },
+      {
+        "name": "Nigroes",
+        "type": "enslaved_person"
+      },
+      {
+        "name": "Old Nigroes",
+        "type": "enslaved_person"
+      }
+    ],
+    "geography": [
+      "boyet",
+      "Croathia Bridge",
+      "Sawanna la Mor",
+      "Plantation",
+      "Old Nigroes ground",
+      "Silas ground",
+      "Cuba Fiel",
+      "Marsh",
+      "Yond"
+    ],
+    "economy": [
+      "Wine, Sold, Money",
+      "Digging Post holer for & Hable",
+      "bills for guini (Sold)",
+      "5 bills Indian Hale & Cohose",
+      "2 bills Cucumbers",
+      "1 Pumphini",
+      "bills for Fish",
+      "4 bills",
+      "A42 bills in all"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Nigroes di: had also cuther & Hales, & & Sticked home for the Hable.",
+      "Began Way of the boyet of m: Morris.",
+      "Wint Jimmy mo. eggy to Sawanna la Mor, (record buy then I bills for guini (Sold, Viz: 5 bills Indian Hale & Cohose. 2 bills Cucumbers, and 1 Pumphini. Also red: by oobah & bills for Fish. 4 bills. A42 bills in all.",
+      "Nigroes, having billed over the Hond Stated the Plantation all except y: Old Nigroes ground.",
+      "At them to Wind the New Planted ogwood Hince, against y: Silas ground."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_17390945.pdf_56"
+  }
+]

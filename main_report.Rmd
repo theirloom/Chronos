@@ -1,0 +1,30 @@
+---
+title: "A Computational Analysis of the Thistlewood Diaries"
+author: "Digital Humanities Project"
+date: "`r Sys.Date()`"
+output:
+  html_document:
+    toc: true
+    toc_float: true
+    theme: united
+---
+
+# Introduction
+This document presents a comprehensive computational analysis of the diaries of Thomas Thistlewood... 
+(Your full introduction and other analysis sections would go here).
+
+# (Example) Analysis 1: Weather Comparison
+(Your code and narrative for the weather analysis would go here).
+
+# Conclusion
+This project successfully demonstrates a reproducible, end-to-end pipeline...
+(Your full conclusion would go here).
+
+---
+
+# Appendix
+
+A detailed appendix containing the AI-generated biographical summaries for the top 100 individuals is available as a separate document.
+
+[Click here to view the Appendix: Biographical Summaries](appendix_life_stories.html)
+

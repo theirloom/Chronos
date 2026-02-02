@@ -1,0 +1,120 @@
+[
+  {
+    "transcription_verbatim": "Sunday November 9th: 1773. X Continued\nMr: Benjamin Nicholls Breakfasted with me: And we Settled\nThe Montau thee: for Mr: Jays Negroes.",
+    "transcription_normalized": "Sunday, November 9th, 1773. Continued.\nMr. Benjamin Nicholls breakfasted with me, and we settled the amount for Mr. Jay's Negroes.",
+    "people": {
+      "enslaved_people": [
+        "Mr: Jays Negroes"
+      ],
+      "white_overseers_owners": [
+        "Mr: Benjamin Nicholls",
+        "Mr: Jays",
+        "Thomas Thistlewood"
+      ],
+      "family": null
+    },
+    "geography": null,
+    "economy": [
+      "Settled The Montau thee: for Mr: Jays Negroes (settlement of an amount/account related to enslaved people)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Mr: Jays Negroes (reference to enslaved people as property involved in a financial settlement)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": [
+      "Sunday (day of the week with religious significance, though no specific religious activity is mentioned)"
+    ],
+    "chunk_id": 0,
+    "entry_id": "Diary_11872335.pdf_71"
+  },
+  {
+    "transcription_verbatim": "Suchs. M. a Troil bill, and a Cuba Seal.\n209\nRecd: for Asparagus, 2 bitt, ben 2/6d. 2/6d. 5/4 of",
+    "transcription_normalized": "Such as M. a Troil bill, and a Cuba Seal.\nReceived for Asparagus, 2 bitt, being 2 shillings and 6 pence. 2 shillings and 6 pence. 5/4 of",
+    "people": null,
+    "geography": [
+      "Cuba"
+    ],
+    "economy": [
+      "Troil bill",
+      "Cuba Seal",
+      "Asparagus",
+      "2 bitt",
+      "2/6d"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": null,
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 1,
+    "entry_id": "Diary_11872335.pdf_71"
+  },
+  {
+    "transcription_verbatim": "Ducks, 10 bitt= 105/4.\nSent m. Robt: Fisher, a Troil bill Duck & a Cuba Seal\nor a Deseint, by Jimmy. V.M.\n\nThursday 11. X Lincoln Di: X Eliza Hotte from m. Cook.\nV.M. a Taylor took his Boy and got to my House.\n\nIn ye: Morning rode to D. D. Hope Jimmy with me\nm. Ja. Washington gone a Shooting Pigeons. I rode home\nto Ja. Drummond, both him & D. Lucorthe ont, but they\nboth Soon Come Home. Hail and Some drone\nGeo. Di. Drummond. After Din'd with us and m.\nHacklitte. in ye: Evening we rode home in Company, Called\nat m. Ja: \"Hicklitte's, who Sent one one of\nto try Experiments with fa.\nD. Lucorthe gave me a Vial of Hitter. and D. Drummond\nSome Indion Still Held &c.\nLeft Cook under D. Drummonds Care, The first Victuals for this Week.\n\n210\n\nFriday, November 12th: 1773. X. Lincoln D:\nFor Wine a bitt: and Salt Fish, 2 bitts. Had a young Cock killed.\nPd: for Asparagus, 2 bitts, Indian hale & Schode & D: = 1060 bitts.\nJ.M. Rec: a Letter from D: George Robinson, at D: Drummond,\nwith 5 Liquorice Plants: Which Planted in the Hied Garden.\nBrought to Mr: Drummond and Lucotte, by Wilson and Sent\nthem 5 Salsaparilla Plants and mong young Guetta Plants.\n+23 Pd. long with Turkey Ockroe.\nAbout 3 D.M. in Mr: Dasher and Mr: Groshok, rode over\nHad till the Evening, eat Suet & Cheese & Drank Porter &c.\n\n+ at Night (on Philis)\nSaturday 13th X Lincoln D: gave him in the afternoon\n# J. That a G: of Guy Ducks, and Rec: for them\n5 bitts. 1065 bitt.\nD.M. Rode to Tow: In Mr: in ye: Evening returned.\nPaid Mr: Holt: Walker for 2 Candle Savings, bought for\nMr: Sagi Negroes, Feby. 15th. foot.\n211",
+    "transcription_normalized": "Ducks, 10 bits = 105/4.\nSent Mr. Robert Fisher, a Troil-bill Duck and a Cuba Seal or a Deseint, by Jimmy. Very Much.\n\nThursday 11. X Lincoln Day: X Eliza Hotte from Mr. Cook.\nVery Much. A tailor took his boy and got to my house.\n\nIn the morning rode to Doctor Drummond's Hope. Jimmy with me.\nMr. James Washington gone a-shooting pigeons. I rode home\nto James Drummond, both him and Doctor Lucorthe out, but they\nboth soon came home. Hail and some drizzle.\nGeorge Doctor Drummond. After dined with us and Mr.\nHacklitte. In the evening we rode home in company, called\nat Mr. James Hicklitte's, who sent one of [his people] to try experiments with [missing text].\nDoctor Lucorthe gave me a vial of Hitter, and Doctor Drummond\nsome Indian Still Held, etc.\nLeft Cook under Doctor Drummond's care, the first victuals for this week.\n\nFriday, November 12th: 1773. X. Lincoln Day:\nFor wine a bit, and salt fish, 2 bits. Had a young cock killed.\nPaid for asparagus, 2 bits, Indian hale and Schode and Doctor = 1060 bits.\nJ.M. Received a letter from Doctor George Robinson, at Doctor Drummond's,\nwith 5 liquorice plants, which I planted in the head garden.\nBrought to Mr. Drummond and Lucotte, by Wilson and sent\nthem 5 sarsaparilla plants and among young Guetta plants.\n+23 Paid along with Turkey Okra.\nAbout 3 P.M. Mr. Dasher and Mr. Groshok rode over.\nHad till the evening, ate suet and cheese and drank porter, etc.\n\nAt night (with Philis)\nSaturday 13th X Lincoln Day: gave him in the afternoon\n# J. That a [quantity/group] of Guy Ducks, and received for them\n5 bits. 1065 bits.\nP.M. Rode to town. In Mr. [missing text] in the evening returned.\nPaid Mr. Holt Walker for 2 candle savings, bought for\nMr. Sagi's Negroes, February 15th. [missing text].",
+    "people": {
+      "enslaved_people": [
+        "Jimmy",
+        "Boy (Taylor's)",
+        "Cook",
+        "Philis",
+        "Mr. Sagi Negroes"
+      ],
+      "white_overseers_owners_associates": [
+        "Robt: Fisher",
+        "Eliza Hotte",
+        "m. Cook",
+        "Taylor",
+        "m. Ja. Washington",
+        "Ja. Drummond",
+        "D. Lucorthe",
+        "Geo. Di. Drummond",
+        "m. Hacklitte",
+        "m. Ja: \"Hicklitte's",
+        "D: George Robinson",
+        "Wilson",
+        "Mr: Dasher",
+        "Mr: Groshok",
+        "Mr: Holt: Walker",
+        "Mr: Sagi"
+      ],
+      "family": null
+    },
+    "geography": [
+      "D. D. Hope",
+      "my House",
+      "Hied Garden",
+      "Tow:"
+    ],
+    "economy": [
+      "Ducks, 10 bitt= 105/4.",
+      "For Wine a bitt: and Salt Fish, 2 bitts.",
+      "Had a young Cock killed.",
+      "Pd: for Asparagus, 2 bitts, Indian hale & Schode & D: = 1060 bitts.",
+      "Rec: for them 5 bitts. 1065 bitt.",
+      "Paid Mr: Holt: Walker for 2 Candle Savings, bought for Mr: Sagi Negroes, Feby. 15th. foot."
+    ],
+    "weather": [
+      "Hail and Some drone"
+    ],
+    "punishment": null,
+    "slavery": [
+      "Jimmy (enslaved, sent on errand)",
+      "Taylor took his Boy (enslaved boy)",
+      "Left Cook under D. Drummonds Care, The first Victuals for this Week (provision for enslaved person)",
+      "Philis (enslaved woman, mentioned in sexual context)",
+      "Mr: Sagi Negroes (enslaved people)"
+    ],
+    "sex_and_sexuality": [
+      "+ at Night (on Philis)"
+    ],
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 2,
+    "entry_id": "Diary_11872335.pdf_71"
+  }
+]

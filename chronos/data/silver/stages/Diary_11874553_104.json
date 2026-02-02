@@ -1,0 +1,71 @@
+[
+  {
+    "transcription_verbatim": "A.M. Debem Bre.\n* Continue very bad, almost Continually frowish, and head\nach Much; Running Continues, Pain in groins, &c, had lost flight\nan most untorey Condition of Sud, and feel very odly.\n\nHow! I give my New Negroes 3 pinth of Wine each &c?\nDiem, / and allowing 3 pinth for a little fit it is Dearer than finding\nthem with Pontones, if 10 Witts &c: hond: and allowing them\n3 Pontones each Meal, or 3 D: Do: Day. That grows thon at 16 Witts\nD: hond: If only 60 Witts.\n+ Derby and Minor, laid up, Both each a Swelled Leg, and\nmatter breaking out thro' the Shin, & Swelling in their groins.\n\nEnd: a Letter from mr. Joseph Roberts, Sent him on business\nand 6 Crabbs. x gave our Negroes Wm. Hoper yesterday & today.\n\nThrow up Copper Blood at Night as usual.\n\nSunday 13: Hor. Thompson, &c. 2 Witts. Both to mr. Emerton\nand Sent them D: &c: Prime. *How D: Wm. Billions &c: Did &c: Day:\nBut not able to fight for to fight for to Morrow Morning.\n\nFor 400 Pontones 12 Witts, for my New Negroes.\n\ngave out Sistilts as usual.\nMr. Henry Buck, and mr. Som: Say died with me: and Set of shoon.\n\n311",
+    "transcription_normalized": "A.M. Debit Breakfast.\n* Continue very bad, almost continually feverish, and headache much; running continues, pain in groins, etc., had lost sleep and a most untoward condition of sweat, and feel very oddly.\n\nHow! I give my New Negroes 3 pints of wine each, etc.?\nDaily, / and allowing 3 pints for a little bit, it is dearer than finding them with plantains, if 10 Weights, etc., per hundred; and allowing them 3 plantains each meal, or 3 daily. That grows then at 16 Weights per hundred, if only 60 Weights.\n+ Derby and Minor, laid up, both each with a swelled leg, and matter breaking out through the shin, and swelling in their groins.\n\nReceived: a letter from Mr. Joseph Roberts, sent him on business and 6 crabs. X gave our Negroes William Hoper yesterday and today.\n\nThrow up copper-colored blood at night as usual.\n\nSunday 13: Horace Thompson, etc. 2 Weights. Both to Mr. Emerton and sent them daily, etc., prime. *How daily William Billions, etc., did, etc., day: But not able to fight for tomorrow morning.\n\nFor 400 plantains, 12 Weights, for my New Negroes.\n\nGave out provisions/supplies as usual.\nMr. Henry Buck, and Mr. Somersby dined with me: and a set of shoes.",
+    "people": [
+      {
+        "name": "Derby",
+        "status": "enslaved person"
+      },
+      {
+        "name": "Minor",
+        "status": "enslaved person"
+      },
+      {
+        "name": "Mr. Joseph Roberts",
+        "status": "white associate"
+      },
+      {
+        "name": "Wm. Hoper",
+        "status": "enslaved person"
+      },
+      {
+        "name": "Hor. Thompson",
+        "status": "white associate"
+      },
+      {
+        "name": "Mr. Emerton",
+        "status": "white associate"
+      },
+      {
+        "name": "Wm. Billions",
+        "status": "white associate"
+      },
+      {
+        "name": "Mr. Henry Buck",
+        "status": "white associate"
+      },
+      {
+        "name": "Mr. Som: Say",
+        "status": "white associate"
+      }
+    ],
+    "geography": null,
+    "economy": [
+      "Cost comparison of wine vs. plantains for 'New Negroes'",
+      "10 Witts (Weights) per hundred for plantains",
+      "3 plantains per meal or 3 daily as rations",
+      "16 Witts (Weights) per hundred for plantains (if only 60 Witts)",
+      "6 Crabs received (transaction/gift)",
+      "2 Witts (Weights/units) sent to Mr. Emerton (via Hor. Thompson)",
+      "Purchase/allocation of 400 plantains for 12 Witts (Weights) for 'New Negroes'",
+      "Set of shoes (shoon) mentioned, possibly a purchase or gift"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Mention of 'New Negroes' (recently acquired enslaved people)",
+      "Provisioning of 'New Negroes' with wine and plantains",
+      "Health issues among enslaved people: Derby and Minor with swelled legs, matter breaking out, and swelling in groins",
+      "Mention of enslaved individual 'Wm. Hoper' receiving something or being involved in a task/provisioning",
+      "Regular distribution of 'Sistilts' (provisions/supplies) to enslaved people"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": [
+      "Mention of 'Sunday 13:' indicating the day of the week"
+    ],
+    "chunk_id": 0,
+    "entry_id": "Diary_11874553.pdf_104"
+  }
+]

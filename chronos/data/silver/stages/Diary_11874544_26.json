@@ -1,0 +1,99 @@
+[
+  {
+    "transcription_verbatim": "18th: Red. Onions,\nAnne Strattons Sackss remaining,\nD.M. Entitled them by gl: Lains Side\n# a Clamming Continuing, yt: and have got a Cold\ngone South and Jilton, rock a New Hill\n+ In gl: Danning Hater 3 Red leggd hopman in gl: greater Good.\n+ at Night Consid. Come South from gl: Millyard, &c. into gl: Dimm,\nThursday 24th: D.M. handled out & Junes, & Ingen.\nHondon, ge is as usual. Spinda Spinning Cotton.\nHad, a Letter from mr: Cope, Wrote to ord: Cubord Hunggford\ngave Application a New One, also Philip Littlehoget & Rimota.\nDithering Mom, Wath up is Small Jours of Rom\n# At 2 Customers of Liquor, N:o 98 & 99. 27 Posts, Sunday, 15 Miles,\nand rest Cold Waters, each. D.M. 2. spoke here.\nEmployed Cutting from gl: Stye Bridge toward gl: Scotts Ladonne\n* a Clamming get on, and Compare Somewhat mthomed.\n# D.M. Atd. 5. Red leggd hopman, N:o 2 flying over, and 3 Sitting\nin gl: great Good. afterward 2 more flying.\nFriday 25th: 23: Ciston of Liquor, N:o 23 from Low Lime, & Oat up 3\nwith high de Rom\nEmployed as yesterday finished gl: Introved to gl: Lain, near gl: Marshd\nLeaving homeward D.M. begun at gl: Stye Bridge and proceeded\nabout 5 Miles, & 2nd at about 2\u00bd Miles above gl: Lain\n76",
+    "transcription_normalized": "18th: Red Onions,\nAnne Stratton's sacks remaining.\nDoctor's Men (or Negroes) assigned them by the ground/land's side.\nA clamming (digging/gathering) continuing, and I have got a cold.\n(Someone) gone South and Jilton, worked a new hill.\nIn the ground/land Danning Hater, 3 red-legged hopmen (birds/insects) in the greater Good (area).\nAt night, considerable (people) came South from the Millyard, etc., into the Dimm (area).\nThursday 24th: Doctor's Men handled out (tasks to) Junes and Ingen.\nHondon, who is as usual. Spinda spinning cotton.\nHad a letter from Mr. Cope. Wrote to order Cubord Hunggford.\nGave application a new one, also Philip Littlehoget and Rimota.\nDithering morning. Weighed up small jars of rum.\nAt 2 customers of liquor, No. 98 and 99. 27 posts, Sunday, 15 miles.\nAnd rest cold waters, each. Doctor's Men (or two individuals) spoke here.\nEmployed cutting from the ground/land Stye Bridge toward the ground/land Scotts Ladonne.\nA clamming (digging/gathering) got on, and compared somewhat methodized.\nDoctor's Men attended (observed) 5 red-legged hopmen, No. 2 flying over, and 3 sitting\nin the ground/land Great Good. Afterward 2 more flying.\nFriday 25th: 23 cisterns of liquor, No. 23 from Low Lime, and 3 (units of) oats\nwith high (quality) rum.\nEmployed as yesterday, finished the ground/land Introved to the ground/land Lain, near the ground/land Marshd.\nLeaving homeward, Doctor's Men began at the ground/land Stye Bridge and proceeded\nabout 5 miles, and second at about 2\u00bd miles above the ground/land Lain.",
+    "people": [
+      {
+        "name": "Anne Stratton",
+        "role": "local person"
+      },
+      {
+        "name": "Jilton",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Junes",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Ingen",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Hondon",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Spinda",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Mr. Cope",
+        "role": "correspondent"
+      },
+      {
+        "name": "Cubord Hunggford",
+        "role": "merchant/craftsman"
+      },
+      {
+        "name": "Philip Littlehoget",
+        "role": "person"
+      },
+      {
+        "name": "Rimota",
+        "role": "person"
+      },
+      {
+        "name": "Customer No. 98",
+        "role": "customer"
+      },
+      {
+        "name": "Customer No. 99",
+        "role": "customer"
+      }
+    ],
+    "geography": [
+      "Lains Side",
+      "South",
+      "New Hill",
+      "Danning Hater",
+      "Greater Good",
+      "Millyard",
+      "Dimm",
+      "Stye Bridge",
+      "Scotts Ladonne",
+      "Low Lime",
+      "Introved",
+      "Lain",
+      "Marshd"
+    ],
+    "economy": [
+      "Red Onions (goods)",
+      "Anne Stratton's sacks (goods/property)",
+      "Order to Cubord Hunggford (transaction)",
+      "Liquor sales (2 customers, No. 98 & 99)",
+      "23 cisterns of liquor (sales/stock)",
+      "3 units of oats (sales/stock)",
+      "Small jars of rum (sales/stock)"
+    ],
+    "weather": [
+      "have got a cold (personal health, often weather-related)",
+      "Dithering morning (implies cold/shivering)"
+    ],
+    "punishment": null,
+    "slavery": [
+      "\"D.M.\" (Doctor's Men/Negroes) refers to Thistlewood's enslaved workforce.",
+      "\"D.M. Entitled them by gl: Lains Side\" - assignment of tasks/land to enslaved people.",
+      "\"D.M. handled out & Junes, & Ingen.\" - assignment of tasks to enslaved individuals.",
+      "\"Hondon, who is as usual. Spinda Spinning Cotton.\" - specific enslaved individuals and their labor.",
+      "\"Employed Cutting from gl: Stye Bridge toward gl: Scotts Ladonne\" - general labor performed by enslaved people.",
+      "\"Employed as yesterday finished gl: Introved to gl: Lain, near gl: Marshd\" - general labor performed by enslaved people.",
+      "\"Leaving homeward D.M. begun at gl: Stye Bridge and proceeded about 5 Miles, & 2nd at about 2\u00bd Miles above gl: Lain\" - work and movement of enslaved people."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11874544.pdf_26"
+  }
+]

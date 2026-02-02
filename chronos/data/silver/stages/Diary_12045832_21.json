@@ -1,0 +1,74 @@
+[
+  {
+    "transcription_verbatim": "Sunday 9th April 1786. Continued. A. du: 90 bits. # of Flour\nSold out of Mard. upon the 2. of March. & Now aganist the 2. of April.\n\nMr. John Davidson Post a Value upon Some of Mr. Wilsons Slips.\nto Day, by Mr. Mitchell, Disin of Compy. Savanna. Who bought\n(Chiefly Oranges) at # 100 y. hund. he is to pay a Small\nPart this year, and the Rest next year, & the year after.\nMr. Wilson is also to be paid for their Labour till the time of\nJune, but their time immediately at Mr. Mitchells reques.\n\nChiefly Turnol, three Mile Town Negroes in my House to Day\nEmploying very Some shilling of Potato, &c. &c.\n\nMonday 10th: 8 Negroes (Turned out) Done in Mur garden, Cleaning\n& Cutting the Youngum from round the Garden, &c.\nEmploying Young Watchmen. & Irish shilling of Piggy, &c.\n\nRu: # of Turnips 11 bits, & Cabbage Sprouts, &c: = 1047 bits.\n\nSent Mr. Wilson 20 Turnips. Cabbage Sprouts, & Some Radish.\n\nH.M. Kids to the Colt house, attended the Church, gave\n\nin for the 28th: March, D.C. + du: Wilson, myself, &",
+    "transcription_normalized": "Sunday 9th April 1786. Continued. Account due: 90 bits. A quantity of Flour sold out of [Mard?] on the 2nd of March, and now against the 2nd of April. Mr. John Davidson posted a value on some of Mr. Wilson's 'slips' (likely plant cuttings or young plants, or potentially a euphemism for enslaved people) today, via Mr. Mitchell, a representative of Company Savanna. Who bought (chiefly oranges) at 100 per hundred. He is to pay a small part this year, and the rest next year, and the year after. Mr. Wilson is also to be paid for their labor until June, but their time [of service] begins immediately at Mr. Mitchell's request. Chiefly Turnol, three Mile Town Negroes were in my house today, employed in [processing/using] some shilling of potato, etc. Monday 10th: 8 Negroes (turned out) worked in [Mur?] garden, cleaning and cutting the 'youngum' (young growth or weeds) from around the garden, etc. Employing young watchmen, and [processing/using] Irish shilling of 'piggy' (a type of plant or feed), etc. Received: a quantity of Turnips, 11 bits, and Cabbage Sprouts, etc., totaling 1047 bits. Sent Mr. Wilson 20 Turnips, Cabbage Sprouts, and some Radish. [H.M. Kids?] to the Colt house, attended the church, gave in [accounts/dues] for the 28th of March, [Debit Current?] plus dues: Wilson, myself, and [others].",
+    "people": [
+      {
+        "name": "Mr. John Davidson",
+        "role": "white planter/merchant"
+      },
+      {
+        "name": "Mr. Wilson",
+        "role": "white planter/owner of enslaved people"
+      },
+      {
+        "name": "Mr. Mitchell",
+        "role": "white planter/merchant, representative of Company Savanna"
+      },
+      {
+        "name": "Turnol",
+        "role": "enslaved person/group"
+      },
+      {
+        "name": "three Mile Town Negroes",
+        "role": "enslaved people"
+      },
+      {
+        "name": "8 Negroes",
+        "role": "enslaved people"
+      },
+      {
+        "name": "Young Watchmen",
+        "role": "enslaved people"
+      },
+      {
+        "name": "myself",
+        "role": "Thomas Thistlewood (diarist)"
+      }
+    ],
+    "geography": [
+      "Mard. (unspecified location, possibly an estate or market)",
+      "Company Savanna (estate or plantation)",
+      "three Mile Town (settlement/town)",
+      "Mur garden (specific garden on Thistlewood's property)",
+      "Colt house (building on Thistlewood's property)",
+      "the Church (local church)"
+    ],
+    "economy": [
+      "Account due: 90 bits (financial record)",
+      "Flour sale (commodity transaction)",
+      "Valuation of Mr. Wilson's 'Slips' (assessment of assets, possibly plants or enslaved people)",
+      "Purchase of oranges: 100 per hundred (commodity transaction, price)",
+      "Payment terms: installment plan over three years (financial agreement)",
+      "Payment for labor: Mr. Wilson to be paid for 'their Labour' until June (labor contract/hire of enslaved people)",
+      "Receipt of goods: Turnips (11 bits), Cabbage Sprouts, total 1047 bits (commodity transaction, valuation)",
+      "Sending produce: Turnips, Cabbage Sprouts, Radish to Mr. Wilson (transfer of goods)",
+      "Accounts/dues: 'gave in for the 28th: March, D.C. + du: Wilson, myself, &' (financial record keeping)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Transfer/hiring of enslaved labor: Mr. Wilson's 'slips' are valued, and Mr. Wilson is to be paid for 'their Labour' and 'their time' is transferred to Mr. Mitchell, indicating the hiring out or transfer of enslaved people's labor.",
+      "Enslaved people working in Thistlewood's house: 'Chiefly Turnol, three Mile Town Negroes in my House to Day Employing very Some shilling of Potato'.",
+      "Enslaved people performing agricultural labor: '8 Negroes (Turned out) Done in Mur garden, Cleaning & Cutting the Youngum from round the Garden'.",
+      "Enslaved people employed as watchmen: 'Employing Young Watchmen'."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": [
+      "Church attendance: 'attended the Church'"
+    ],
+    "chunk_id": 0,
+    "entry_id": "Diary_12045832.pdf_21"
+  }
+]

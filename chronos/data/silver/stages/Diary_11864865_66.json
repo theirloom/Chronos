@@ -1,0 +1,58 @@
+[
+  {
+    "transcription_verbatim": "Post Making Six m: sombers fining and (ap: Leucester\n197\nHondon D: (Cumberland Square) Posts, and Wigroes (Combs) &groes\nCleaning &groes.\nWrote to m: Hayward, & Sent him Some Stuffeth by Tompsel.\nX After So bad a Night, no better than Could be expected.\n\nRec:d a Note from m: Hayward, with a Box of Worth Willer.\nThursday 13th: finished from finished 1786. Some in all & grog: Stuffeth one.\nEmployed as yesterday, & Port makers D: & Hondon D: & A.M. hard at Sugar.\nm: Chamber Jurning & C: m: C: Wigroes D:\nA.M. m: So & C: Hayward Come to See me.\nX Hated Wattes Bell last Night, therefore am better to day.\n\nFriday 14th: finished Reading Chestnut Tree Twice, & began to Wind the Hoops.\nHondon Six m: Chamber Jurning & C: m: C: Wig: D: = 759\u00bd says am\nSome hands getting out y: Dirt &c.\nWrote to m: Hayward and boy Jurning, & returned the Waggon on Saturday this by A.M.\nSo So: to Will: at work from the Ground Called m: Sugar Conchs. 198",
+    "transcription_normalized": "Post making six sombers fining and (ap: Leicester).\nHondon D: (Cumberland Square) Posts, and Negroes (Combs) Negroes cleaning Negroes.\nWrote to Mr. Hayward, and sent him some stuff by Tompsel.\nAfter so bad a night, no better than could be expected.\n\nReceived a note from Mr. Hayward, with a box of Worth Willer.\nThursday 13th: finished from finished 1786. Some in all and grog: stuff one.\nEmployed as yesterday, and Port makers D: and Hondon D: and A.M. hard at sugar.\nMr. Chamber turning and C: Mr. C: Negroes D:\nA.M. Mr. So and Mr. Hayward come to see me.\nHated Wattes Bell last night, therefore am better today.\n\nFriday 14th: finished reading Chestnut Tree twice, and began to wind the hoops.\nHondon Six Mr. Chamber turning and C: Mr. C: Negroes D: = 759\u00bd says am.\nSome hands getting out the dirt etc.\nWrote to Mr. Hayward and boy turning, and returned the waggon on Saturday this by A.M.\nSo So: to Will: at work from the ground called Mr. Sugar Conchs. 198",
+    "people": {
+      "enslaved_people": [
+        "Negroes",
+        "hands",
+        "boy",
+        "Will"
+      ],
+      "white_overseers_owners": [
+        "Mr. Hayward",
+        "Tompsel",
+        "Mr. Chamber",
+        "Mr. So",
+        "Wattes Bell"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Leicester",
+      "Hondon D",
+      "Cumberland Square",
+      "Port makers D",
+      "Chestnut Tree",
+      "Mr. Sugar Conchs"
+    ],
+    "economy": [
+      "Post making",
+      "fining",
+      "Combs (product/task)",
+      "Cleaning (task)",
+      "stuff (goods)",
+      "Worth Willer (goods)",
+      "grog (provision)",
+      "sugar (product)",
+      "turning (labor)",
+      "getting out dirt (labor)",
+      "waggon (equipment/transport)",
+      "759\u00bd (quantity)"
+    ],
+    "weather": [
+      "bad a Night"
+    ],
+    "punishment": null,
+    "slavery": [
+      "Mentions of 'Negroes' and 'hands' as laborers",
+      "Tasks assigned to enslaved people: cleaning, turning, working hard at sugar, getting out dirt",
+      "Mention of 'boy turning' indicating child labor"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11864865.pdf_66"
+  }
+]

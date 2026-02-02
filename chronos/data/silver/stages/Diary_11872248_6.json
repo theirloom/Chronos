@@ -1,0 +1,60 @@
+[
+  {
+    "transcription_verbatim": "anks abused Mr. & Mrs. Mould in an\nextraordinary Manner in ye. Savanna, at their own House, afterward\nCozd, Went down off his House & begged their Pardon! &c.\nMyrtilla &c. Coze.\n\nWednesday 25th: Employed as yesterday. Port-Royal leading out Dung.\nGochie & Isches getting Wood for to build a Cart.",
+    "transcription_normalized": "Anks abused Mr. and Mrs. Mould in an extraordinary manner in the Savanna, at their own house. Afterward, Cozd went down off his house and begged their pardon, etc. Myrtilla, etc. Coze.\n\nWednesday 25th: Employed as yesterday. Port-Royal leading out dung. Gochie and Isches getting wood to build a cart.",
+    "people": [
+      {
+        "name": "Anks",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Mr. Mould",
+        "role": "white overseer/owner/neighbor"
+      },
+      {
+        "name": "Mrs. Mould",
+        "role": "white overseer/owner/neighbor"
+      },
+      {
+        "name": "Cozd",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Myrtilla",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Port-Royal",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Gochie",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Isches",
+        "role": "enslaved person"
+      }
+    ],
+    "geography": [
+      "Savanna",
+      "Mr. & Mrs. Mould's House",
+      "Cozd's House"
+    ],
+    "economy": [
+      "leading out Dung (agricultural labor)",
+      "getting Wood for to build a Cart (labor, resource gathering)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Enslaved individuals (Anks, Cozd, Myrtilla, Port-Royal, Gochie, Isches) engaged in various forms of labor.",
+      "The incident involving Anks abusing Mr. & Mrs. Mould, followed by Cozd begging pardon, highlights power dynamics and potential transgressions within the slave society."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 1,
+    "entry_id": "Diary_11872248.pdf_6"
+  }
+]

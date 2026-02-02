@@ -1,0 +1,57 @@
+[
+  {
+    "transcription_verbatim": "Logwood in to Mr: Hagiends &c\n31\nhe ho. Logged Some Biled olives up, & he interogated my View of\nthe Coast hoop.\nMr: Wilson George (his Wife & her\nSisterman) Catched that Night he flogged him\nand had him locked up in Iron (Story of putting in &c. &c. &c. people to look\nto the Logwood.\nth\nSunday 15: X Negroes Hacking up Wine posts.\n3 Shay. Missing, Dead or Stolen 1 & 3 Combs &c.\nA.M. Rode to Savannah to Dinner, returned to Dinner, Jamie\nhoafe to Same, could scarce get home.\nMr: my Globs Bottomed, mended from Mr: Ewin Robertson, he hon\ntook out of 2 Cruises.\nMr: & Chabs. Payne has recd. a Letter from Mr: Mary Cash,\nDirected to me & him, with a Power off attorny &c. to\ntake her again out of Mr: Goods and. Sider\nhave not determined if I shall act.\nMr: Hugh Duncan died this morning au: on Invitation to\nthe Funeral from The: Lloyds &c.\nxx at Night (omd) This:\n\n(32)",
+    "transcription_normalized": "Logwood in to Mr. Hagiends, etc.\n31\nHe housed some boiled olives up, and he interrogated my view of the Coast Hoop.\nMr. Wilson George (his wife and her sisterman) caught that night. He flogged him and had him locked up in iron. (Story of putting in, etc., etc., etc., people to look to the Logwood.)\nSunday 15th: Ten Negroes hacking up wine posts.\nThree shays missing, dead or stolen. One and three combs, etc.\nA.M. Rode to Savannah to dinner, returned to dinner. Jamie housed to same, could scarce get home.\nMy Globes bottomed, mended from Mr. Ewin Robertson. He had taken out of two cruets.\nMr. and Charles Payne has received a letter from Mr. Mary Cash, directed to me and him, with a power of attorney, etc., to take her again out of Mr. Goods and Side.\nI have not determined if I shall act.\nMr. Hugh Duncan died this morning about an invitation to the funeral from Thomas Lloyds, etc.\nAt night (omitted) Thomas:",
+    "people": [
+      "Mr. Hagiends",
+      "Mr. Wilson George",
+      "Mr. Wilson George's Wife",
+      "Mr. Wilson George's Wife's Sisterman",
+      "Jamie",
+      "Mr. Ewin Robertson",
+      "Mr. Charles Payne",
+      "Mr. Mary Cash",
+      "Mr. Goods",
+      "Mr. Hugh Duncan",
+      "Thomas Lloyds",
+      "Thomas Thistlewood",
+      "Unnamed enslaved person (flogged and locked up)",
+      "Negroes (enslaved people)",
+      "People (enslaved, looking to Logwood)"
+    ],
+    "geography": [
+      "Coast Hoop",
+      "Savannah"
+    ],
+    "economy": [
+      "Logwood (commodity)",
+      "Boiled olives (commodity)",
+      "Wine posts (commodity)",
+      "Shays (property, missing/stolen)",
+      "Combs (property, missing/stolen)",
+      "Globes (property, mended)",
+      "Cruets (property)",
+      "Power of attorney (legal/financial instrument)",
+      "Management of Mr. Mary Cash's affairs"
+    ],
+    "weather": null,
+    "punishment": [
+      "Flogging (by Mr. Wilson George)",
+      "Locked up in iron"
+    ],
+    "slavery": [
+      "Negroes Hacking up Wine posts (enslaved labor)",
+      "People to look to the Logwood (enslaved labor)",
+      "Flogging and locking up in iron (implied punishment of an enslaved person)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": [
+      "Mr. Wilson George's Wife and her Sisterman (family of another individual)"
+    ],
+    "religion": [
+      "Sunday 15th (mention of Sunday, a day of religious observance)"
+    ],
+    "chunk_id": 0,
+    "entry_id": "Diary_12045831.pdf_12"
+  }
+]

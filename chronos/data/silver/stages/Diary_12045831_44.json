@@ -1,0 +1,86 @@
+[
+  {
+    "transcription_verbatim": "Wednesday 10: x Negroes D:\nfor Wood, a bit.\nfor Night from Shibin\nfor fast French Peas 6 bits, Turnips 5 d: & Kidney beans 2 d: = 1076.\nThursday 11: x Negroes D:\nfor a Snosh, 6 bits = 10 bits.\nFriday 12: x Negroes D:\nfor Wood, a bit.\na flood fa-day.\nMr. W. Number 5 rows of Guinea Corn, in New York in short\nof the Garden, North of ye gate. planted it in a hill very thick.\nfor fast French Peas, 7 bits. Kidney beans, 1 bit, & Forny, 1 d: = 1096.\nMr. Wrote to Tho: Archer Esq: by Frombe, returned Company\nas Moving, & find him Mockinbchses, travails, & Salt. No. & Wine,\nremains on d: Also Sent him 3 young Sille geese, & Wants & some Barbadoes\nChairs, also Cutting up brythrine & Flammice or red\n&c. a Letter from Archers.\n128",
+    "transcription_normalized": "Wednesday 10: Ten Negroes [worked for the] Day: [Paid] for Wood, one bit. [Paid] for Night [work] from Shibin. [Paid] for fast French Peas 6 bits, Turnips 5 pence, & Kidney beans 2 pence, [with an associated number] 1076. Thursday 11: Ten Negroes [worked for the] Day: [Paid] for a Snosh, 6 bits, [with an associated number] 10 bits. Friday 12: Ten Negroes [worked for the] Day: [Paid] for Wood, one bit. A flood for the day. Mr. W. [Thistlewood] planted 5 rows of Guinea Corn, in New York, a section of the Garden, North of the gate. Planted it in a hill very thick. [Paid] for fast French Peas, 7 bits. Kidney beans, 1 bit, & Forny, 1 pence, [with an associated number] 1096. Mr. [Thistlewood] Wrote to Thomas Archer Esquire by Frombe, who returned with company as moving, and [Thistlewood] sent him Mockinbchses, travails, & Salt. Nutmeg & Wine remains due. Also sent him 3 young Sille geese, & [Archer] wants some Barbadoes Chairs, also cutting up brythrine & Flammice or red, etc. A Letter from Archers.",
+    "people": [
+      {
+        "name": "Negroes",
+        "role": "enslaved people"
+      },
+      {
+        "name": "Shibin",
+        "role": "enslaved person or group associated with a location"
+      },
+      {
+        "name": "Mr. W.",
+        "role": "white owner/overseer (Thomas Thistlewood)"
+      },
+      {
+        "name": "Tho: Archer Esq:",
+        "role": "white gentleman/correspondent"
+      },
+      {
+        "name": "Frombe",
+        "role": "messenger/carrier"
+      },
+      {
+        "name": "Archers",
+        "role": "Thomas Archer or his family/associates"
+      }
+    ],
+    "geography": [
+      "New York (field/section of estate)",
+      "Garden (on estate)",
+      "North of ye gate (location on estate)"
+    ],
+    "economy": {
+      "transactions": [
+        "Payment for Wood: a bit",
+        "Payment for Night work from Shibin",
+        "Payment for fast French Peas: 6 bits",
+        "Payment for Turnips: 5 d:",
+        "Payment for Kidney beans: 2 d:",
+        "Payment for a Snosh: 6 bits",
+        "Payment for fast French Peas: 7 bits",
+        "Payment for Kidney beans: 1 bit",
+        "Payment for Forny: 1 d:"
+      ],
+      "goods_exchanged": [
+        "Mockinbchses (sent to Archer)",
+        "travails (sent to Archer)",
+        "Salt (sent to Archer)",
+        "No. (Nutmeg, sent to Archer)",
+        "Wine (sent to Archer)",
+        "3 young Sille geese (sent to Archer)",
+        "Barbadoes Chairs (wanted by Archer)",
+        "brythrine & Flammice or red (cutting up)"
+      ],
+      "debts": [
+        "No. & Wine, remains on d: (Nutmeg and Wine remain due)"
+      ],
+      "currency": [
+        "bit",
+        "d: (pence)"
+      ],
+      "account_numbers_or_totals": [
+        "1076",
+        "10 bits (as a total)",
+        "1096"
+      ]
+    },
+    "weather": [
+      "a flood fa-day (a flood for the day)"
+    ],
+    "punishment": null,
+    "slavery": [
+      "x Negroes D: (daily labor of ten enslaved people)",
+      "for Night from Shibin (implies night labor by enslaved person/group)",
+      "Planting Guinea Corn (task likely performed by enslaved labor)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_12045831.pdf_44"
+  }
+]

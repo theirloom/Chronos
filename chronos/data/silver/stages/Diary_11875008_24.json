@@ -1,0 +1,95 @@
+[
+  {
+    "transcription_verbatim": "M. Francis Brown, Called, & Breakfasted, With me.\nHad iffer Water Melon, 2 bits. Potatoes 2 bits. Most Melon a bit\nand affperagen, a bit = 146 bits.\n\na The Tomb drept. * Solweble egin today.\nThursday 17th. * Negroes imployed, just as yesterday: Buding\nWith aliche Sue Price, & replanting Negroes & Sue With Unguines.\nJohn Dead, &c. & imployed both d:. * A little Com Whiting.\nM. M. M. Wilson come over, & We Walked to The Wild olive tree,\nHome Siller, deep lock holes, &c.\n\nWe report that The London Fleet is Arrived, & very got it may be true.\nHad iffer Potatoes, 2 bits = 140 bit.\nSent M. Wilson 5 large Potatoes.\nM. M. Cope Sent me 4 heads off Lettuce, by Hatley. Cont her 2 dozen off fallows.\nCondes. * Dutty Balk today.\n\nFriday 18th. * Negroes imployed repairing, or rather replanting the\nNegroes in fence & off the Home Siller.\n\nNode to M. Rayllore, & Breakfasted there, or did also M. Tho: Price.\nWent home to Dinner, and all the Thodes by an Umbrella, the great hot\nafter me much. * had the Town all the afternoons.\nHad iffer Water Melon, 2 bits. affperagen, & Lockridge: = 152 bits\nM. M. M. Tolley, & White: Went to Sue M. Jumper.\n\n70",
+    "transcription_normalized": "Mr. Francis Brown called and breakfasted with me.\nHad some watermelon, 2 bits. Potatoes 2 bits. A piece of melon a bit and asparagus, a bit = 146 bits.\n\nThe Tomb dripped. * Solweble began today.\nThursday 17th. * Negroes employed just as yesterday: Budding with Alice Sue Price, and reassigning Negroes and Sue with Guineas.\nJohn Dead, etc., and employed both ditto. * A little corn weeding.\nMr. Wilson came over, and we walked to The Wild Olive Tree, Home Cellar, deep lock holes, etc.\n\nWe report that the London Fleet has arrived, and very good it may be true.\nHad some potatoes, 2 bits = 140 bits.\nSent Mr. Wilson 5 large potatoes.\nMr. Cope sent me 4 heads of lettuce by Hatley. Sent her 2 dozen of fallows.\nConditions. * Duty balked today.\n\nFriday 18th. * Negroes employed repairing, or rather reassigning the Negroes in the fence and from the Home Cellar.\n\nRode to Mr. Rayllore, and breakfasted there, as did also Mr. Thomas Price.\nWent home to dinner, and all the roads by an umbrella, the great heat affecting me much. * Had the town all the afternoon.\nHad some watermelon, 2 bits. Asparagus, and Lockridge: = 152 bits\nMr. Tolley and White went to sue Mr. Jumper.",
+    "people": [
+      {
+        "name": "M. Francis Brown",
+        "role": "visitor"
+      },
+      {
+        "name": "Sue Price",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Unguines",
+        "role": "enslaved people"
+      },
+      {
+        "name": "John Dead",
+        "role": "enslaved person"
+      },
+      {
+        "name": "M. M. M. Wilson",
+        "role": "visitor"
+      },
+      {
+        "name": "Hatley",
+        "role": "servant/enslaved person"
+      },
+      {
+        "name": "M. M. Cope",
+        "role": "correspondent/acquaintance"
+      },
+      {
+        "name": "M. Rayllore",
+        "role": "acquaintance/host"
+      },
+      {
+        "name": "M. Tho: Price",
+        "role": "acquaintance"
+      },
+      {
+        "name": "M. M. M. Tolley",
+        "role": "acquaintance"
+      },
+      {
+        "name": "White",
+        "role": "acquaintance"
+      },
+      {
+        "name": "M. Jumper",
+        "role": "acquaintance/debtor"
+      }
+    ],
+    "geography": [
+      "The Tomb",
+      "The Wild olive tree",
+      "Home Siller",
+      "deep lock holes",
+      "Town"
+    ],
+    "economy": [
+      "Water Melon, 2 bits",
+      "Potatoes, 2 bits",
+      "Melon, a bit",
+      "affperagen, a bit",
+      "146 bits (running total)",
+      "Potatoes, 2 bits",
+      "140 bit (running total)",
+      "Sent M. Wilson 5 large Potatoes",
+      "M. M. Cope Sent me 4 heads off Lettuce",
+      "Cont her 2 dozen off fallows",
+      "152 bits (running total)",
+      "Went to Sue M. Jumper (legal action/debt collection)"
+    ],
+    "weather": [
+      "The Tomb drept (dripped)",
+      "great hot"
+    ],
+    "punishment": null,
+    "slavery": [
+      "Negroes imployed, just as yesterday",
+      "Buding With aliche Sue Price",
+      "replanting Negroes & Sue With Unguines",
+      "John Dead, &c. & imployed both d:.",
+      "A little Com Whiting",
+      "Negroes imployed repairing, or rather replanting the Negroes in fence & off the Home Siller"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11875008.pdf_24"
+  }
+]

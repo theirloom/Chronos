@@ -1,0 +1,41 @@
+# R artifacts
+.Rhistory
+.RData
+.Ruserdata
+*-figures/
+*-cache/
+
+# LaTeX intermediate files
+*.aux
+*.log
+*.toc
+*.tex
+*.fdb_latexmk
+*.fls
+*.out
+*.gz
+*.synctex.gz
+*.knit.md
+*.utf8.md
+
+# Rendered outputs
+*.pdf
+*.html
+Research_Monograph_files/
+Research_Monograph_Fixed_files/
+
+# Environment and Data
+.env
+*.rds
+*.csv
+!thistlewood_MASTER_DATASET_FINAL.csv
+!transcriptions/
+
+# IDE files
+.vscode/
+.Rproj.user/
+.quarto/
+
+# OS files
+Thumbs.db
+.DS_Store

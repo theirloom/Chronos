@@ -1,0 +1,108 @@
+[
+  {
+    "transcription_verbatim": "Wednesday 31: August 1785 Continued A.M. Rode\nDown to the Bay, & attended the Court house\nit being in: Somervelle & my son, the Court to Day\nbut as Mr: Richwood, & Mr: Brydon, have agreed Nothing\nto do: Neither Did in Somervelles Come!\nThe Clerk of the Peace, wanted a Person to be Sworn\nin, or Constable, to take an Oath on an but the\nPerson was not in the way, So I went home to Dinner\n+ a great show, Still continues.\n\nThursday 1: September 1785. x Negroes weeding the\nyoung Corn, in the House inclosed part of the old garden\nxx\nRe: a Note from Mr: Ritchie. at Night (on Whig:)\nSent Fanny young, & House Frombe, each a bit of Gold\nby Louisa.\nRe: for Servant Ghen, 2 bits, & Indian hole 2 d: = 165 bits\n+ Still good show, & this Morning the Town Post not Come.\n147\nx Osnabr: a New of du: Pestle Nankeen Cotton &c, in store",
+    "transcription_normalized": "Wednesday, August 31, 1785. Continued in the morning. Rode down to the Bay and attended the Courthouse. It being in [session for] Somervelle and my son, the Court today, but as Mr. Richwood and Mr. Brydon have agreed [to do] nothing, neither did Somervelle come! The Clerk of the Peace wanted a person to be sworn in as a Constable, to take an oath, but the person was not available, so I went home to dinner. A great show still continues.\n\nThursday, September 1, 1785. Negroes weeding the young corn in the house-enclosed part of the old garden. Received a note from Mr. Ritchie at night (on Whig). Sent Fanny Young and House Frombe each a bit of gold by Louisa. Received for Servant Ghen, 2 bits, and Indian Hole, 2 pence, totaling 165 bits. Still a good show, and this morning the town post did not come. Osnaburg, a new [supply] of double pestle Nankeen cotton, etc., in store.",
+    "people": [
+      {
+        "name": "Somervelle",
+        "type": "white"
+      },
+      {
+        "name": "my son",
+        "type": "family"
+      },
+      {
+        "name": "Mr: Richwood",
+        "type": "white"
+      },
+      {
+        "name": "Mr: Brydon",
+        "type": "white"
+      },
+      {
+        "name": "Clerk of the Peace",
+        "type": "white_official"
+      },
+      {
+        "name": "Mr: Ritchie",
+        "type": "white"
+      },
+      {
+        "name": "Fanny young",
+        "type": "enslaved"
+      },
+      {
+        "name": "House Frombe",
+        "type": "enslaved"
+      },
+      {
+        "name": "Louisa",
+        "type": "enslaved"
+      },
+      {
+        "name": "Servant Ghen",
+        "type": "enslaved"
+      },
+      {
+        "name": "Negroes",
+        "type": "enslaved"
+      },
+      {
+        "name": "Person",
+        "type": "white"
+      }
+    ],
+    "geography": [
+      "the Bay",
+      "Court house",
+      "House inclosed part of the old garden",
+      "Indian hole",
+      "Town"
+    ],
+    "economy": [
+      {
+        "type": "transaction",
+        "description": "Sent Fanny young, & House Frombe, each a bit of Gold by Louisa",
+        "currency": "Gold",
+        "amount": "a bit each"
+      },
+      {
+        "type": "transaction",
+        "description": "Re: for Servant Ghen, 2 bits",
+        "currency": "bits",
+        "amount": "2"
+      },
+      {
+        "type": "transaction",
+        "description": "Re: for Indian hole, 2 d",
+        "currency": "pence",
+        "amount": "2"
+      },
+      {
+        "type": "value_record",
+        "description": "Total value recorded",
+        "currency": "bits",
+        "amount": "165"
+      },
+      {
+        "type": "inventory",
+        "description": "Osnabr: a New of du: Pestle Nankeen Cotton &c, in store",
+        "goods": "Osnaburg, double pestle Nankeen Cotton"
+      }
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Negroes weeding the young Corn",
+      "Fanny young, & House Frombe, each a bit of Gold by Louisa (indicating a gift or payment to enslaved individuals)",
+      "Servant Ghen (receiving payment or associated with income)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": [
+      "my son (involved in court proceedings)"
+    ],
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_12045831.pdf_50"
+  }
+]

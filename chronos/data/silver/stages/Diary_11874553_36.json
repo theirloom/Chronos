@@ -1,0 +1,51 @@
+[
+  {
+    "transcription_verbatim": "Wrote to Capt. George Richterfor, and Sent on Dr. The. Henry\n3 Times & a Small Cask of Sugar.\n108\n\nE N: E 24 # Love\nIC 45:13:0:0:113\n46:13:2:0:113\n47:13:1:0:113\nAd. 6:2:0:65\n46.1.0.104\n# 1776 #\nAuth. Signed, Charles Doffhill\n\nWrote, Geo, Lincoln, Primrose and Mondon in gls. Cases,\nWrote to Mr. James Roger by Thomp, & sent to dog. Hother.\n\n# 52:2:2:6. for ye rem: of my Chuck, Gost of which\nI gave Philpot & for Son John\n\nWednesday 6th: Wrote a Note from Mr. Cozee,\nSent him a dozen Bottles of Madeira Wine,\n2 dozen Herrings, 3 Caskd. Muffish, a Capon, and\nSome Parsley: Wrote to him.\n\nRecd: a Letter from Mr. William Ballace of gls. sth.\nInstont date.\n\nall day Watting up Suds.\n+ G.M. Com Weib: Sogn: Rat:\n109",
+    "transcription_normalized": "Wrote to Captain George Richterfor, and sent on Doctor The. Henry\nthree times and a small cask of sugar.\n\nEast North-East 24, Love (unclear meaning, possibly a log entry).\nIC 45:13:0:0:113\n46:13:2:0:113\n47:13:1:0:113\nAd. 6:2:0:65\n46.1.0.104\n1776\nAuthorized. Signed, Charles Doffhill.\n\nWrote [to], Geo, Lincoln, Primrose and Mondon in glass cases,\nWrote to Mr. James Roger by Thompson, and sent to Doctor Hother.\n\n52 pounds, 2 shillings, 2 pence, 6 farthings. for the remainder of my chuck, the cost of which\nI gave Philpot and for Son John.\n\nWednesday 6th: Wrote a note from Mr. Cozee,\nSent him a dozen bottles of Madeira wine,\ntwo dozen herrings, three casked Muffish (a type of fish or preserved food), a capon, and\nsome parsley: Wrote to him.\n\nReceived a letter from Mr. William Ballace of glass, sixth\ninstant date.\n\nAll day watering up suds.\n+ G.M. Com Weib: Sogn: Rat: (unclear abbreviations, possibly a log entry).",
+    "people": {
+      "enslaved_people": [
+        "Son John (potential, as Thistlewood often referred to enslaved children as 'son')"
+      ],
+      "white_overseers_owners_associates": [
+        "Captain George Richterfor",
+        "Doctor The. Henry",
+        "Charles Doffhill",
+        "Geo. Lincoln",
+        "Primrose",
+        "Mondon",
+        "Mr. James Roger",
+        "Thompson",
+        "Doctor Hother",
+        "Philpot",
+        "Mr. Cozee",
+        "Mr. William Ballace"
+      ],
+      "family": [
+        "Son John (potential, if Thistlewood's biological son, often with an enslaved mother)"
+      ]
+    },
+    "geography": null,
+    "economy": {
+      "goods": [
+        "Small Cask of Sugar",
+        "Geo, Lincoln, Primrose and Mondon in glass cases",
+        "dozen Bottles of Madeira Wine",
+        "2 dozen Herrings",
+        "3 Casked Muffish",
+        "a Capon",
+        "Some Parsley"
+      ],
+      "transactions": [
+        "52 pounds, 2 shillings, 2 pence, 6 farthings. for the remainder of my chuck, the cost of which I gave Philpot and for Son John"
+      ]
+    },
+    "weather": "E N: E 24 # Love (East North-East 24, Love - likely a wind direction/speed, with 'Love' being an unknown descriptor)",
+    "punishment": null,
+    "slavery": "Son John (potential reference to an enslaved person, possibly Thistlewood's son with an enslaved woman)",
+    "sex_and_sexuality": null,
+    "family_matters": "Son John (potential reference to Thistlewood's son)",
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11874553.pdf_36"
+  }
+]

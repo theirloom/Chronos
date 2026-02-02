@@ -1,0 +1,72 @@
+[
+  {
+    "transcription_verbatim": "Thursday 21: X Dompey to: X Cosbah Do: X For Heshon\nXX In the Morning (om Abbasma) Pop: Pet: Jomo: X gave Do: 2 bills.\n#Last Night John got no rest for the Toothatech: bnd is still way ill\nbith it.\n\nMr. Goy, Dre, has the Fever very bad yet and her Machter, & Sohn hat\nAllte Wattice off her.\nA.M-M. John Dalton (atted to See me, and to take his lesoc\nas he goes to England in Capt: Varsey.\n\nMr. a Note from Mr. Cope by Marys (offed: Write to be answer.\nD.M. God to Egypt and Measured part of Top hill one\n* Egypt out with him in Top hill & Arnd. Dan. Ch. 26. 87.861.84.\nMarked by Mr. Nigram. N65.188. N65.166. N653.114. N852.190. N879.100\nN6 61.978. NL 36.300. Nw 6ir: 777 along Patwal 16 HAD.\nWe: for a Squab duch 3 bills = 445 bills\nWehoren 3.200.\n\nFriday 22: X Dompey Do: X Cosbah Do:\nWe: for 6f sugar 44 bills & Dear 1 bill = 453 bills.\n#About 7 O'Clock in the Morning, Sat out for Donedish State\nand Inne horse, Jane Dommy, Machey. In going, left at my House.\n88",
+    "transcription_normalized": "Thursday 21: [Enslaved person] Dompey [task/present]; [Enslaved person] Cosbah [task/present]; [Enslaved person] For Heshon [task/present]. In the Morning (omitting Abbasma), [Enslaved people] Pop, Pet, Jomo: [an enslaved person] gave [them] 2 bills. Last night John got no rest for the toothache and is still very ill with it. Mr. Goy, [Doctor/Mistress], has the fever very bad yet, and her Master and Son have [taken] Allte Wattice off her. In the Morning, John Dalton called to see me and to take his leave as he goes to England in Captain Varsey's [ship]. Received a note from Mr. Cope by Mary; [I] ought to write an answer. In the Afternoon, went to Egypt and measured part of Top Hill. One [person from] Egypt was out with him in Top Hill and Around. [Reference to Daniel Chapter 26, verses 87, 861, 84]. Marked by Mr. Nigram. [Survey coordinates] N65.188, N65.166, N653.114, N852.190, N879.100, N661.978, NL36.300, NW61R:777 along Patwal 16 HAD. Weighed for a squab duck, 3 bills = 445 bills. Total weighed 3.200. Friday 22: [Enslaved person] Dompey [task/present]; [Enslaved person] Cosbah [task/present]. Weighed for 6 pounds of sugar, 44 bills, and [another item] 1 bill = 453 bills. About 7 o'clock in the morning, set out for Donedish Estate and [took] my horse, Jane, Dommy, Machey. In going, left at my house.",
+    "people": {
+      "enslaved_people": [
+        "Dompey",
+        "Cosbah",
+        "Heshon",
+        "Abbasma",
+        "Pop",
+        "Pet",
+        "Jomo",
+        "Mary",
+        "Jane",
+        "Dommy",
+        "Machey"
+      ],
+      "white_overseers_owners": [
+        "Mr. Goy",
+        "Mr. Cope",
+        "Mr. Nigram",
+        "John Dalton",
+        "Captain Varsey",
+        "Mr. Goy's Master",
+        "Mr. Goy's Son"
+      ],
+      "family": [
+        "John (Thistlewood)"
+      ],
+      "other": [
+        "Allte Wattice"
+      ]
+    },
+    "geography": [
+      "Egypt",
+      "Top Hill",
+      "Patwal",
+      "England",
+      "Donedish Estate",
+      "my House"
+    ],
+    "economy": {
+      "transactions": [
+        "2 bills given",
+        "Squab duck purchased for 3 bills",
+        "6 pounds of sugar purchased for 44 bills",
+        "Another item ('Dear') purchased for 1 bill"
+      ],
+      "prices": [
+        "Squab duck: 3 bills",
+        "6 pounds of sugar: 44 bills",
+        "Another item ('Dear'): 1 bill"
+      ],
+      "debts": null,
+      "wagers": null,
+      "other_economic_notes": [
+        "Running total/balance: 445 bills",
+        "Weight: 3.200 (unit unspecified)",
+        "Running total/balance: 453 bills"
+      ]
+    },
+    "weather": null,
+    "punishment": null,
+    "slavery": "Mentions of enslaved individuals (Dompey, Cosbah, Heshon, Abbasma, Pop, Pet, Jomo, Mary, Jane, Dommy, Machey) and their implied tasks or presence. An enslaved person from 'Egypt' was working with Thistlewood in Top Hill.",
+    "sex_and_sexuality": null,
+    "family_matters": "Thistlewood's own health (toothache) and reference to his residence ('my House').",
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11864881.pdf_30"
+  }
+]

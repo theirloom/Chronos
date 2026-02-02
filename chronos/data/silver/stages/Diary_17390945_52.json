@@ -1,0 +1,43 @@
+[
+  {
+    "transcription_verbatim": "a Hitter by d: I command Which m. is Long that is to me only rode to\nin Mr. Bucker in gt. Savannah then returned home at Night from Philis\n154\nLaid of 2: X: wood & X: Figgons, billing Hofter, &c.\nof: John on and Johne d: & he has got the yaws.",
+    "transcription_normalized": "A Hitter by day, I command, which man is Long, that is to me, only rode to Mr. Bucker in Great Savannah, then returned home at night from Phillis. Laid off two Negroes: Wood and Figgons, billing Hofter, et cetera. Of John, on, and John, day, and he has got the yaws.",
+    "people": {
+      "enslaved_people": [
+        "Hitter",
+        "Long",
+        "Philis",
+        "Wood",
+        "Figgons",
+        "Hofter",
+        "John"
+      ],
+      "white_overseers_owners": [
+        "Mr. Bucker"
+      ],
+      "family": []
+    },
+    "geography": [
+      "Great Savannah",
+      "home"
+    ],
+    "economy": [
+      "billing Hofter"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Thistlewood commanding enslaved people (Hitter, Long)",
+      "Assignment of tasks to enslaved people (Wood, Figgons, Hofter)",
+      "Enslaved person John suffering from yaws",
+      "Mention of enslaved individuals (Hitter, Long, Philis, Wood, Figgons, Hofter, John)"
+    ],
+    "sex_and_sexuality": [
+      "Returned home at night from Philis (implying a sexual encounter with enslaved woman Philis)"
+    ],
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_17390945.pdf_52"
+  }
+]

@@ -1,0 +1,78 @@
+[
+  {
+    "transcription_verbatim": "Thursday 16th December 1799. X Employed as yesterday.\n+ a young Wedder Dead in the Dunes this Morning, Mrs Elly Hall\na good deal. X The rest of the Dig also Dead.\n\nIn ye Evening, rode to Egypt, Staid a While, then returned, Mr.\nWhitchhed argill But better then he won.\n\nMade Candle, today. At Night Com Whib:\n\nFriday 17th X gave Miss Swift a Dose of Jalop.\nEmployed Cleaning Partons.\nMr. Ewel Dropt a he Lamb.\n\nX Cleaned my Library.\nMr. Mitchel Came over in the Evening & Staid a While.\n\nSaturday 18th X Gave my Negroes today.\nLincoln Shot a Whiting Duck, and 2 Teal last Night.\n\nBottled my Spruced Beer, 20 Bottles.\n\n+ My Negroes got great Quantities of good Sommer, &c. today, in Mr.\nJohn Swift's Wine Greenwood Pond, &c.\n\nQui fora Wax Candle 2 bits = 1744th bits.\n\n+ J.M. Mr. Moore Came, Supped & Stayed Here.\n\nSunday 19th X Mr. Moore Breakfasted with me",
+    "transcription_normalized": "Thursday, 16th December 1799. Employed as yesterday.\nA young wether died in the Dunes this morning. Mrs. Elly Hall\na good deal. The rest of the group also died.\n\nIn the evening, rode to Egypt, stayed a while, then returned. Mr.\nWhitchhed argued but was better than he won.\n\nMade candles today. At night, Company Whib:\n\nFriday, 17th. Gave Miss Swift a dose of Jalap.\nEmployed cleaning Partons.\nMr. Ewel dropped a he-lamb.\n\nCleaned my library.\nMr. Mitchel came over in the evening and stayed a while.\n\nSaturday, 18th. Gave my Negroes today.\nLincoln shot a whiting duck and two teal last night.\n\nBottled my spiced beer, 20 bottles.\n\nMy Negroes got great quantities of good Sommer (possibly sorrel or fodder), etc., today, in Mr.\nJohn Swift's Wine Greenwood Pond, etc.\n\nBought for a wax candle, 2 bits, which equals 1744 bits.\n\nJ.M. Mr. Moore came, supped, and stayed here.\n\nSunday, 19th. Mr. Moore breakfasted with me.",
+    "people": [
+      {
+        "name": "Mrs Elly Hall",
+        "category": "white"
+      },
+      {
+        "name": "Mr. Whitchhed",
+        "category": "white"
+      },
+      {
+        "name": "Miss Swift",
+        "category": "white"
+      },
+      {
+        "name": "Mr. Ewel",
+        "category": "white"
+      },
+      {
+        "name": "Mr. Mitchel",
+        "category": "white"
+      },
+      {
+        "name": "my Negroes",
+        "category": "enslaved people"
+      },
+      {
+        "name": "Lincoln",
+        "category": "enslaved person"
+      },
+      {
+        "name": "Mr. John Swift",
+        "category": "white"
+      },
+      {
+        "name": "J.M.",
+        "category": "white"
+      },
+      {
+        "name": "Mr. Moore",
+        "category": "white"
+      }
+    ],
+    "geography": [
+      "Dunes",
+      "Egypt",
+      "Partons",
+      "Library",
+      "Wine Greenwood Pond"
+    ],
+    "economy": [
+      "Loss of a young wether (sheep)",
+      "Loss of 'the rest of the Dig' (likely livestock)",
+      "Made candles",
+      "Gave Miss Swift a dose of Jalap (medical care/transaction)",
+      "Mr. Ewel dropped a he-lamb (livestock event)",
+      "Hunting (Whiting Duck, 2 Teal)",
+      "Bottled 20 bottles of Spruced Beer",
+      "Negroes got quantities of 'Sommer' (foraging/provisioning)",
+      "Purchase of a wax candle for 2 bits"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Gave my Negroes today (provisioning/tasks)",
+      "Lincoln (enslaved person) hunting",
+      "My Negroes got great quantities of good Sommer (foraging/provisioning)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11875001.pdf_69"
+  }
+]

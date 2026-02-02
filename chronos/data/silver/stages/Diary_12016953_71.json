@@ -1,0 +1,61 @@
+[
+  {
+    "transcription_verbatim": "Saturday 23: August 1796. X gave the Hates\nNegroes to day, & sold my own also.\n\nX Wether & Listant thing be about ye leavers, on the\nsaid Discovered red, &c.\nM. (Que Sent by Julia, Some Figgs, Guava, Plums, &\n2 apple tarts.)\nIn ye Evening Mr: Hartrick & me rode to Jacobysfield, to\nSee Mr: Clay, & Had a little, then rode home.\n\nQuomina lookd out at Port Royal, & Hatt to Night.\n\nSunday 24th. For Montener, for my Negroes, 13. Hitts.\nHoop Fronbe over here to day.\n\nX Wether & Co: X Dago lookid out to Night.\n+ Lincoln, that a Shilling Duck. Mr: Cope Sent me a Piece of Mutton.\nMr: David Almoron & Sent 2 Vots: 12100.\n\nRode into the Sovonna, Mr: Hayward & me, dinid at Mr:\nMr: Duncan is a good Jolly, Comely Woman.",
+    "transcription_normalized": "Saturday, August 23, 1796. I gave the Hates' Negroes today, and sold my own also.\n\nWeather and some distant thing were about the leaves, on the said [plant/object] discovered red, etc.\nMessage: Sent by Julia, some figs, guava, plums, and 2 apple tarts.\nIn the evening, Mr. Hartrick and I rode to Jacobysfield to see Mr. Clay, and spent some time, then rode home.\n\nQuomina was out at Port Royal and [Hatt] tonight.\n\nSunday, 24th. For Montener, for my Negroes, 13 Hitts.\nHoop Fronbe was over here today.\n\nWeather and conditions. Dago was out tonight.\nLincoln, that [cost] a shilling for duck [cloth/item]. Mr. Cope sent me a piece of mutton.\nMr. David Almoron sent 2 Vots: 12100.\n\nMr. Hayward and I rode into the Savanna, dined at Mr. [name missing].\nMr. Duncan is a good, jolly, comely woman.",
+    "people": {
+      "enslaved_people": [
+        "Quomina",
+        "Dago",
+        "Lincoln",
+        "Julia",
+        "Hates Negroes",
+        "my Negroes"
+      ],
+      "white_associates_or_owners": [
+        "Mr. Hartrick",
+        "Mr. Clay",
+        "Mr. Cope",
+        "Mr. David Almoron",
+        "Mr. Hayward",
+        "Mr. Duncan"
+      ],
+      "family": [],
+      "unclear_status": [
+        "Hoop Fronbe"
+      ]
+    },
+    "geography": [
+      "Jacobysfield",
+      "Port Royal",
+      "Sovonna (Savanna)",
+      "Montener",
+      "Hatt"
+    ],
+    "economy": [
+      "Sale of 'my own' (enslaved people)",
+      "Transaction involving 'my Negroes, 13. Hitts'",
+      "Price 'a Shilling Duck' (associated with Lincoln)",
+      "Receipt of 'a Piece of Mutton' from Mr. Cope",
+      "Transaction '2 Vots: 12100' from Mr. David Almoron"
+    ],
+    "weather": [
+      "Wether & Listant thing be about ye leavers, on the said Discovered red, &c.",
+      "Wether & Co:"
+    ],
+    "punishment": null,
+    "slavery": [
+      "Transfer of 'Hates Negroes'",
+      "Sale of 'my own' (enslaved people)",
+      "Transaction for 'my Negroes, 13. Hitts'",
+      "Mention of enslaved individuals: Quomina, Dago, Lincoln, Julia",
+      "Possible transaction related to an enslaved person or item for them: 'Lincoln, that a Shilling Duck'"
+    ],
+    "sex_and_sexuality": [
+      "Observation of a woman's appearance: 'Mr: Duncan is a good Jolly, Comely Woman.'"
+    ],
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_12016953.pdf_71"
+  }
+]

@@ -1,0 +1,73 @@
+[
+  {
+    "transcription_verbatim": "November 1758. Silvia, Dell and Clora Willing, Wether\nLewis & Hazel Still meson Juoshe. # a Communch Continues.\nm. Coor ond 5 Negroes at Work. m. Coch also use, dind With us.\nNato and Zuomina Cutting the fence between yl: old Caring hook seiel\nond yl: Vorlese.\n+ R.M. Com Mazerine Says: Seme in yl: lower Coffee gr: Both seice\ngave her 2 Wilts.\nJust home a Runaway Nigroe. Sent to Coft: Forests. J: Lewis\n(wrote by him\nMonday 24th: Lewis and Hazel attending Mason Juoshe. # at Night am Scheibe\nSilvia, Dell and Clora Willing Mangrove Wether yst\nm. Coor ond 5 Negroes at Work. # a Communch & Continues.\nSinfield Clowning ond draping out yl: Trenches in yl: old Caring hook\nDice, a little before Noon began to hole D: Dice (22 Egg. Sent to Trail\n(m. Waford a\nFlogged a Runaway Nigroe Mon: Jon: Working our Cone, and Art him\nhome m. Wiroham, who Catchd him. Wrote to m. Woodward\n+ R.M. Salt & Shrad Still Such in yl: great Bond: ond Soon after\nSalt a fine Large Cloching him in yl: Morass by yl: How Causeway, Sitting\nupon a Mangrove Both. Much like a Cask, very fatt, Sprinkled & Speckled\ngave herry, Choe and Dormida each an old hoe. ond little doll.\nSend Francis a New hoe.\n+ Nato & Zuomina or yesterday\nSaturday 25th: gave yl: Negroes to day.",
+    "transcription_normalized": "November 1758. Silvia, Dell, and Clora willing [to work], whether Lewis and Hazel are still with Mason Juoshe. A 'Communch' continues. Mr. Coor and 5 Negroes at work. Mr. Coor also dined with us. Nato and Zuomina cutting the fence between the old Cane Hook field and the Vorlese. Runaway Man Commander Mazerine says: Some in the lower Coffee ground. Both since gave her 2 wilts. Just home, a runaway Negro. Sent to Captain Forest's. J. Lewis (wrote by him). Monday 24th: Lewis and Hazel attending Mason Juoshe. At night, I am at Scheibe. Silvia, Dell, and Clora willing [to work] Mangrove, whether yesterday. Mr. Coor and 5 Negroes at work. A 'Communch' continues. Sinfield cleaning and draining out the trenches in the old Cane Hook Piece. A little before noon, began to hole the Piece (22 eggs). Sent to Trail (Mr. Waford). Flogged a runaway Negro man, Jon, working our cane, and sent him home to Mr. Wiroham, who caught him. Wrote to Mr. Woodward. Runaway Man Salt and Shrad still such in the great Pond. And soon after, Salt, a fine large [man], was found in the morass by the How Causeway, sitting upon a Mangrove. Both much like a cask, very fat, sprinkled and speckled. Gave Harry, Choe, and Dormida each an old hoe, and little Doll. Sent Francis a new hoe. Nato and Zuomina [were working] yesterday. Saturday 25th: Gave the Negroes today.",
+    "people": {
+      "enslaved_people": [
+        "Silvia",
+        "Dell",
+        "Clora",
+        "Lewis",
+        "Hazel",
+        "Nato",
+        "Zuomina",
+        "Jon",
+        "Sinfield",
+        "Salt",
+        "Shrad",
+        "Harry",
+        "Choe",
+        "Dormida",
+        "Doll",
+        "Francis",
+        "5 Negroes (unnamed)"
+      ],
+      "white_overseers_owners": [
+        "Mr. Coor",
+        "Mason Juoshe",
+        "Commander Mazerine",
+        "Captain Forest",
+        "J. Lewis",
+        "Mr. Waford",
+        "Mr. Wiroham",
+        "Mr. Woodward"
+      ],
+      "family": null
+    },
+    "geography": [
+      "old Cane Hook field",
+      "Vorlese",
+      "lower Coffee ground",
+      "Captain Forest's",
+      "Scheibe",
+      "Mangrove",
+      "great Pond",
+      "Morass by the How Causeway",
+      "Trail"
+    ],
+    "economy": [
+      "gave her 2 Wilts (ambiguous transaction/payment)",
+      "distribution of old hoes to Harry, Choe, Dormida, and little Doll",
+      "distribution of a new hoe to Francis",
+      "Gave the Negroes today (provision/payment)"
+    ],
+    "weather": null,
+    "punishment": [
+      "Flogged a runaway Negro man, Jon"
+    ],
+    "slavery": [
+      "Enslaved people (Silvia, Dell, Clora, Lewis, Hazel, Nato, Zuomina, Sinfield, 5 Negroes) engaged in various work tasks (willing, cutting fence, cleaning/draining trenches, attending Mason Juoshe, working cane).",
+      "Multiple instances of runaway enslaved people (unnamed Negro, Jon, Salt, Shrad).",
+      "Capture and return of runaway Jon by Mr. Wiroham.",
+      "Discovery of runaway Salt and Shrad in the great Pond and Morass.",
+      "Dehumanizing description of runaway Salt: 'Much like a Cask, very fatt, Sprinkled & Speckled'.",
+      "Distribution of tools (hoes) to enslaved people (Harry, Choe, Dormida, Doll, Francis).",
+      "General provision or payment to enslaved people ('gave yl: Negroes to day')."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11874015.pdf_47"
+  }
+]

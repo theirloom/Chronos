@@ -1,0 +1,53 @@
+[
+  {
+    "transcription_verbatim": "Wednesday 27th: Light Winds, for ye Most part Cloudy, EM. Some few drops of Rain.\nSage Sits, Schitteth yet Sits and Warmicher, Sleeping her\nYesterday. I. S. Is att Night- Billd. Bother att. Somed\ngave of New Plaguer and Some other of ye Poor ones. 5. P.m. cooler\nThe Wind Droppd. off. I. S. is gone to see ye Wife of White,\nmy Daughter is to be Burried. I have Letters to Write.\nI sent White to ask for ye 2 yards of Coarse, & Billd.\natt. 7. P.M. Better, Clear, Sunshine, &c.\nThursday 28th: Light Winds, att times Cloudy.\nSage yet Sits, Schitteth much better, In ye afternoon Warmicher, but into ye\natt Night Watched out of ye garden. S. D. Is. Willd. - What I wrote\nwas Memoria on old Check Mart.\n+ In Memoria, that Billd.\nFriday 29th: D. B.\nBilld. Bother att. of ye Plaguer Inofs.",
+    "transcription_normalized": "Wednesday 27th: Light winds, for the most part cloudy, evening. Some few drops of rain.\nSage sits, shits yet sits, and Warmicher, sleeping her yesterday. I. S. is at night. Billed. Bother at. Some gave of new 'Plaguer' and some other of the poor ones. 5 P.M. cooler.\nThe wind dropped off. I. S. is gone to see the wife of White,\nmy daughter is to be buried. I have letters to write.\nI sent White to ask for the 2 yards of coarse [cloth], and billed at. 7 P.M. Better, clear, sunshine, etc.\nThursday 28th: Light winds, at times cloudy.\nSage yet sits, shits much better. In the afternoon Warmicher, but into the\nat night watched out of the garden. S. D. is. Wild. - What I wrote\nwas 'Memoria' on old Check Mart.\n+ In 'Memoria', that billed.\nFriday 29th: D. B.\nBilled. Bother at. of the 'Plaguer' Inofs.",
+    "people": {
+      "enslaved": [
+        "Sage",
+        "Warmicher"
+      ],
+      "white_overseers_owners": [
+        "I. S.",
+        "White"
+      ],
+      "family": [
+        "my Daughter"
+      ],
+      "other_ambiguous": [
+        "Wife of White",
+        "Poor ones",
+        "New Plaguer",
+        "S. D.",
+        "D. B.",
+        "Plaguer Inofs"
+      ]
+    },
+    "geography": null,
+    "economy": [
+      "2 yards of Coarse",
+      "Billd."
+    ],
+    "weather": [
+      "Light Winds",
+      "Cloudy",
+      "Some few drops of Rain",
+      "cooler",
+      "The Wind Droppd. off.",
+      "Better, Clear, Sunshine"
+    ],
+    "punishment": null,
+    "slavery": [
+      "Observation of enslaved people's activities and health (Sage, Warmicher).",
+      "Reference to 'Poor ones' (likely enslaved people).",
+      "Reference to 'New Plaguer' and 'Plaguer Inofs' (possibly referring to enslaved people or issues related to them)."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": [
+      "my Daughter is to be Burried."
+    ],
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11872823.pdf_87"
+  }
+]

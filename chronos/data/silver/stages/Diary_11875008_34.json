@@ -1,0 +1,125 @@
+[
+  {
+    "transcription_verbatim": "p. 100\n\nMr. Pritchete is exceeding ill, Mr. Schinkey at home.\n+ J.M. Went over to Saml. Pritchete, who that came, very\nvery night, foot So much that I was glad to get home as\nSoon as I Could, but it I gently went to get\nhome.\n\nJ.M. Planted Some Sprouted Onions, in Million Bed, Sowed\nWhite & long mr. Meal.\n* Stie we fall.\n\nSunday July 1: 1781. X In the Morning rode to the Halfway\n& Sowed Mr. Hayward, Negroes re fellows. 20 Field Negroes, &\n4 bits each.",
+    "transcription_normalized": "Mr. Pritchete is exceedingly ill, Mr. Schinkey at home.\nJ.M. went over to Samuel Pritchete, who came that very night, [my] foot [hurt] so much that I was glad to get home as soon as I could, but I gently went to get home.\n\nJ.M. planted some sprouted onions in Million Bed, sowed white and long Mr. Meal.\nStill we fall.\n\nSunday, July 1, 1781. In the morning rode to The Halfway and sowed [with] Mr. Hayward's Negroes, who are fellows. Twenty field Negroes, and four bits each.",
+    "people": [
+      {
+        "name": "Mr. Pritchete",
+        "role": "white overseer/owner"
+      },
+      {
+        "name": "Mr. Schinkey",
+        "role": "white overseer/owner"
+      },
+      {
+        "name": "J.M.",
+        "role": "white overseer/owner"
+      },
+      {
+        "name": "Saml. Pritchete",
+        "role": "white overseer/owner"
+      },
+      {
+        "name": "Mr. Hayward",
+        "role": "white overseer/owner"
+      },
+      {
+        "name": "Negroes",
+        "role": "enslaved people"
+      },
+      {
+        "name": "Field Negroes",
+        "role": "enslaved people"
+      }
+    ],
+    "geography": [
+      "Million Bed",
+      "The Halfway"
+    ],
+    "economy": "Payment of '4 bits each' for the labor of enslaved people.",
+    "weather": null,
+    "punishment": null,
+    "slavery": "Mention of 'Negroes' and '20 Field Negroes' as a labor force, indicating their use in agricultural work. Economic transaction involving their labor ('4 bits each').",
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": "Observation of 'Sunday July 1: 1781'.",
+    "chunk_id": 0,
+    "entry_id": "Diary_11875008.pdf_34"
+  },
+  {
+    "transcription_verbatim": "The last harvest Served one 9 Months.\nAlso began to Weave a New Jacket, & Sowed Silt.\nThe Wife for Assenger, a Bill of Potatoes, 3. d: = 313 bits.\n+ J.M. Mr. Pritchete Walked Down, a good Deal Bitter Seemingly.\nWrote to Mr. Alexr. Gibb, on purpose at Murattos. * Had heard back, &c.\n100\n\nMonday July 2d: 1781. Audin & Pompey batthmen & Dick Riffing:\nX Govr Huston's Mary, a Dose off Salts. Med:\nNegroes replanting Gingwa in Hine, against Negroe ground.\n+\nBetter to James Goth. I am informed by Jimmy & Lincoln, &\nand a going Home he turn one. Whiles Whitted & Will Black & her Horses.\nFar A giving in Mayers, to Mr: Fisher, 2 y them on Mr: Hayward, that:\n& bitte.\n\nMed: of Mr: Charles Magnett 3.4.9 for 1010 feet of Timber at\n36/ y Mr: Hunt's.\n\nMed: of Mr: Jo: Monroe & 2.4.2.6 in full for Jo: Hunts order\non Mr: Monroe, this is what off Jimmy Downi debts for Jo: Whitted that:\nto be first Home to him.\n\nMed: for Indian Hole 3 Bill, & Oranges, 1 Di: 317 Bits.\n\nIn ye: Morning rode Down the Hay, returned to Dinner\nBrought home Mr: Hayward, along Walking Stick\n+\nRide July 31:\n* I am in my Thardons, God help, &c.\n\nTuesday 3: X Mary lies up Hill. X Saw Whitted all my Cattle 30.\nNegroes Employed as yesterday. X Much as yesterday.\n\nMed: How Gretetes, 2. bill = 319 Bits.\n101\n\nHez: a Letter from Mr? Cope, beston, entered bu\u017finess\nSent Mr John Pember & Weicht, by Wichte.\nWednesday 4th: X Sally ill, gave him a dose of Salt.\nNegroes getting Sticks, & Sticking the fire beren. &\nThen returned to eyeing Negro ground time.\n\nHud: for Asparagus, a bill, and Indian hole, 3 bits = 321 bits.\n323 D.\na young Ewe Died, She was either Lamed, or else the Cattle\nHad Hurt her, for her Howells Come out at her Jush.\n\nMr. Mumble rode over in the Evening, & Sat a While.\n\nXX at Night, En Phil: * Continue as before.\nThursday 5th: X Sally Still ill. (Subject, Abbot Grays is building)\nYesterday Negroes ground Gingerum time.\n\nHud: a Note from Mr Cope, returned him business.\n\nHud: for Potatoes, 4 bits = 327 bits.\n\n* Still rather Unwell.\n\n102",
+    "transcription_normalized": "The last harvest served for nine months.\nAlso began to weave a new jacket, and sowed silt.\nThe wife received a bill of potatoes for 3 pence, totaling 313 bits.\nJ.M. Mr. Pritchete walked down, a good deal bitter seemingly.\nWrote to Mr. Alexander Gibb, on purpose at Murattos. Had heard back, etc.\n\nMonday July 2nd, 1781. Audin and Pompey, boatmen, and Dick Riffing.\nGovernor Huston's Mary received a dose of salts. Memorandum.\nEnslaved people replanting ginger in Hine, near the enslaved people's ground.\n\nBetter to James Goth. I am informed by Jimmy and Lincoln, and on his way home he turned one. While Whitted and Will Black and her horses.\nFor a giving in Mayers, to Mr. Fisher, two of them on Mr. Hayward, that: and bitter.\n\nMemorandum: Received from Mr. Charles Magnett \u00a33 4s 9d for 1010 feet of timber at 36 shillings per Mr. Hunt's [rate/order].\n\nMemorandum: Received from Mr. Jo. Monroe \u00a32 4s 2d 6p in full for Jo. Hunt's order on Mr. Monroe. This is what is owed from Jimmy Downi's debts for Jo. Whitted, that: to be first home to him.\n\nMemorandum: Received for Indian Hole, 3 bills, and oranges, 1 ditto: 317 bits.\n\nIn the morning rode down The Hay, returned to dinner. Brought home Mr. Hayward, along with a walking stick.\n\nRode July 3rd:\nI am in my thardons, God help, etc.\n\nTuesday 3rd: Mary lies up Hill. Saw Whitted and all my cattle, 30.\nEnslaved people employed as yesterday. Much as yesterday.\n\nMemorandum: How Gretetes, 2 bills = 319 bits.\n\nReceived a letter from Mr. Cope, Boston, entered business.\nSent Mr. John Pember and Weicht, by Wichte.\nWednesday 4th: Sally is ill, gave him a dose of salt.\nEnslaved people getting sticks, and sticking the fire beans. Then returned to eyeing the enslaved people's ground time.\n\nReceived for asparagus, a bill, and Indian Hole, 3 bits = 321 bits.\n323 ditto.\nA young ewe died. She was either lamed, or else the cattle had hurt her, for her bowels came out at her gash.\n\nMr. Mumble rode over in the evening, and sat a while.\n\nAt night, with Phil. Continued as before.\nThursday 5th: Sally is still ill. (Subject: Abbot Grays is building).\nYesterday, enslaved people ground ginger time.\n\nReceived a note from Mr. Cope, returned him business.\n\nReceived for potatoes, 4 bits = 327 bits.\n\nStill rather unwell.",
+    "people": {
+      "enslaved_people": [
+        "Audin",
+        "Pompey",
+        "Dick Riffing",
+        "Mary (Govr Huston's)",
+        "Jimmy",
+        "Lincoln",
+        "Whitted",
+        "Will Black",
+        "Sally",
+        "Phil"
+      ],
+      "white_overseers_owners": [
+        "Mr. Pritchete",
+        "Mr. Alexr. Gibb",
+        "James Goth",
+        "Mr. Fisher",
+        "Mr. Hayward",
+        "Mr. Charles Magnett",
+        "Mr. Hunt",
+        "Mr. Jo: Monroe",
+        "Jo: Hunt",
+        "Jimmy Downi",
+        "Mr. Mumble",
+        "Mr? Cope",
+        "Mr John Pember",
+        "Weicht",
+        "Wichte",
+        "Abbot Grays"
+      ],
+      "family": [
+        "The Wife"
+      ]
+    },
+    "geography": [
+      "Murattos",
+      "Hine",
+      "Negroe ground",
+      "Indian Hole",
+      "The Hay",
+      "Boston"
+    ],
+    "economy": [
+      "Potatoes (3d = 313 bits)",
+      "Timber (1010 feet at 36/ per Mr. Hunt's)",
+      "Oranges (1 Di = 317 Bits)",
+      "Asparagus (a bill, and Indian hole, 3 bits = 321 bits)",
+      "Potatoes (4 bits = 327 bits)",
+      "Debt: Jo: Hunts order on Mr: Monroe (\u00a32 4s 2d 6p)",
+      "Debt: Jimmy Downi debts for Jo: Whitted"
+    ],
+    "weather": [
+      "Much as yesterday"
+    ],
+    "punishment": null,
+    "slavery": [
+      "Enslaved people (Audin, Pompey, Dick Riffing, Mary, Jimmy, Lincoln, Whitted, Will Black, Sally, Phil) engaged in labor.",
+      "Replanting ginger in Hine, against Negroe ground.",
+      "Getting sticks and sticking fire beans.",
+      "Eyeing Negro ground time.",
+      "Grinding gingerum time."
+    ],
+    "sex_and_sexuality": [
+      "Sexual encounter with Phil ('En Phil: * Continue as before.')"
+    ],
+    "family_matters": [
+      "Interaction with 'The Wife' regarding potatoes."
+    ],
+    "religion": null,
+    "chunk_id": 2,
+    "entry_id": "Diary_11875008.pdf_34"
+  }
+]

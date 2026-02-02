@@ -1,0 +1,93 @@
+[
+  {
+    "transcription_verbatim": "Jnerufe off Thup in 1775.\nJon:th had Toms 1. he Combs 2. Biddony. Tom & the Lambe 27= 37\n29: Killed a Widder X . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Jon:th had Toms 1. he Combs 2. Biddony. Tom & the Lambe 27= 37\n29: Killed a Widder X",
+    "transcription_normalized": "January of Thursday in 1775.\nJonathan had Toms 1, he Combs 2, Biddony. Tom and The Lambe 27= 37.\n29: Killed a Widder X",
+    "people": [
+      "Jonathan",
+      "Toms",
+      "Combs",
+      "Biddony",
+      "Tom",
+      "The Lambe"
+    ],
+    "geography": null,
+    "economy": {
+      "transactions": null,
+      "prices": null,
+      "debts": null,
+      "wagers": null,
+      "other_numerical_values": "27= 37"
+    },
+    "weather": null,
+    "punishment": null,
+    "slavery": "Mentions of enslaved people: Toms, Combs, Biddony, Tom, The Lambe. Jonathan 'had' these individuals, indicating ownership or control.",
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11872825.pdf_81"
+  },
+  {
+    "transcription_verbatim": null,
+    "transcription_normalized": null,
+    "people": null,
+    "geography": null,
+    "economy": null,
+    "weather": null,
+    "punishment": null,
+    "slavery": null,
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 1,
+    "entry_id": "Diary_11872825.pdf_81"
+  },
+  {
+    "transcription_verbatim": "Feby 2: a She Lamb Dropt",
+    "transcription_normalized": "February 2: a female lamb dropped.",
+    "people": null,
+    "geography": null,
+    "economy": "Birth of a she-lamb (increase in livestock/asset).",
+    "weather": null,
+    "punishment": null,
+    "slavery": null,
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 2,
+    "entry_id": "Diary_11872825.pdf_81"
+  },
+  {
+    "transcription_verbatim": "Septr. 16: Cut 4 or 5 Lambs \u2013 On Lew \u2013 Died\n17: Killd one of the old he Lambs or young Rams. X\n25: Found a fine Sow Died\n27: a Sheep Wanting, Suspect Holen\nAnd one of the lost Fat Beddon Died\nOctober 1: Had Mans 3. Lew 25 & She Lambs 1. Old Beddon 5. young\n8: a Tomb Dropt\n16: a Tomb Dropt, & immediately eat up by dicks Sow.\nNovr. 8: a Tomb Dropt, but soon eat up by Abber Sow.\n19: a Tomb Dropt\n22: a yor: of Lambs Dropt\n28: The Tomb Dropt the 19: Jester Died\nDecr. 5: Killd a Weddon X\n10: a Lamb Dropt\n13: Exchanged young Cows with Mr. Ifelby, but that\nI had of him Tom run back. X\n24: Killd one of the Lambs Dropt the 22: ultino X.\n30: a Lamb Dropt\n\n40\n39\n30\n39\n30\n37\n30.\n\n242\n\n1775 3rds of Sundries.\nReild Duck, Teal, &c.\n158...158 bith.\nMutton\n160(\n210\nYork\n42\nJoshings\n40\nMonovia Ducks\n26\nber English Duck\n6...145\nJunghill Frowls\n15\nEggs\n50\nFish\n152...152\nhony\n146...146\nOior\n51\nCucumbers\n12\nMost Melons\n1\nWater Melons\n6\nTurnips\n14\nCarrots\n29\nLettuce\n5\nIndian hale\n90\nOchroe\n20\n243",
+    "transcription_normalized": "September 16: Cut 4 or 5 lambs \u2013 On Lew \u2013 Died.\n17: Killed one of the old he-lambs or young rams. X\n25: Found a fine sow died.\n27: A sheep wanting, suspect stolen.\nAnd one of the lost fat wether died.\nOctober 1: Had [number of] Mans 3. Lew 25 & she-lambs 1. Old wethers 5. young [unspecified].\n8: A stillborn lamb dropped.\n16: A stillborn lamb dropped, and immediately eaten up by Dick's sow.\nNovember 8: A stillborn lamb dropped, but soon eaten up by Abber's sow.\n19: A stillborn lamb dropped.\n22: A young ewe of lambs dropped.\n28: The stillborn lamb dropped the 19th: Jester died.\nDecember 5: Killed a wether. X\n10: A lamb dropped.\n13: Exchanged young cows with Mr. Ifelby, but the one I had of him, Tom, ran back. X\n24: Killed one of the lambs dropped the 22nd ultimo. X.\n30: A lamb dropped.\n\n[Numbers/Tallies]: 40, 39, 30, 39, 30, 37, 30. Total: 242.\n\n1775: Thirds of Sundries.\nReared Duck, Teal, etc.: 158...158 [unclear unit/item].\nMutton: 160.\nYork [pigs/animals]: 210.\nJoshings: 42.\nMuscovy Ducks: 40.\n[Number] English Duck: 26.\nJunghill Fowls: 6...145.\nEggs: 15.\nFish: 50.\nHoney: 152...152.\n[Oats/Oil]: 146...146.\nCucumbers: 51.\nMuskmelons: 12.\nWatermelons: 1.\nTurnips: 6.\nCarrots: 14.\nLettuce: 29.\nIndian [corn/meal]: 5.\nOkra: 90.\n[Unclear number]: 20. Total: 243.",
+    "people": [
+      {
+        "name": "Mr. Ifelby",
+        "role": "white neighbor/trader"
+      },
+      {
+        "name": "Dick",
+        "role": "individual, possibly enslaved or worker"
+      },
+      {
+        "name": "Abber",
+        "role": "individual, possibly enslaved or worker"
+      }
+    ],
+    "geography": null,
+    "economy": [
+      "Livestock management (cutting, killing, exchanging, dropping lambs, finding dead animals)",
+      "Exchange of young cows with Mr. Ifelby",
+      "Inventory of farm produce and animals for 1775: Reared Duck, Teal, Mutton, York (likely pigs/animals), Joshings, Muscovy Ducks, English Duck, Junghill Fowls, Eggs, Fish, Honey, Oior (possibly Oats/Oil), Cucumbers, Muskmelons, Watermelons, Turnips, Carrots, Lettuce, Indian hale (likely Indian corn/meal), Ochroe (Okra)",
+      "Mention of '1775 3rds of Sundries' suggesting a share or category of goods"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": "The detailed accounting of livestock and produce reflects the economic activities of a plantation, which in 18th-century Jamaica, was fundamentally reliant on enslaved labor. The mention of 'Dick's Sow' and 'Abber Sow' could refer to animals belonging to enslaved individuals or other workers on the estate, a common practice on plantations.",
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 5,
+    "entry_id": "Diary_11872825.pdf_81"
+  }
+]

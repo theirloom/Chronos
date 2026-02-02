@@ -1,0 +1,39 @@
+[
+  {
+    "transcription_verbatim": "341\n\n341\n\n342\n\nJomaria\nCornwell \ua750\n\nThis Indenture made the Third\nDay of July in the Eighth year of the Reign of\nour Sovereign Lord George the Third by the Grace of\nGod of great Britain France and Ireland King and\nof Jomaria Lord Defender of the Faith and So forth\nand in the year of our Lord One Thousand Seven hundred\nand Sixty five Between Sarah Hammett of the\nParish of Westmoreland in the County of Cornwell\nand Island of Jomaria aforesaid Gentlewoman of the\nOne part and Thomas Thistlewood and Samuel Day\nboth of the Same Parish County and Island Planter\nand Executors of the other part Whereas the\nabove named Sarah Hammett become Legally Seized\nand Possessed of a Certain Penn or Tract of\nLand Known by the Name of Paradise by Eight",
+    "transcription_normalized": "This Indenture, made the Third Day of July in the Eighth year of the Reign of our Sovereign Lord George the Third, by the Grace of God, of Great Britain, France, and Ireland King, and of Jamaica, Lord Defender of the Faith, and so forth, and in the year of our Lord One Thousand Seven Hundred and Sixty-five, Between Sarah Hammett of the Parish of Westmoreland in the County of Cornwall and Island of Jamaica aforesaid, Gentlewoman, of the one part, and Thomas Thistlewood and Samuel Day, both of the same Parish, County, and Island, Planters and Executors, of the other part. Whereas the above-named Sarah Hammett became legally seized and possessed of a certain pen or tract of land known by the name of Paradise by Eight.",
+    "people": [
+      "Sarah Hammett (Gentlewoman)",
+      "Thomas Thistlewood (Planter, Executor)",
+      "Samuel Day (Planter, Executor)",
+      "George the Third (King)"
+    ],
+    "geography": [
+      "Jamaica (Jomaria)",
+      "Cornwall (Cornwell)",
+      "Parish of Westmoreland",
+      "Great Britain",
+      "France",
+      "Ireland",
+      "Paradise (Penn or Tract of Land)"
+    ],
+    "economy": [
+      "Indenture (legal contract)",
+      "Planter (occupation)",
+      "Executors (legal role)",
+      "Penn or Tract of Land (property)",
+      "Legally Seized and Possessed (legal term for ownership)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": null,
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": [
+      "Grace of God",
+      "Defender of the Faith"
+    ],
+    "chunk_id": 0,
+    "entry_id": "Diary_11995937.pdf_114"
+  }
+]

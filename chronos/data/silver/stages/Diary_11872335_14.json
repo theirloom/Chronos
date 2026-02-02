@@ -1,0 +1,59 @@
+[
+  {
+    "transcription_verbatim": "x Killed 2 Chickens.\n\nThursday Jth: x Lincoln, and Cabbah D: x Killed on English Dohe.\nMeasured a Coretto blown Down in my Garden, y: equal to 70:\nof y: Linser, thin 26 \u00bd more to top off the Hum, equal to 33 \u00bd\nhigh. The girth of the Hum at top of the Graver, 15 Inches.\nand near the bottom (of) y: Graver, is Sloping out, about 24 Inches.\nAbout 25 or 26 Inches at Flower appear, on Beautifull\nCarved Hums or Footstools.\n\nIn y: Morning rode to Saw: Sam: M: Threes to M: Bob: hooft\nby the Cause, Where found him very Ill, the Better I believe.\nLonger than yesterday. Went home to Dinner.\n\nPaid on y: Weather home for 6 Bottles of Madeira Wine,\nand Turtle, We had at the Mercht:ment at 1:19:1/2. Paid his\nx & Madia & Miss Paddle Cloth upon M: Dobson.\n\nx a Suspicious Haming again to day, and Somewhat of\na Soreness in y: Urethra.\n\n+ Wrote to M: Jones Condor, by Thorp.\nFelt Night Com: W:\nx About 8 O Clock this Evening took Lincoln & Jimmy, and Went\nto M: Sony house, Where Waited till the M: Brown Come home, then had\nAlexis Sieged, brought him Down to my house, & Hogged him for\nStriking Juba over the head with a Chance off wood & Wounding his body.",
+    "transcription_normalized": "Killed 2 chickens.\n\nThursday [Date]: Lincoln and Cabbah D. were killed on English Dory.\nMeasured a Coretto [tree/plant] blown down in my garden, which is equal to 70 [units] of the Linser [measurement]. Then 26 \u00bd more to top off the hum [mound/base], equal to 33 \u00bd high. The girth of the hum at the top of the graver [groove/base] is 15 inches, and near the bottom of the graver, it is sloping out, about 24 inches. About 25 or 26 inches at the flower appear on beautiful carved hums or footstools.\n\nIn the morning, rode to Sawyer Sam. Mr. Threes [went] to Mr. Bob, [who was] by the causeway, where I found him very ill, better I believe, longer than yesterday. Went home to dinner.\n\nPaid on the way home for 6 bottles of Madeira wine and turtle, which we had at the merchant's establishment, at \u00a31 19s 1\u00bdd. Paid his [account] and Madia and Miss Paddle's cloth upon Mr. Dobson.\n\nA suspicious humming again today, and somewhat of a soreness in the urethra.\n\nWrote to Mr. Jones Condor, by Thorp.\nFelt night coming. [Weather note?]\nAbout 8 o'clock this evening, took Lincoln and Jimmy, and went to Mr. Sony's house, where I waited until Mr. Brown came home. Then I had Alexis seized, brought him down to my house, and flogged him for striking Juba over the head with a chunk of wood and wounding his body.",
+    "people": {
+      "enslaved_people": [
+        "Lincoln",
+        "Cabbah D.",
+        "Juba",
+        "Jimmy",
+        "Alexis"
+      ],
+      "white_overseers_owners": [
+        "Mr. Bob",
+        "Mr. Dobson",
+        "Mr. Jones Condor",
+        "Thorp",
+        "Mr. Brown",
+        "Mr. Sony",
+        "Sawyer Sam",
+        "Mr. Threes"
+      ],
+      "family": null,
+      "other_individuals": [
+        "Madia",
+        "Miss Paddle"
+      ]
+    },
+    "geography": [
+      "English Dohe (English Dory)",
+      "my Garden",
+      "Cause (Causeway)",
+      "Mr. Sony house",
+      "my house"
+    ],
+    "economy": [
+      "Paid for 6 Bottles of Madeira Wine and Turtle",
+      "Price: 1:19:1/2 (\u00a31 19s 1\u00bdd)",
+      "Paid his [account] & Madia & Miss Paddle Cloth upon M: Dobson"
+    ],
+    "weather": null,
+    "punishment": [
+      "Alexis was Hogged (flogged) for Striking Juba over the head with a Chance off wood & Wounding his body."
+    ],
+    "slavery": [
+      "Lincoln, Cabbah D., Juba, Jimmy, Alexis are mentioned as enslaved people.",
+      "Cabbah D. was killed on English Dohe.",
+      "Alexis was seized and flogged for striking Juba.",
+      "Violence between enslaved people (Alexis striking Juba)."
+    ],
+    "sex_and_sexuality": [
+      "A suspicious humming and soreness in the urethra, suggesting a sexual health issue or venereal disease."
+    ],
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11872335.pdf_14"
+  }
+]

@@ -1,0 +1,59 @@
+[
+  {
+    "transcription_verbatim": "J. H: having Lincoln Come home, or by him a Letter from\nMr. Jaill More, Cerfor, ets.\nSaturday 27th: Monday\n1794. Employed Killing the Hogs.\nJoseph Butcher the 1794.\nLast Nighte Mr: Cager Cook, and Stayed here, and Mr. Johnston.\nThis Morning he Went away, & that is a donshoon of him to buy\nAllisons, or his Negroes: (# a.m. that ading in gl: gl: Good.\nhad 2 Come over, the Hiving and brought into the\nhim for our Cattle, Which are now A-forsing: (at Nighte Come in:\nW.M. Rode to gl:\nSpate a little at Mr. Inots\na New Loafing his\nthe Hog (3? Jackie, and Dage, viz: 2 Dage in New York\nhad over Come to the Hog gl: Estate, and\nDillonthorn gl: a ground stone of Mr. Hungerford 28 Inches gl: and\nhot it hangs on Iron. & got home.\nBarned the Negroes upon the Road for Next Monday, to begin at the\nAlgon Bridge & Mr. Capt. McCoy.\nJoseph Swart.\nJno. Gee.\nJoseph Benninguy.\nMary Mendich Mahrate\nDavid Young.\nAaron Rose.\nRich. petroed.\n239",
+    "transcription_normalized": "J. H. having Lincoln come home, or by him a letter from Mr. Jaill More, etc.\nSaturday 27th: Monday 1794. Employed killing the hogs.\nJoseph Butcher, 1794.\nLast night Mr. Cager Cook stayed here, and Mr. Johnston.\nThis morning he went away, and that is a donation from him to buy Allisons, or his Negroes. (# a.m. that adding in general, general good.\nhad two come over, the hiving and brought into him for our cattle, which are now being driven. (At night come in:\nW.M. rode to [unclear location].\nSpent a little at Mr. Inots, a new loafing his the hog (3? Jackie, and Dage, namely: two Dage in New York had come over to the Hog [unclear] Estate, and Dillonthorn [unclear], a ground stone of Mr. Hungerford, 28 inches [unclear measurement], and hot it hangs on iron, and got home.\nWarned the Negroes upon the road for next Monday, to begin at the Algon Bridge and Mr. Captain McCoy.\nJoseph Swart.\nJohn Gee.\nJoseph Benninguy.\nMary Mendich Mahrate.\nDavid Young.\nAaron Rose.\nRichard Petro.",
+    "people": {
+      "enslaved_people": [
+        "Lincoln",
+        "Jackie",
+        "Dage",
+        "Joseph Swart",
+        "John Gee",
+        "Joseph Benninguy",
+        "Mary Mendich Mahrate",
+        "David Young",
+        "Aaron Rose",
+        "Richard Petro"
+      ],
+      "white_overseers_owners": [
+        "J. H.",
+        "Mr. Jaill More",
+        "Joseph Butcher",
+        "Mr. Cager Cook",
+        "Mr. Johnston",
+        "Allisons",
+        "W.M.",
+        "Mr. Inots",
+        "Mr. Hungerford",
+        "Mr. Capt. McCoy"
+      ],
+      "family": []
+    },
+    "geography": [
+      "New York",
+      "Hog [unclear] Estate",
+      "Dillonthorn [unclear]",
+      "Algon Bridge",
+      "the Road"
+    ],
+    "economy": [
+      "Killing the Hogs (labor/production)",
+      "donation to buy Allisons, or his Negroes (transaction/donation for purchase)",
+      "Cattle (livestock management, possibly for sale or work)",
+      "ground stone of Mr. Hungerford 28 Inches [unclear measurement] (item description, possibly for trade or use)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Lincoln Come home (return of an enslaved person)",
+      "buy Allisons, or his Negroes (purchase of enslaved people)",
+      "Warned the Negroes upon the Road for Next Monday, to begin at the Algon Bridge (assigning work to enslaved people)",
+      "Listing of enslaved people's names for work assignment"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11874023.pdf_79"
+  }
+]

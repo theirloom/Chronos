@@ -1,0 +1,98 @@
+[
+  {
+    "transcription_verbatim": "Mittilla & I habe, to be at Cg: Fionte, Macmuse & State, the\nComing, off I have Kiied them there at 3 bitte & 10. Do: each, for\nthe Cg, to tote Full way bhid Night.\n\nSolomon Cook, Gege for Firosh.\nTwo Bottles of md. One of Smith, under or Hounded Smith.\nSixty gallons of Hontone Water, to 5 gall. of Molasses.\nH.H. The Firosh must be beat up, after it is Miend to a consistency\n4 or 5 days, till it is ball Gried.\n\nM.M. Rose into the Savanna & Called upon Mr: West, then toe\nrode together to Paradise Estate, Mother Jochie Cope very ill, Sme\nThink of the Master & Grothen Gee & Graham Keitt, of the Smoll\nVor & Behiten Mr: & Mr: Cope, at Dinner, Was Mr: & Mr: Beech, Ingouth\nMr: Keitt. Charles Cook. Mr: Gorse. Mr: Hough. John Valley Edwards,\nMr: Ogilby. \u2013 Little Mulatto John, hor &i: Fivord & now Sums to\nbe going to have the Smoll Vor.\n\nMr: Richardson Come in to day; about 5 O.M. Cookah got to Paradise,\nShe welded up from the Wardies. The Corte aug Will.\nMr: Cope sent one on that to oblige the Several Meeting Committee, of the Inspector\nS\u00f6chten, & dein Ihlond, for to go over the Parochial Foes into the\nHands of the Church Wardes from 25th Decbr 1767 to D: 8: 1768.",
+    "transcription_normalized": "Mittilla and I had to be at Cane Ground Front, Macmuse and State. The coming off, I have cut them there at 3 bits and 10 pence each, for the Cane Ground, to total full weight by this night.\n\nSolomon Cook, gave for [unclear, possibly 'fresh' or 'ferment'].\nTwo bottles of mead/medicine. One of Smith, under or hounded Smith.\nSixty gallons of Hampden Water, to 5 gallons of Molasses.\nH.H. The [unclear, possibly 'ferment' or 'fresh mixture'] must be beaten up, after it is mixed to a consistency 4 or 5 days, till it is well dried.\n\nM.M. Rode into the Savanna and called upon Mr. West, then we rode together to Paradise Estate. Mother Jochie Cope very ill. Some think of the Master and Brother Gee and Graham Keitt, of the Small Pox. And between Mr. and Mrs. Cope, at dinner, was Mr. and Mrs. Beech, including Mr. Keitt, Charles Cook, Mr. Gorse, Mr. Hough, John Valley Edwards, Mr. Ogilby. \u2013 Little Mulatto John, for his fever and now seems to be going to have the Small Pox.\n\nMr. Richardson came in today, about 5 A.M. Cookah got to Paradise. She walked up from the Wardies. The court ordered Will. Mr. Cope sent one on that to oblige the Several Meeting Committee, of the Inspector of the Poor and the Island, for to go over the Parochial Fees into the hands of the Church Wardens from 25th December 1767 to December 8th, 1768.",
+    "people": {
+      "enslaved_people": [
+        "Mittilla",
+        "Solomon Cook",
+        "Little Mulatto John",
+        "Cookah",
+        "Will"
+      ],
+      "white_overseers_owners": [
+        "Mr. West",
+        "Mother Jochie Cope",
+        "Master",
+        "Grothen Gee",
+        "Graham Keitt",
+        "Mr. Cope",
+        "Mrs. Cope",
+        "Mr. Beech",
+        "Mrs. Beech",
+        "Charles Cook",
+        "Mr. Gorse",
+        "Mr. Hough",
+        "John Valley Edwards",
+        "Mr. Ogilby",
+        "Mr. Richardson"
+      ],
+      "family": null,
+      "other": [
+        "Smith (ambiguous, could be a person or product)",
+        "Inspector",
+        "Church Wardens"
+      ]
+    },
+    "geography": [
+      "Cg: Fionte (Cane Ground Front)",
+      "Macmuse",
+      "State",
+      "Savanna",
+      "Paradise Estate",
+      "Wardies",
+      "the Island"
+    ],
+    "economy": {
+      "transactions": [
+        "3 bits & 10 pence each (for harvested cane/produce)"
+      ],
+      "goods": [
+        "Two Bottles of md (mead/medicine)",
+        "One of Smith (product)",
+        "Sixty gallons of Hontone Water (Hampden Water)",
+        "5 gallons of Molasses"
+      ],
+      "debts": null,
+      "wagers": null,
+      "other_financial_matters": [
+        "Parochial Foes (Fees)"
+      ]
+    },
+    "weather": null,
+    "punishment": null,
+    "slavery": {
+      "enslaved_individuals_mentioned": [
+        "Mittilla",
+        "Solomon Cook",
+        "Little Mulatto John",
+        "Cookah",
+        "Will"
+      ],
+      "labor_or_tasks": [
+        "Harvesting cane ('Kiied them')"
+      ],
+      "health_of_enslaved": [
+        "Little Mulatto John has the Small Pox"
+      ],
+      "movement_of_enslaved": [
+        "Cookah 'welded up from the Wardies' (walked from slave quarters)"
+      ],
+      "legal_or_administrative_matters": [
+        "The Corte aug Will (court ordered Will)"
+      ],
+      "resistance": null,
+      "purchases_or_sales": null
+    },
+    "sex_and_sexuality": null,
+    "family_matters": [
+      "Mother Jochie Cope (very ill, likely an elder figure, not Thistlewood's direct family)"
+    ],
+    "religion": [
+      "Church Wardens (administrative role related to the church and local governance)",
+      "Parochial Fees (collected by church wardens)"
+    ],
+    "chunk_id": 0,
+    "entry_id": "Diary_17390945.pdf_8"
+  }
+]

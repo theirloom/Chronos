@@ -1,0 +1,55 @@
+[
+  {
+    "transcription_verbatim": "Sunday July 18th 1791. To Piggy the spirit, hing 2 bits.\nFor 6ths off Suft Suft, 6 bits. & For flour, a bit.\nMr. Bilson Sent me a fore Jo: off York.\n\nA.M. Mr. Bilson (ame down to See me.\n\n* Took Cyder & Wroughton again this Morning: but\ndid much as before.\n\nTo Mr. Watts Davie for Making Boxes to Carry, Lime, Sand, &c.\n4 bits, & his Victuals.\n\nMr. Mr. Cope and Mr. Joseph Williams, rode over to See,\nme and staid above an hour.\n\nMonday 19th. Cudjoe & Pompey Wateham.\nLincoln Still ille, gave him a dose off Jallap. Tukey also\nille of a Jam in her back. & had Stings off the Tooth-bet.\n\n+ Upon Collecting Honey upon the Hill.\n\nA.M. Mr. Kirkwood Called to See me: & Mr. Hodgston Sent\nto enquire how I did. * had bet, Frowill, &c. all day & Night.\n\nWrote to John Moden off Mr. P: Mr. Good & David Stratage 2 bits.",
+    "transcription_normalized": "Sunday July 18th 1791. To Piggy, paying 2 bits.\nFor sixths of 'Suft Suft' (an unclear item or material), 6 bits. And for flour, a bit.\nMr. Bilson sent me a fore-joint of pork from York.\n\nA.M. Mr. Bilson came down to see me.\n\n* Took Cyder & Wroughton (possibly medicines or drinks) again this morning: but\ndid much as before.\n\nTo Mr. Watts Davie for making boxes to carry lime, sand, etc.\n4 bits, and his victuals.\n\nMr. Cope and Mr. Joseph Williams rode over to see\nme and stayed above an hour.\n\nMonday 19th. Cudjoe & Pompey 'Wateham' (an unclear task or location).\nLincoln is still ill; gave him a dose of Jallap. Tukey is also\nill with a strain or sprain in her back, and had stings from the 'Tooth-bet' (an unclear source, possibly an insect or plant).\n\n+ Upon collecting honey upon the hill.\n\nA.M. Mr. Kirkwood called to see me; and Mr. Hodgston sent\nto inquire how I did. * Had 'bet' (possibly a person or a wager), Frowill, etc. all day and night.\n\nWrote to John Moden from Mr. P: Mr. Good & David Stratage 2 bits.",
+    "people": {
+      "enslaved_people": [
+        "Piggy",
+        "Cudjoe",
+        "Pompey",
+        "Lincoln",
+        "Tukey"
+      ],
+      "white_overseers_owners": [
+        "Mr. Bilson",
+        "Mr. Watts Davie",
+        "Mr. Cope",
+        "Mr. Joseph Williams",
+        "Mr. Kirkwood",
+        "Mr. Hodgston",
+        "John Moden",
+        "Mr. P",
+        "Mr. Good",
+        "David Stratage"
+      ],
+      "family": [],
+      "unspecified": [
+        "Bet",
+        "Frowill"
+      ]
+    },
+    "geography": [
+      "York",
+      "The Hill"
+    ],
+    "economy": [
+      "Payment to Piggy: 2 bits",
+      "Payment for 6ths off Suft Suft: 6 bits",
+      "Payment for flour: 1 bit",
+      "Payment to Mr. Watts Davie for making boxes: 4 bits & his victuals",
+      "Payment to Mr. Good & David Stratage: 2 bits"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Mention of enslaved people (Piggy, Cudjoe, Pompey, Lincoln, Tukey)",
+      "Illness and medical treatment of enslaved people (Lincoln, Tukey)",
+      "Tasks assigned to enslaved people (Cudjoe & Pompey Wateham, collecting honey)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11875008.pdf_8"
+  }
+]

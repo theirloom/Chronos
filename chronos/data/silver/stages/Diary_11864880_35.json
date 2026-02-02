@@ -1,0 +1,106 @@
+[
+  {
+    "transcription_verbatim": "Mr: Hughes Sent me a Vol: Containing the London Magazines\nfor 1760.\nWrote to Mr: Hayward, and Sent a Letter to my Mr: Brother, Ichant:\nDeliv: to good boy, John Harry.\nat Night.\nMr: Mittitor Mouth is Now at Infant. So that he cant, without\ntaking any thing a While.\nSunday 4th. Dompey, J:x: Regney, J: finished the French, also\nlaid Mouths to keep the Water out of the Goat trough, Howl house &c.\nD.M. began to Weed both hole Prodision Ground at the other end.\n*Recd: a Note from Mr: Jonul Hughes, with some Sea Turtle\nSent me, Wrote on business. gave the Boy a bill, & I Sent\nMr: Hughes 2 or 3 heads of Brocoli.\nWrote to Mr: Hayward, by Tommy, we on business.\nIn the Evening rode to Esgot: Mr: Allen & Co: much in Liquor.\nMr: John Cockshott & Mr: Mr: Ashton dined with him.\nWednesday 5th. Dompey, J:x: Ingram, J: Sent Mr: Hayward some lellingers.\nCubbanna Sent me a Coating Night from Esgot for the use of my Year.\nRecd: a Letter for Dinner: & Mr: Washer dined with me.\nMr: Hayward Sent me discourse on a Sober and Temperate Life by ewas Cornaro\na Noble Venitian. Cond: 1768. 12mo. The Italian also. 5/6.\nEat Some Indian Phale, and the discourse of D: Fund: Italian\nTommy Could not Sell it.",
+    "transcription_normalized": "Mr. Hughes sent me a volume containing the London Magazines for 1760.\nWrote to Mr. Hayward, and sent a letter to my brother, Ichant.\nDelivered to good boy, John Harry, at night.\nMr. Mittitor's mouth is now at an infant stage (or, very sore/ulcerated), so that he cannot (eat/speak) without taking anything (for relief) for a while.\nSunday 4th. Dompey, J.X. Regney, J. finished the French (task/work), also laid spouts/channels to keep the water out of the goat trough, fowl house, etc.\nD.M. began to weed both whole provision grounds at the other end.\nReceived a note from Mr. Jonul Hughes, with some sea turtle sent me. Wrote on business. Gave the boy a bill, and I sent Mr. Hughes two or three heads of broccoli.\nWrote to Mr. Hayward, by Tommy, we on business.\nIn the evening rode to Esgot. Mr. Allen and Company were much in liquor (drunk).\nMr. John Cockshott and Mr. Ashton dined with him.\nWednesday 5th. Dompey, J.X. Ingram, J. sent Mr. Hayward some lellingers (possibly a type of produce).\nCubbanna sent me a coating night (possibly a nightshirt or protective covering) from Esgot for the use of my year (possibly for the year's supply).\nReceived a letter for dinner, and Mr. Washer dined with me.\nMr. Hayward sent me \"Discourse on a Sober and Temperate Life\" by Luigi Cornaro, a noble Venetian. Condition: 1768, 12mo. The Italian (version) also. 5 shillings, 6 pence.\nAte some Indian Phale (possibly a type of food or dish), and the discourse of D. Fund (possibly a book or author) Italian.\nTommy could not sell it.",
+    "people": [
+      {
+        "name": "Mr: Hughes",
+        "role": "White acquaintance/business contact"
+      },
+      {
+        "name": "Mr: Hayward",
+        "role": "White acquaintance/business contact"
+      },
+      {
+        "name": "Ichant",
+        "role": "Thistlewood's brother"
+      },
+      {
+        "name": "John Harry",
+        "role": "Enslaved person"
+      },
+      {
+        "name": "Mr: Mittitor",
+        "role": "White acquaintance"
+      },
+      {
+        "name": "Dompey",
+        "role": "Enslaved person"
+      },
+      {
+        "name": "J:x: Regney",
+        "role": "Enslaved person"
+      },
+      {
+        "name": "D.M.",
+        "role": "Enslaved person"
+      },
+      {
+        "name": "Jonul Hughes",
+        "role": "White acquaintance/business contact"
+      },
+      {
+        "name": "Tommy",
+        "role": "Enslaved person"
+      },
+      {
+        "name": "Mr: Allen",
+        "role": "White acquaintance"
+      },
+      {
+        "name": "Mr: John Cockshott",
+        "role": "White acquaintance"
+      },
+      {
+        "name": "Mr: Ashton",
+        "role": "White acquaintance"
+      },
+      {
+        "name": "J:x: Ingram",
+        "role": "Enslaved person"
+      },
+      {
+        "name": "Cubbanna",
+        "role": "Enslaved person"
+      },
+      {
+        "name": "Mr: Washer",
+        "role": "White acquaintance"
+      },
+      {
+        "name": "ewas Cornaro (Luigi Cornaro)",
+        "role": "Author"
+      }
+    ],
+    "geography": [
+      "London",
+      "Esgot",
+      "Goat trough",
+      "Howl house",
+      "Prodision Ground (Provision Ground)"
+    ],
+    "economy": [
+      "Business correspondence",
+      "Exchange of goods (sea turtle, broccoli, lellingers)",
+      "Payment/note (bill given to a boy)",
+      "Book purchase/receipt (5 shillings, 6 pence)",
+      "Failed sale attempt"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Enslaved individuals (John Harry, Dompey, J.X. Regney, D.M., Tommy, J.X. Ingram, Cubbanna) are mentioned performing various tasks.",
+      "Tasks include deliveries, construction/maintenance (laying mouths for water), agricultural labor (weeding provision ground), sending goods, and attempting sales.",
+      "John Harry is referred to as 'good boy,' indicating his status and possibly a positive assessment of his work."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": [
+      "Thistlewood sends a letter to his brother, Ichant."
+    ],
+    "religion": [
+      "Mention of 'Sunday 4th', but no specific religious activities are noted."
+    ],
+    "chunk_id": 0,
+    "entry_id": "Diary_11864880.pdf_35"
+  }
+]

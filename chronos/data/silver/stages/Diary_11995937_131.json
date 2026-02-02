@@ -1,0 +1,82 @@
+[
+  {
+    "transcription_verbatim": "Sie Sows & a Boar, Twenty hen, & a Cock, a dozen\nDucks and a Drake, & Six Turkey hen, & a Cock\n\nto begin with, the Encrease to kill, but be obliged\nto keep the Original Stock always up. he Should always\nbe allowed Old Gum & Clayed Sugar. I know the\nCustomary Stipend a year, is, 4 Barrells of Beef, 2 of\nFlower, 3 shillings of Butter, a Hose of Candles, 1 Hosey\nSoup & 50 tots of Cocoa. &c\n\nThe most Essential time for an Cooper to attend the\nField Should be I think at day break to 7 or 8. then\nCome home to Breakfast. from 9 or \u00bd after to 11 a.M.\n\nfrom from out till 4. and from 5 till Night, Not yet:\nI think he is to be restricted to a Minute or an hour\nany day, for one that requires that is very unjust\nfor the business, but in general to keep those times,\nAs when the Negroes are once out, he may be a Better.\nJudge What They are able to do, &c,\n\n& Sailors! shall allow me (in 1744) besides fresh fish\nCaught & Distributed Without any Deduction for the Same\n\nNaturally good, then in Some Measure; or if they Wise\nthis Common Dorrent; Delight to See them Chearfully\nContented, and give, them all the Encouragement in his\nPower; When they are Served with my allowance\nDoes it with Decency, not in Some I have Seen ph.\nlooks on them as Brutes, and gives them things after\nBoth anger & Disdain, and tho the Negroes Take it\nDoes them Scare my good, through the Odious\nmanner of its being given them. &c.\n\nIn respect to the living of Overseers, I think it is absolutely\nNecessary they Should live Decent & Comfortable, anything\nExtravagant or unreasonable no good Man would desire.\nIf there is no Stock upon the Plantation he\nought to be allowed, a Score of Hogs, & a Cow,\nSix Sows & a Boar, Twenty hens, & a Cock, a Dozen\nDucks, and a Drake, & Six Turkey hens & a Cock,\n\nto keep the Original Stock always up. he Should always\n\nSounding the Home & & N.\nFor Being Gentlemen, forsooth, but their\nBehaviour, Cleanliness and Ceremony in their House\nvery unfortunately disproves they have no right to\nthat Name. \u2013 Why in the Name of Wonder if they\nare Gentlemen, Dont they live upon their Means? or\nOtherwise but in ye: Sphere becoming their Station they\nare in; When a Man is above his Business to time\nto leave it off; the World if they have been Well\nBred will observe it, and tis Sufficient they are Just,\ngood & Honest men, a Character Sufficiently Amiable.\nWhether they are Called Gentlemen or not. &c.\nIt may be asked What I mean by proper encouragement?\nNothing more then this. Old Corn to drink, Hugh Nichols,\nHour times a Week but at least good Toddy, & Clean Linen,\na decent House to live in, and his Wages paid punctually\nonce a year, &c\nThe Negroes I know not how it Comes to pass, except from\nNature & generally love & reverence a Well Bred man\nthat Carries a regular Authority & Conduct, for Such\n&",
+    "transcription_normalized": "Six Sows and a Boar, twenty hens and a cock, a dozen ducks and a drake, and six turkey hens and a cock, to begin with. The increase is to be killed, but one is obliged to keep the original stock always up. He should always be allowed old gum and clayed sugar. I know the customary stipend a year is four barrels of beef, two of flour, three shillings of butter, a hogshead of candles, one hogshead of soup, and fifty tots of cocoa, etc.\n\nThe most essential time for a cooper to attend the field should be, I think, at daybreak until seven or eight, then come home to breakfast. From nine or half past nine until eleven a.m., and from out until four, and from five until night. Not yet: I think he is to be restricted to a minute or an hour any day, for one that requires that is very unjust for the business, but in general to keep those times. As when the Negroes are once out, he may be a better judge of what they are able to do, etc.\n\nAnd sailors! (in 1744) shall allow me, besides fresh fish caught and distributed without any deduction for the same.\n\nNaturally good, then in some measure; or if they are wise, this common current; delight to see them cheerfully contented, and give them all the encouragement in his power. When they are served with my allowance, he does it with decency, not in some I have seen, who looks on them as brutes, and gives them things with both anger and disdain. And though the Negroes take it, it does them scarcely any good, through the odious manner of its being given to them, etc.\n\nIn respect to the living of overseers, I think it is absolutely necessary they should live decently and comfortably. Anything extravagant or unreasonable no good man would desire. If there is no stock upon the plantation, he ought to be allowed a score of hogs and a cow, six sows and a boar, twenty hens and a cock, a dozen ducks and a drake, and six turkey hens and a cock, to keep the original stock always up. He should always...\n\nSounding the home and...\nFor being gentlemen, forsooth, but their behaviour, cleanliness, and ceremony in their house very unfortunately disproves they have no right to that name. Why, in the name of wonder, if they are gentlemen, don't they live upon their means? Or otherwise, but in the sphere becoming their station they are in. When a man is above his business, it's time to leave it off. The world, if they have been well bred, will observe it, and it is sufficient they are just, good, and honest men, a character sufficiently amiable, whether they are called gentlemen or not, etc. It may be asked what I mean by proper encouragement? Nothing more than this: old corn to drink, Hugh Nichols, four times a week, but at least good toddy, and clean linen, a decent house to live in, and his wages paid punctually once a year, etc. The Negroes, I know not how it comes to pass, except from nature, generally love and reverence a well-bred man that carries a regular authority and conduct, for such...",
+    "people": [
+      {
+        "name": "Negroes",
+        "role": "enslaved people"
+      },
+      {
+        "name": "Cooper",
+        "role": "white overseer/skilled worker"
+      },
+      {
+        "name": "Overseers",
+        "role": "white overseers"
+      },
+      {
+        "name": "Gentlemen",
+        "role": "social class (criticized)"
+      },
+      {
+        "name": "Hugh Nichols",
+        "role": "white employee/overseer"
+      },
+      {
+        "name": "Thomas Thistlewood",
+        "role": "author/observer (implied)"
+      }
+    ],
+    "geography": [
+      "Plantation",
+      "Field"
+    ],
+    "economy": {
+      "stock": [
+        "Sie Sows & a Boar",
+        "Twenty hen, & a Cock",
+        "dozen Ducks and a Drake",
+        "Six Turkey hen, & a Cock",
+        "Score of Hogs",
+        "a Cow"
+      ],
+      "stipend_and_wages": [
+        "Customary Stipend a year",
+        "4 Barrells of Beef",
+        "2 of Flower",
+        "3 shillings of Butter",
+        "Hose of Candles",
+        "1 Hosey Soup",
+        "50 tots of Cocoa",
+        "Wages paid punctually once a year"
+      ],
+      "goods_and_provisions": [
+        "Old Gum & Clayed Sugar",
+        "fresh fish",
+        "Old Corn to drink",
+        "good Toddy",
+        "Clean Linen"
+      ],
+      "currency": [
+        "shillings"
+      ],
+      "transactions": null,
+      "debts": null,
+      "wagers": null
+    },
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Discussion of appropriate treatment for enslaved people, emphasizing decency and encouragement over anger and disdain.",
+      "Critique of some individuals who treat enslaved people 'as Brutes'.",
+      "Detailed schedule for a cooper's attendance in the field, implying supervision of enslaved labor.",
+      "Observation that 'Negroes' generally 'love & reverence a Well Bred man that Carries a regular Authority & Conduct'."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11995937.pdf_131"
+  }
+]

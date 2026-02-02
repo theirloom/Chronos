@@ -1,0 +1,64 @@
+[
+  {
+    "transcription_verbatim": "Monday, April 13th 1777. x Pompey Minding the goats.\nCookah in the garden. x Negroes at Mr. Thedford State or before.\nMr. W.H. Rode to Sovanna la Mor, to Mr. Hayward for a Jaise\nof Writing Paper & bills. I also Paid Mr. W. Somells.\nA bill I was debtor to him, w. Since We Qualifyed for Mr. Emotton\nExecutor.\nJack Jenny and Cookah with me, and made them Come up my thing\nand Mr. Thomson, from Mr. Hayward, to Mr. Done, at twice Which\nCome by Capt. Richardson. Going home Called at Mr. Weeds, actord\nMr. Worth, the 3 Mag. She Sent me; also gave to Mr. Weeds 2\nLetter to Mr. E. & Mr. Thomson, Which Come from England\nx Did may to for out of Wooll.\nMr. Wick and Mr. Dunn did not ague for Valordory, he expects to\nUse them to Ostersfield Iftate at 12, G. Cent, according to the\nValuation for 5 years, at the reservation of Which They ose to\nhave them at the present Valuation.\nMr. Wheath besied for Negroes to Mr. Vohal at J. Smith \u00a3.10\nI. Reed, Which Was equadalat to above 13 p. Cent.\nHad a Letter from my Brother of Going p. the fate: Come in I. Ifford\nMr. Hugher, and Mr. Dalton quarlld very Much. with my things.\n\nTuesday 14th x Pompey Do. & Cookah Do.\nSent Mr. Maylor by Jemmy, a few Kidney beans, English Peas, &\n63",
+    "transcription_normalized": "Monday, April 13th, 1777. Pompey was minding the goats. Cookah was in the garden. The enslaved people were at Mr. Thedford's Estate or before. Mr. W.H. rode to Savanna-la-Mar, to Mr. Hayward for a ream of writing paper and bills. I also paid Mr. W. Somells a bill I was debtor to him, which was since we qualified for Mr. Emotton, Executor. Jack, Jenny, and Cookah were with me, and I made them bring up my things and Mr. Thomson's, from Mr. Hayward, to Mr. Done, at twice, which came by Captain Richardson. Going home, I called at Mr. Weed's, where I received from Mr. Worth the three magazines she sent me; I also gave to Mr. Weed two letters to Mr. E. and Mr. Thomson, which came from England. I did something for out of wool. Mr. Wick and Mr. Dunn did not agree for Valordory; he expects to use them at Ostersfield Estate at 12 Guineas per cent, according to the valuation for 5 years, at the reservation of which they ought to have them at the present valuation. Mr. Wheath bid for enslaved people to Mr. Vohal at J. Smith for \u00a310 1s. 0d., which was equivalent to above 13 percent. I had a letter from my brother about going by the estate. Mr. Hugher and Mr. Dalton quarreled very much with my things.\n\nTuesday, 14th. Pompey was doing the same, and Cookah was doing the same. I sent Mr. Maylor by Jemmy a few kidney beans, English peas, etc.",
+    "people": {
+      "enslaved_people": [
+        "Pompey",
+        "Cookah",
+        "Jack",
+        "Jenny",
+        "Jemmy"
+      ],
+      "white_overseers_owners": [
+        "Mr. W.H.",
+        "Mr. Hayward",
+        "Mr. W. Somells",
+        "Mr. Emotton",
+        "Mr. Thomson",
+        "Capt. Richardson",
+        "Mr. Weed",
+        "Mr. Worth",
+        "Mr. E.",
+        "Mr. Wick",
+        "Mr. Dunn",
+        "Mr. Vohal",
+        "J. Smith",
+        "Mr. Hugher",
+        "Mr. Dalton",
+        "Mr. Maylor"
+      ],
+      "family": [
+        "my Brother"
+      ]
+    },
+    "geography": [
+      "Sovanna la Mor",
+      "Mr. Thedford State",
+      "Ostersfield Iftate",
+      "England"
+    ],
+    "economy": [
+      "Purchase of writing paper and bills from Mr. Hayward.",
+      "Payment of a debt to Mr. W. Somells.",
+      "Leasing of enslaved people (Valordory) to Ostersfield Estate at 12 Guineas per cent for 5 years, with an option to purchase at current valuation.",
+      "Bid for enslaved people by Mr. Wheath to Mr. Vohal at J. Smith for \u00a310 1s. 0d., equivalent to over 13 percent."
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Enslaved people (Pompey, Cookah) performing daily tasks (minding goats, gardening).",
+      "Enslaved people (Jack, Jenny, Cookah) assisting Thistlewood with moving 'things'.",
+      "Discussion of leasing/hiring out enslaved people (Valordory) for a period of 5 years.",
+      "A bid made for enslaved people by Mr. Wheath.",
+      "Enslaved person (Jemmy) used as a messenger."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": [
+      "Received a letter from my Brother."
+    ],
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11864881.pdf_21"
+  }
+]

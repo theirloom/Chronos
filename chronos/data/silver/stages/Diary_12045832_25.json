@@ -1,0 +1,70 @@
+[
+  {
+    "transcription_verbatim": "Thursday 27th April 1786. Continued + had at Dinner\nMutton Broth, Boiled Mutton, Cabbage, a leg of boiled Mutton &\nCaper Sauce. a loin of Mutton roasted. Huvet, Jellies &c & Wine\nCel. a Sandelina baked Pudding. Soup &\nMadira Wine, Gin, Brandy, Punch & Cider.\n\nFriday 28th X Negrom. Miss. J: ground. X at night on Thibs.\nMiss. Sophie not ony well: + Miss. Sally Come over & Dine with us.\n\nSaturday 29th X Negrom finished J: ground. X a light on Thibs.\nX a great fire in the Marsh, this Day the River taken\nthe 2 Negroms off the Estate, & Soup.\nMiss. Sophie Hayward Went home this Evening.\n\nSunday 30th X For faith, Juss, 8 bits. & for Comes, a bit.\nFor Door. for Wiggy, 3 bits.\n\nD.S. All Dined with me, & Hand till the Evening.\nP.M. We Walked to the Jays rock holes, Little J: went in\nthe Marsh &c. The Marsh Very Dry Now.\n\n73\nM. We Called to Cabbin Bridge &c. & Hingdome Hill\nwe / Viewed the Timber, &c. & thence Went to Little Hill.",
+    "transcription_normalized": "Thursday 27th April 1786. Continued and had at dinner Mutton Broth, Boiled Mutton, Cabbage, a leg of boiled Mutton and Caper Sauce, a loin of Mutton roasted. Huvet, Jellies etc. and Wine Cellar. A Sandelina baked Pudding, Soup and Madeira Wine, Gin, Brandy, Punch and Cider.\n\nFriday 28th. Cross (or 'examined') Negrom. Missed J: ground. Cross (or 'examined') at night on Thibs. Miss Sophie not only well: and Miss Sally came over and dined with us.\n\nSaturday 29th. Cross (or 'examined') Negrom finished J: ground. Cross (or 'examined') a light on Thibs. Cross (or 'examined') a great fire in the Marsh. This day the River took the two Negroms off the Estate, and Soup. Miss Sophie Hayward went home this evening.\n\nSunday 30th. Cross (or 'examined'). For Faith, Juss, eight bits. And for Comes, one bit. For Door. For Wiggy, three bits.\n\nD.S. (Dominus Solus or 'Dinner Served'). All dined with me, and Hand till the evening. P.M. (Post Meridiem). We walked to the Jays rock holes. Little J: went in the Marsh etc. The Marsh is very dry now.\n\nM. (Morning). We called to Cabin Bridge etc. and Hingdome Hill. We viewed the timber etc. and thence went to Little Hill.",
+    "people": {
+      "enslaved_people": [
+        "Negrom",
+        "Thibs",
+        "2 Negroms",
+        "Faith",
+        "Juss",
+        "Comes",
+        "Door",
+        "Wiggy",
+        "Hand",
+        "Little J:"
+      ],
+      "white_overseers_owners": [
+        "Thistlewood"
+      ],
+      "family": [
+        "Miss Sophie",
+        "Miss Sally",
+        "Miss Sophie Hayward"
+      ]
+    },
+    "geography": [
+      "J: ground",
+      "the Marsh",
+      "the River",
+      "the Estate",
+      "Jays rock holes",
+      "Cabbin Bridge",
+      "Hingdome Hill",
+      "Little Hill"
+    ],
+    "economy": {
+      "transactions": [
+        "8 bits (payment to Juss)",
+        "a bit (payment to Comes)",
+        "3 bits (payment to Wiggy)",
+        "payment to Faith",
+        "payment to Door"
+      ],
+      "goods": null,
+      "debts": null,
+      "wagers": null,
+      "other": [
+        "Viewed the Timber"
+      ]
+    },
+    "weather": [
+      "The Marsh Very Dry Now"
+    ],
+    "punishment": null,
+    "slavery": [
+      "Negrom (mentioned working/being examined)",
+      "Thibs (mentioned working/being examined)",
+      "2 Negroms (taken off the Estate by the River)",
+      "Payments to enslaved individuals (Faith, Juss, Comes, Door, Wiggy)",
+      "Hand (implied enslaved/servant status, dined with Thistlewood)",
+      "Little J: (implied enslaved child, went in the Marsh)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_12045832.pdf_25"
+  }
+]

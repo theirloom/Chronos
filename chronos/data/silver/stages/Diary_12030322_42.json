@@ -1,0 +1,76 @@
+[
+  {
+    "transcription_verbatim": "Tuesday July 9th 1782. X Negroes Turning away rabbits &c.\nx gave out the last Cake off Sugar I have got.\nHave Moms 2. Lwn. 55. She Combs. & Three of them tolerable.\nWeidow. 10. Whom of them fat. / young Weidow. 6. = Old 2\n\nWednesday 10th: X Negroes Weeding the Garden, A hand Digging\nholes for the Piazza Posts.\n\nMoney ill off a Man in her Coat.\n\u221a Mr. Saunders & 7 Kinde.\n\nRode to Savanna la Mor, & my Chest T.T. No. 10. Being loaded\nhad Negroes Both me, took the things out, & then Sent them\nx to it, home. * Mr. Jones Crawford gave me a Note to Mr.\nEdwin Lewis, Lucca to Deliver Mary if in the Good.\n* Paid Robert Huth Junior Stg. \u00a3. 100.0.0. for 20000\nEdwd. Knights, he is to Deliver me.\n\n* Went to Southfield & Dined there with Mr. Alabie, Miss Jones Bitter,\n& Miss Jane Blake. * Mr. Richd. Allen Blake, & Mr. Huth attending the 2d. Session.\n125\n\n& Mrs. Jane Flake. & Mr. M. Muck: Allen Flake, & Mr. & Mrs. Allen\nAbout a Trial off Mr. Flakes &c. & Mr. Mc. Rafie (une just or\nToo had Some Dinner. In the Evening rode home.\nThursday 11th. Negroes Cleaning Garden & Digging Piazza Post holes.\nFronny ill.\nV Mr. Saunders, &c. &c.\nGave Shiber, Chick, 2 fowls, (Coloured Henna, 6 Combrick hens, & 1000 White\nChappel Needles.\n+ In the Evening Wrote to Mr. Jones Robertson by Giffhot, and 2. Gs. per favour.\nX In ye. Evening, having Sent for Mr. Hayward, Coffee, gave him Mr.\nJones, rawford, Cotton to Mr. Wm. Lewis at Quaca, also a Ficket\n& Mr. Ferguson off Gaston, Mary, gave him A bill to bear his\nexpences & ordered him to Set out early To-morrow Morning.\nFriday 12th. X Negroes as yesterday. X Fanny ill get.\nV Mr. Saunders &c. &c. X At Night (im Shiber.)\n\n126",
+    "transcription_normalized": "Tuesday, July 9th, 1782. Enslaved people turning away rabbits, etc.\nI gave out the last cake of sugar I have got.\nI have Moms, 2. Lawn, 55. She combs. And three of them are tolerable.\nWidow, 10. Some of them are fat. / Young Widow, 6. = Old, 2.\n\nWednesday, 10th: Enslaved people weeding the garden. A hand digging holes for the piazza posts.\n\nMoney was ill off a man in her coat. (Meaning unclear, possibly money was stolen or in bad condition from a person in a woman's coat.)\nMr. Saunders and 7 of his people/kind.\n\nRode to Savanna-la-Mar, and my Chest T.T. No. 10. Being loaded,\nI had enslaved people with me, took the things out, and then sent them\nhome. Mr. Jones Crawford gave me a note to Mr. Edwin Lewis, Lucca, to deliver Mary if in good condition.\nPaid Robert Huth Junior Sterling \u00a3100.0.0 for 20,000 Edward Knights (likely a quantity of goods or a debt owed by Knights). He is to deliver them to me.\n\nWent to Southfield and dined there with Mr. Alabie, Miss Jones Bitter,\nand Miss Jane Blake. Mr. Richard Allen Blake and Mr. Huth attending the second session.\n\nAnd Mrs. Jane Flake. And Mr. M. Muck: Allen Flake, and Mr. & Mrs. Allen.\nAbout a trial of Mr. Flake's, etc. And Mr. Mc. Rafie (unjust or\ntoo much) had some dinner. In the evening, I rode home.\nThursday, 11th. Enslaved people cleaning the garden and digging piazza post holes.\nFronny is ill.\nMr. Saunders, etc. etc.\nGave Shiber, Chick, 2 fowls (coloured henna), 6 Combrick hens, and 1000 Whitechapel needles.\nIn the evening, I wrote to Mr. Jones Robertson by Gifford, and 2 guineas per favour.\nIn the evening, having sent for Mr. Hayward, Coffee, I gave him Mr.\nJones Crawford's cotton to Mr. William Lewis at Quaca, also a ticket\nand Mr. Ferguson of Gaston, Mary. I gave him a bill to bear his\nexpenses and ordered him to set out early tomorrow morning.\nFriday, 12th. Enslaved people as yesterday. Fanny is still ill.\nMr. Saunders, etc. etc. At night (I'm with Shiber.)",
+    "people": {
+      "enslaved_people": [
+        "Moms",
+        "Weidow",
+        "young Weidow",
+        "Old",
+        "Fronny",
+        "Shiber",
+        "Chick",
+        "Mary",
+        "Fanny"
+      ],
+      "white_overseers_owners": [
+        "Mr. Saunders",
+        "Mr. Jones Crawford",
+        "Mr. Edwin Lewis",
+        "Robert Huth Junior",
+        "Edwd. Knights",
+        "Mr. Alabie",
+        "Miss Jones Bitter",
+        "Miss Jane Blake",
+        "Mr. Richd. Allen Blake",
+        "Mr. Huth",
+        "Mrs. Jane Flake",
+        "Mr. M. Muck: Allen Flake",
+        "Mr. Allen",
+        "Mrs. Allen",
+        "Mr. Mc. Rafie",
+        "Mr. Jones Robertson",
+        "Giffhot",
+        "Mr. Hayward",
+        "Mr. Wm. Lewis",
+        "Mr. Ferguson"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Savanna la Mor",
+      "Southfield",
+      "Lucca",
+      "Quaca",
+      "Gaston"
+    ],
+    "economy": [
+      "Consumption of sugar",
+      "Payment of Stg. \u00a3100.0.0 for 20000 Edwd. Knights",
+      "Gift/payment in kind: 2 fowls, 6 Combrick hens, 1000 White Chappel Needles",
+      "Payment of 2 Guineas per favour",
+      "Bill to bear expenses"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Enslaved people turning away rabbits",
+      "Descriptions of enslaved individuals: Moms (2), Lwn (55), Weidow (10, some fat), young Weidow (6), Old (2)",
+      "Enslaved people weeding the garden",
+      "An enslaved 'hand' digging holes for piazza posts",
+      "Enslaved people used for transport and loading/unloading chest",
+      "Note to deliver enslaved person Mary",
+      "Enslaved people cleaning garden and digging piazza post holes",
+      "Enslaved person Fronny ill",
+      "Gift/payment to enslaved people Shiber and Chick",
+      "Enslaved person Fanny ill",
+      "Thistlewood's presence with Shiber at night"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_12030322.pdf_42"
+  }
+]

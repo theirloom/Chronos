@@ -1,0 +1,63 @@
+[
+  {
+    "transcription_verbatim": "Tuesday 19th: Jancary 1768. Cumberland D: he housing Juttay\nthe Posts & Stotes Wrong, had them to take down and Juttay\nafterth. Cumberland is very Affraid.\n\nNegroes as yesterday. Club D: & Rec: a Note from Mr: Hostude.\n*Mr. Mr. Rode to Egypt Weight of Liquor 583/ in fr: Loming and\nhome, in Company with Mr: Bush, Jell the road Jotted.\n\nWednesday 20th: Cumberland D: & Club D: & Negroes D:\nxx A.M. Cum Mickittef means Sugar: Jime Near the Jockey Cover, in my\nNegroes &c.\ngood D: a bitt.\n\nFinished Cask of Mosovada Sugar which Weighted 196 Hogshead.\nD: (I bet 3: tot. almost 12th (Y: Joy expended. 133 days.\nBegun to use bottoms.\n\nSu for Kidney Stones, Sold by Danshel, 2 bitts, = 30 bitts in all.\n+Mr. Lincoln, Philbeck & me, Went thro' the Marsh, to the\nWestward & fr: Lime kiln, and looked at Some Small Islands\nin fr: Marsh, having Some Thoughts of making a Negroes &c. there.",
+    "transcription_normalized": "Tuesday 19th: January 1768. Cumberland ditto: he housing, jutting\nthe posts and studs wrong, had them to take down and jutting\nafterwards. Cumberland is very afraid.\n\nNegroes as yesterday. Club ditto: and received a note from Mr. Hostud.\nMr. Rode to Egypt. Weight of liquor 583 [units] from Loming and\nhome, in company with Mr. Bush, all the road jotted.\n\nWednesday 20th: Cumberland ditto: and Club ditto: and Negroes ditto:\n[time] A.M. Come, Mickittef, means sugar. Time near the Jockey Cover, among my\nNegroes, etc.\ngood ditto: a bit.\n\nFinished cask of Muscovado sugar which weighed 196 pounds.\nDitto: (I bet 3 [currency], total almost 12 [currency]. Year's joy expended. 133 days.\nBegun to use bottoms.\n\nSugar for Kidney Stones, sold by Danshel, 2 bits, totaling 30 bits in all.\nMr. Lincoln, Philbeck and me, went through the Marsh, to the\nWestward and from the lime kiln, and looked at some small islands\nin from the Marsh, having some thoughts of making a Negroes, etc., there.",
+    "people": {
+      "enslaved_people": [
+        "Cumberland",
+        "Club",
+        "Mickittef"
+      ],
+      "white_overseers_owners": [
+        "Mr. Hostud",
+        "Mr. Rode",
+        "Mr. Bush",
+        "Danshel",
+        "Mr. Lincoln",
+        "Philbeck"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Egypt",
+      "Loming",
+      "Jockey Cover",
+      "Marsh",
+      "Lime kiln",
+      "Small Islands in the Marsh"
+    ],
+    "economy": {
+      "transactions": [
+        "Weight of Liquor 583/ in fr: Loming",
+        "Su for Kidney Stones, Sold by Danshel, 2 bitts, = 30 bitts in all."
+      ],
+      "prices_of_goods": [
+        "2 bitts",
+        "30 bitts"
+      ],
+      "debts": null,
+      "wagers": [
+        "I bet 3: tot. almost 12th (Y: Joy expended. 133 days."
+      ],
+      "production": [
+        "Finished Cask of Mosovada Sugar which Weighted 196 Hogshead."
+      ]
+    },
+    "weather": null,
+    "punishment": [
+      "Cumberland D: he housing Juttay the Posts & Stotes Wrong, had them to take down and Juttay afterth. Cumberland is very Affraid."
+    ],
+    "slavery": [
+      "Cumberland D: he housing Juttay the Posts & Stotes Wrong, had them to take down and Juttay afterth.",
+      "Cumberland is very Affraid.",
+      "Negroes as yesterday. Club D:",
+      "Cum Mickittef means Sugar: Jime Near the Jockey Cover, in my Negroes &c.",
+      "having Some Thoughts of making a Negroes &c. there."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_17390945.pdf_5"
+  }
+]

@@ -1,0 +1,51 @@
+[
+  {
+    "transcription_verbatim": "Monday May 10th: 1769: Continued. X Had a Note from Mr. Saml. Haywood\nwith Chrystal & Note: Bade on business on Sent Mr. Quillonia for 3. Note:\nAlso recd: a Letter from Mr. & Joseph Ellis Dated Feby: 2d: 1769: Y: Y: Godt:\nContaining Invoices, &c.\n\nRecd: by Cooper, Money a New Cooper Draft for the Estate, he had of Mr. T. Epps 3/9\nCharged to Mr. Epps.\n\nTuesday 19th: None of a fitum. (Viz:): Continued: X found Negroes digging\nOne of the Cast Tich Trees in body made the Cooper fill up another, &c.\n\nWedges dropping out from round the Gudgeon of Mr. North Side Cellar,\ntook it down, Wedged it a New, & on put it up, again.\n\nAbout 16 Cuttin in gl: Field. Johnnie's Still to Night.\n\nX had 3 Gills of Wine, has gulled 3 Coppin of Liquor, & made 7 Gills of Sugar.\n\nX have nited very badly, Thofe 2 Nights past: a pain in my Limbs.\nToward that Stitching, & about 8: bones. a Considerable Running & Sweat\na fresh Infection.\n\n* my Negroes & Cumberbord &c:\n\n127",
+    "transcription_normalized": "Monday, May 10th, 1769: Continued. I had a note from Mr. Samuel Haywood with Chrystal and a note. I bade on business and sent Mr. Quillonia for three notes. Also received a letter from Mr. Joseph Ellis, dated February 2nd, 1769, containing invoices, etc.\n\nReceived by Cooper, money, a new Cooper draft for the Estate, he had of Mr. T. Epps, three shillings nine pence. Charged to Mr. Epps.\n\nTuesday, 19th: None of a fitum. Continued. I found Negroes digging one of the cast tich trees in body, made the Cooper fill up another, etc.\n\nWedges dropping out from around the gudgeon of the North Side Cellar. Took it down, wedged it anew, and put it up again.\n\nAbout 16 people cutting in the glass field. Johnnie's still is operating tonight.\n\nI had three gills of wine, has consumed three coppins of liquor, and made seven gills of sugar.\n\nI have sweated very badly these two nights past: a pain in my limbs. Toward that stitching, and about eight bones. A considerable running and sweat, a fresh infection.\n\nMy Negroes and Cumberbord, etc.",
+    "people": {
+      "enslaved_people": [
+        "Negroes",
+        "Cooper",
+        "Johnnie",
+        "Cumberbord"
+      ],
+      "white_overseers_owners": [
+        "Mr. Saml. Haywood",
+        "Mr. Quillonia",
+        "Mr. Joseph Ellis",
+        "Mr. T. Epps",
+        "Thomas Thistlewood"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Estate",
+      "North Side Cellar",
+      "gl: Field"
+    ],
+    "economy": [
+      "Note from Mr. Saml. Haywood (business correspondence)",
+      "Sent Mr. Quillonia for 3. Note (business correspondence)",
+      "Letter from Mr. & Joseph Ellis (containing Invoices)",
+      "Recd: by Cooper, Money a New Cooper Draft for the Estate",
+      "3/9 (three shillings nine pence) charged to Mr. Epps",
+      "Johnnie's Still (operation of a still, implying production of liquor)",
+      "3 Gills of Wine (consumption)",
+      "3 Coppin of Liquor (consumption)",
+      "7 Gills of Sugar (production/consumption)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "X found Negroes digging",
+      "made the Cooper fill up another (direction of enslaved labor)",
+      "About 16 Cuttin in gl: Field (labor of enslaved people)",
+      "my Negroes & Cumberbord (ownership and mention of individual enslaved person)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11864865.pdf_42"
+  }
+]

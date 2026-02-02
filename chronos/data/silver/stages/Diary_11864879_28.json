@@ -1,0 +1,84 @@
+[
+  {
+    "transcription_verbatim": "Various reports. Vizt: that Mr. Horan has been\nSun in Georgia,\nthe, Shepherd the Dancing Master, has run away, and left his Wife.\nthat Comodore Forest, lies dangerously ill, that the French, and\nSpaniard, have already struck a stroke, and quietly suspected intend\ninvading this Mand, &c.\nin Mr. Limeburner, and in Mr. John Huston, dined with me.\n\nMonday 21: x Dick and Cumbertonk, Making round the goat Pen, &\nShabe weeding in the garden. Vizt: I paid her a bill \u2013 299 fitts.\n\n* Rest badly o' Night, slept excessively, & &c. a Scalding in\nthe Anutha today, &c.\n\nMet Strong Spirit, camphor, and oil of Turpentine, for to drive the flys.\nSowed Cucum. Timothy grass. Red Clover. White Clover. Hornet. Saintfoin.\nTurnips.\nCarrots, Parsnips, &c. Sent Mr. Dean by Mr. Wm. Cage, Red Cabbage. Savoy. Brown\nCabbage.\nChub filling. x 14 Negroes gone to Cabaretta & State to Work.\n\nTuesday 22: x Cumbertond and Dick D: x Shabe D: x slept right comfortably.\n\nVizt: to top: Viz: Mr. Shabe, inclining a State of his own, and to Mr.\nAnthony Morris, desiring him to give, or send, the Letter to Mr. Shabe: and\ngive (viz: to them) a small Cake of Anotta, and a Nice of D: Seed for him to take\nto England and enquire the Price. Sent Mr. Horan a dozen Cucumbers.\nVizt: for two home a fitts, and Years 5 fitts. 305 fitts. x Sent Mr. Shabe Red Cabbage,\nalso Cabbage & Plants.\n82",
+    "transcription_normalized": "Various reports. Namely: that Mr. Horan has been\nseen in Georgia,\nthat Shepherd, the Dancing Master, has run away and left his wife.\nThat Commodore Forrest lies dangerously ill, that the French and\nSpaniards have already struck a blow, and it is quietly suspected they intend\ninvading this Island, etc.\nMr. Limeburner and Mr. John Huston dined with me.\n\nMonday 21: Dick and Cumbertonk were making rounds near the goat pen, and\nShabe was weeding in the garden. Specifically: I paid her a bill \u2013 299 fitts.\n\nRested badly overnight, slept excessively, etc. A scalding sensation in\nthe anus today, etc.\n\nMixed strong spirit, camphor, and oil of turpentine to drive away the flies.\nSowed Cucumbers, Timothy grass, Red Clover, White Clover, Hornet (likely a type of plant or seed), Sainfoin,\nTurnips,\nCarrots, Parsnips, etc. Sent Mr. Dean, by Mr. William Cage, Red Cabbage, Savoy Cabbage, Brown\nCabbage.\nChub filling. 14 Negroes have gone to Cabaretta Estate to work.\n\nTuesday 22: Cumbertond and Dick did the same. Shabe did the same. Slept right comfortably.\n\nSpecifically, to summarize: Mr. Shabe is inclined to have an estate of his own, and I am writing to Mr.\nAnthony Morris, desiring him to give or send the letter to Mr. Shabe; and\ngive (namely, to them) a small cake of annatto and a piece of 'D' seed for him to take\nto England and inquire the price. Sent Mr. Horan a dozen cucumbers.\nSpecifically: for two at home, a fitt, and for five years, 5 fitts. Total 305 fitts. Sent Mr. Shabe Red Cabbage,\nalso Cabbage and Plants.",
+    "people": [
+      {
+        "name": "Mr. Horan",
+        "type": "white overseer/owner"
+      },
+      {
+        "name": "Shepherd",
+        "type": "white, free"
+      },
+      {
+        "name": "Comodore Forest",
+        "type": "white, military/official"
+      },
+      {
+        "name": "Mr. Limeburner",
+        "type": "white overseer/owner"
+      },
+      {
+        "name": "Mr. John Huston",
+        "type": "white overseer/owner"
+      },
+      {
+        "name": "Dick",
+        "type": "enslaved person"
+      },
+      {
+        "name": "Cumbertonk",
+        "type": "enslaved person"
+      },
+      {
+        "name": "Shabe",
+        "type": "enslaved person"
+      },
+      {
+        "name": "Mr. Dean",
+        "type": "white overseer/owner"
+      },
+      {
+        "name": "Mr. Wm. Cage",
+        "type": "white overseer/owner"
+      },
+      {
+        "name": "Mr. Shabe",
+        "type": "white overseer/owner"
+      },
+      {
+        "name": "Mr. Anthony Morris",
+        "type": "white overseer/owner"
+      }
+    ],
+    "geography": [
+      "Georgia",
+      "Mand (Island, likely Jamaica)",
+      "Cabaretta & State (Cabaretta Estate, Jamaica)",
+      "England"
+    ],
+    "economy": [
+      "I paid her a bill \u2013 299 fitts (currency)",
+      "enquire the Price",
+      "for two home a fitts, and Years 5 fitts. 305 fitts (currency, payment/sum)",
+      "Sent Mr. Horan a dozen Cucumbers (transaction/gift)",
+      "Sent Mr. Shabe Red Cabbage, also Cabbage & Plants (transaction/gift)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Dick and Cumbertonk, Making round the goat Pen (enslaved labor)",
+      "Shabe weeding in the garden (enslaved labor)",
+      "14 Negroes gone to Cabaretta & State to Work (enslaved labor, large group)",
+      "Cumbertond and Dick D: x Shabe D: (enslaved labor, continuing tasks)"
+    ],
+    "sex_and_sexuality": [
+      "a Scalding in the Anutha today (medical issue, potentially related to STD or irritation in the anal region)"
+    ],
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11864879.pdf_28"
+  }
+]

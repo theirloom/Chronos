@@ -1,0 +1,75 @@
+[
+  {
+    "transcription_verbatim": "* at Night had the Fever, a loofish &c. Which: also. 195\nTuesday 24th: During all Negroes &c. doing as usual.\nKept th a Cistin & Att a Cistin. (Josephine as before: finished Joy Willson.\nhad 16 load of Dung led out. * A Violent Joseph and greasing Continues.\nX. pd Negroes as yesterday. * Tinned one Negro's Some Salt.\nTogo and Primer Hatching Morried hatt.\nWe. buy Sancho in his Canoe a grand time 2: 11: Dimiter &c. Hestrick\nM. Sue borrowed it of Mr: Houghton. Job forgot the Cooper.\nDecember 25: Finished Old Negroes: Drie and begun Old Negroe Joseph Drie\nContinues as usual. Offitting Hinn, and set a Cistin. Josephle making Coffee.\nhad 16 load of Dung led out. * Opened Hundle of Mifs. Bunt: Iminion in\nX. pd Negroes as before. Only Joan in the Field, and George in the Hot house with\nth a Swelled hand: G. H. Smiffine in the Hot house with the Fever.\nBrot: to Mr: Que by Neptune, also by a discharged Soldier, taking in plon,\n(hung Mas: Comick.\nCut: a Hot house from Mr. Gee and Olived to Mr: Westmoreling, Boat\nCapt: Wm: Hove, 3 hhd: of Sugar, 9 hhd: E th: No. 90: 14: 2:14: 115\nand 5 Punchels of Rum. E th: No. 24: 116\n25: 118\n26: 113\n27: 112\n28: 114\n570 galls: th:\nX Recets Signed Philip, Heate\n1794\n91: 17: 0: 0: 117\n92: 17: 0: 0: 167\n\u20ac48: 2: 14: 349\nof ge\n5097.",
+    "transcription_normalized": "At night had the fever, a looseish etc. Which: also. 195\nTuesday 24th: During all Negroes etc. doing as usual.\nKept the cistern and attended a cistern. (Josephine as before: finished Joy Willson.\nHad 16 loads of dung led out. * A violent Joseph and greasing continues.\nPaid Negroes as yesterday. * Provided one Negro some salt.\nTogo and Primer hatching married hat.\nWe buy Sancho in his canoe a grand time for 2 shillings, 11 pence. Dimiter etc. Hestrick\nMiss Sue borrowed it of Mr. Houghton. Job forgot the Cooper.\nDecember 25: Finished Old Negroes: Drie and begun Old Negro Joseph Drie\nContinues as usual. Outfitting Hinn, and set a cistern. Josephle making coffee.\nHad 16 loads of dung led out. * Opened a bundle of Miss Bunt: Iminion in\nPaid Negroes as before. Only Joan in the field, and George in the hot house with\na swelled hand: G. H. Smiffine in the hot house with the fever.\nBrought to Mr. Que by Neptune, also by a discharged soldier, taking in plan,\n(hung Master Comick.\nCut a hot house from Mr. Gee and delivered to Mr. Westmoreland, Boat\nCaptain William Hove, 3 hogsheads of Sugar, 9 hogsheads etc. No. 90: 14: 2:14: 115\nand 5 Puncheons of Rum. Etc. No. 24: 116\n25: 118\n26: 113\n27: 112\n28: 114\n570 gallons etc.\nReceipts Signed Philip Heate\n1794\n91: 17: 0: 0: 117\n92: 17: 0: 0: 167\n\u00a348: 2 shillings: 14 pence: 349 [units]\nof general\n5097.",
+    "people": {
+      "enslaved_people": [
+        "Josephine",
+        "Joseph",
+        "Togo",
+        "Primer",
+        "Sancho",
+        "Drie",
+        "Hinn",
+        "Josephle",
+        "Joan",
+        "George",
+        "Neptune"
+      ],
+      "white_overseers_owners": [
+        "Mr. Houghton",
+        "Mr. Que",
+        "Mr. Gee",
+        "Mr. Westmoreland",
+        "Captain William Hove",
+        "Philip Heate"
+      ],
+      "family": null,
+      "other_white_persons": [
+        "Joy Willson",
+        "Dimiter",
+        "Hestrick M. Sue",
+        "Job",
+        "Miss Bunt",
+        "G. H. Smiffine",
+        "Master Comick"
+      ]
+    },
+    "geography": [
+      "Hot house",
+      "Field"
+    ],
+    "economy": [
+      "16 loads of dung led out (labor/resource management)",
+      "Paid Negroes as yesterday (payment for labor)",
+      "Provided one Negro some salt (provisioning)",
+      "Purchase from Sancho in his canoe for 2 shillings, 11 pence",
+      "Hestrick M. Sue borrowed from Mr. Houghton (debt/loan)",
+      "Shipment of 3 hogsheads of Sugar, 9 hogsheads (with IDs/weights), and 5 puncheons of Rum (with IDs/quantities totaling 570 gallons) via Captain William Hove",
+      "Receipts signed by Philip Heate for 1794, including figures 91:17:0:0:117, 92:17:0:0:167, and \u00a348:2:14:349"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "All Negroes doing as usual (daily labor)",
+      "Josephine assigned tasks (keeping/attending cistern, finishing Joy Willson)",
+      "Enslaved labor for leading out 16 loads of dung",
+      "Joseph described as 'violent' (potential conflict or behavior note)",
+      "Payment to Negroes for labor",
+      "Provisioning of salt to a Negro",
+      "Togo and Primer assigned a task ('hatching married hat')",
+      "Sancho engaged in independent economic activity (selling goods from his canoe)",
+      "Management of 'Old Negroes' Drie and Joseph Drie, continuing tasks as usual",
+      "Hinn assigned tasks (outfitting, setting a cistern)",
+      "Josephle assigned task (making coffee)",
+      "Health issues among enslaved people: George with a swelled hand, G. H. Smiffine with a fever (both in the hot house)",
+      "Joan assigned to the field",
+      "Neptune delivering goods to Mr. Que"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11998629.pdf_65"
+  }
+]

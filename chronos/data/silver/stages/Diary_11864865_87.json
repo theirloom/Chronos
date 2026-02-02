@@ -1,0 +1,62 @@
+[
+  {
+    "transcription_verbatim": "p. 262\nImage ID: 11882333\nTo: e Hider from Mr. Laurence Oliphont, by his Negroe Wench\nHomed County: who brought me 5 Moors, Negroe, The World.\nNegroe. Afinea & America, With Cloth on & boch J\nhalf Formed. Engraved by London 1759.\ngave the girl 2 bits.\n\nKe: A bitly for a Capon, ond 3 bitly for Wild ducke, equally 1147 bits\n+ Domhel brought a Duck of little Member, Wichamming, Which\nI have given leave to let go wind. ++ at Night on Whib\n+ In J: Naming that a Caba Feel in the Moosh Such Good.\n\nThursday 19: In yl: Morning that it Caba Feel in the\nMoosh Near the time Kith. + Linda Six omberland Six Negroes.\n+ Hibbole gave me, \u00a3 1: 6: 3. in Silver.\n\nTo the Code to Saw: to Glan and Jimmy With me, who carried me\nJennett a 1/2 of Feel. I also Called there, & I had a good\nWhile, & Drank tee With Mr: Jennett & Mrs: Sally, verough home\nDined at Mr: Hayward, he is not very Well, having toth a\nWild Bill today Which made him very Sich: pitifully verough home\n262",
+    "transcription_normalized": "To E. Hider from Mr. Laurence Oliphant, by his Negro Wench, who brought me 5 Moors, Negroes, 'The World', 'Negroes, Africa & America', with cloth on and both [?] half formed. Engraved by London 1759. I gave the girl 2 bits.\n\nKey: A bit for a Capon, and 3 bits for Wild ducks, totaling 1147 bits.\nDomhel brought a Duck of little Member, Wichamming, which I have given leave to let go wind. At night on Whib.\nIn J: Naming that a Caba Feel in the Moosh Such Good.\n\nThursday 19: In the morning that it Caba Feel in the Moosh near the time Kith. Linda Six, Cumberland Six Negroes. Hibbole gave me \u00a31 6s 3d in silver.\n\nTo the Code to Saw: to Glan and Jimmy with me, who carried me Jennett a half of Feel. I also called there, and I had a good while, and drank tea with Mr. Jennett and Mrs. Sally, returned home.\nDined at Mr. Hayward, he is not very well, having caught a Wild Bill today which made him very sick: pitifully returned home.",
+    "people": {
+      "enslaved_people": [
+        "Negroe Wench",
+        "Domhel",
+        "Linda Six",
+        "Cumberland Six Negroes",
+        "Hibbole",
+        "Glan",
+        "Jimmy"
+      ],
+      "white_overseers_owners": [
+        "e Hider",
+        "Mr. Laurence Oliphont",
+        "Mr. Jennett",
+        "Mrs. Sally",
+        "Mr. Hayward"
+      ],
+      "family": []
+    },
+    "geography": [
+      "London",
+      "Africa",
+      "America",
+      "Wichamming",
+      "Moosh",
+      "Cumberland"
+    ],
+    "economy": {
+      "transactions": [
+        "payment of 2 bits to a Negro Wench",
+        "purchase of a Capon for 1 bit",
+        "purchase of Wild ducks for 3 bits",
+        "receipt of \u00a31 6s 3d in silver from Hibbole"
+      ],
+      "prices": [
+        "1 bit for a Capon",
+        "3 bits for Wild ducks"
+      ],
+      "debts": [],
+      "wagers": []
+    },
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "mention of 'Negroe Wench' as a term for an enslaved woman",
+      "enslaved person (Negroe Wench) bringing items (5 Moors, Negroes, 'The World', 'Negroes, Africa & America', engravings)",
+      "enslaved person (Domhel) bringing a duck",
+      "mention of a group of enslaved people ('Linda Six, Cumberland Six Negroes')",
+      "enslaved person (Hibbole) engaging in a financial transaction (\u00a31 6s 3d in silver)",
+      "enslaved people (Glan and Jimmy) performing labor ('carried me Jennett a half of Feel')"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11864865.pdf_87"
+  }
+]

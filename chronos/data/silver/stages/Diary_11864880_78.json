@@ -1,0 +1,40 @@
+[
+  {
+    "transcription_verbatim": "Monday, December 30th, 1791. X Vomiting & Anting the goats.\nNegroes, Budding in the garden.\n\nPlanted Orange Turnells in ye: garden, good Sorts from Mr: Willetts.\nDug round and Dunged, Watered &c. Two Sweet Briar, Passion Jasmine\nand Wistaria Stutts: and laid group, to lay in the Mothertree.\n\nX Hale! my large Mulberry Tree in the garden is now in Flower,\nAlso Some of my Jessamings in blossom, upon but Weakly Amongst\n8, or 10, Fut long, (Crooked and intangled.\n\nX For Cucumber a little \u2013 933 Setts. X For Read a little.\nNote! This is Put down twice by Mistake.\n\nIn the Evening Mr: Walker rode over: gave him a little of Finast Balsom.\n\nTuesday 31: X Vomiting Six Negroes finished Cleaning the Garden\nCame up about the roup, Schoolroom &c. X Killed a Small Duck.\n\nX Planted a Double Row of English Yews, then 2 Rows of goosebrise\nCabbage, then a row of Sugar loaf Cabbage next ye: outside.\n\nX Sent Mr: Meystler by Janning, 3 Good Cabbages, and Some grapes.\nFlower, &c. X Mr: Meystler Sent me 2 Guinea Hens. 233",
+    "transcription_normalized": "Monday, December 30th, 1791. Vomiting and anointing the goats.\nNegroes, budding in the garden.\n\nPlanted Orange Turnels in the garden, good sorts from Mr. Willetts.\nDug round and dunged, watered, etc. Two Sweet Briar, Passion Jasmine\nand Wisteria shoots: and laid group, to lay in the mother tree.\n\nHail! My large Mulberry Tree in the garden is now in flower,\nalso some of my Jasmines in blossom, but weakly amongst\n8 or 10 feet long, (crooked and entangled).\n\nFor cucumber a little \u2013 933 sets. For radish a little.\nNote! This is put down twice by mistake.\n\nIn the evening Mr. Walker rode over; gave him a little of finest balsam.\n\nTuesday 31st: Vomiting. Six Negroes finished cleaning the garden.\nCame up about the roup, schoolroom, etc. Killed a small duck.\n\nPlanted a double row of English Yews, then 2 rows of goosebrise\ncabbage, then a row of Sugarloaf Cabbage next the outside.\n\nSent Mr. Meystler by Janning, 3 good cabbages, and some grapes,\nflour, etc. Mr. Meystler sent me 2 Guinea Hens.",
+    "people": {
+      "enslaved_people": [
+        "Negroes"
+      ],
+      "white_overseers_owners": [
+        "Mr: Willetts",
+        "Mr: Walker",
+        "Mr: Meystler"
+      ],
+      "family": [],
+      "other_individuals": [
+        "Janning"
+      ]
+    },
+    "geography": [
+      "garden",
+      "Schoolroom"
+    ],
+    "economy": [
+      "gave him a little of Finast Balsom",
+      "Sent Mr: Meystler by Janning, 3 Good Cabbages, and Some grapes. Flower, &c.",
+      "Mr: Meystler Sent me 2 Guinea Hens"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Negroes, Budding in the garden.",
+      "Six Negroes finished Cleaning the Garden"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11864880.pdf_78"
+  }
+]

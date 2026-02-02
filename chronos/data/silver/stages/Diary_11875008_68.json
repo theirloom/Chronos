@@ -1,0 +1,119 @@
+[
+  {
+    "transcription_verbatim": "*In M. Hinyon rode over, & brekfasted with one, then I rode with\nhim to M. George Daught in the Savannah. Whom M. Hopley dine\nRolled a Negro Man Named Dick. P.H. 130\na Negro Woman Named Juba, her little 2\ngirl, & 2 Twins.\nby dividing the diff. in Moke Dick 125. Juba & girl 112.10:0-237.10 agund to.\nWent to M. Scott House, & attended M. Hopley, Signid 2 M. Litton, against\nremoving our Coats, &c.\nX Good Company a bit, he is watching the Timber.\nRode home with M. Lytton, Dined then, & staid till the\nEvening, then rode home. At Dinner, M. & M. Lytton. M.\nJames, M. & Tomkinson & his Wife. Miss Tomkinson. M. Ja: Mickle\nM. Hopley and Miss. Harry Shuttlewood & myself.\nIn going to M. Lytton, I saw just in M. Goodins Ground, discovered a\nbeautiful yellow flower, running among on the Logwood, by the Road Side\njust against the Progetta tree. I call the a Wall flower.\n5 Petals. 7 Stamina, 1 Style. Hytondria Monogynia.\nM. Lytton gave me a Joint of the French Silk Cotton the Cally\nit I intended it in Di. R. Garden.\n* Gave me 3 De, and 3 The Combs in Denzel lately\n202",
+    "transcription_normalized": "Mr. Hinyon rode over and breakfasted with me, then I rode with him to Mr. George Daught in the Savannah. Mr. Hopley dined. Valued a Negro man named Dick at \u00a3130.\nA Negro woman named Juba, her little girl, and two twins [were also valued].\nBy dividing the difference in value: Dick at \u00a3125, Juba and girl at \u00a3112.10:0, amounting to \u00a3237.10.\nWent to Mr. Scott's House and attended Mr. Hopley. Signed to Mr. Litton, concerning removing our coats, etc.\nGood Company for a bit; he is watching the timber.\nRode home with Mr. Lytton, dined there, and stayed until the evening, then rode home. At dinner were Mr. and Mrs. Lytton, Mr. James, Mr. Tomkinson and his wife, Miss Tomkinson, Mr. James Mickle, Mr. Hopley and Miss [Hopley?], Harry Shuttlewood, and myself.\nIn going to Mr. Lytton's, I saw just in Mr. Goodin's Ground, discovered a beautiful yellow flower, running among the logwood, by the roadside, just against the Progetta tree. I call it a Wallflower. [It has] 5 Petals, 7 Stamina, 1 Style. [Botanical classification attempt: likely *Hydrangea Monogynia* or similar, but the spelling is off].\nMr. Lytton gave me a joint of the French Silk Cotton, which I intended for Dr. R[oyal] Garden.\nGave me 3 [unclear abbreviation, possibly 'deer' or 'days'], and 3 [unclear] combs in Denzel lately.",
+    "people": [
+      {
+        "name": "M. Hinyon",
+        "role": "white acquaintance"
+      },
+      {
+        "name": "M. George Daught",
+        "role": "white acquaintance"
+      },
+      {
+        "name": "M. Hopley",
+        "role": "white acquaintance"
+      },
+      {
+        "name": "Dick",
+        "role": "enslaved man"
+      },
+      {
+        "name": "Juba",
+        "role": "enslaved woman"
+      },
+      {
+        "name": "Juba's little girl",
+        "role": "enslaved child"
+      },
+      {
+        "name": "Juba's 2 Twins",
+        "role": "enslaved children"
+      },
+      {
+        "name": "M. Scott",
+        "role": "white acquaintance"
+      },
+      {
+        "name": "M. Litton",
+        "role": "white acquaintance"
+      },
+      {
+        "name": "Good Company",
+        "role": "white acquaintance/observer"
+      },
+      {
+        "name": "M. Lytton",
+        "role": "white acquaintance"
+      },
+      {
+        "name": "M. James",
+        "role": "white acquaintance"
+      },
+      {
+        "name": "M. Tomkinson",
+        "role": "white acquaintance"
+      },
+      {
+        "name": "M. Tomkinson's Wife",
+        "role": "white acquaintance"
+      },
+      {
+        "name": "Miss Tomkinson",
+        "role": "white acquaintance"
+      },
+      {
+        "name": "M. Ja: Mickle",
+        "role": "white acquaintance"
+      },
+      {
+        "name": "Miss [Hopley?]",
+        "role": "white acquaintance"
+      },
+      {
+        "name": "Harry Shuttlewood",
+        "role": "white acquaintance"
+      },
+      {
+        "name": "Thomas Thistlewood",
+        "role": "diarist"
+      },
+      {
+        "name": "M. Goodins",
+        "role": "white landowner"
+      }
+    ],
+    "geography": [
+      "the Savannah",
+      "M. Scott House",
+      "M. Lytton's (residence)",
+      "M. Goodins Ground",
+      "Road Side",
+      "Di. R. Garden (likely Doctor's Royal Garden)",
+      "Denzel"
+    ],
+    "economy": [
+      "Valuation/sale of enslaved man Dick at P.H. 130 (pounds)",
+      "Valuation/sale of enslaved man Dick at 125 (pounds)",
+      "Valuation/sale of enslaved woman Juba and her girl at 112.10:0 (pounds, shillings, pence)",
+      "Total valuation/sale of enslaved people amounting to 237.10 (pounds)",
+      "Discussion/calculation involving 'dividing the diff. in Moke'",
+      "Observation of someone 'watching the Timber' (economic activity)",
+      "Receipt of 'a Joint of the French Silk Cotton'",
+      "Receipt of '3 De, and 3 The Combs' in Denzel (unclear goods/transaction)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Valuation and potential sale of 'a Negro Man Named Dick' at P.H. 130 and 125.",
+      "Valuation and potential sale of 'a Negro Woman Named Juba, her little girl, & 2 Twins' at 112.10:0.",
+      "Financial calculations related to the value of enslaved individuals, totaling 237.10."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11875008.pdf_68"
+  }
+]

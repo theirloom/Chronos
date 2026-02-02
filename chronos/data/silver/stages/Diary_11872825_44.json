@@ -1,0 +1,75 @@
+[
+  {
+    "transcription_verbatim": "Wednesday 12th X Colon Do: X Sick & Came Do:\nto Mr. Worther Breakfasted with me, Then he Bent to Egypt\nfrom Thence to Whitechapel from Thence Came home with me, Dined\n& staid till 9: o'Clock.\n\nSent to Mr. Hayward my Trin:\n\nFor Sund: a little. X Ca: for Asparagus, a little. India hole 2 Do:\nKidney Beans, 5 Do: & Fish 2 Do: \u2013 952 Cath.\n\nTook up of the Hon:n: Stone a Dozen of Hills \u00a3: 17: 6.\n\nThursday 13th X Colon Do: X Sick & Came Do:\n\nIn ye: Morning at about \u00bd past 6 o'Clock, met Mr. S:\nover at ye: Gate going into ye: Kings Road, by appointment.\nThen rode together to Mr. Monckton's, and Breakfasted there.\nbs did William Harry, with ye: rest: also. Be Then Viewed the\nhouse, Indigo cisterns, &c. & Mr. Sharpe of 3 Mile Town Wor\nwith us also, rode into ye: Indigo Ground, & about 10 Acres Ground\nPlanted, &c. & Gott home about 11 o'Clock.\n\nRecd: a Note from Mr. Bellington with my Compos:n: Wrote an Answer.\nXX at Night Cum Weit:",
+    "transcription_normalized": "Wednesday 12th. [Activity/Location notes]. Sick and came [home/to location]. Mr. Worther breakfasted with me. Then he went to Egypt, from thence to Whitechapel, from thence came home with me, dined and stayed till 9 o'clock. Sent to Mr. Hayward my [transaction/document]. For sundries, a little. [Cash/Called] for Asparagus, a little. India hole [item/location] 2 [units]. Kidney Beans, 5 [units], and Fish 2 [units]. \u2013 952 Cath. Took up of the Honourable Stone a dozen of [Hills - possibly plants or items] for \u00a317 shillings and 6 pence. Thursday 13th. [Activity/Location notes]. Sick and came [home/to location]. In the morning at about half past 6 o'clock, met Mr. S. over at the gate going into the King's Road, by appointment. Then rode together to Mr. Monckton's, and breakfasted there. As did William Harry, with the rest also. We then viewed the house, indigo cisterns, etc. And Mr. Sharpe of 3 Mile Town was with us also, rode into the indigo ground, and about 10 acres of ground planted, etc. And got home about 11 o'clock. Received a note from Mr. Bellington with my composition. Wrote an answer. [Unclear personal note] at night.",
+    "people": [
+      {
+        "name": "Mr. Worther",
+        "role": "acquaintance"
+      },
+      {
+        "name": "Mr. Hayward",
+        "role": "acquaintance"
+      },
+      {
+        "name": "Hon:n: Stone",
+        "role": "person of standing"
+      },
+      {
+        "name": "Mr. S:",
+        "role": "acquaintance"
+      },
+      {
+        "name": "Mr. Monckton",
+        "role": "acquaintance/estate owner"
+      },
+      {
+        "name": "William Harry",
+        "role": "acquaintance"
+      },
+      {
+        "name": "Mr. Sharpe",
+        "role": "acquaintance"
+      },
+      {
+        "name": "Mr. Bellington",
+        "role": "acquaintance"
+      },
+      {
+        "name": "Cath",
+        "role": "ambiguous (possibly a person, unit, or code)"
+      }
+    ],
+    "geography": [
+      "Egypt",
+      "Whitechapel",
+      "Kings Road",
+      "3 Mile Town",
+      "Indigo Ground"
+    ],
+    "economy": {
+      "transactions": [
+        "Took up of the Hon:n: Stone a Dozen of Hills \u00a3: 17: 6."
+      ],
+      "goods_and_inventory": [
+        "Sund: a little",
+        "Asparagus, a little",
+        "India hole 2 Do:",
+        "Kidney Beans, 5 Do:",
+        "Fish 2 Do:"
+      ],
+      "production": [
+        "Indigo cisterns",
+        "Indigo Ground, & about 10 Acres Ground Planted"
+      ]
+    },
+    "weather": null,
+    "punishment": null,
+    "slavery": "The mention of 'Indigo cisterns' and 'Indigo Ground, & about 10 Acres Ground Planted' strongly implies the operation of an indigo plantation, which in the 18th-century Caribbean was reliant on enslaved labor.",
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11872825.pdf_44"
+  }
+]

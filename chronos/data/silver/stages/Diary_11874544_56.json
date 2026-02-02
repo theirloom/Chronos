@@ -1,0 +1,65 @@
+[
+  {
+    "transcription_verbatim": "factory a (atalogue of Work\nto rise to sell.\nSent Sarah to Dorodife to rise in, for Billy Being Big.\nJenny Come home, home got.\ndid come home from Dorodife.\nalso 32. Hills for A. to the her.\nTuesday 25th: Dinding yf: all somete, & home Caloboth free Vines,\nand Clining. the Intrecols went to see the Thing.\nto M. & Goods of Jong had out. That the garden Clined.\nCode in of Sosome to go? May too. about of 2:6:6:6: Such, & thing wants\nNot own how it Come, the but heard money Day?\ngot yf: Such, and of Magy Lewis will not 1.2. I had him in Hollands Sent.\nNight. Want to see to see how they would take to me & see 26th Sabina.\n++ G.M. Cum Mag: Jomi:\n+ gave D: a little of things being Come, & little things after with D.N.\nHad a Letter from Mrs. Mary Barclay.\nWednesday 26th: Dinding y: old Curing sorts of Micken:\nM. & Goods of Jong had out. & Monon or fuel.\nHer Costs a little Both to Mrs. Emilton, & D: Dined I think if Cobb, for\nM. & Dinding also Sent 18 to Dind to sell. (of things howld up of Conces.",
+    "transcription_normalized": "Factory, a catalogue of work to raise to sell. Sent Sarah to Dorodife to raise in, for Billy being big. Jenny came home, home got. Did come home from Dorodife. Also 32 hills for A. to her. Tuesday 25th: Dining if all some eat, and home Caloboth free vines, and cleaning. The Intrecols went to see the thing. To M. and goods of Jong had out. That the garden cleaned. Code in of Sosome to go? May too. About 2 pounds, 6 shillings, 6 pence, 6 farthings such, and thing wants. Not known how it came, but heard money day? Got if such, and of Magy Lewis will not 1 pound, 2 shillings. I had him in Hollands sent. Night. Want to see how they would take to me and see 26th Sabina. G.M. with Mag. Jomi. Gave D. a little of things being come, and little things after with D.N. Had a letter from Mrs. Mary Barclay. Wednesday 26th: Dining if old curing sorts of meat/mutton. M. and goods of Jong had out. And Monon or fuel. Her costs a little both to Mrs. Emilton, and D. Dined I think if Cobb, for M. and dining also. Sent 18 to Dind to sell (of things held up of concerns).",
+    "people": {
+      "enslaved_people": [
+        "Sarah",
+        "Billy",
+        "Jenny",
+        "Sosome",
+        "Sabina"
+      ],
+      "white_overseers_owners": [
+        "M.",
+        "Jong",
+        "A.",
+        "G.M.",
+        "Jomi",
+        "D.",
+        "D.N.",
+        "Mrs. Mary Barclay",
+        "Mrs. Emilton",
+        "Cobb"
+      ],
+      "family": null,
+      "other": [
+        "Magy Lewis"
+      ]
+    },
+    "geography": [
+      "Dorodife",
+      "Hollands"
+    ],
+    "economy": [
+      "catalogue of work to rise to sell",
+      "32 Hills (work/land measure)",
+      "goods of Jong had out",
+      "2:6:6:6 (money, likely 2 pounds, 6 shillings, 6 pence, 6 farthings)",
+      "money Day",
+      "1.2 (money, likely 1 pound, 2 shillings)",
+      "Hollands Sent (transaction)",
+      "gave D: a little of things",
+      "old Curing sorts of Micken (food)",
+      "Monon or fuel",
+      "Her Costs a little (expenses)",
+      "Sent 18 to Dind to sell",
+      "things howld up of Conces (inventory/issues)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Sarah sent to Dorodife to raise Billy",
+      "Jenny came home",
+      "Sosome mentioned (likely enslaved person)",
+      "Sabina mentioned in context of Thistlewood's intentions"
+    ],
+    "sex_and_sexuality": [
+      "Want to see how they would take to me & see 26th Sabina"
+    ],
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11874544.pdf_56"
+  }
+]

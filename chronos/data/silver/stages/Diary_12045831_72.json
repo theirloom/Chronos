@@ -1,0 +1,38 @@
+[
+  {
+    "transcription_verbatim": "Thursday 22: & Meprove Do: in\nA.M. Worted my longlist Fews in the Garden for some\nabout half Past Noon. They are in very good Order for the most\nM. Watson Sent me 2 Pickled Tongues, by Montrose.\nFor Hams, 2 bits. & Killed a Capon.\n\nCut Cheese &c: & went out: & Sent the\nM. Watson Sent me 3 Cage Salt fish.\nWrote to Mr. Seaver, by Asking for a bit of Stuff to\nearn which he promised me, but got None. It Seems\nThe Cattle broke loose & got away last Night.\nMr. Smith Dined With me & Staied till Dark, then\nWent away: he Seems very fond of Jelly\nThe last Dropt Lamb Died also a young Ewe.\n\n212",
+    "transcription_normalized": "Thursday 22: and improved [something] in\nA.M. Worked my long-list 'Jews' (a type of bean or pea) in the garden for some time,\nabout half past Noon. They are in very good order for the most part.\nMr. Watson sent me 2 pickled tongues, by Montrose.\n[Paid] for hams, 2 bits. And killed a capon.\n\nCut cheese etc. and went out: and sent the [message/item].\nMr. Watson sent me 3 'cage' salt fish.\nWrote to Mr. Seaver, asking for a bit of stuff to\nearn which he promised me, but got none. It seems\nthe cattle broke loose and got away last night.\nMr. Smith dined with me and stayed till dark, then\nwent away: he seems very fond of jelly.\nThe last dropped lamb died, also a young ewe.",
+    "people": {
+      "enslaved_people": [
+        "Montrose"
+      ],
+      "white_overseers_owners": [
+        "Mr. Watson",
+        "Mr. Seaver",
+        "Mr. Smith"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Garden"
+    ],
+    "economy": [
+      "Received 2 pickled tongues from Mr. Watson",
+      "Paid 2 bits for hams",
+      "Killed a capon (for food/resource)",
+      "Received 3 'cage' salt fish from Mr. Watson",
+      "Unfulfilled promise of 'stuff to earn' from Mr. Seaver"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Montrose, likely an enslaved person, acted as a messenger/delivery person for Mr. Watson.",
+      "Thistlewood directed labor in the garden ('Worted my longlist Fews'), which would typically be performed by enslaved people on his estate."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_12045831.pdf_72"
+  }
+]

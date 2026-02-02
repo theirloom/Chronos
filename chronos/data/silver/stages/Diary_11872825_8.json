@@ -1,0 +1,76 @@
+[
+  {
+    "transcription_verbatim": "Sunday Jany 29: 1778 X Gave out Fichetts as usual.\n& D.M. (om Woba price, Sape, Homen and Shed, in the Garden\n+ gave 3: 20th.\nKilled a Bedder, way that and fine Meat. Weighed about 45\u00bd \u2114\nWhich is above 11 \u2114: Querton. Kept 19 \u2114: for my own use, and\nSold the rest for 40 bitte. \u2013 176 bitte.\n\nFor Wood, 2 bitte.\n\nMr: John Markete & Mr: Dunbar died with me & Staid till the\nEvening. (Mr: Dunbar gave me 3 Vests, Part of Gunia Stuff, to get it.\n\nWrote to Mr: Thompson, Overseer at Glen Clay Estate, and at\n2 D.M. Sent the 14 Undermentioned Negroes to work there, at\n2 bitte & Days. Lincoln, Dick, Cesar, Chub, Argyle, Sukey, Peggy, Franky,\nSally, Jenny, Merhitta, Shabe, Maria & Fanny.\n\nMonday 30: X Solon fishing at Demsey in the Cockroom, dressing his\nbig Leg with Dumb Come &c. X Wrote to Mr: Quercottle, and\nSent Indian again for the Week.\n\n14 Negroes at Glen Clay Estate.\n\nWrote to Mr: Matthew Smith & to John Godon & Mr: Post.\n\nRecd. a Letter from Mr: John Dalley Edward, without Date.\n\nFor a Pound of White Lead & Paint, 2 bitte.\n\nRecd. for Asparagus, 2 bitte. Kidney bean, 2 d: and Peas 1 d: \u2013 10\u00bd bitte.\n23\nD.M. Sent the Indian to Mr: Dunbar yesterday.\ngiven me by Mr: Dunbar yesterday.",
+    "transcription_normalized": "Sunday, January 29, 1778. Gave out Fichetts as usual.\nAnd D.M. (from Woba, Sape, Homen, and Shed, in the Garden)\nand gave 3: 20th.\nKilled a wether, which was fat and fine meat. Weighed about 45\u00bd pounds.\nWhich is above 11 pounds per quarter. Kept 19 pounds for my own use, and\nSold the rest for 40 bits. Total 176 bits.\n\nFor wood, 2 bits.\n\nMr. John Markete and Mr. Dunbar dined with me and stayed till the\nEvening. Mr. Dunbar gave me 3 vests, part of Guinea stuff, to get it.\n\nWrote to Mr. Thompson, overseer at Glen Clay Estate, and at\n2 D.M. Sent the 14 undermentioned Negroes to work there, at\n2 bits per day. Lincoln, Dick, Cesar, Chub, Argyle, Sukey, Peggy, Franky,\nSally, Jenny, Merhitta, Shabe, Maria, and Fanny.\n\nMonday, 30th. Solon fishing at Demsey in the Cockroom, dressing his\nbig leg with 'Dumb Come' etc. Wrote to Mr. Quercottle, and\nSent Indian again for the week.\n\n14 Negroes at Glen Clay Estate.\n\nWrote to Mr. Matthew Smith and to John Godon and Mr. Post.\n\nReceived a letter from Mr. John Dalley Edward, without date.\n\nFor a pound of white lead and paint, 2 bits.\n\nReceived for asparagus, 2 bits. Kidney bean, 2 pence; and peas, 1 pence. Total 10\u00bd bits.\nD.M. Sent the Indian to Mr. Dunbar yesterday.\ngiven me by Mr. Dunbar yesterday.",
+    "people": {
+      "enslaved_people": [
+        "Fichetts (group)",
+        "Woba",
+        "Sape",
+        "Homen",
+        "Shed",
+        "Lincoln",
+        "Dick",
+        "Cesar",
+        "Chub",
+        "Argyle",
+        "Sukey",
+        "Peggy",
+        "Franky",
+        "Sally",
+        "Jenny",
+        "Merhitta",
+        "Shabe",
+        "Maria",
+        "Fanny",
+        "Solon",
+        "Indian"
+      ],
+      "white_overseers_owners": [
+        "Mr. John Markete",
+        "Mr. Dunbar",
+        "Mr. Thompson (Overseer)",
+        "Mr. Quercottle",
+        "Mr. Matthew Smith",
+        "John Godon",
+        "Mr. Post",
+        "Mr. John Dalley Edward"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Garden",
+      "Glen Clay Estate",
+      "Demsey",
+      "Cockroom"
+    ],
+    "economy": [
+      "Killed a wether (45\u00bd \u2114)",
+      "Kept 19 \u2114 of meat for own use",
+      "Sold meat for 40 bitte",
+      "Total 176 bitte (general note)",
+      "Wood: 2 bitte",
+      "Mr. Dunbar gave 3 Vests (Part of Gunia Stuff)",
+      "14 Negroes sent to work at 2 bitte & Days",
+      "White Lead & Paint: 2 bitte",
+      "Asparagus: 2 bitte",
+      "Kidney bean: 2 d",
+      "Peas: 1 d",
+      "Total for produce: 10\u00bd bitte"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Gave out Fichetts (likely rations or tasks)",
+      "Named enslaved individuals (Woba, Sape, Homen, Shed, Lincoln, Dick, Cesar, Chub, Argyle, Sukey, Peggy, Franky, Sally, Jenny, Merhitta, Shabe, Maria, Fanny, Solon, Indian)",
+      "Deployment of 14 Negroes for work at Glen Clay Estate",
+      "Solon fishing and dressing his 'big Leg' (injury/ailment)",
+      "Sending 'Indian' for the week and to Mr. Dunbar"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11872825.pdf_8"
+  }
+]

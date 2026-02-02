@@ -1,0 +1,60 @@
+[
+  {
+    "transcription_verbatim": "Saturday December 1: 1794. Employ'd writing, &c as before.\nAmbo: as before. + gave p.s. to London, &c: Luffield for\nm.r. g.d.w. dined nye. + Mention of m.r. Hayward, & Negroes in the\nField, equalled 102. the whole, of 327 1/2 days in all. + Wrote to m.r. Gibbs.\nA.M. Rode to: to m.r. to Dinner, + m.r.\ngt. home from m.r.\nupon m.r. Hayward's Acct.\nfor my Bridle mending a little.\nJ.J. Ditto on English page.\nCorn. + At Night home with\nSunday 2d: + A.M. Come & did Top: Floor, yellow room, &c: dim: 1 grade a little.\nSint out Lincoln, he Shot at year Cuba Seal. Sint them in Hope by Tom.\n+ A.M. Shot a end headed Cost in the great Pond.\nm.r. Chambers, m.r. Baker, m.r. Horton & m.r. Hartnole dined here,\nIn the Evening We fished at gl: Styx & gt. Several Forpoons and\ngood dinner. The Pond, Briel & Porter, Bedford, Fish & Crabb, &c.\n& a White Man Slap here, with hongy, Sint him Supper, &c.\n306",
+    "transcription_normalized": "Saturday, December 1st, 1794. Employed writing, etc., as before.\nAmbo: as before. Plus gave a postscript to London, etc.: Luffield for\nMr. G.D.W. dined nearby. Plus mention of Mr. Hayward, and Negroes in the\nField, equaled 102. The whole, of 327 and a half days in all. Plus wrote to Mr. Gibbs.\nA.M. Rode to: to Mr. to Dinner, plus Mr.\ngot home from Mr.\nupon Mr. Hayward's Account.\nfor my bridle mending a little.\nJ.J. Ditto on English page.\nCorn. Plus at night home with\nSunday, 2nd: Plus A.M. Come and did Top: Floor, yellow room, etc.: dim: 1 grade a little.\nSent out Lincoln, he shot at a young Cuba Seal. Sent them in Hope by Tom.\nPlus A.M. Shot an 'end headed coot' in the great Pond.\nMr. Chambers, Mr. Baker, Mr. Horton, and Mr. Hartnole dined here,\nIn the evening we fished at 'Glen Styx' and got several fish-spears and\ngood dinner. The Pond, Briel and Porter, Bedford, Fish and Crab, etc.\nand a White Man slept here, with hunger, sent him supper, etc.",
+    "people": {
+      "enslaved": [
+        "Ambo",
+        "Negroes",
+        "Lincoln",
+        "Tom"
+      ],
+      "white_overseers_owners": [
+        "Luffield",
+        "Mr. G.D.W.",
+        "Mr. Hayward",
+        "Mr. Gibbs",
+        "Mr. Chambers",
+        "Mr. Baker",
+        "Mr. Horton",
+        "Mr. Hartnole",
+        "a White Man"
+      ],
+      "family": null
+    },
+    "geography": [
+      "London",
+      "Field",
+      "Top: Floor",
+      "yellow room",
+      "Hope",
+      "great Pond",
+      "gl: Styx"
+    ],
+    "economy": [
+      "Mr. Hayward's Acct.",
+      "Bridle mending",
+      "Corn",
+      "Cuba Seal",
+      "Supper",
+      "Briel",
+      "Porter",
+      "Bedford",
+      "Fish",
+      "Crabb"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Ambo: as before.",
+      "Negroes in the Field, equalled 102. the whole, of 327 1/2 days in all.",
+      "Sint out Lincoln, he Shot at year Cuba Seal.",
+      "Sint them in Hope by Tom."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11998629.pdf_102"
+  }
+]

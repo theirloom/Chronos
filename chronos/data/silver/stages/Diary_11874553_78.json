@@ -1,0 +1,104 @@
+[
+  {
+    "transcription_verbatim": "and ubbinna in\nin our hith house, Minos & Ellin\nthouse, Moll at hall of fi gows, tezu Bette\nabout he ricor Pheng\nT.M. Rode to y: Hoy, and Spent at Mr: Emothon, & With:\nCust of Jeremiah Mayster, y: 35 Pounds, in full; Jul opon\nTime y: 1: In Post.\nMy Abba Come to Mr: Emothon, this Morning Sick?\nFolk Saltindled Hen Shir Morning. Hun a great deal\nbut Dont Hain So much as I have known, I remi Told\nSomewhat: had a Nistent Horde lost Sight frequently\na Coreucle very Gainfull, &c.\nSent Mr: Sohn order along with y: Phulwright, and dage,\nto Di B\u00f6g for Fodle, Which out of Mr: Int: Buck.\n2 Chifell, Not one Binding Chifell, & one Wood:\n1. Just Angor\n1. Just Sos\n1/2 Just di\n1/2 Just di\n1 Gate Shore, and 1 Hon kommer\n1 Drawing knifte & 1 Thike gimbbit\n1 Nuch of Ster gimbbells\n1 Just Square\n1 Broad bx 12/6. 1 adge 7/6\n1 gouge 3/12. 1 Compsier 3/9.\nBeside the adge from Strecked and our hondson.\n\n7:6\n6:3\n5:0\n3:9\n2:6\n10:0\n8:12\n6:3\n7:6\n1.0:0\n233\n6:10\n\u00a34:3:9",
+    "transcription_normalized": "and [unclear] in\nin our [unclear] house, Minos & Ellin\nhouse, Moll at hall of five [unclear], [unclear] Bette\nabout the [unclear] [unclear]\nT.M. Rode to the Hoy, and Spent at Mr. Emothon, & with\naccount of Jeremiah Mayster, the 35 Pounds, in full; July upon\nTime the 1st: In Post.\nMy Abba Came to Mr. Emothon, this Morning Sick?\nFolk [unclear] Hen [unclear] Morning. It rained a great deal\nbut Don't Rain So much as I have known, I remember [unclear]\nSomewhat: had a [unclear] [unclear] lost Sight frequently\na [unclear] very Gainful, &c.\nSent Mr. John order along with the Ploughwright, and [unclear],\nto [unclear] for Fodder, Which out of Mr. [unclear] Buck.\n2 Chisels, Not one Binding Chisel, & one Wood:\n1. Just Anchor\n1. Just Saw\n1/2 Just [unclear]\n1/2 Just [unclear]\n1 Gate Shovel, and 1 [unclear]\n1 Drawing knife & 1 Thick [unclear]\n1 [unclear] of Steel [unclear]\n1 Just Square\n1 Broad axe 12 shillings 6 pence. 1 adze 7 shillings 6 pence.\n1 gouge 3 shillings 12 pence (or 4 shillings). 1 Compasses 3 shillings 9 pence.\nBeside the adze from [unclear] and our [unclear].\n\n7 shillings 6 pence\n6 shillings 3 pence\n5 shillings 0 pence\n3 shillings 9 pence\n2 shillings 6 pence\n10 shillings 0 pence\n8 shillings 12 pence (or 9 shillings 0 pence)\n6 shillings 3 pence\n7 shillings 6 pence\n1 pound 0 shillings 0 pence\n2 shillings 3 pence\n6 shillings 10 pence\nTotal: \u00a34:3:9",
+    "people": [
+      {
+        "name": "Minos",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Ellin",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Moll",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Bette",
+        "role": "enslaved person"
+      },
+      {
+        "name": "T.M.",
+        "role": "diarist (Thomas Thistlewood)"
+      },
+      {
+        "name": "Mr. Emothon",
+        "role": "white associate/merchant"
+      },
+      {
+        "name": "Jeremiah Mayster",
+        "role": "white associate/debtor/creditor"
+      },
+      {
+        "name": "Abba",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Mr. John",
+        "role": "white associate"
+      },
+      {
+        "name": "Ploughwright",
+        "role": "craftsman"
+      },
+      {
+        "name": "Mr. Buck",
+        "role": "white associate"
+      }
+    ],
+    "geography": [
+      "Thistlewood's house",
+      "the Hoy",
+      "[unclear] (Di B\u00f6g)"
+    ],
+    "economy": {
+      "transactions": [
+        "Expenditure at Mr. Emothon",
+        "Payment of 35 Pounds to/from Jeremiah Mayster, in full",
+        "Order for fodder from Mr. Buck"
+      ],
+      "goods_and_prices": [
+        "2 Chisels",
+        "1 Binding Chisel",
+        "1 Wood Chisel",
+        "1 Anchor",
+        "1 Saw",
+        "1/2 [unclear]",
+        "1/2 [unclear]",
+        "1 Gate Shovel",
+        "1 [unclear]",
+        "1 Drawing knife",
+        "1 Thick [unclear]",
+        "1 [unclear] of Steel [unclear]",
+        "1 Square",
+        "1 Broad axe: 12 shillings 6 pence",
+        "1 adze: 7 shillings 6 pence",
+        "1 gouge: 3 shillings 12 pence (4 shillings)",
+        "1 Compasses: 3 shillings 9 pence",
+        "Item price: 7 shillings 6 pence",
+        "Item price: 6 shillings 3 pence",
+        "Item price: 5 shillings 0 pence",
+        "Item price: 3 shillings 9 pence",
+        "Item price: 2 shillings 6 pence",
+        "Item price: 10 shillings 0 pence",
+        "Item price: 8 shillings 12 pence (9 shillings 0 pence)",
+        "Item price: 6 shillings 3 pence",
+        "Item price: 7 shillings 6 pence",
+        "Item price: 1 pound 0 shillings 0 pence",
+        "Item price: 2 shillings 3 pence",
+        "Item price: 6 shillings 10 pence"
+      ],
+      "total_sum": "\u00a34:3:9"
+    },
+    "weather": "It rained a great deal but not as much as previously known.",
+    "punishment": null,
+    "slavery": "Mention of enslaved people (Minos, Ellin, Moll, Bette, Abba) within the household context.",
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11874553.pdf_78"
+  }
+]

@@ -1,0 +1,66 @@
+[
+  {
+    "transcription_verbatim": "Tuesday 9: In ye Morn\nWent over to Sett Mr.\nDoodell to Bowens house, &\nSurvey'd a Piece of Land, falls and bound by\nNegroes, which he gives in to Mr. Doodell will for 80 Acres\nI made to W.K. & Co. Went at Sett Mr.\n27: 3: 32.\n* Plus Intervall ran at: N 60 2/4\nEmploy'd Building Cow, finished Topshill Plants,\nand begun upon Topshill Plants.\nWednesday 10: Employ'd weeding Corn, finished Topshill Plants,\nand begun upon Coffee ground, & Soft Price.\nx Cont. yt. Dinn-keeper took away 4 Hogs from home.\nx Rec: from yt. Land ground, 2 Montone Walls, 2 Borders of\nPlantines, one of 17, and ye other of 25.\n# In ye Morning Sit out to go look for 121 Mahogany Plank\nand Board ... belonging to me: Found up in ye\n\n148\nPlantaines, (Hose, Justy, & Edward)\nthere I went to Mr. Montation, and So on to Mr. Woodcock's.",
+    "transcription_normalized": "Tuesday 9: In the morning,\nWent over to settle Mr. Doodell at Bowen's house, and\nsurveyed a piece of land, falls and bound by\nNegroes, which he gives in to Mr. Doodell's will for 80 acres\nI made to W.K. & Company. Went at settle Mr.\n[Survey measurement or reference: 27: 3: 32.]\n* Plus interval ran at: North 60 and 2/4 [degrees].\nEmployed building a cow pen, finished work on Topshill Plants,\nand began work upon Topshill Plants.\nWednesday 10: Employed weeding corn, finished work on Topshill Plants,\nand began work upon Coffee Ground, and Soft Price.\nx Content that the innkeeper took away 4 hogs from home.\nx Received from that land ground: 2 Montone Walls, 2 borders of\nPlantains, one of 17, and the other of 25.\n# In the morning, set out to go look for 121 Mahogany Plank\nand board... belonging to me: Found up in the\n\n148\nPlantains, (Hose, Justy, & Edward)\nthere I went to Mr. Montation, and so on to Mr. Woodcock's.",
+    "people": [
+      {
+        "name": "Mr. Doodell",
+        "type": "white_overseer_owner"
+      },
+      {
+        "name": "W.K. & Co.",
+        "type": "white_overseer_owner"
+      },
+      {
+        "name": "Dinn-keeper",
+        "type": "white_overseer_owner"
+      },
+      {
+        "name": "Hose",
+        "type": "enslaved_person"
+      },
+      {
+        "name": "Justy",
+        "type": "enslaved_person"
+      },
+      {
+        "name": "Edward",
+        "type": "enslaved_person"
+      },
+      {
+        "name": "Mr. Montation",
+        "type": "white_overseer_owner"
+      },
+      {
+        "name": "Mr. Woodcock",
+        "type": "white_overseer_owner"
+      }
+    ],
+    "geography": [
+      "Bowens house",
+      "Topshill Plants",
+      "Coffee ground",
+      "Soft Price",
+      "Plantaines"
+    ],
+    "economy": [
+      "Land for 80 Acres",
+      "4 Hogs",
+      "2 Montone Walls",
+      "2 Borders of Plantines (one of 17, other of 25)",
+      "121 Mahogany Plank and Board"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Land bound by Negroes",
+      "Enslaved labor employed for building cow pen, weeding corn",
+      "Hose, Justy, & Edward (enslaved people) found in the Plantains"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11871644.pdf_49"
+  }
+]

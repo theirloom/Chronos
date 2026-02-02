@@ -1,0 +1,63 @@
+[
+  {
+    "transcription_verbatim": "Saturday November 12: 1769. x gave my Higgaer Today.\nComberland getting Giles for Caberetta Bridge end.\nFor Shend a bill. Gave Matstochten a bill.\nSent m. Hortnole Maching hopsto Soo: Lather &c.\nPd: for green Peas Jammy Sold 6 bills = 6/4/4 bills.\nMr. George Williams, Giltman, Called here, in her way to Town\nBode a few lines by her at Chibbols request to Phillis, belonging\nto Mr. William Wood in Nichten.\n\n+ about Noon that a White Sillyd Duck and a 1/2 of Grey duck,\nin the Marsh duck Land.\n\nOld Luffkin here to day, and Says, it was Sepos Sombo, whose\nBachlish was Sold Hersteld on the 2d. Instant, and that he has\nLately Sun Itagua, who has got a gun, and goes out a Fowling.\nSent m. Cove a 1/2 of Grey ducks by Honke.\nSent m. Dushel Some day near to Instant, and a Cucum ber.\n\nSent m. Norwood a White Sillyd duck by Jimmy, Both to him\nand returned his Magazins. &c: on Instant and at Home.\n202",
+    "transcription_normalized": "Saturday, November 12, 1769. I gave my Higgler today.\nCumberland getting Giles for Cabarita Bridge end.\nSent Shend a bill. Gave Matstochten a bill.\nSent Mr. Hortnole Machin hops to Soo: Lather, etc.\nPaid for green peas Jimmy sold, 6 bills = 6 shillings, 4 pence, 4 bills.\nMr. George Williams, a gentlewoman, called here, on her way to Town.\nWrote a few lines by her at Chibbol's request to Phillis, belonging\nto Mr. William Wood in Nichten.\n\nAbout noon, a white silid duck and a half of a grey duck,\nin the Marsh Duck Land.\n\nOld Luffkin here today, and says it was Sepos Sombo, whose\nback-lash was sold Hersteld on the 2nd instant, and that he has\nlately seen Itagua, who has got a gun, and goes out fowling.\nSent Mr. Cove a half of grey ducks by Honke.\nSent Mr. Dushel some produce recently, and a cucumber.\n\nSent Mr. Norwood a white silid duck by Jimmy, both to him\nand returned his magazines, etc., on the instant and at home.",
+    "people": {
+      "enslaved_people": [
+        "Comberland (Cumberland)",
+        "Giles",
+        "Phillis",
+        "Sepos Sombo",
+        "Itagua",
+        "Honke",
+        "Jimmy"
+      ],
+      "white_overseers_owners": [
+        "Mr. George Williams",
+        "Mr. William Wood",
+        "Mr. Cove",
+        "Mr. Dushel",
+        "Mr. Norwood",
+        "Mr. Hortnole Machin",
+        "Shend",
+        "Matstochten",
+        "Chibbol (Chibbol's)"
+      ],
+      "family": null,
+      "other_free_people": [
+        "Higgaer (Higgler)",
+        "Old Luffkin"
+      ]
+    },
+    "geography": [
+      "Caberetta Bridge end (Cabarita Bridge end)",
+      "Town",
+      "Nichten",
+      "Marsh duck Land"
+    ],
+    "economy": [
+      "x gave my Higgaer Today (implied transaction/payment)",
+      "For Shend a bill (sending a bill of exchange/debt)",
+      "Gave Matstochten a bill (giving a bill of exchange/debt)",
+      "Pd: for green Peas Jammy Sold 6 bills = 6/4/4 bills (payment for goods, specific amount and number of bills)",
+      "Bachlish was Sold Hersteld (sale of an item or consequence)"
+    ],
+    "weather": null,
+    "punishment": [
+      "Bachlish was Sold Hersteld (potentially refers to a consequence or item related to punishment, especially in the context of an enslaved person, Sepos Sombo)"
+    ],
+    "slavery": [
+      "Comberland getting Giles for Caberetta Bridge end (enslaved people working)",
+      "Phillis, belonging to Mr. William Wood (explicit mention of an enslaved person and owner)",
+      "Sepos Sombo, whose Bachlish was Sold Hersteld (likely an enslaved person, sale of something related to them)",
+      "Itagua, who has got a gun, and goes out a Fowling (likely an enslaved person, activity of fowling, possession of a gun)",
+      "Honke (likely an enslaved person or servant, delivering goods)",
+      "Jimmy (likely an enslaved person or servant, selling peas, delivering goods)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_17390945.pdf_67"
+  }
+]

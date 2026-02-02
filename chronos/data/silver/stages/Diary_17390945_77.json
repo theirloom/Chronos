@@ -1,0 +1,48 @@
+[
+  {
+    "transcription_verbatim": "Thursday December 22: 1763. \u00d7 Finished thatching the Batch house.\nMorning Logwood, &c. + a.m. Shot 2 Colts in my Marsh duck pond.\nCumberland not Come, at home Sick.\n\nIn ye Morning Visited ye Cabbage Plants, m. Haywood & Sent me, also Down\nEttine And in a Shew, in D. Marsh.\n* Am afraid my Willows are all dead.\n\nRecd: a Letter from Mr. Hentule, Sent him on Paper on the Hook of it.\n\nD.M. Rode to Sovonna la Moor, and Shewed my Bottle to Mr. Swift\nhe found the Main Spring broke, and put it in a Glass one, Reced her\n8/ for which Paid him \u00a31:8:9. I stood by him all the time,\nhe was about an hour and a half or more as I Can guess.\n\nTo Mr. Jacob Lovey hinquerey for a Tin Dripping Pan, 8 Inches 22 long, 15 wide\n\nIn Mr. Haywood bought Mr. Tomlinson's Ditch to dog, a \u00a365.\nViseted both Mr. Haywood and Mr. Morris, and staid till 10 V.M.\nThen Went home. 232 * Recd: a Letter from Mr. Hentule.\n\nFriday 23: \u00d7 Began Billing Secher, Morning Logwood, &c\n+\nRecd: 1/",
+    "transcription_normalized": "Thursday, December 22, 1763. Finished thatching the Batch house.\nIn the morning, Logwood, etc. In the morning, shot 2 Colts in my Marsh duck pond.\nCumberland has not come, at home sick.\n\nIn the morning, visited the Cabbage Plants, Mr. Haywood sent me, also Down\nEttine and in a show, in D. Marsh.\nI am afraid my Willows are all dead.\n\nReceived a letter from Mr. Hentule, sent him on paper on the hook of it.\n\nIn the afternoon, rode to Savanna-la-Mar, and showed my bottle to Mr. Swift.\nHe found the main spring broken, and put it in a glass one. Received 8 shillings for which I paid him \u00a31:8:9. I stood by him all the time,\nhe was about an an hour and a half or more as I can guess.\n\nTo Mr. Jacob Lovey, inquiry for a Tin Dripping Pan, 8 inches, 22 long, 15 wide.\n\nIn Mr. Haywood's, bought Mr. Tomlinson's Ditch to dig, for \u00a365.\nVisited both Mr. Haywood and Mr. Morris, and stayed until 10 PM.\nThen went home. Received a letter from Mr. Hentule.\n\nFriday, 23rd. Began billing Secher. In the morning, Logwood, etc.\nReceived 1 shilling.",
+    "people": {
+      "enslaved_people": [
+        "Cumberland",
+        "Ettine"
+      ],
+      "white_overseers_owners": [
+        "Mr. Haywood",
+        "Mr. Hentule",
+        "Mr. Swift",
+        "Mr. Jacob Lovey",
+        "Mr. Tomlinson",
+        "Mr. Morris",
+        "Secher"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Batch house",
+      "Marsh duck pond",
+      "D. Marsh",
+      "Sovonna la Moor (Savanna-la-Mar)",
+      "Mr. Haywood's",
+      "Mr. Tomlinson's Ditch"
+    ],
+    "economy": [
+      "Paid Mr. Swift \u00a31:8:9 for bottle/watch repair",
+      "Received 8 shillings (from Mr. Swift, possibly credit or separate transaction)",
+      "Inquiry for a Tin Dripping Pan",
+      "Bought Mr. Tomlinson's Ditch to dig for \u00a365",
+      "Received 1 shilling"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Cumberland not Come, at home Sick (implies enslaved person's absence due to illness)",
+      "Ettine (implied enslaved person working with plants)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_17390945.pdf_77"
+  }
+]

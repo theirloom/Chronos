@@ -1,0 +1,61 @@
+[
+  {
+    "transcription_verbatim": "Int many Pinkney a piece of Jarrom\nHoop out 27 Log this month & The\n3 shilling Juch, 3 Jeol o a\nDid brought a Jarrom to-day about a foot & Inches long\n& very thick. Had some gett & Drest, & it did very well.\n\nRecd for Queen of Jarrom 3 bits = 1292 bits.\nSaturday October 7th 1795. I planted English Peas, &\nCabbage plants, in New Garden.\n\nIn the Morning I went down 20 Bushes up grass, & S.M. 20.\n+ We of Mary Smith\nDuctre 10 bits = 1302 bits.\n\n# I am in my Cowell, I am, & I continue.\n\n* In the Evening two Gentlemen from Town rode over &\nStaid a Whiles. a Mr. Jass an Attorney, & Counsellor Dallash.",
+    "transcription_normalized": "Into many Pinkney, a piece of Jarrum. Hooped out 27 logs this month. And the 3 shilling [unclear], 3 [unclear] of a [person named] Did brought a Jarrum today about a foot and [several] inches long and very thick. Had some gotten and dressed, and it did very well.\n\nReceived for Queen of Jarrum 3 bits, totaling 1292 bits.\nSaturday, October 7th, 1795. I planted English Peas and Cabbage plants in New Garden.\n\nIn the morning I went down 20 bushes, up grass, and S.M. 20. We received from Mary Smith's daughter 10 bits, totaling 1302 bits.\n\nI am in my Cowell, I am, and I continue.\n\nIn the evening two gentlemen from Town rode over and stayed a while. A Mr. Jass, an Attorney, and Counsellor Dallash.",
+    "people": [
+      {
+        "name": "Did",
+        "role": "likely enslaved person"
+      },
+      {
+        "name": "S.M.",
+        "role": "likely enslaved person or worker"
+      },
+      {
+        "name": "Pinkney",
+        "role": "group of people, likely enslaved or workers (ambiguous if place or people)"
+      },
+      {
+        "name": "Mary Smith",
+        "role": "white acquaintance"
+      },
+      {
+        "name": "Mary Smith's daughter",
+        "role": "white acquaintance"
+      },
+      {
+        "name": "Mr. Jass",
+        "role": "white professional, attorney"
+      },
+      {
+        "name": "Counsellor Dallash",
+        "role": "white professional, counsellor"
+      }
+    ],
+    "geography": [
+      "New Garden",
+      "Town",
+      "Pinkney (ambiguous, could be a location)"
+    ],
+    "economy": [
+      "3 shilling (currency)",
+      "Recd for Queen of Jarrom 3 bits (transaction, sale of goods)",
+      "1292 bits (running total of currency)",
+      "Recd ... of Mary Smith Ductre 10 bits (receipt of money)",
+      "1302 bits (running total of currency)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Mention of Did (likely enslaved person) bringing goods.",
+      "Mention of S.M. (likely enslaved person or worker) involved in labor.",
+      "Mention of Pinkney (if referring to people, likely enslaved or workers) involved in labor.",
+      "Labor activities: \"Hoop out 27 Log\" (processing/measuring), \"went down 20 Bushes up grass\" (clearing land)."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_12045831.pdf_54"
+  }
+]

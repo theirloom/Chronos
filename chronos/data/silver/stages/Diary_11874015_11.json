@@ -1,0 +1,95 @@
+[
+  {
+    "transcription_verbatim": "Saturday Aprile 15th: 1758. The Same Negroes and 2. bing loaded on yesterday.\nAlso had yf: Sugar, Fred Lover, Catt. (Made 105 Watts of Sugar at Egypt this Week)\nHad yf: Hogsheeds of Molasses by Halmagill Comoe. No: 16. 17. 18. 19. 20. 21 & 22.\nOrdered back again to yf: Douphin's Note, yf: 10 Molasses & hhs: not: Mock 22: or m.\nForward donty fill them.\n\n+ Angled got 16 Sommers, yf: Shot a Night Walker.\nMr: & Mr: Epes has been at ye: Hugg hole, yf: most of this Week.\nItste quite full of yf: Ash got: yf: Ointment & Bottle Hoegunthy.\n* Storted Some Epsom Salts find. Oshore find. English Plantation Ruff find.\nond 2 Sacks of Guinea Corn, at full, on yf: Sand Ridge.\n\nSunday 16th: Her on hond: Mortons 3 Watts. (\u2021 at Night Com Philbrick.\nTook away a Whittle of Frommond from Morris & Celia, they Work Selling to Sailors.\n\u2021 Angled at hill, got 22 Sommers, yf:\n* Mr: Ph: Tompson Sent: Married to yf: Widow Woolbery.\nMonday 17th: Wrote to London Watching, Whadommenthus Sending them.\nCalling yf: Watts over yf: Miars: Mihos also with them!\nHad: hhs: of Molasses by Halmagill Comoe. No: 23.\nWrote to Mr: Shaler by Lincoln & Watts. viz: yf: Chains attord, Watts, Howloch\n&c &c\n\nDelivered to Capt: John Eastons Mate, 2 hhs: of Halmagillth Molasses\nNo: youge Watts Watts 105 & 208 gallons Watts. Jedidiah Beckwith",
+    "transcription_normalized": "Saturday, April 15th, 1758. The same Negroes and two [hogsheads] being loaded yesterday. Also had the Sugar, Fred Lover, Catt. (Made 105 [units] of Sugar at Egypt this Week). Had the Hogsheads of Molasses by Halmagill Comoe. Numbers: 16, 17, 18, 19, 20, 21 & 22. Ordered back again to the Douphin's Note, the 10 Molasses & hogsheads: not: Mock 22: or [missing word/abbreviation]. Forward, do not fill them. Angled, got 16 [fish]. The [person] shot a Night Walker. Mr. & Mrs. Epes have been at the Hugg Hole for most of this Week. It's quite full of the Ash. Got the Ointment & Bottle Hoegunthy. Started some Epsom Salts. Found Oshore. Found English Plantation Ruff. And 2 Sacks of Guinea Corn, at full, on the Sand Ridge. Sunday, 16th: Here on hand: Mortons 3 [units]. At night, came Philbrick. Took away a small amount of Frommond from Morris & Celia, they were selling [it] to Sailors. Angled at [the] hill, got 22 [fish]. Mr. Ph. Thompson [was] sent: Married to the Widow Woolbery. Monday, 17th: Wrote to London, watching [or 'Watching' as a place/person], [and] Whadommenthus sending them. Calling the [units] over the Miars: Mihos also with them! Had hogsheads of Molasses by Halmagill Comoe. Number: 23. Wrote to Mr. Shaler by Lincoln & Watts. Namely: the Chains [attested/ordered], [units], Howloch, etcetera, etcetera. Delivered to Captain John Easton's Mate, 2 hogsheads of Halmagill Molasses. Number: [unclear, possibly 'young'] [units] 105 & 208 gallons [units]. Jedidiah Beckwith.",
+    "people": {
+      "enslaved_people": [
+        "Fred Lover",
+        "Catt",
+        "Halmagill Comoe",
+        "Morris",
+        "Celia"
+      ],
+      "white_overseers_owners": [
+        "Mr. Epes",
+        "Mrs. Epes",
+        "Douphin",
+        "Philbrick",
+        "Mr. Ph. Thompson",
+        "Widow Woolbery",
+        "Mr. Shaler",
+        "Lincoln",
+        "Watts (possibly a person, also a unit of measure)",
+        "Capt. John Easton's Mate",
+        "Jedidiah Beckwith"
+      ],
+      "family": null,
+      "other": [
+        "Sailors",
+        "Night Walker (ambiguous, could be an enslaved person or animal)"
+      ]
+    },
+    "geography": [
+      "Egypt",
+      "Hugg Hole",
+      "Sand Ridge",
+      "hill",
+      "London",
+      "English Plantation Ruff (possibly a location)"
+    ],
+    "economy": {
+      "goods": [
+        "Sugar",
+        "Molasses",
+        "Hogsheads",
+        "Sommers (fish)",
+        "Ash",
+        "Ointment",
+        "Bottle Hoegunthy",
+        "Epsom Salts",
+        "Oshore",
+        "English Plantation Ruff",
+        "Guinea Corn",
+        "Frommond",
+        "Chains",
+        "Howloch"
+      ],
+      "transactions": [
+        "Made 105 Watts of Sugar",
+        "Had hogsheads of Molasses",
+        "Ordered back 10 Molasses & hogsheads",
+        "Angled got 16 Sommers",
+        "Got Ointment & Bottle Hoegunthy",
+        "Started Epsom Salts",
+        "2 Sacks of Guinea Corn",
+        "Mortons 3 Watts",
+        "Took away a Whittle of Frommond from Morris & Celia (illicit trade)",
+        "Selling to Sailors (illicit trade)",
+        "Angled got 22 Sommers",
+        "Had hogsheads of Molasses",
+        "Delivered 2 hogsheads of Halmagill Molasses",
+        "105 & 208 gallons Watts"
+      ],
+      "debts_wagers": null,
+      "prices": null
+    },
+    "weather": null,
+    "punishment": [
+      "Took away a Whittle of Frommond from Morris & Celia (disciplinary action for illicit trade)",
+      "Shot a Night Walker (potential violence/punishment, if the 'Night Walker' was an enslaved person)"
+    ],
+    "slavery": [
+      "Negroes and 2. bing loaded (labor of enslaved people)",
+      "Fred Lover, Catt (likely enslaved laborers)",
+      "Halmagill Comoe (likely enslaved laborer transporting goods)",
+      "Morris & Celia, they Work Selling to Sailors (enslaved people engaged in illicit trade, implying resistance or unauthorized activity)",
+      "Took away a Whittle of Frommond from Morris & Celia (disciplinary action related to enslaved people's illicit trade)",
+      "Shot a Night Walker (could refer to an enslaved person out after curfew, implying violence against them)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11874015.pdf_11"
+  }
+]

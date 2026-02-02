@@ -1,0 +1,69 @@
+[
+  {
+    "transcription_verbatim": "July 2: 1761. Planted 2 Rows of Union Peas in\nthe garden, in ye: room of ye: Post 2 Rows Which Mint.\nEmployed Drawing ye: West ye: Cone in ye: Old Scotch\nGr\u00e4ft and Plum Tree Manureter, and Supplying ye: Potatoe\nDiee with them.\n\nHad 13 Loads of dung Carried out.\n\nIn ye: Evening mr: John Cunningham and mr: Robert Dooboy\nCome a Shooting, I Dint Bilt them to ye: Styx, mr:\nCunningham Shott 2, and mr: Dooboy one.\n\nFriday 3: gave our Negroes To-day.\n\nA.M. I went to Hall, Walked over ye: Negroes ground,\nand returnd Before Dinner.\n\nA.M. Come Refenna, Sups: Tom. at Hall.\n* gave di: a little Beef & Nothing. * for Vend, and Hanna, a little.\n\nThis Morning Cabbinna Brought a Silver Bottle to me\nWhich he found in ye: Road. Made by Tho: Gordman London,\nN:7059. he had 2 Bottle Rings, one of them with a Hook to hang it\n170\nup by also on ye: String (which is on Old green Silk one) is agtd",
+    "transcription_normalized": "July 2: 1761. Planted 2 rows of Union Peas in the garden, in the room of the past 2 rows of which mint. Employed drawing the west cone in the Old Scotch Graft and Plum Tree Manure, and supplying the potato ditch with them.\n\nHad 13 loads of dung carried out.\n\nIn the evening, Mr. John Cunningham and Mr. Robert Dooboy came shooting. I didn't beat them to the sticks. Mr. Cunningham shot 2, and Mr. Dooboy one.\n\nFriday 3: Gave our Negroes today.\n\nA.M. I went to Hall, walked over the Negroes' ground, and returned before dinner.\n\nA.M. Came Refenna, supped with Tom at Hall. Gave them a little beef and nothing for Vend, and Hanna a little.\n\nThis morning Cabbinna brought a silver bottle to me which he found in the road. Made by Tho: Gordman, London, N:7059. It had 2 bottle rings, one of them with a hook to hang it up by. Also on the string (which is an old green silk one) is [attached/aged].",
+    "people": [
+      {
+        "name": "Thomas Thistlewood",
+        "role": "owner/diarist"
+      },
+      {
+        "name": "Mr. John Cunningham",
+        "role": "white acquaintance"
+      },
+      {
+        "name": "Mr. Robert Dooboy",
+        "role": "white acquaintance"
+      },
+      {
+        "name": "Refenna",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Tom",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Vend",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Hanna",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Cabbinna",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Tho: Gordman",
+        "role": "bottle maker"
+      }
+    ],
+    "geography": [
+      "garden",
+      "Hall",
+      "Negroes ground",
+      "Road",
+      "London"
+    ],
+    "economy": [
+      "Distribution of beef to enslaved people",
+      "Silver bottle found (manufactured item by Tho: Gordman, London, N:7059)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Daily provision of food to 'our Negroes'",
+      "Supervision of 'Negroes ground'",
+      "Enslaved individuals mentioned by name (Refenna, Tom, Vend, Hanna, Cabbinna)",
+      "Enslaved labor implied in planting, manure carrying, and general estate work",
+      "Cabbinna finding and presenting a silver bottle to Thistlewood"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11874553.pdf_57"
+  }
+]

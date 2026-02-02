@@ -1,0 +1,78 @@
+[
+  {
+    "transcription_verbatim": "* My Head babe, on Turnip, & have Spasms in my Eye, This is, after\nI am Turnip, & have much got well.\n\nIn: Wilson Dinid With me, P.M. Sent him & Hitting off House Spar.\nIn go hoeing Center Cornls. to In: Hayward, ( by Jummy & Joe,\nand sent a Swarm of Bees be lost for me.\n\nIn: Hayward got singe bad.\n\nSunday 22d: X Sohing D: & the G. grows at In: Sunday Melon Come home\n+ Wrote to In: Cope, (Chambort & Sent him a Hitting off Gresse\nSpar, by Joe. Also Wrote to In: Cope, and Sent him\na Letter off di: by Dominy. one: a Letter from In: Cope.\n\nA.M. Rode to the Clay to See In: Hayward, who is Justing\nrother Better. returned home to Dinner.\n\nP.M. In: This: Tomlinson Son, Called & Worried me to a Hitting Dinner,\n+ In: go hoeing & that 3 White Hitting Ducks in gs: & Pond.\n\nWednesday 25th: X Sohing D: & 13 Rand, at 94: Water.\n\nY gave Aston a Ward, and Gill, after a dose off Jalop, and all\nthe Children Jalop, the Gorge off Warm Water They have lately took.\n\n+ In: go hoeing & that a Pair off Cotta Toe.\n\nRecd: for a Pair off Ducks, & a Pair off Fowl, 8 bits = 294 bits.\nX P.M. Come Sohing Meat, & Spices for: among the Garden, in the New Garden. X good: 2 bits.\nIn the hoeing Planted 2 French Cotton Seed in the home garden.",
+    "transcription_normalized": "My head bad, on turning, and I have spasms in my eye. This is after I am turning and have much got well.\n\nMr. Wilson dined with me in the afternoon. Sent him a killing of house sparrows.\nI sent [people] to hoe the center corn fields for Mr. Hayward, by Jummy and Joe, and a swarm of bees was lost for me.\n\nMr. Hayward got sick badly.\n\nSunday 22nd: Sowing Day, and the grain grows at Mr. Sunday Melon. [He] came home. Wrote to Mr. Cope (Chambort) and sent him a killing of grease sparrows by Joe. Also wrote to Mr. Cope and sent him a letter of directions by Dominy. Received a letter from Mr. Cope.\n\nIn the morning, rode to the Clay to see Mr. Hayward, who is just getting rather better. Returned home to dinner.\n\nIn the afternoon, Mr. Tomlinson's son called and invited me to a [hunting] dinner. I sent [people] hoeing and [observed] that 3 white [hunting] ducks were in the grounds and pond.\n\nWednesday 25th: Sowing Day, and 13 [something] at 94 [something] water.\n\nI gave Aston a ward, and Gill, after a dose of Jalap, and all the children Jalap, [and] a draught of warm water they have lately taken.\n\nI sent [people] hoeing and [observed] a pair of cotton toes.\n\nReceived for a pair of ducks and a pair of fowl, 8 bits, which equals 294 bits.\nIn the afternoon, some meat and spices came for the garden, in the New Garden. [It was] good: 2 bits.\nIn the hoeing, planted 2 French cotton seeds in the home garden.",
+    "people": [
+      {
+        "name": "Wilson",
+        "type": "white overseer/owner"
+      },
+      {
+        "name": "Jummy",
+        "type": "enslaved person"
+      },
+      {
+        "name": "Joe",
+        "type": "enslaved person"
+      },
+      {
+        "name": "Hayward",
+        "type": "white overseer/owner"
+      },
+      {
+        "name": "Sunday Melon",
+        "type": "white overseer/owner"
+      },
+      {
+        "name": "Cope",
+        "type": "white overseer/owner"
+      },
+      {
+        "name": "Dominy",
+        "type": "enslaved person"
+      },
+      {
+        "name": "Tomlinson Son",
+        "type": "white overseer/owner"
+      },
+      {
+        "name": "Aston",
+        "type": "enslaved person"
+      },
+      {
+        "name": "Gill",
+        "type": "enslaved person"
+      },
+      {
+        "name": "the Children",
+        "type": "enslaved person"
+      }
+    ],
+    "geography": [
+      "The Clay",
+      "New Garden",
+      "home garden",
+      "Center Cornls (center corn fields)",
+      "Pond",
+      "gs: (grounds/gardens)"
+    ],
+    "economy": [
+      "Received for a pair of ducks and a pair of fowl, 8 bits = 294 bits (transaction)",
+      "Meat and spices for the garden, 2 bits (transaction)"
+    ],
+    "weather": [
+      "X Sohing D: (Sowing Day / Shining Day)"
+    ],
+    "punishment": null,
+    "slavery": [
+      "Jummy, Joe, Dominy, Aston, Gill are mentioned as enslaved people.",
+      "Enslaved people (Jummy, Joe, Dominy) are involved in tasks such as hoeing and carrying messages/goods.",
+      "Medical care is provided to enslaved individuals (Aston, Gill, and 'the Children' are given Jalap and warm water)."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11875006.pdf_10"
+  }
+]

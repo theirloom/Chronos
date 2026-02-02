@@ -1,0 +1,88 @@
+[
+  {
+    "transcription_verbatim": "My Vignet al get y in\nEmeslu Holt A Cuba Seal at gl: Penna. W.M. fwas at gl: Penn.\nWrote to M. Tom: Hayward by Jimmy, & returnd Mied: Medical work,\nand Sent him a D. of Cuba Seal: also Sent M. Sumett a D. Cuba Seal.\n& M. Sulrobus Some Muffish & Crayfish.\n\nM: a State from M. Hayward and the Sent of a Pamphlet, Called\nThe desideratum: or Electricity made Plain & usefull. By a Lover of Mankind\nand of Common Sense. Cond: 1760. 12-mo. Stitchd in Blue.\nabout 2 West A.V.M. Got about, then only 14 Cattan left\nin D. Field.\n\nW.M. Rode to gl: Penn. Planted Com-Melons, Kidney Beans, Mod\nMelons, Cucumbers &c. x removd the Plumeria &c.\nHits! by some accident or Carelessness, yesterday, Cincola had Di\nGon Went of 7 in her hand in the Cook-room at gl: Penn.\nThat hile the D. Statting Wall & Door &c.\n\nMonday 29: X. P.M. Morning Hopt Mill & Coolid &c: Touchd with Water\nall kinds in gl: Field. A.M. 24 Cattan. P.M. 12 only. Fat 3 P.M. Got about.\nSent M. Cook in M. Charles Cook, to get Some Muffish & Shrimps, by Jimmy.\nFlounders & M. Chambers Jimmy D: x 2 Cotte unployed A. Embol Spille.",
+    "transcription_normalized": "My Vignette all get you in Emeslu Holt. A Cuba Seal at Gully Penn. W.M. was at Gully Penn.\nWrote to Mr. Tom Hayward by Jimmy, and returned my Medical work, and sent him a Dose of Cuba Seal; also sent Mr. Sumett a Dose of Cuba Seal, and Mr. Sulrobus some Muffish and Crayfish.\n\nReceived a State from Mr. Hayward and the sent of a Pamphlet, called The Desideratum: or Electricity made Plain & Useful. By a Lover of Mankind and of Common Sense. London: 1760. 12-mo. Stitched in Blue.\nAbout 2 West A.V.M. Got about, then only 14 Cattan left in Doctor's Field.\n\nW.M. rode to Gully Penn. Planted Common Melons, Kidney Beans, Modern Melons, Cucumbers, etc., and removed the Plumeria, etc.\nHits! By some accident or carelessness yesterday, Cincola had an incident involving 7 in her hand in the Cook-room at Gully Penn. That while the Doctor's Stating Wall & Door, etc.\n\nMonday 29: [Time X] P.M. Morning, helped Mill and Cooled, etc. Touched with water all kinds in Gully Field. A.M. 24 Cattan. P.M. 12 only. At 3 P.M. Got about.\nSent Mr. Cook, via Mr. Charles Cook, to get some Muffish and Shrimps, by Jimmy. Flounders and Mr. Chambers. Jimmy delivered. 2 Cotters unemployed. A. Embol Spille.",
+    "people": [
+      {
+        "name": "Jimmy",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Mr. Tom Hayward",
+        "role": "white individual"
+      },
+      {
+        "name": "Mr. Sumett",
+        "role": "white individual"
+      },
+      {
+        "name": "Mr. Sulrobus",
+        "role": "white individual"
+      },
+      {
+        "name": "W.M.",
+        "role": "white individual"
+      },
+      {
+        "name": "Cincola",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Mr. Cook",
+        "role": "white individual"
+      },
+      {
+        "name": "Mr. Charles Cook",
+        "role": "white individual"
+      },
+      {
+        "name": "Mr. Chambers",
+        "role": "white individual"
+      },
+      {
+        "name": "Mill",
+        "role": "person"
+      },
+      {
+        "name": "Coolid",
+        "role": "person"
+      },
+      {
+        "name": "A Lover of Mankind and of Common Sense",
+        "role": "author (anonymous)"
+      }
+    ],
+    "geography": [
+      "Emeslu Holt",
+      "Gully Penn",
+      "Doctor's Field",
+      "Cook-room at Gully Penn",
+      "Gully Field"
+    ],
+    "economy": [
+      "Cuba Seal (medicinal plant/product)",
+      "Muffish (fish)",
+      "Crayfish",
+      "Pamphlet: The Desideratum: or Electricity made Plain & Useful (book)",
+      "14 Cattan (quantity, likely crop/livestock)",
+      "24 Cattan (quantity, likely crop/livestock)",
+      "12 Cattan (quantity, likely crop/livestock)",
+      "Shrimps",
+      "Flounders",
+      "2 Cotters unemployed (labor status)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Jimmy (enslaved person, performing tasks)",
+      "Cincola (enslaved person, involved in an accident in the cook-room)",
+      "Labor activities (planting, watering, cooking, deliveries)",
+      "2 Cotters unemployed (likely refers to enslaved or poor laborers)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11864865.pdf_11"
+  }
+]

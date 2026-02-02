@@ -1,0 +1,90 @@
+[
+  {
+    "transcription_verbatim": "1792. List of Presents of Wild Fowl, as follows.\nMr. Joshie grant. a Teal, & a Coot.\nMr. Wilson. a Whistling Duck. a Spoonbill. 4 G: of Teal. & 5 Ducks.\nMr. Saunders. a Spoonbill. a G: grey Duck.\nMr. Foot. a Spoonbill.\nMr. Hirsthead. 3 Teal.\nMr. Jayne. 3 Teal, & 2 Ducks.\nMr. bahobus. a G: of Teal.\nMr. North. a grey Duck, & a White belly'd Duck.\nMr. Dobson. a G: Duck. G: of Teal.\nMr. Coper. a G: Shovel billed Ducks. G: White belly'd Ducks.\nMr. Josh: W. Globe. a Globe Duck, & a Teal.\nMr. Crutchley. a G: of Teal.\nMr. Jamison. a G: of Teal.\nMary Simkins. a G: grey Duck.\nMr. Joshie Hayward. a Teal, & a grey Duck.\nJonay young. a White belly'd Duck.\n\n241.\nHitts young Hack Gold & Hilled.",
+    "transcription_normalized": "1792. List of Presents of Wild Fowl, as follows.\nMr. Joshua Grant. a Teal, and a Coot.\nMr. Wilson. a Whistling Duck. a Spoonbill. 4 Gangs of Teal. and 5 Ducks.\nMr. Saunders. a Spoonbill. a Great grey Duck.\nMr. Foot. a Spoonbill.\nMr. Hirsthead. 3 Teal.\nMr. Jayne. 3 Teal, and 2 Ducks.\nMr. Bahobus. a Gang of Teal.\nMr. North. a grey Duck, and a White-bellied Duck.\nMr. Dobson. a Great Duck. a Gang of Teal.\nMr. Coper. a Gang of Shovel-billed Ducks. a Gang of White-bellied Ducks.\nMr. Joshua W. Globe. a Globe Duck, and a Teal.\nMr. Crutchley. a Gang of Teal.\nMr. Jamison. a Gang of Teal.\nMary Simkins. a Great grey Duck.\nMr. Joshua Hayward. a Teal, and a grey Duck.\nJonah Young. a White-bellied Duck.\n\n241.\nHits young Hack Gold and Hilled.",
+    "people": [
+      {
+        "name": "Mr. Joshie Grant",
+        "role": "Recipient of present"
+      },
+      {
+        "name": "Mr. Wilson",
+        "role": "Recipient of present"
+      },
+      {
+        "name": "Mr. Saunders",
+        "role": "Recipient of present"
+      },
+      {
+        "name": "Mr. Foot",
+        "role": "Recipient of present"
+      },
+      {
+        "name": "Mr. Hirsthead",
+        "role": "Recipient of present"
+      },
+      {
+        "name": "Mr. Jayne",
+        "role": "Recipient of present"
+      },
+      {
+        "name": "Mr. Bahobus",
+        "role": "Recipient of present"
+      },
+      {
+        "name": "Mr. North",
+        "role": "Recipient of present"
+      },
+      {
+        "name": "Mr. Dobson",
+        "role": "Recipient of present"
+      },
+      {
+        "name": "Mr. Coper",
+        "role": "Recipient of present"
+      },
+      {
+        "name": "Mr. Josh: W. Globe",
+        "role": "Recipient of present"
+      },
+      {
+        "name": "Mr. Crutchley",
+        "role": "Recipient of present"
+      },
+      {
+        "name": "Mr. Jamison",
+        "role": "Recipient of present"
+      },
+      {
+        "name": "Mary Simkins",
+        "role": "Recipient of present"
+      },
+      {
+        "name": "Mr. Joshie Hayward",
+        "role": "Recipient of present"
+      },
+      {
+        "name": "Jonay Young",
+        "role": "Recipient of present"
+      },
+      {
+        "name": "Hack Gold",
+        "role": "Likely enslaved person"
+      },
+      {
+        "name": "Hilled",
+        "role": "Likely enslaved person"
+      }
+    ],
+    "geography": null,
+    "economy": null,
+    "weather": null,
+    "punishment": "Hits young Hack Gold and Hilled. (Implies physical action, potentially punishment, but specific nature is ambiguous without further context.)",
+    "slavery": "Hack Gold and Hilled are likely enslaved individuals. The entry 'Hits young Hack Gold and Hilled' suggests an action taken against them, possibly related to labor or discipline.",
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_12030322.pdf_81"
+  }
+]

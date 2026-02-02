@@ -1,0 +1,96 @@
+[
+  {
+    "transcription_verbatim": "Monday January 11th: 1768. \u00d7 Chub fishing. \u00d7 Negroes\nChipping Logwood.\nWrote to Mr: Raywood, Sent lincoln & Dish to Sosonala\nMor: me: that Windsor Chairs &c by them.\n\n\u00d7 A.M. Con Survey mee/ Sup: In: in the large Jockey Cove\nin the Negroes ground. gave d: 2 bills.\nfor Gnod a bill. for Que 6 bills.\n\nSent to Dorosife, for John, by Jubey and Domfel a\nBasket of yams, 6 Quarts of Rice, a dozen Eggs, &c.\n\u00d7 Cumberland Cut Wash Cocks upon the 2 South Room Door, &c.\n* Gave Soton, Tommy, (also bad udioe Today: or they worked yesterday.\nThis Evening Mr: Grey, brought Tommy, home and her own Flora\nto Stay here a While.\n\nTuesday 12th: Negroes Chipping Logwood. \u00d7 Chub: d:\nCon Best and Surveying Partly for the Shed Room, &c.\n* Found on o de Salt of White Stone, or whatever it is amongst the d: by the\nNegroes Side.\n\n\u00d7 Gitana 8 and 9 o'Clock, A.M. Dish and Soton Come and told\nme that Somebody Cutting Wood upon Mr: Pond, immediately.",
+    "transcription_normalized": "Monday, January 11th, 1768. Chub fishing. Enslaved people chipping logwood.\nWrote to Mr. Raywood. Sent Lincoln and Dish to Sosonala, meaning that Windsor chairs, etc., were sent by them.\n\nIn the morning, continued surveying, specifically in the large Jockey Cove in the enslaved people's ground. Gave two bills.\nFor Gnod, one bill. For Que, six bills.\n\nSent to Dorosife, for John, by Jubey and Domfel, a basket of yams, six quarts of rice, a dozen eggs, etc.\nCumberland cut wash cocks upon the two South Room doors, etc.\nGave Soton and Tommy (also, bad performance today, or they worked yesterday).\nThis evening, Mr. Grey brought Tommy home and his own Flora to stay here for a while.\n\nTuesday, 12th. Enslaved people chipping logwood. Chub fishing.\nContinued surveying partly for the Shed Room, etc.\nFound some salt of white stone, or whatever it is, amongst the dirt by the enslaved people's side.\n\nGitana, at 8 and 9 o'clock AM, Dish and Soton came and told me that somebody was cutting wood upon Mr. Pond's property immediately.",
+    "people": {
+      "enslaved_people": [
+        "lincoln",
+        "Dish",
+        "Gnod",
+        "Que",
+        "Jubey",
+        "Domfel",
+        "Cumberland",
+        "Soton",
+        "Tommy",
+        "Flora",
+        "Gitana"
+      ],
+      "white_overseers_owners": [
+        "Mr: Raywood",
+        "Mr: Grey",
+        "Mr: Pond"
+      ],
+      "family": null,
+      "other_individuals": [
+        "Sosonala",
+        "Dorosife",
+        "John"
+      ]
+    },
+    "geography": {
+      "estates": [
+        "Mr: Pond"
+      ],
+      "towns": null,
+      "specific_fields_locations": [
+        "large Jockey Cove",
+        "Negroes ground",
+        "2 South Room Door",
+        "Shed Room",
+        "Sosonala"
+      ]
+    },
+    "economy": {
+      "transactions": [
+        "gave d: 2 bills",
+        "for Gnod a bill",
+        "for Que 6 bills",
+        "Sent to Dorosife, for John, by Jubey and Domfel a Basket of yams, 6 Quarts of Rice, a dozen Eggs, &c."
+      ],
+      "prices_of_goods": null,
+      "debts": null,
+      "wagers": null,
+      "goods_mentioned": [
+        "Windsor Chairs",
+        "yams",
+        "Rice",
+        "Eggs"
+      ]
+    },
+    "weather": null,
+    "punishment": null,
+    "slavery": {
+      "labor_tasks": [
+        "Chipping Logwood",
+        "Cut Wash Cocks"
+      ],
+      "slave_movement": [
+        "Sent lincoln & Dish to Sosonala",
+        "Mr: Grey, brought Tommy, home and her own Flora to Stay here a While"
+      ],
+      "slave_provisions_or_payments": [
+        "gave d: 2 bills",
+        "for Gnod a bill",
+        "for Que 6 bills",
+        "Sent to Dorosife, for John, by Jubey and Domfel a Basket of yams, 6 Quarts of Rice, a dozen Eggs, &c."
+      ],
+      "slave_resistance": null,
+      "slave_purchases": null,
+      "living_conditions": [
+        "Negroes ground"
+      ],
+      "labor_assessment": [
+        "Gave Soton, Tommy, (also bad udioe Today: or they worked yesterday."
+      ],
+      "reporting_unauthorized_activity": [
+        "Gitana 8 and 9 o'Clock, A.M. Dish and Soton Come and told me that Somebody Cutting Wood upon Mr: Pond, immediately."
+      ]
+    },
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_17390945.pdf_3"
+  }
+]

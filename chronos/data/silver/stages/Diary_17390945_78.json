@@ -1,0 +1,113 @@
+[
+  {
+    "transcription_verbatim": "In\nwith Mr. hayward and Mr. Morris, and Maid lite 10 J.M.\nThen Went home. 232 * El\u00e4in title from Mr. Bastake.\n\nFriday 23: * Nigroes Billing Sichten, Horning Logwood, &c\n* Cumberlund Digging Ditch, &c for Lincolns house.\nWrote to Mr. Jus: hastarde, ond to Mr. Samuel Hoston: Recd. from\n+ Lincols that a Cuba Seal. + for Lignum 2 bilts. from Mr. Hoston.\n\n* Recd. for Canombers 3 bilts, Vector Mann 2 bilts and Papols, 2 bilts.\n784 bilts.\n\nRecd. by Son from Eggitt, on Partint that good, being a\nPartint from Mr. Soch: Who Come and Dined with me, or\nDid also Mr. John hastarde ond Mr. Wrightle.\n\nMr. Song, Says he has Eat that Comes of only 4 Months age\nand made exceeding good Sugar.\nof Water that in a Condition from which the Rum is got.\nDrawn, makes good Vinigar.\n\nWrote to Mr. Horth by Cumberlund. ++ that Night from Whib.\n\n233",
+    "transcription_normalized": "In [company] with Mr. Hayward and Mr. Morris, and Maid Lite [at] 10 J.M.\nThen went home. 232. Received an animal title from Mr. Bastake.\n\nFriday 23: Enslaved people billing sichten, horning logwood, etc.\nCumberlund digging a ditch, etc., for Lincoln's house.\nWrote to Mr. Justice Hastarde, and to Mr. Samuel Hoston. Received from\nLincoln's a Cuba Seal, and for Lignum 2 bills from Mr. Hoston.\n\nReceived for Canombers 3 bills, Vector Mann 2 bills, and Papols 2 bills.\nTotal 784 bills.\n\nReceived by Son from Eggitt, on account of that good, being an\naccount from Mr. Soch, who came and dined with me, or\ndid also Mr. John Hastarde and Mr. Wrightle.\n\nMr. Song says he has eaten [sugar cane] that comes of only 4 months age\nand made exceedingly good sugar.\n[Water] that is in a condition from which the rum is obtained,\nwhen drawn, makes good vinegar.\n\nWrote to Mr. Horth by Cumberlund. Received that night from Whib.\n\n233",
+    "people": [
+      {
+        "name": "Mr. Hayward",
+        "type": "white"
+      },
+      {
+        "name": "Mr. Morris",
+        "type": "white"
+      },
+      {
+        "name": "Maid Lite",
+        "type": "enslaved"
+      },
+      {
+        "name": "J.M.",
+        "type": "unknown"
+      },
+      {
+        "name": "Mr. Bastake",
+        "type": "white"
+      },
+      {
+        "name": "Nigroes",
+        "type": "enslaved"
+      },
+      {
+        "name": "Cumberlund",
+        "type": "enslaved"
+      },
+      {
+        "name": "Mr. Jus: Hastarde",
+        "type": "white"
+      },
+      {
+        "name": "Mr. Samuel Hoston",
+        "type": "white"
+      },
+      {
+        "name": "Lincols",
+        "type": "enslaved"
+      },
+      {
+        "name": "Son",
+        "type": "enslaved"
+      },
+      {
+        "name": "Eggitt",
+        "type": "enslaved"
+      },
+      {
+        "name": "Mr. Soch:",
+        "type": "white"
+      },
+      {
+        "name": "Mr. John Hastarde",
+        "type": "white"
+      },
+      {
+        "name": "Mr. Wrightle",
+        "type": "white"
+      },
+      {
+        "name": "Mr. Song",
+        "type": "white"
+      },
+      {
+        "name": "Mr. Horth",
+        "type": "white"
+      },
+      {
+        "name": "Whib",
+        "type": "unknown"
+      }
+    ],
+    "geography": [
+      "Lincolns house",
+      "Cuba"
+    ],
+    "economy": [
+      "El\u00e4in title",
+      "Cuba Seal",
+      "Lignum 2 bilts",
+      "Canombers 3 bilts",
+      "Vector Mann 2 bilts",
+      "Papols, 2 bilts",
+      "784 bilts",
+      "Partint that good",
+      "Partint from Mr. Soch",
+      "Sugar production",
+      "Rum production",
+      "Vinigar production"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Maid Lite (enslaved person)",
+      "Nigroes Billing Sichten, Horning Logwood (enslaved labor)",
+      "Cumberlund Digging Ditch (enslaved labor)",
+      "Lincols (enslaved person)",
+      "Son from Eggitt (enslaved people involved in transactions/labor)",
+      "Sugar, Rum, Vinegar production (implies enslaved labor)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_17390945.pdf_78"
+  }
+]

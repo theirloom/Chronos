@@ -1,0 +1,44 @@
+[
+  {
+    "transcription_verbatim": "I gave him a list of the\nforms, and Necessary papers,\nwith him to Egypt & Swore other\nI gave Mr. Kenyon a Horn off Gunpowder.\n\nFriday 8th. Xber & Salary, die as before.\nNegroes as before. (+ J.M. J. Shot at\nShot at Tool.\nMr. Turner & 3 hands.\nMr. London & 3 hands.\nIn ye: Morning I rode out Mr. Goodini, Jun & gathered the\nof the beautiful yellow Flower, the Flower\nStill Petrowed\na little before Christmas.\nI gave Jimmy a Ticket & sent him to Graysfield, & Joe a Ticket,\nand sent him to the Have Cause, being a race today to enquire\nand look for Prince North: but they heard nothing of him.\nHowever, about 7 in the Evening he was turned into my Gate\nand ran upon the Hill & enquired for the other horses, but\nknew him immediately, he looks badly, and his hind Legs & thighs\nare badly galled, &c. I suspect sorry, Granthoft &c.",
+    "transcription_normalized": "I gave him a list of the forms and necessary papers, with him to Egypt, and swore [or 'saw'] other. I gave Mr. Kenyon a horn of gunpowder.\n\nFriday, 8th December. Salary, daily routine as before.\nEnslaved people's routine as before. (+ J.M. J. Shot at Shot at Tool.\nMr. Turner and three hands.\nMr. London and three hands.\nIn the morning, I rode out with Mr. Goodini, Junior, and gathered the beautiful yellow flower, the flower still petaled a little before Christmas.\nI gave Jimmy a ticket and sent him to Graysfield, and Joe a ticket, and sent him to the Have Cause, there being a race today, to inquire and look for Prince North; but they heard nothing of him.\nHowever, about 7 in the evening, he [Prince North] was turned into my gate and ran upon the hill and inquired for the other horses, but [I] knew him immediately. He looks badly, and his hind legs and thighs are badly galled, etc. I suspect [it was] sorry [work by], Granthoft, etc.",
+    "people": {
+      "enslaved_people": [
+        "Jimmy",
+        "Joe"
+      ],
+      "white_overseers_owners": [
+        "Mr. Kenyon",
+        "Mr. Turner",
+        "Mr. London",
+        "Mr. Goodini, Jun",
+        "Granthoft"
+      ],
+      "family": null,
+      "other_mentions": [
+        "Negroes",
+        "J.M. J.",
+        "Prince North"
+      ]
+    },
+    "geography": [
+      "Egypt",
+      "Graysfield",
+      "Have Cause",
+      "my Gate",
+      "the Hill"
+    ],
+    "economy": [
+      "Horn off Gunpowder",
+      "Salary"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": "Mentions \"Negroes as before\" and \"3 hands\" indicating enslaved laborers. Jimmy and Joe, enslaved individuals, are given \"Tickets\" to travel to specific locations to look for a horse.",
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_12030322.pdf_16"
+  }
+]

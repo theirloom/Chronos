@@ -1,0 +1,83 @@
+[
+  {
+    "transcription_verbatim": "Wednesday 17th. X Negroes employed getting Wood for a Lime Kiln.\nFound a Stage Dead, by lege Caneholber, I almost all eat up.\nX Willm. Robadna Suy. Jnr. in little Jess. & to be last off lege Caneholber,\ngave 5; 2 bits.\n\nMr. Cope Sent one 4 Cucumbers. X Josh & Sophy of Josh.\nSent for twoth Grimes, & he got him Shoes Gut right.\none 8/1. Shoe\nThen John Surjant Esqr: Died not long ago.\nAlso hear that Mr. Marshall, once Overseer at Shearin the State\nDied before the Hurricane. X Mr. Wilson Died\nFound another Stage Dead, by the gut end and Side, I expect those\nXmida never appeared till last night, then brought a false\nTooth.\nHear Months of Josh, walked through the Swamp to see bottom,\nhunted & Cat grifs, in my Swamp, & returned that some way\ngood temperance!\n\nThursday 18th. X Negroes to lay the Lime Kiln.\nXmida brought a Snake round Torttle.\nMr. James State, greatly at Sea: la Inor, Said Mr. M. had an inclination\n(to of business.",
+    "transcription_normalized": "Wednesday 17th. Ten Negroes employed getting wood for a lime kiln.\nFound a stage (deer) dead, by Lege Caneholber, almost all eaten up.\nWilliam Robadna Suy. Junior, in little Jess, and to be last off Lege Caneholber, gave five shillings, two bits.\n\nMr. Cope sent four cucumbers. Ten Josh and Sophy of Josh.\nSent for two Grimes, and he got him shoes right.\nOne shoe cost eight shillings, one pence.\nThen John Surjant, Esquire, died not long ago.\nAlso hear that Mr. Marshall, once overseer at Shearin Estate, died before the hurricane. Mr. Wilson died.\nFound another stage (deer) dead, by the gut end and side. I expect those.\nXmida never appeared till last night, then brought a false tooth.\nHear Months, of Josh, walked through the swamp to see the bottom, hunted and caught griffs in my swamp, and returned that same way.\nGood temperance!\n\nThursday 18th. Ten Negroes to lay the lime kiln.\nXmida brought a snake around a turtle.\nMr. James State, greatly at sea, la Inor, said Mr. M. had an inclination to be out of business.",
+    "people": {
+      "enslaved_people": [
+        "Negroes",
+        "Josh",
+        "Sophy",
+        "Xmida",
+        "Months"
+      ],
+      "white_overseers_owners": [
+        "William Robadna Suy. Junior",
+        "Mr. Cope",
+        "Grimes",
+        "John Surjant, Esquire",
+        "Mr. Marshall",
+        "Mr. Wilson",
+        "Mr. James State",
+        "Mr. M."
+      ],
+      "family": null
+    },
+    "geography": {
+      "estates": [
+        "Shearin Estate"
+      ],
+      "fields": [
+        "Lege Caneholber"
+      ],
+      "towns": null,
+      "other_locations": [
+        "little Jess",
+        "Swamp"
+      ]
+    },
+    "economy": {
+      "transactions": [
+        "gave 5 shillings, 2 bits",
+        "one shoe cost 8 shillings, 1 pence"
+      ],
+      "prices": [
+        "5 shillings, 2 bits",
+        "8 shillings, 1 pence"
+      ],
+      "debts": null,
+      "wagers": null,
+      "other_economic_notes": [
+        "Mr. M. had an inclination to be out of business"
+      ]
+    },
+    "weather": {
+      "meteorological_conditions": null,
+      "rainfall": null,
+      "storms": [
+        "Hurricane"
+      ],
+      "temperature_notes": null
+    },
+    "punishment": null,
+    "slavery": {
+      "labor": [
+        "Negroes employed getting wood for a lime kiln",
+        "Negroes to lay the lime kiln"
+      ],
+      "ownership": [
+        "Sophy of Josh",
+        "Months of Josh"
+      ],
+      "resistance": null,
+      "purchases": null,
+      "other_notes": [
+        "Xmida brought a false tooth"
+      ]
+    },
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11875008.pdf_4"
+  }
+]

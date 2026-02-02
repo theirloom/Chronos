@@ -1,0 +1,131 @@
+[
+  {
+    "transcription_verbatim": "January 4th 1769.\n\nReady Money \u00a3 12:5:2.\n\nNegroes 26. Cobeus, Mima, Ben, Dead, Cime, Fat, &c:\n\nHorses. Grachus, and Prince \u2013 Phillis, and Milly, Marian\n2\nround Cattle. Rachel, one & for Gulston, & Dule Thor.\n\nFowles old, and dower, fowls old, and all fat bygget.\n\nYonger Dog. Johnie and Jinny Pups.\n\n6 Geese.\n\n8 Turkeys, and 5 Geese.\n\n3 Guinea Fowles, one of them m.r. Coper.\n\n11 Muscovia ducks. one of them m.r. Gimber.\n\n21 Hens, a foot Cock, a Maiden Pullett, 2 grown Cossons, 3 young\nCossons, 11 little & half Chickens, and 5 young Chickens.\n\na Steer, 2 Cows, a young bear, and a young Sow.\n\nMr. Coque is Still in my Debt. above \u00a3100.\nMr. Smith owes me \u00a331:0:7\u00bd for filling up at Bridgend.\nMr. John Fitzgerald owes me \u00a319:12:0. a Venditione now against him.\nOn Debt: between Mr. Robert Johns, and me, nearly equal.\nDebt: between Mr. J: Hewitt and me, uncertain.\n\nJom in Mr. Sam: Longword, Debt.\nin Mr. Rosser, for Johns Sines Esqr. Since Novr. 5th last.\nin Dr. James Widdicombe. Negroes looking after, Will Specially\nin Dr. John Dremmond & Negroes Innocentizing.\nin Dr. King, Something for life When Sick.\nin Mr. Anthony Morris, \u00a313:3:0~\nin Mr. Griffiths & for 101-fut bond.\nin Mr. Forthe for about 10 Months Cumberlands since, at \u00a320. p. Ann:",
+    "transcription_normalized": "January 4th, 1769.\n\nReady Money: \u00a312, 5 shillings, 2 pence.\n\nTwenty-six Negroes: Cobeus, Mima, Ben, Dead, Cime, Fat, etc.\n\nHorses: Grachus, Prince, Phillis, Milly, Marian.\nTwo round cattle: Rachel, and one [unnamed] for Gulston and Dule Thor.\n\nOld fowls, and dower [hens]; old fowls, and all fat bygget [unclear, possibly 'big-got' or 'big-gait' meaning large or well-fed].\n\nYounger dog: Johnie and Jinny pups.\n\nSix geese.\n\nEight turkeys, and five geese.\n\nThree Guinea fowls, one of them marked 'Mr. Coper'.\n\nEleven Muscovy ducks, one of them marked 'Mr. Gimber'.\n\nTwenty-one hens, a fighting cock, a maiden pullet, two grown Cossons [unclear type of fowl], three young Cossons [unclear type of fowl], eleven little and half-grown chickens, and five young chickens.\n\nA steer, two cows, a young boar (normalized from verbatim 'bear', likely a transcription error for 'boar'), and a young sow.\n\nMr. Coque is still in my debt, above \u00a3100.\nMr. Smith owes me \u00a331, 0 shillings, 7\u00bd pence for filling up at Bridgend.\nMr. John Fitzgerald owes me \u00a319, 12 shillings, 0 pence. A writ of venditioni exponas is now against him.\nOn Debt: between Mr. Robert Johns and me, nearly equal.\nDebt: between Mr. J. Hewitt and me, uncertain.\n\nItem: In Mr. Samuel Longword's debt.\nIn Mr. Rosser's [debt], for Johns Sines Esq. since November 5th last.\nIn Dr. James Widdicombe's [debt], for looking after Negroes, Will especially.\nIn Dr. John Dremmond's [debt], for inoculating Negroes (normalized from verbatim 'Innocentizing').\nIn Dr. King's [debt], something for [medical care] when sick.\nIn Mr. Anthony Morris's [debt], \u00a313, 3 shillings, 0 pence.\nIn Mr. Griffiths's [debt], for a 101-foot bond (normalized from verbatim '101-fut bond').\nIn Mr. Forthe's [debt], for about 10 months of Cumberlands [goods or services] since, at \u00a320 per annum.",
+    "people": {
+      "enslaved_people": [
+        "Cobeus",
+        "Mima",
+        "Ben",
+        "Dead",
+        "Cime",
+        "Fat",
+        "Will"
+      ],
+      "white_overseers_owners": [
+        "Mr. Coque",
+        "Mr. Smith",
+        "Mr. John Fitzgerald",
+        "Mr. Robert Johns",
+        "Mr. J: Hewitt",
+        "Mr. Sam: Longword",
+        "Mr. Rosser",
+        "Johns Sines Esqr.",
+        "Dr. James Widdicombe",
+        "Dr. John Dremmond",
+        "Dr. King",
+        "Mr. Anthony Morris",
+        "Mr. Griffiths",
+        "Mr. Forthe"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Bridgend"
+    ],
+    "economy": {
+      "ready_money": "\u00a312:5:2",
+      "debts_owed_to_thistlewood": [
+        {
+          "person": "Mr. Coque",
+          "amount": "above \u00a3100"
+        },
+        {
+          "person": "Mr. Smith",
+          "amount": "\u00a331:0:7\u00bd",
+          "reason": "for filling up at Bridgend"
+        },
+        {
+          "person": "Mr. John Fitzgerald",
+          "amount": "\u00a319:12:0",
+          "notes": "a Venditione now against him"
+        },
+        {
+          "person": "Mr. Robert Johns",
+          "amount": "nearly equal"
+        },
+        {
+          "person": "Mr. J: Hewitt",
+          "amount": "uncertain"
+        }
+      ],
+      "debts_owed_by_thistlewood": [
+        {
+          "person": "Mr. Sam: Longword",
+          "amount": "Debt (unspecified)"
+        },
+        {
+          "person": "Mr. Rosser",
+          "amount": "Debt (unspecified)",
+          "reason": "for Johns Sines Esqr. Since Novr. 5th last"
+        },
+        {
+          "person": "Dr. James Widdicombe",
+          "amount": "Debt (unspecified)",
+          "reason": "Negroes looking after, Will Specially"
+        },
+        {
+          "person": "Dr. John Dremmond",
+          "amount": "Debt (unspecified)",
+          "reason": "Negroes Innocentizing"
+        },
+        {
+          "person": "Dr. King",
+          "amount": "Debt (unspecified)",
+          "reason": "Something for life When Sick"
+        },
+        {
+          "person": "Mr. Anthony Morris",
+          "amount": "\u00a313:3:0~"
+        },
+        {
+          "person": "Mr. Griffiths",
+          "amount": "Debt (unspecified)",
+          "reason": "for 101-fut bond"
+        },
+        {
+          "person": "Mr. Forthe",
+          "amount": "Debt (unspecified)",
+          "reason": "for about 10 Months Cumberlands since, at \u00a320. p. Ann:"
+        }
+      ],
+      "goods_prices_wagers": null
+    },
+    "weather": null,
+    "punishment": null,
+    "slavery": {
+      "inventory": {
+        "number_of_negroes": 26,
+        "names": [
+          "Cobeus",
+          "Mima",
+          "Ben",
+          "Dead",
+          "Cime",
+          "Fat"
+        ]
+      },
+      "management_and_care": [
+        "Negroes looking after, Will Specially",
+        "Negroes Innocentizing (likely inoculating)"
+      ],
+      "resistance_or_runaways": null,
+      "purchases_sales": null
+    },
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11864878.pdf_1"
+  }
+]

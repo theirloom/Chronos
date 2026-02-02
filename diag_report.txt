@@ -1,0 +1,6 @@
+Total Rows in Parquet: 6475
+Unique entry_id in Parquet: 2857
+Unique entry_id: 2857
+Unique safe_id: 2857
+JSON files on disk: 2857
+Pending entries (safe_id not on disk): 0

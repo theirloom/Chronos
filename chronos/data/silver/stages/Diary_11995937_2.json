@@ -1,0 +1,66 @@
+[
+  {
+    "transcription_verbatim": "1763. Saturday January 5. Employ'd about yl: Cine Rite in the Fig-tree. Quilt finish'd, and Set Fire to it about Noon. gave the Negroes the afternoon.\nMondays as usual. + Joseph, David and Zachus bringing the back Wood and Yunus attending them.\nHazet and Linfale went twice with their Canoe to Savanna la Mar, nd: by them, + Wrote to Mr: Hungerford.\n3 Casks of Nails: all Coopers Nails.\n8 Bundles Iron Hoops.\nCash of Lamp oil.\nThrut of Lead. 18 Stout Long, &c Wood.\n300 Bricks.\nHad my Will Flagg'd for Stealing Corn.\nHad Driver Johnie Flagg'd for Negligence.\n#Negroes to wear 9 New Ger: 6, New Jackets: & D: Trousers:\nand 6 pair New Stockings. *Maria, and Solon, commence 2 Hittle G: Day.\n*First Ticket this year 10674\nLast year 1702\n1162 given out in the year 1762.\n#To the Negroes Corn diminish in Ghor: Tom: Stoni: Hest: &\n+ gave Will.",
+    "transcription_normalized": "1763. Saturday January 5. Employed about the Cine Rite in the Fig-tree. Quilt finished, and set fire to it about Noon. Gave the enslaved people the afternoon off.\nMondays as usual. Joseph, David, and Zachus bringing the back wood and Yunus attending them.\nHazet and Linfale went twice with their canoe to Savanna la Mar, and by them, wrote to Mr. Hungerford.\n3 casks of nails: all cooper's nails.\n8 bundles of iron hoops.\nCask of lamp oil.\nThrust of lead. 18 stout long, etc. wood.\n300 bricks.\nHad my enslaved person Will flogged for stealing corn.\nHad Driver Johnie flogged for negligence.\nEnslaved people to wear 9 new shirts, 6 new jackets, and 6 new trousers, and 6 pair new stockings. Maria and Solon commence 2 little gang day.\nFirst ticket this year 10674.\nLast year 1702.\n1162 given out in the year 1762.\nTo the enslaved people, corn diminished in Ghor, Tom, Stoni, Hest, and...\nGave Will.",
+    "people": {
+      "enslaved_people": [
+        "Joseph",
+        "David",
+        "Zachus",
+        "Yunus",
+        "Hazet",
+        "Linfale",
+        "Will",
+        "Driver Johnie",
+        "Maria",
+        "Solon"
+      ],
+      "white_overseers_owners": [
+        "Mr. Hungerford"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Savanna la Mar",
+      "Ghor",
+      "Tom",
+      "Stoni",
+      "Hest"
+    ],
+    "economy": {
+      "goods": [
+        "Nails",
+        "Iron Hoops",
+        "Lamp oil",
+        "Lead",
+        "Wood",
+        "Bricks",
+        "Corn"
+      ],
+      "transactions_and_records": [
+        "First Ticket this year 10674",
+        "Last year 1702",
+        "1162 given out in the year 1762"
+      ],
+      "debts_and_wagers": null
+    },
+    "weather": null,
+    "punishment": [
+      "Will Flagg'd for Stealing Corn",
+      "Driver Johnie Flagg'd for Negligence"
+    ],
+    "slavery": [
+      "Enslaved people given afternoon off",
+      "Enslaved people performing labor (bringing wood, canoe trips, delivering letters)",
+      "Punishment of enslaved people for theft and negligence",
+      "Provision of clothing for enslaved people",
+      "Enslaved people commencing specific work ('2 Hittle G: Day')",
+      "Provision of corn for enslaved people"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11995937.pdf_2"
+  }
+]

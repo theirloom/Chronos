@@ -1,0 +1,131 @@
+[
+  {
+    "transcription_verbatim": "Thursday, November 10th 1779. Continued. X Began to use little\ngost. Cothays, No: 2.\nX D.S.H. (in Gratitude) Saby Cookshanks, Syrs: Ford: Grant, Anding\nInnes, Miller, . . . .",
+    "transcription_normalized": "Thursday, November 10th 1779. Continued. Began to use little\ngost. Cothays, Number 2.\nDrank Strong Hand (in Gratitude) Saby Cookshanks, Sirs: Ford: Grant, Anding\nInnes, Miller, . . . .",
+    "people": {
+      "enslaved_people": null,
+      "white_overseers_owners": null,
+      "family": null,
+      "other_white_individuals": [
+        "Saby Cookshanks",
+        "Ford Grant",
+        "Anding Innes",
+        "Miller"
+      ]
+    },
+    "geography": [
+      "Cothays, No: 2"
+    ],
+    "economy": null,
+    "weather": null,
+    "punishment": null,
+    "slavery": null,
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 2,
+    "entry_id": "Diary_11875001.pdf_63"
+  },
+  {
+    "transcription_verbatim": "With her, than Being 3 of it off his own Sailing With him\na Stigraded Man of &c: Duther a Free Seaman a Drunken Sailor\na Carpenter and a Mr: Cookmaster, going a Shimping to Town\nWhich two fort Shoy Sent on Shore in a Boat off after\nby Whom they Sent Word to the Owners, they Were very Sorry for\nthem, but Could not do otherwise, as they Would Spend their Estate\ndrop of Blood in the Cache if America. It is Said they have\nNeither gen, Anchor, nor Port; She is Supposed to be gone for\nCaracoa. She is Now Supposed Worth \u00a3 4000 about\n\u00a3 1000 Inow than When She Was took.\nMr: Noble John \u00a3 1100 by Tobacco on Board now\nMr: Sighton - 700\nCapts: Duthie - 40",
+    "transcription_normalized": "With her, then, there being three of them from his own sailing party. With him were a stigmatized man (etcetera), Duthie (a free seaman), a drunken sailor, a carpenter, and a Mr. Cookmaster, all going on a shipping trip to town. Two of them were sent ashore in a boat afterwards, by whom they sent word to the owners. The owners were very sorry for them, but could not do otherwise, as they would spend their estate and every drop of blood in the cause of America. It is said they have neither gun, anchor, nor port. She is supposed to be gone for Cura\u00e7ao. She is now supposed to be worth \u00a34000, about \u00a31000 less now than when she was taken. Mr. Noble John has \u00a31100 worth of tobacco on board now. Mr. Sighton has \u00a3700. Captain Duthie has \u00a340.",
+    "people": {
+      "enslaved_people": [],
+      "white_overseers_owners": [
+        "Duther (Captain Duthie)",
+        "Mr: Cookmaster",
+        "Owners",
+        "Mr: Noble John",
+        "Mr: Sighton"
+      ],
+      "family": [],
+      "unspecified_status": [
+        "A Stigraded Man",
+        "A Free Seaman",
+        "A Drunken Sailor",
+        "A Carpenter"
+      ]
+    },
+    "geography": [
+      "Town (unspecified)",
+      "America",
+      "Caracoa (Cura\u00e7ao)"
+    ],
+    "economy": {
+      "ship_value_now": "\u00a34000",
+      "ship_value_when_taken": "\u00a35000 (implied, \u00a31000 more than now)",
+      "noble_john_tobacco_value": "\u00a31100",
+      "sightons_amount": "\u00a3700",
+      "duthies_amount": "\u00a340"
+    },
+    "weather": null,
+    "punishment": null,
+    "slavery": "The phrase 'Spend their Estate drop of Blood in the Cache if America' suggests a strong political stance, possibly related to the American Revolution, which had significant implications for the institution of slavery, though not directly mentioning enslaved individuals in this snippet. The 'Stigraded Man' could potentially refer to an enslaved person with a brand or mark, but this is not explicit.",
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 4,
+    "entry_id": "Diary_11875001.pdf_63"
+  },
+  {
+    "transcription_verbatim": "Mr: Munroe Mr: Woodbine, Mr: Hill, Mr: Findlayfon & Holmes that\nShe had a Stole of good on height off for Town, Worth near \u00a3 200\nDuster for dear Skins & changing to Mr: Munroe &c &c\n* Cargoes for a Rumage of \u00a3 3000 dollar for Capt: Duthie's declaration\n\n190\n\nFriday November 19th 1779. X Sulky Cookshanks Do:\nNegroes Do:\nRecd a Note from Wm Lewis Esqr: With Some double Unglet & Ammonition.\nKilled a young Luse. X Sent Mr: Wilson a bit of Mutton.\nSent Mr: Coxe a loin of Mutton, by Jimmy, Mr: Antone Samuel Pettie.\nSent Mr: Hayward, a little bit of Mutton.\nMr: & Mrs: Chambon, Mr: & Mrs: Tomlinson, Mr: Dolson, & Mr: Hayward\nDined with me Dr. They Shot 2 or 3 Coot, a Fowl, a Rosarge\nLincoln Draught no fit to be one O'Clock, & then good for Nothing.\nMr: Chambon is very fond of the Coconut Fowl.\nI gave You, 2 New Suits of Cloths.\n\nSaturday 20th X gave my Negroes Food ay.\nThis Evening Received Shot 50 or 60 fine Fowling Shot ay.\nDrawn from by Mr: Fare in Coconut Fue\nI have seen little Shot last Night, or Night before. god forgive me!\nSulky Cookshanks, Good Swing: gave her 12 fits to Carry him\nHither to to wash Cloths; this is the Mr: Cooks the her",
+    "transcription_normalized": "Mr. Munroe, Mr. Woodbine, Mr. Hill, Mr. Finlayson, and Holmes (reported) that she had a consignment of goods for Town, worth near \u00a3200. Duster for deer skins and changing to Mr. Munroe, etc. Cargoes for a rummage (sale) of \u00a33000 (dollars) for Captain Duthie's declaration.\n\nFriday, November 19th, 1779. Sulky Cookshanks (performed the same task). Negroes (performed the same task). Received a note from William Lewis Esquire with some double unglet and ammunition. Killed a young louse. Sent Mr. Wilson a bit of mutton. Sent Mr. Coxe a loin of mutton, by Jimmy, Mr. Antone Samuel Pettie. Sent Mr. Hayward a little bit of mutton. Mr. and Mrs. Chambon, Mr. and Mrs. Tomlinson, Mr. Dolson, and Mr. Hayward dined with me, Doctor. They shot 2 or 3 coot, a fowl, a rosarge. Lincoln Draught (was) not fit to be (used at) one o'clock, and then good for nothing. Mr. Chambon is very fond of the coconut fowl. I gave you 2 new suits of clothes.\n\nSaturday, 20th. Gave my Negroes food. This evening received 50 or 60 fine fowling shot. Drawn from by Mr. Fare in Coconut Fue. I have seen little shot last night, or the night before. God forgive me! Sulky Cookshanks, (after a) good swing (of the whip), gave her 12 lashes to carry him hither to wash clothes; this is the Mr. Cooks the her.",
+    "people": {
+      "enslaved_people": [
+        "Sulky Cookshanks",
+        "Jimmy"
+      ],
+      "white_overseers_owners": [
+        "Mr. Munroe",
+        "Mr. Woodbine",
+        "Mr. Hill",
+        "Mr. Finlayson",
+        "Holmes",
+        "Capt. Duthie",
+        "Wm Lewis Esqr.",
+        "Mr. Wilson",
+        "Mr. Coxe",
+        "Mr. Antone Samuel Pettie",
+        "Mr. Hayward",
+        "Mr. Chambon",
+        "Mrs. Chambon",
+        "Mr. Tomlinson",
+        "Mrs. Tomlinson",
+        "Mr. Dolson",
+        "Mr. Fare",
+        "Mr. Cooks"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Town",
+      "Coconut Fue"
+    ],
+    "economy": [
+      "Stole of good on height off for Town, Worth near \u00a3 200",
+      "Duster for dear Skins & changing to Mr: Munroe",
+      "Cargoes for a Rumage of \u00a3 3000 dollar for Capt: Duthie's declaration",
+      "Recd a Note from Wm Lewis Esqr: With Some double Unglet & Ammonition",
+      "I gave You, 2 New Suits of Cloths",
+      "Received Shot 50 or 60 fine Fowling Shot"
+    ],
+    "weather": null,
+    "punishment": [
+      "Sulky Cookshanks, Good Swing: gave her 12 fits (lashes)"
+    ],
+    "slavery": [
+      "Negroes Do:",
+      "Jimmy (delivering mutton)",
+      "gave my Negroes Food ay.",
+      "Sulky Cookshanks (enslaved person, subject to punishment and tasks)",
+      "gave her 12 fits to Carry him Hither to to wash Cloths"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": [
+      "god forgive me!"
+    ],
+    "chunk_id": 5,
+    "entry_id": "Diary_11875001.pdf_63"
+  }
+]

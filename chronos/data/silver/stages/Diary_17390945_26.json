@@ -1,0 +1,46 @@
+[
+  {
+    "transcription_verbatim": "Money paid up some. Flown Nigroes at Mafumare.\n\n77\nTo In: Hodnedy sent me a # of flower from Egypt: Note\nthe Stalls of me gellow and one the one in yei gorden &c.\n\nWriting Etter & all day.\n\nSunday 10th Judia digging in the gorden + at Night very\n+\nCold. Sowed Clover, Curnip, Timothy graste, Saint foin,\nFrench Storge, Angelica & Horrage Seed, under the Viniter box.\n\nWednesday 11th X at home &c:\nSent Mr. Hayward 13 robbr by Compl: in: in: in: in: in: in:\nSowed above 30 Pots of Culy in the gorden this Morning.\n\nMy Marsh due & Don't, and the Marsh &c is very full of Water.\na School Occasioned by John Hather in the Evening.\n\n+\nIn the Evening Mr. & John Hather gode over to borrow my Hather\nbut Thesis gone from in: To: Egypt, French Harriet in: To: Stay Jummy\nhe Hather till he hosh bos. Sent for from Egypt again Dort\n8 o Clock in the Evening.\n\n78",
+    "transcription_normalized": "Some money was paid up. Runaway Negroes are at Mafumare.\nTo Mr. Hodnedy, who sent me a pound of flour from Egypt. Note the stalls of my yellow (animal) and the one in the garden, etc.\nWriting letters all day.\nSunday, 10th. Judia was digging in the garden. At night, it was very cold. Sowed Clover, Turnip, Timothy grass, Sainfoin, French Storage (seed), Angelica, and Borage Seed under the Vintner box.\nWednesday, 11th. At home, etc.\nSent Mr. Hayward 13 items (possibly pounds of sugar or other goods) by compliment.\nSowed above 30 pots of Colewort (or Cabbage) in the garden this morning.\nMy marsh is due, and I don't (have the means to address it), and the marsh, etc., is very full of water.\nA school (gathering or meeting) was occasioned by John Hather in the evening.\nIn the evening, Mr. and John Hather went over to borrow my harrow, but it is gone from (here) to Egypt. French Harriet is here to stay. Jummy will keep the harrow until he has finished his business. (The harrow was) sent for from Egypt again at eight o'clock in the evening.",
+    "people": {
+      "enslaved_people": [
+        "Judia",
+        "French Harriet",
+        "Jummy"
+      ],
+      "white_overseers_owners": [
+        "Hodnedy",
+        "Mr. Hayward",
+        "John Hather",
+        "Mr. Hather"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Mafumare",
+      "Egypt",
+      "garden",
+      "marsh"
+    ],
+    "economy": [
+      "Money paid up some",
+      "a pound of flour from Egypt",
+      "Sent Mr. Hayward 13 items by compliment",
+      "My marsh is due"
+    ],
+    "weather": [
+      "very Cold"
+    ],
+    "punishment": null,
+    "slavery": [
+      "Mention of 'Flown Nigroes' (runaway enslaved people) at Mafumare.",
+      "Enslaved person Judia performing labor ('digging in the garden').",
+      "Mentions of enslaved individuals French Harriet and Jummy, and their involvement with borrowing a harrow, suggesting their tasks or movements."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_17390945.pdf_26"
+  }
+]

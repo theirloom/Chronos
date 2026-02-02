@@ -1,0 +1,156 @@
+[
+  {
+    "transcription_verbatim": "be Answerable for what Judgement, here got ge\nM: Prodie Has Sent 3 chells ihter them. It is eerted\nthat John Henry is in Possession of chollie Mountain, &c\nM: John Holt, was indebtd to one \u00a312. And to M: Joy\nIftate \u00a316:6:3. M: Dobson will lose 80 or 90 Pound,\nM: Chadwick above \u00a350 And great Number Besides.\nIt is Said he owes Sealer Hoose, at Montego Joy 22. M.\nJake has took ben abundance of people in also.\nTook ye Canoe from Storm his wife & brought ye Negroes down the River.\n+\n+\nMus for Honey 5 bits. Asparagus, H. Eggs, 1. Indian hole, 1.\na Fists 2 d. \u2014 723 bill. A Fordford, a bit.\n\nIn the Evening and a Note from M: Cooper.\n\nThursday 18th ex Solon dix, Thorp & Oxford; & Chuld & Caggy,\nSaid very ill. & gave Sally a Cake of Soth.\nHad Honey of the Widow, & Hoshins use the Asparagus, Singing &\nFishing use the Asparagus, did in New Garden, &c.\nrode to beyt David & there as did also, M: and M: Juncon, M:\nAlexander, Widow, M: George Nowell & drunk Tea and in the Evening rode\nhome. M: M: Hartinder rode to Saw: to Ma. going to Ht. ban,\nto Subpena M: & Ottey, did Aunt Flower, & Asparagus. \u2014 Had Cart.",
+    "transcription_normalized": "Be answerable for what judgment, here got.\nMr. Prodie has sent three chests into them. It is asserted that John Henry is in possession of Chollie Mountain, etc.\nMr. John Holt was indebted to me \u00a312. And to Mr. Joy's Estate \u00a316:6:3. Mr. Dobson will lose 80 or 90 pounds, Mr. Chadwick above \u00a350, and a great number besides.\nIt is said he owes Sealer House, at Montego Bay, \u00a322. Mr. Jake has taken in abundance of people also.\nTook the canoe from Storm, his wife, and brought the Negroes down the River.\n\nMustard for honey, 5 bits. Asparagus, hen eggs, 1. Indian corn, 1.\nA fist, 2 pence. \u2014 723 bill. A Fordford, a bit.\n\nIn the evening, I had a note from Mr. Cooper.\n\nThursday 18th. Examined Solon, Dick, Thorp, & Oxford; and Child & Caggy, who were said to be very ill. And gave Sally a cake of soap.\nHad honey from the Widow, and Hoshins used the asparagus. Singing and fishing used the asparagus, which was done in New Garden, etc.\nRode to Byt David, and there, as did also, Mr. and Mrs. Juncon, Mr. Alexander, the Widow, Mr. George Nowell, and drank tea, and in the evening rode home.\nMr. Hartinder rode to Savanna-la-Mar to Martha Brae, going to Haughton Bank, to subpoena Mr. [and] Ottey, did Aunt Flower, and asparagus. \u2014 Had a cart.",
+    "people": [
+      {
+        "name": "Mr. Prodie",
+        "role": "white owner/overseer"
+      },
+      {
+        "name": "John Henry",
+        "role": "white owner/overseer"
+      },
+      {
+        "name": "Mr. John Holt",
+        "role": "white owner/overseer"
+      },
+      {
+        "name": "Mr. Joy",
+        "role": "white owner/overseer"
+      },
+      {
+        "name": "Mr. Dobson",
+        "role": "white owner/overseer"
+      },
+      {
+        "name": "Mr. Chadwick",
+        "role": "white owner/overseer"
+      },
+      {
+        "name": "Sealer House",
+        "role": "person/entity"
+      },
+      {
+        "name": "Mr. Jake",
+        "role": "white owner/overseer"
+      },
+      {
+        "name": "Storm",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Storm's wife",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Mr. Cooper",
+        "role": "white owner/overseer"
+      },
+      {
+        "name": "Solon",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Dick",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Thorp",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Oxford",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Child",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Caggy",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Sally",
+        "role": "enslaved person"
+      },
+      {
+        "name": "The Widow",
+        "role": "white person"
+      },
+      {
+        "name": "Hoshins",
+        "role": "person"
+      },
+      {
+        "name": "Mr. Juncon",
+        "role": "white person"
+      },
+      {
+        "name": "Mrs. Juncon",
+        "role": "white person"
+      },
+      {
+        "name": "Mr. Alexander",
+        "role": "white person"
+      },
+      {
+        "name": "Mr. George Nowell",
+        "role": "white person"
+      },
+      {
+        "name": "Mr. Hartinder",
+        "role": "white person"
+      },
+      {
+        "name": "Mr. Ottey",
+        "role": "white person"
+      },
+      {
+        "name": "Aunt Flower",
+        "role": "family"
+      }
+    ],
+    "geography": [
+      "Chollie Mountain",
+      "Montego Bay",
+      "The River",
+      "New Garden",
+      "Byt David",
+      "Savanna-la-Mar",
+      "Martha Brae",
+      "Haughton Bank"
+    ],
+    "economy": [
+      "\u00a312 (debt owed to Thistlewood)",
+      "\u00a316:6:3 (debt owed to Mr. Joy's Estate)",
+      "\u00a380 or \u00a390 (loss for Mr. Dobson)",
+      "\u00a350 (loss for Mr. Chadwick)",
+      "\u00a322 (debt owed to Sealer House)",
+      "5 bits (price for Mustard for Honey)",
+      "1 (quantity for Hen Eggs)",
+      "1 (quantity for Indian Corn)",
+      "2 pence (price for a Fist)",
+      "723 bill (a financial bill)",
+      "a bit (price for A Fordford)",
+      "acquisition of enslaved people"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "acquisition of enslaved people by Mr. Jake",
+      "control over enslaved people (Storm and his wife)",
+      "movement of enslaved people (Negroes down the River)",
+      "examination of enslaved people (Solon, Dick, Thorp, Oxford, Child, Caggy)",
+      "provision of goods to enslaved person (Sally)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": [
+      "Aunt Flower"
+    ],
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11872825.pdf_32"
+  }
+]

@@ -1,0 +1,107 @@
+[
+  {
+    "transcription_verbatim": "206\nFor 325. \u2145. Malt for my Negroes 13. \u2145.\nWith Rode to gi: Vinne.",
+    "transcription_normalized": "For 325 pounds. Malt for my Negroes 13 pounds. With Rode to give Vinne.",
+    "people": [
+      "my Negroes (enslaved people)",
+      "Rode (white individual)",
+      "Vinne (white individual)"
+    ],
+    "geography": null,
+    "economy": [
+      "325 pounds (transaction value)",
+      "Malt (good)",
+      "13 pounds (transaction value)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "provision of Malt for enslaved people",
+      "ownership of 'my Negroes'"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_12016953.pdf_70"
+  },
+  {
+    "transcription_verbatim": "Tuesday 19th August 1766. + Adding the Cattle Dunn\nwith Mother & Jomaica Somshine that is Cattle may boy.\nDry.\n\nGives Redom yooked & Comed the with to Benny, get\nfor him & Benjamin to make Long Hoshetts.\n\nFlanders & Mr. Chambers Jamy O my Chub has got &c. (171)\nMade Cofer for Carry Mr. Stephen & Johnson, Holly, her\nHolly, her Sister, to Jumaica\nHill: out of my Negroes Long Sentring for Tribble.\n\nCole one of Mr. Smyth Cattle Died, and have Skinnd.\n\nSent to Wooddi, by Jumaica & C. Tom. 12. Chickens. 2 young\nGuinea Howler. a Turkey Cock, & 5 young Pigeons.\n\nThis Morning Mr. Say Come, we finishd Fraiseing Booth.\nBout 11. O.M. then rode to Eight, Mr. Say Did\nin ye. Wening Went away. We were Several hours\nin Water. About I rubbed my Leggs, and Shut.\n\n208\n\n208\nWell all over, to the wetted Fallon, in gle. Morning, Which\nverily Paine has Prevented my Catching Cold!\n\nX. Authora, &c.\nThis Evening, having been in bed about on\nup by Mr. Jos: Cope, &c. Who gave me a\naume Obligement, & another from Mr. Cope:\nhonisted them with all gle. hopes we nod\n6. N.groe Men. J.B. Wtato. yous. ad om. Albunna & Luonna:\nto go to Springfield, in Mr. Jos: Godshonsons and assist in Making a Jury.\nWednesday 20th: Longing Wire grafe, for into gle. Cattle Pinn.\nFlondon, &c. Nom Dort Jenny, &c. & my Negroes &c:\n\nX Authora, &c: Mr. Rene Sealds, glants about bums mit a tot of bloodie Sonies.\nT.H. Mr. Cope Called in return from Springfield, his way is 17. Thus, a Black\na horse. & made Mr. Hoy at Godshonsons, to watch of: Marshall Coming.\nC.M. Cost to Morasde, &c. Vinner. & Long Mr. Comick Might, have to fight.\nBete bo Mr. Hoy by Gen, and Fal him her full titles & a Stout of impared Gyes.\n209",
+    "transcription_normalized": "Tuesday 19th August 1766. + Adding the cattle dung\nwith Mother and Jamaica Sunshine, that is, cattle boy.\nDry.\n\nGives Redom yoked and combed the [?] with to Benny, [to] get\nfor him and Benjamin to make long hoes/hatchets.\n\nFlanders and Mr. Chambers, Jamy. Oh, my Chub has got, etc. (171)\nMade a coffer/coffin for Carry, Mr. Stephen, and Johnson. Holly, her sister, [went] to Jamaica\nHill: [taken] from my Negroes, Long Sentring, for Tribble.\n\nCole, one of Mr. Smyth's cattle, died, and was skinned.\n\nSent to Wooddi, by Jamaica and C. Tom: 12 chickens, 2 young\nGuinea fowl, a turkey cock, and 5 young pigeons.\n\nThis morning Mr. Say came. We finished raising [a] booth.\nAbout 11 AM, then rode to Eight. Mr. Say did [something]\nin the evening, [then] went away. We were several hours\nin water. I rubbed my legs, and shut.\n\nWell all over, to the wetted fallow, in the morning, which\nverily pain has prevented my catching cold!\n\nX. Authora, etc.\nThis evening, having been in bed about one [o'clock/hour], [woken]\nup by Mr. Jos. Cope, etc., who gave me a\nsome obligation, and another from Mr. Cope:\nI honored them with all the hopes we had.\nSix Negro men: J.B., Wtato, Yous, Adom, Albunna, and Luonna,\nto go to Springfield, to Mr. Jos. Godshonson's, and assist in making a weir/dam.\nWednesday 20th: Laying wire grass for into the cattle pen.\nFlondon, etc. Nom Dort Jenny, etc., and my Negroes, etc.\n\nX. Authora, etc. Mr. Rene Sealds glances about buttocks with a lot of bloody sores.\nT.H. Mr. Cope called in return from Springfield. His way is 17 [miles/units]. Thus, a black\na horse. And made Mr. Hoy at Godshonson's to watch for Marshall coming.\nC.M. Cost to Morasde, etc. Dinner. And Long Mr. Comick might have to fight.\nBet by Mr. Hoy by General, and Fal him her full titles and a stout of impaired eyes.",
+    "people": {
+      "enslaved_people": [
+        "Jomaica Somshine",
+        "Redom",
+        "Benny",
+        "Benjamin",
+        "Carry",
+        "Holly",
+        "Holly's Sister",
+        "Jumaica",
+        "C. Tom",
+        "J.B.",
+        "Wtato",
+        "Yous",
+        "Adom",
+        "Albunna",
+        "Luonna",
+        "Flondon",
+        "Nom Dort Jenny"
+      ],
+      "white_overseers_owners": [
+        "Mr. Chambers",
+        "Mr. Stephen",
+        "Johnson",
+        "Mr. Smyth",
+        "Mr. Say",
+        "Mr. Jos: Cope",
+        "Mr. Jos: Godshonson",
+        "Mr. Rene Sealds",
+        "Mr. Hoy",
+        "Marshall",
+        "Mr. Comick",
+        "Gen"
+      ],
+      "family": [
+        "Mother"
+      ],
+      "others": [
+        "Wooddi",
+        "Tribble",
+        "Morasde"
+      ]
+    },
+    "geography": [
+      "Jamaica Hill",
+      "Springfield",
+      "Eight"
+    ],
+    "economy": [
+      "Sent 12 chickens, 2 young Guinea fowl, a turkey cock, and 5 young pigeons to Wooddi.",
+      "Cost to Morasde",
+      "Bet by Mr. Hoy by Gen"
+    ],
+    "weather": [
+      "Dry"
+    ],
+    "punishment": null,
+    "slavery": [
+      "Jomaica Somshine identified as 'Cattle may boy'.",
+      "Enslaved individuals (Redom, Benny, Benjamin) assigned tasks ('make Long Hoshetts').",
+      "Enslaved individuals ('my Negroes Long Sentring for Tribble') assigned tasks or taken for purposes.",
+      "Enslaved individuals (Jumaica & C. Tom) used for delivery of goods.",
+      "Six named Negro men (J.B., Wtato, Yous, Adom, Albunna, Luonna) sent to another estate (Springfield, Mr. Jos: Godshonsons) to assist in making a 'Jury' (weir/dam).",
+      "General reference to 'my Negroes'.",
+      "The phrase 'Mr. Rene Sealds, glants about bums mit a tot of bloodie Sonies' could imply violence or exploitation of enslaved people."
+    ],
+    "sex_and_sexuality": [
+      "Mr. Rene Sealds, glants about bums mit a tot of bloodie Sonies (interpreted as 'glances about buttocks with a lot of bloody sores', potentially implying sexual violence or exploitation)."
+    ],
+    "family_matters": [
+      "Interaction with Mother."
+    ],
+    "religion": null,
+    "chunk_id": 1,
+    "entry_id": "Diary_12016953.pdf_70"
+  }
+]

@@ -1,0 +1,47 @@
+[
+  {
+    "transcription_verbatim": "37\nLunardi, Hift. E: 2: Ed: Lond: 1704. Stitch in Marble 8vo.\nThe Universal Cook, By Mr Maria Stanhope, of Well Small.\nLond: 17013. Stitch in blue. 12810.\n\nThe Art of Pleasing, By Mr Tate Philips, earl of Chesterfield, 8vo:\nLond: 17013. 12mo. Stitch in Marble.\n\nTravels to ye Coast of Arabia Felix, By Henry Rooke, Esqr:\n2: Pd: With addition. Lond: 1704. 8vo: Stitch in blue.\n\nMemoirs of a Mogl of Hindostan; or the Moguls Empire, By\nJones, Linnell. F.R.S. Lond: 1703. 8vo in boards.\nThe State of the Mogl, is about 31 Inches Square.\n\na New Mogl of North America, With the West India\nIslands, &c: Relating to: Preliminary Industry of James, 20: Janr: 1703.\nLond: 1703. Deep about 40 Inches, Wide about 45 do:\n\nTuesday 22: X Negroes Cleaning New we had Oats, &c:\nand Mr Wilson's Fund.\n\nA.M. Rode down safe to the Bay, & returned to Dinner.\nHe Was So lame that I was ill fit to get home\n& gave Mr Charles Lewis, History to Philosophy, & History\nMoral Philosophy, He gave me 9 pints, & I agito do:\n\n38",
+    "transcription_normalized": "Lunardi, History, Edition 2, London, 1704. Stitched in Marble, octavo.\nThe Universal Cook, By Mr. Maria Stanhope, of Well Small.\nLondon, 1703. Stitched in blue, duodecimo.\n\nThe Art of Pleasing, By Mr. Tate Philips, Earl of Chesterfield, octavo:\nLondon, 1703. Duodecimo. Stitched in Marble.\n\nTravels to the Coast of Arabia Felix, By Henry Rooke, Esquire:\n2nd Part: With addition. London, 1704. Octavo: Stitched in blue.\n\nMemoirs of a Map of Hindostan; or the Mughal Empire, By\nJones, Linnell. Fellow of the Royal Society. London, 1703. Octavo in boards.\nThe State of the Map, is about 31 Inches Square.\n\nA New Map of North America, With the West India\nIslands, etc: Relating to: Preliminary Industry of James, 20th January, 1703.\nLondon, 1703. Deep about 40 Inches, Wide about 45 inches.\n\nTuesday 22: Ten Negroes Cleaning New we had Oats, etc:\nand Mr. Wilson's Fund.\n\nA.M. Rode down safe to the Bay, and returned to Dinner.\nHe was so lame that I was ill fit to get home\nand gave Mr. Charles Lewis, History to Philosophy, and History\nMoral Philosophy. He gave me 9 pints, and I agreed to do the same.",
+    "people": {
+      "enslaved_people": [
+        "Negroes"
+      ],
+      "white_overseers_owners": [
+        "Thomas Thistlewood"
+      ],
+      "family": null,
+      "other_white_individuals": [
+        "Mr Maria Stanhope",
+        "Mr Tate Philips, earl of Chesterfield",
+        "Henry Rooke, Esqr",
+        "Jones, Linnell. F.R.S.",
+        "James",
+        "Mr Wilson",
+        "Mr Charles Lewis"
+      ]
+    },
+    "geography": [
+      "London",
+      "Well Small",
+      "Coast of Arabia Felix",
+      "Hindostan",
+      "North America",
+      "West India Islands",
+      "The Bay"
+    ],
+    "economy": [
+      "Exchange of books (History to Philosophy, Moral Philosophy) for 9 pints with Mr Charles Lewis",
+      "Mr Wilson's Fund"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Ten Negroes Cleaning New we had Oats"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_12045831.pdf_14"
+  }
+]

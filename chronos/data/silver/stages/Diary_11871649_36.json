@@ -1,0 +1,91 @@
+[
+  {
+    "transcription_verbatim": "th\nFriday 27: Rode over of. Stitts, * Jembo (Sent a fine & good\nfish for Dinner, a very good fish. Rode one of along, I had to write\nIndia and parted away on old year field.\nSaturday 28: X My Whitting duck Kills and eat by J. Watts.\nSent of Salt for 1799 and 30 Plumborys.\nA Man to be lives at Judoberry, to by feffreshments, gove Punch & Wine.\nRode over of Stitts.\nSunday 29: lost sight Jenny come, gove her a little\nShe Dont honor in of. So way. 12911: good to of: Deloe Stitts, and Woodcock,\nand Dined with and. Ths: Roams and ass: Ths: noth\nMode on they: have a fine Child, a girl off alt: 17 Menditt.\nShe told me many of her Secrets, & and is an Sutable Woman,\nI have one a refft if her Wertech, in imitation of cresten Work;\nOmera the\nM. Adome good to leave of: J. Deloe\ngood at frothing.\nMonday 30: Rode over of. Stitts, William Ward, and a Carpenter\nto by feffreshments, gove them dinser\nsplit be lots me of end herbes to worker &, to lose affter am?\nAndersons for half of & Can be get away.\nAcft of Mt. Willide it, gerekir Sorr\nColis, Gove him Some\nencreases, va",
+    "transcription_normalized": "Friday 27: Rode over to Stitts. Jembo sent a fine and good fish for dinner, a very good fish. Rode along, I had to write to India and parted away on Old Year Field.\nSaturday 28: My 'Whitting' duck was killed and eaten by J. Watts. Sent salt for 1799 and 30 'Plumborys' (possibly plums or some other commodity). A man who lives at Judoberry was to buy refreshments; gave Punch and Wine. Rode over to Stitts.\nSunday 29: Lost sight of Jenny. She came; gave her a little. She doesn't honor in that way. [Unintelligible numbers/words]: good to [unintelligible] Deloe Stitts, and Woodcock, and dined with [unintelligible]. Ths: Roams and [unintelligible] Ths: [unintelligible]. [Unintelligible] on they: have a fine child, a girl of about 17 months. She told me many of her secrets, and is a suitable woman. I have [unintelligible] a 'refft' (draft/sketch?) if her 'Wertech' (worth/virtue?), in imitation of 'cresten' (Christian?) work. Omera the [unintelligible]. M. Adome good to leave [unintelligible] J. Deloe. Good at frothing.\nMonday 30: Rode over to Stitts. William Ward and a carpenter to buy refreshments; gave them dinner. [Unintelligible] lots of herbs to work, and to lose after [unintelligible]? Andersons for half of [unintelligible] and can be got away. Account of Mr. Willide it, [unintelligible] sorry. Colis, gave him some increases (wages/supplies?).",
+    "people": [
+      {
+        "name": "Jembo",
+        "type": "enslaved person"
+      },
+      {
+        "name": "J. Watts",
+        "type": "white overseer/owner"
+      },
+      {
+        "name": "Jenny",
+        "type": "enslaved person"
+      },
+      {
+        "name": "Deloe Stitts",
+        "type": "white overseer/owner"
+      },
+      {
+        "name": "Woodcock",
+        "type": "white overseer/owner"
+      },
+      {
+        "name": "Ths: Roams",
+        "type": "white overseer/owner"
+      },
+      {
+        "name": "Ths: noth",
+        "type": "white overseer/owner"
+      },
+      {
+        "name": "M. Adome",
+        "type": "white overseer/owner"
+      },
+      {
+        "name": "J. Deloe",
+        "type": "white overseer/owner"
+      },
+      {
+        "name": "William Ward",
+        "type": "white overseer/owner"
+      },
+      {
+        "name": "Andersons",
+        "type": "white overseer/owner"
+      },
+      {
+        "name": "Mr. Willide",
+        "type": "white overseer/owner"
+      },
+      {
+        "name": "Colis",
+        "type": "enslaved person"
+      }
+    ],
+    "geography": [
+      "Stitts",
+      "India",
+      "Old Year Field",
+      "Judoberry"
+    ],
+    "economy": [
+      "Sent of Salt for 1799",
+      "30 Plumborys",
+      "by feffreshments",
+      "gove Punch & Wine",
+      "gove them dinser",
+      "Acft of Mt. Willide it",
+      "Gove him Some encreases"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Jembo (enslaved, provides fish)",
+      "Jenny (enslaved, implied by context and interaction)",
+      "Colis (enslaved, given 'some encreases')"
+    ],
+    "sex_and_sexuality": [
+      "lost sight Jenny come, gove her a little She Dont honor in of. So way."
+    ],
+    "family_matters": null,
+    "religion": [
+      "in imitation of cresten Work"
+    ],
+    "chunk_id": 0,
+    "entry_id": "Diary_11871649.pdf_36"
+  }
+]

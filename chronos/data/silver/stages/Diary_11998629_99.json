@@ -1,0 +1,64 @@
+[
+  {
+    "transcription_verbatim": "Zucchie dowie Vero & Corinner dud today. The above Acct: of Work Done is just & Justified for Cabaritta Estate. Nov: 16: 1768. Flonder and Cabbunna out Tucking Tomorrow's W.M. Gode to Town: to Glare Called at m? Yimally a good While Some Word, Refused Between me & Jamish Meylor, about my Threatning to Take the weighing but on one of he. Captons for Greeting m? Haywards Tom 15 days on Bond m? John Ford & m? John Wech rode home with me and Dined at Egypt as Did also m? Chamber, m? Cope m? Wech. J. T. would not come to Dinner. G.M. m? Chamber, m? Cope & we, went to faster and off the Cowswangs in ft: Fatt, Susanna Worth, Shot a duck & a Teal flying amongst us: and 2 others that we Did not git. Finished weeding the Red Negroe ground Piece, as also the old Negroe house Piece. Eighteen of m? Haywards Negroes at Work equally 106 days the Whole of 306\u00bd in all. Wrote to m? Goldie.",
+    "transcription_normalized": "Zucchie, Dowie, Vero, and Corinner did today. The above account of work done is just and justified for Cabaritta Estate. November 16, 1768. Flonder and Cabbunna out tucking tomorrow's. W.M. Gode to town, to Glare. Called at Mr. Yimally. A good while, some words refused between me and Jamish Meylor, about my threatening to take the weighing but on one of his captains for accosting Mr. Hayward's Tom, 15 days on bond. Mr. John Ford and Mr. John Wech rode home with me and dined at Egypt, as did also Mr. Chamber, Mr. Cope, and Mr. Wech. J. T. would not come to dinner. G.M. Mr. Chamber, Mr. Cope, and we went to Faster and off the Cowswangs in Fort Fat. Susanna Worth shot a duck and a teal flying amongst us, and two others that we did not get. Finished weeding the Red Negro ground Piece, as also the old Negro house Piece. Eighteen of Mr. Hayward's Negroes at work, equally 106 days, the whole of 306 and a half in all. Wrote to Mr. Goldie.",
+    "people": {
+      "enslaved_people": [
+        "Zucchie",
+        "Dowie",
+        "Vero",
+        "Corinner",
+        "Flonder",
+        "Cabbunna",
+        "Mr. Hayward's Tom",
+        "Mr. Hayward's Negroes"
+      ],
+      "white_overseers_owners": [
+        "Thomas Thistlewood",
+        "Jamish Meylor",
+        "Mr. Yimally",
+        "Mr. John Ford",
+        "Mr. John Wech",
+        "Mr. Chamber",
+        "Mr. Cope",
+        "J. T.",
+        "Susanna Worth",
+        "Mr. Goldie",
+        "Mr. Hayward",
+        "W.M. Gode"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Cabaritta Estate",
+      "Town",
+      "Glare",
+      "Egypt",
+      "Faster",
+      "Cowswangs",
+      "Fort Fat",
+      "Red Negroe ground Piece",
+      "old Negroe house Piece"
+    ],
+    "economy": [
+      "Account of Work Done is just & Justified for Cabaritta Estate",
+      "Eighteen of Mr. Hayward's Negroes at Work equally 106 days the Whole of 306\u00bd in all",
+      "15 days on Bond"
+    ],
+    "weather": null,
+    "punishment": [
+      "15 days on Bond (for Mr. Hayward's Tom, possibly related to a legal dispute or forced labor)"
+    ],
+    "slavery": [
+      "Mention of enslaved individuals (Zucchie, Dowie, Vero, Corinner, Flonder, Cabbunna, Mr. Hayward's Tom)",
+      "Enslaved people performing labor ('Flonder and Cabbunna out Tucking', 'weeding the Red Negroe ground Piece', 'old Negroe house Piece')",
+      "Hiring/sharing of enslaved labor ('Eighteen of Mr. Hayward's Negroes at Work')",
+      "Legal dispute involving an enslaved person ('Mr. Hayward's Tom 15 days on Bond')"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11998629.pdf_99"
+  }
+]

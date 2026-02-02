@@ -1,0 +1,29 @@
+[
+  {
+    "transcription_verbatim": "west north & east\n\n169\n\nI recd. a Letter from\nMr. B. this morn. He\nsays he is going to\nLondon to get some\nMoney for me \u2013 I\nhope he will succeed\nfor I am in great want\nof it \u2013 I wrote to\nMr. B. this day \u2013\nI told him that I\nwas very much obliged\nto him for his kindness\n& that I should be\nvery glad to see him\nhere again \u2013 I also\ntold him that I was\nvery well & that I\nwas very happy \u2013\n\n170",
+    "transcription_normalized": "West, north, and east.\n\nI received a letter from Mr. B. this morning. He says he is going to London to get some money for me. I hope he will succeed, for I am in great want of it. I wrote to Mr. B. this day. I told him that I was very much obliged to him for his kindness and that I should be very glad to see him here again. I also told him that I was very well and that I was very happy.",
+    "people": {
+      "enslaved_people": null,
+      "white_overseers_owners": [
+        "Mr. B.",
+        "Thomas Thistlewood"
+      ],
+      "family": null
+    },
+    "geography": [
+      "London"
+    ],
+    "economy": [
+      "Money",
+      "great want of it"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": null,
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11874015.pdf_57"
+  }
+]

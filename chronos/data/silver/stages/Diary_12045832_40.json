@@ -1,0 +1,222 @@
+[
+  {
+    "transcription_verbatim": "Monday 10th: Pompey & Judin Watchman & Stich\nshilling.\nBeabe & Peggy working in ye Garden.\n\nIm Negroes at Work in the Savanna for Jefries &\nTo Mr. Hode to the Court house, gave in for the 28th\nJune last.\n33 Slaves, 16 Stock. Mr. Troquier is allowed \u00a3100 Mon for the\nStone Work at Mr. West end of Cabartta Bridge, at Mr. Bilson\nmy intercession. also \u00a3200 mon, to fill up the end immediately\nCorretta Bridge, (Cabartta & Styx) with gravel as Male, Paint\nThe upper Works, Cole & with the Troquier, 2s. Put up 2 Lightning\nrods, \u00a3235. So 210/10+70 Slate & attendance + 350 + 100 + 200 = \u00a32900\nWhole expence of Building & finishing the Two Bridges.\n\nDined at Honey Garden, Did also Mr. George Murray, Mr. Schley,\nMr. Hugh Wilson, Mr. John Whitty, Mr. Edwd. Henry, Mr. Whitty, Mr. Downer,\nDavy Stone, Mr. Will. Woolley, Mr. John Lewis, Mr. James Whitty, Mr. Jones\nJohn Sommerville, Mr. Phil. Markoe, Mr. Joel Jamison, Mr. Will. Woolley,\nMr. Jesse, ronder, Mr. Phil. Markoe, Mr. Joel Jamison, Mr. Will. Woolley,\nMr. Thos. Henderson, Mr. James Scott, Gambeson, Mr. Thos. Henderson,\n& Mr. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ",
+    "transcription_normalized": "Monday 10th: Pompey and Judin, Watchman and Stich.\n[Paid a] shilling.\nBeabe and Peggy working in the garden.\n\nSome Negroes at work in the Savanna for Jeffries and [others].\n[Went] to Mister Hode at the Courthouse, gave in [a report] for the 28th of\nJune last.\n33 Slaves, 16 Stock. Mister Troquier is allowed \u00a3100 [money] for the\nstone work at the west end of Cabartta Bridge, at Mister Bilson's\nintercession. Also \u00a3200 [money] to fill up the end immediately [of]\nCorretta Bridge (Cabartta and Styx) with gravel, as [well as to] Male, paint\nthe upper works, Cole, and with the Troquier, 2 shillings. Put up 2 lightning\nrods, \u00a3235. So \u00a3210 and 10 shillings + \u00a370 for slate and attendance + \u00a3350 + \u00a3100 + \u00a3200 = \u00a32900.\nWhole expense of building and finishing the two bridges.\n\nDined at Honey Garden. Also [present were] Mister George Murray, Mister Schley,\nMister Hugh Wilson, Mister John Whitty, Mister Edward Henry, Mister Whitty, Mister Downer,\nDavy Stone, Mister William Woolley, Mister John Lewis, Mister James Whitty, Mister Jones,\nJohn Sommerville, Mister Philip Markoe, Mister Joel Jamison, Mister William Woolley,\nMister Jesse Ronder, Mister Philip Markoe, Mister Joel Jamison, Mister William Woolley,\nMister Thomas Henderson, Mister James Scott, Gambeson, Mister Thomas Henderson,\nand Mister [unnamed].",
+    "people": {
+      "enslaved_people": [
+        "Pompey",
+        "Judin",
+        "Stich",
+        "Beabe",
+        "Peggy"
+      ],
+      "white_overseers_owners": [
+        "Mr. Hode",
+        "Mr. Troquier",
+        "Mr. Bilson",
+        "Jefries",
+        "Mr. George Murray",
+        "Mr. Schley",
+        "Mr. Hugh Wilson",
+        "Mr. John Whitty",
+        "Mr. Edwd. Henry",
+        "Mr. Downer",
+        "Davy Stone",
+        "Mr. Will. Woolley",
+        "Mr. John Lewis",
+        "Mr. James Whitty",
+        "Mr. Jones",
+        "John Sommerville",
+        "Mr. Phil. Markoe",
+        "Mr. Joel Jamison",
+        "Mr. Jesse Ronder",
+        "Mr. Thos. Henderson",
+        "Mr. James Scott",
+        "Gambeson"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Garden",
+      "Savanna",
+      "Court house",
+      "Cabartta Bridge",
+      "Corretta Bridge",
+      "Styx",
+      "Honey Garden"
+    ],
+    "economy": [
+      "shilling (unspecified payment)",
+      "\u00a3100 Mon (for Stone Work at Cabartta Bridge)",
+      "\u00a3200 mon (to fill up Corretta Bridge end)",
+      "2s. (for Cole & with the Troquier)",
+      "\u00a3235 (for 2 Lightning rods)",
+      "\u00a3210/10 (part of total bridge expense)",
+      "\u00a370 (for Slate & attendance)",
+      "\u00a3350 (part of total bridge expense)",
+      "\u00a3100 (part of total bridge expense)",
+      "\u00a3200 (part of total bridge expense)",
+      "\u00a32900 (Whole expence of Building & finishing the Two Bridges)",
+      "33 Slaves (reported as assets)",
+      "16 Stock (reported as assets)",
+      "Negroes at Work in the Savanna for Jefries (labor transaction)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Pompey & Judin Watchman & Stich (enslaved individuals with roles)",
+      "Beabe & Peggy working in ye Garden (enslaved individuals performing labor)",
+      "Im Negroes at Work in the Savanna for Jefries (group of enslaved people working for another party)",
+      "33 Slaves (inventory of enslaved people, indicating ownership and economic value)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 2,
+    "entry_id": "Diary_12045832.pdf_40"
+  },
+  {
+    "transcription_verbatim": null,
+    "transcription_normalized": null,
+    "people": null,
+    "geography": null,
+    "economy": null,
+    "weather": null,
+    "punishment": null,
+    "slavery": null,
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 3,
+    "entry_id": "Diary_12045832.pdf_40"
+  },
+  {
+    "transcription_verbatim": "Monday 10th July 1786. Contined. X This morning Sent\nsafe for Miss Effie nayward, & Sent She & her Child, &c are. also\nDolly to make my Mosquito Frocks, &c.\n\nSunday 11th: X In Hyover, Do: X Phabe & Piggy Do:\nDolly began upon Mosquito Frocks, & Miss Effie in July, home.\nMiss Complains of a pain in her back, Do: Miss her di: Fever.\nX Mr. & Mrs. David Murray, came away, & I Swan him to her giving in\nRoger, Ham best, & Land giving in\n\nX Mr. Richard Turner, Called, & Dinid with us, Do:\nFor Wood 2 bits, & Craby a bit.\nPlanted at Magnolia Seed, given me by Mr. Ryther.\nMr. Robertson, Angell, (Miss Cathe, brought my Cartons with\nCogs & Father of Ham.\n\nMrs. Dinie safe for the first removed.\n\nWednesday 12th: X In Hyover, Do: X Phabe & Piggy Do:\n\nFor A.r. yards of Sendens 22 bits. 13.9. Had a note.\na Widow with a Son, almost Blind, & gave Miss Effie a shift & Dolly.\n\n118\nX Phabe & Piggy Do:\n\nThursday 13th: x Mine Negroes D: x Phabe & Diggy D:\nLincoln at Home & so ye: Morning he Shot 3 Whitting Ducks: the finished\n(from Henderson lately from Winchester: Nothing Sold, Fa:\nA Gift, O: is up the Land back, & he had him Capped.\n\nThat night Sally a Whitting Duck.\nx Midie Com: Phabe & Grace in New garden, Gather Side lima Bean row, Thos:\nx gave D: 2 bile.\n\n+ so ye: Evening Lincoln Shot a White Shelly Duck, & a Cost:\nDolly Jr: finished my New Stitched Lawn Mosquito Net.\n\nFriday 14th: x Mine Negroes D:\nPhabe & Diggy D: Lincoln at Home Mending out fence, &c.\nFor Dinner 2 bile: x Into the West William Smith, & Marklock died.\nMr: Cope Sent me a Porson Land Mettle by Aleck, good: a bit:\nSent to Mr: Cope, That him 2 young Passengers Watts, & I Sent him\nSuch as, &c: x Planted Mr: Smith in New gar",
+    "transcription_normalized": "Monday 10th July 1786. Continued. This morning [I] sent safely for Miss Effie Nayward, and sent [to see] how she and her child, etc., are. Also Dolly [was sent] to make my mosquito frocks, etc.\n\nSunday 11th: In Hyover, [doing] the same. Phoebe and Piggy [doing] the same.\nDolly began upon mosquito frocks, and Miss Effie [was] in July, home.\nMiss complains of a pain in her back, [doing] the same. Miss [has] her daily fever.\nMr. and Mrs. David Murray came away, and I swore him to her giving in Roger, Ham best, and Land giving in.\n\nMr. Richard Turner called and dined with us, [doing] the same.\nFor wood, 2 bits, and Craby a bit.\nPlanted at Magnolia Seed, given me by Mr. Ryther.\nMr. Robertson, Angell, (Miss Catherine brought my cartons with Cogs and Father of Ham.\n\nMrs. Dinie safely for the first removed.\n\nWednesday 12th: In Hyover, [doing] the same. Phoebe and Piggy [doing] the same.\n\nFor [a few] yards of Sendens, 22 bits. 13 shillings, 9 pence. Had a note.\nA widow with a son, almost blind, and gave Miss Effie a shift and Dolly.\n\nPhoebe and Piggy [doing] the same.\n\nThursday 13th: My Negroes [doing] the same. Phoebe and Diggy [doing] the same.\nLincoln at home, and so in the morning he shot 3 whistling ducks. He finished (from Henderson lately from Winchester: Nothing sold, for father:\nA gift, O: is up the land back, and he had him capped.\n\nThat night Sally [shot] a whistling duck.\nMidie came. Phoebe and Grace in New Garden, gathered a side lima bean row, Thomas:\n[I] gave D: 2 bits.\n\nSo in the evening Lincoln shot a white shelly duck, and a coot.\nDolly Jr. finished my new stitched lawn mosquito net.\n\nFriday 14th: My Negroes [doing] the same.\nPhoebe and Diggy [doing] the same. Lincoln at home mending out fence, etc.\nFor dinner, 2 bits. Into the West, William Smith and Marklock died.\nMr. Cope sent me a parcel of land metal by Aleck, good: a bit.\nSent to Mr. Cope, that him 2 young passengers Watts, and I sent him such as, etc. Planted Mr. Smith in New Garden.",
+    "people": {
+      "enslaved_people": [
+        "Miss Effie Nayward",
+        "Dolly",
+        "Phabe",
+        "Piggy",
+        "Roger",
+        "Ham",
+        "Craby",
+        "Father of Ham",
+        "Lincoln",
+        "Sally",
+        "Midie",
+        "Grace",
+        "Dolly Jr.",
+        "Aleck"
+      ],
+      "white_overseers_owners": [
+        "Thomas Thistlewood",
+        "Mr. David Murray",
+        "Mrs. David Murray",
+        "Mr. Richard Turner",
+        "Mr. Ryther",
+        "Mr. Robertson",
+        "Angell",
+        "Miss Cathe",
+        "Mrs. Dinie",
+        "Henderson",
+        "Watts",
+        "Mr. Cope",
+        "William Smith",
+        "Marklock",
+        "Mr. Smith"
+      ],
+      "family": [
+        "Miss Effie Nayward's Child",
+        "Thistlewood's Father"
+      ],
+      "other": [
+        "A Widow",
+        "A Widow's Son"
+      ]
+    },
+    "geography": [
+      "Hyover",
+      "Magnolia Seed",
+      "New garden",
+      "Winchester",
+      "Into the West"
+    ],
+    "economy": [
+      "Wood 2 bits",
+      "Craby a bit",
+      "A.r. yards of Sendens 22 bits. 13.9.",
+      "Nothing Sold, Fa:",
+      "2 bile (bits) for D:",
+      "2 bile (bits) for Dinner",
+      "Porson Land Mettle by Aleck, good: a bit"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Dolly to make my Mosquito Frocks",
+      "Phabe & Piggy working in Hyover",
+      "Roger, Ham best, & Land given in (likely enslaved people in a transaction/accounting)",
+      "Craby associated with a 'bit' payment (possibly for labor or a transaction)",
+      "Cogs & Father of Ham (implies enslaved individuals, possibly brought as items)",
+      "Mine Negroes D: (general labor of enslaved people)",
+      "Lincoln shooting ducks and mending fence",
+      "Sally shooting a duck",
+      "Midie, Phabe & Grace gathering lima beans in New Garden",
+      "Dolly Jr. finished my New Stitched Lawn Mosquito Net",
+      "Aleck delivering metal for Mr. Cope",
+      "Gave Miss Effie a shift & Dolly (Dolly receiving clothing as an enslaved person)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": [
+      "Sent safe for Miss Effie Nayward, & Sent She & her Child, &c are.",
+      "Miss Effie complains of a pain in her back, Do: Miss her di: Fever.",
+      "Nothing Sold, Fa: (referring to Thistlewood's father)"
+    ],
+    "religion": [
+      "Sunday 11th (day mentioned, but no religious activity)"
+    ],
+    "chunk_id": 4,
+    "entry_id": "Diary_12045832.pdf_40"
+  },
+  {
+    "transcription_verbatim": "den.\n\nA.M. Mr: James Watson Came & Dined with me, Went away at 4h P.M.\nDaus not from quite right & Printe.\nDolly Jr: in nothing That, & Smith's sheep, do: + so ye: Evening Lincoln Shot\n3 Cost:\n119",
+    "transcription_normalized": "den.\n\nIn the morning, Mr. James Watson came and dined with me, and went away at 4 o'clock in the afternoon.\nDaus not from quite right and Printe.\nDolly Junior in nothing that, and Smith's sheep, ditto, plus so the evening Lincoln Shot.\n3 Cost:\n119",
+    "people": {
+      "enslaved_people": [
+        "Dolly Jr:"
+      ],
+      "white_overseers_owners": [
+        "Mr: James Watson",
+        "Smith"
+      ],
+      "family": [],
+      "ambiguous": [
+        "Daus",
+        "Printe",
+        "Lincoln"
+      ]
+    },
+    "geography": null,
+    "economy": {
+      "transactions": null,
+      "prices_of_goods": null,
+      "debts": null,
+      "wagers": null,
+      "other_economic_notes": [
+        "Smith's sheep",
+        "3 Cost:",
+        "119"
+      ]
+    },
+    "weather": null,
+    "punishment": null,
+    "slavery": "Mention of enslaved person 'Dolly Jr:'. The phrase 'Daus not from quite right' might refer to an enslaved person's health or behavior, but is ambiguous.",
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 5,
+    "entry_id": "Diary_12045832.pdf_40"
+  }
+]

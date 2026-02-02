@@ -1,0 +1,93 @@
+[
+  {
+    "transcription_verbatim": "Saturday 23: X Negroe\n+ First Night Blind Mary brought to bed of a girl\nby Abba. + Three Mile hier Juacos in her Husband.\nXX J.M. um self (once) Sup. Ent. in my room. X gave 2 bits.\n* have a little off of the Rheumatism yet.\n+ gave Abba a Dollar for laying Mary, had 6 bits to buy\nmeat. Miss H. for her.\n\nSunday 24th: X Two lambs Doyel.\n\nMonday 25: X Cadine & Peggy Watch St good. 8000nds\nDick filling. X Franke Washing in Abba's Hand.\nJemima & Harry, Making Matts. Jimmy Rice ay Come.\n+ Negroe Coming away for Scotts goods or by Paul.\nSent Mr. Walker in Bel. by Stifte.\n\nSent Mr. Wilson 10 Jams.\nFor Juas. a bits. + for Jams. 6 bits and for Sidney.\n= beans 10 bits. 942 bits. J.M. um Dingbats Cloths & Stiftes.\n116",
+    "transcription_normalized": "Saturday 23: Negro.\nFirst night, Blind Mary gave birth to a girl, assisted by Abba. Three miles here, Juacos with her husband.\nJ.M. with himself (once) had superior entertainment in my room. Gave 2 bits.\nI have a little of the rheumatism yet.\nGave Abba a dollar for assisting Mary in childbirth, had 6 bits to buy meat. Miss H. for her.\n\nSunday 24th: Two lambs (by) Doyel.\n\nMonday 25: Cadine and Peggy stood watch, good. 8000 pounds (of produce) Dick filling. Franke washing, under Abba's supervision.\nJemima and Harry making mats. Jimmy Rice has come.\nNegro coming away for Scott's goods or by Paul.\nSent Mr. Walker in Bell (or Belvedere) by Stifte.\n\nSent Mr. Wilson 10 yams.\nFor Juas, a bit. And for yams, 6 bits, and for Sidney.\nBeans 10 bits. 942 bits (total). J.M. with him Dingbat's clothes and Stifte's.",
+    "people": {
+      "enslaved": [
+        "Blind Mary",
+        "Abba",
+        "Juacos",
+        "Doyel",
+        "Cadine",
+        "Peggy",
+        "Dick",
+        "Franke",
+        "Jemima",
+        "Harry",
+        "Jimmy Rice",
+        "Stifte",
+        "Sidney"
+      ],
+      "white_overseers_owners": [
+        "J.M.",
+        "Miss H.",
+        "Scott",
+        "Paul",
+        "Mr. Walker",
+        "Mr. Wilson"
+      ],
+      "family": []
+    },
+    "geography": [
+      "my room",
+      "Three Mile",
+      "Bel."
+    ],
+    "economy": {
+      "transactions": [
+        "gave 2 bits",
+        "gave Abba a Dollar for laying Mary",
+        "had 6 bits to buy meat",
+        "Sent Mr. Wilson 10 Jams",
+        "For Juas. a bits",
+        "for Jams. 6 bits",
+        "for Sidney",
+        "beans 10 bits",
+        "J.M. um Dingbats Cloths & Stiftes"
+      ],
+      "prices_goods": [
+        "2 bits",
+        "a Dollar",
+        "6 bits (meat)",
+        "10 Jams (yams)",
+        "a bits (for Juas)",
+        "6 bits (for yams)",
+        "10 bits (beans)",
+        "Dingbats Cloths",
+        "Stiftes (goods)"
+      ],
+      "debts": [],
+      "wagers": [],
+      "quantities": [
+        "8000nds"
+      ],
+      "total_sums": [
+        "942 bits"
+      ]
+    },
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Blind Mary gave birth to a girl (an enslaved child)",
+      "Abba acted as a midwife for Blind Mary",
+      "Juacos is with her husband (implying family units among enslaved people)",
+      "Cadine and Peggy were on watch duty",
+      "Dick was performing filling tasks (likely of produce)",
+      "Franke was washing under Abba's supervision",
+      "Jemima and Harry were making mats",
+      "Jimmy Rice's arrival was noted",
+      "An enslaved person was sent on an errand for goods (Scott's or Paul's)",
+      "Stifte was used as a messenger to Mr. Walker",
+      "Sidney was mentioned in an economic transaction (receiving goods/money)"
+    ],
+    "sex_and_sexuality": [
+      "Blind Mary brought to bed of a girl (birth, implies conception)",
+      "Juacos in her Husband (implies a marital or sexual relationship)",
+      "J.M. um self (once) Sup. Ent. in my room (a common euphemism in Thistlewood's diaries for sexual activity)"
+    ],
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_12045831.pdf_40"
+  }
+]

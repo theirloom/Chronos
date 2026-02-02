@@ -1,0 +1,59 @@
+[
+  {
+    "transcription_verbatim": "The Agreets, A.\nV.M. Planted 3 bide behond died in home garden.\n\nWednesday 19th X Solon D:\nNegroes redging of your Gwine: finished D:\nSent Mr Hayward 30 Ceffe apples by Joe, & Jane Newburry.\nPd: a Note from Mr Hayward, by Ceffe, Wister on bu\u017fwar, & Sent him\nFalk on the Min: & Ceffe.\nWrote to W. W. Ashford Yg: by Jimmy, and Sent Mr Ashford 30 Oranges\nfrom Mr Ashford.\ngave self 1/2 garde of synoburye for a Type Pott.\n\nFor Board 2 bts, & Rice 2 bts. Pd for foder A bts \u2013 333 bts.\nPd: a Note from Mr Cope, by Wm.\n\nThursday 20th X Solon D:\nNegroes Cleaning out the French from Marsh to ye home garden,\nthrough the Negroe ground, &c.\n\nSent Jimmy to Jerusalem to Shibbolds, or Symmene for 40 bts, the\nowed me for the 2 geese. The Bought on the 15th of March out it.\n\nMr Donill Cope rode over & Breakfasted with me, &c.\n* Planted my yams, 43 rows, 42 feet long each. 2 feet from side, 2 feet apart.\nequals 1176. begining 19 in each row. This begining at ye South, 16 rows, 10 in each row\non the North side of ye Bank, equals 2000, and in all 1105 yams.",
+    "transcription_normalized": "The Agreets, A.\nV.M. Planted 3 beds behind [unclear word] in home garden.\n\nWednesday 19th [Month, e.g., April or May]:\nNegroes ridging of your Guinea corn: finished.\nSent Mr. Hayward 30 coffee apples by Joe and Jane Newbury.\nPaid a note from Mr. Hayward, by Ceffe, [unclear word] on [unclear word], and sent him\nFalk on the [unclear] and Ceffe.\nWrote to W. W. Ashford Young by Jimmy, and sent Mr. Ashford 30 oranges\nfrom Mr. Ashford.\nGave myself 1/2 [unclear measure] of [unclear plant/substance] for a Type Pot.\n\nFor Board 2 bushels, and Rice 2 bushels. Paid for fodder A bushels \u2013 333 bushels.\nPaid a note from Mr. Cope, by William.\n\nThursday 20th [Month]:\nNegroes cleaning out the French grass from the Marsh to the home garden,\nthrough the Negro ground, etc.\n\nSent Jimmy to Jerusalem to Shibbolds, or Symmene for 40 bushels, they\nowed me for the 2 geese. They bought on the 15th of March out it.\n\nMr. Donill Cope rode over and breakfasted with me, etc.\n* Planted my yams, 43 rows, 42 feet long each. 2 feet from side, 2 feet apart.\nEquals 1176. Beginning 19 in each row. This beginning at the South, 16 rows, 10 in each row\non the North side of the Bank, equals 2000, and in all 1105 yams.",
+    "people": {
+      "enslaved_people": [
+        "Joe",
+        "Jane Newburry",
+        "Ceffe",
+        "Jimmy",
+        "Wm"
+      ],
+      "white_overseers_owners": [
+        "Mr Hayward",
+        "W. W. Ashford Yg",
+        "Mr Ashford",
+        "Mr Cope",
+        "Mr Donill Cope",
+        "Shibbolds",
+        "Symmene"
+      ],
+      "family": []
+    },
+    "geography": [
+      "home garden",
+      "Marsh",
+      "Negroe ground",
+      "Jerusalem",
+      "South",
+      "North side of ye Bank"
+    ],
+    "economy": [
+      "Sent Mr Hayward 30 Ceffe apples",
+      "Paid a Note from Mr Hayward",
+      "Sent Mr Hayward Falk on the Min: & Ceffe",
+      "Sent Mr Ashford 30 Oranges",
+      "gave self 1/2 garde of synoburye for a Type Pott",
+      "For Board 2 bts",
+      "Rice 2 bts",
+      "Paid for foder A bts \u2013 333 bts",
+      "Paid a Note from Mr Cope",
+      "Shibbolds, or Symmene owed me for the 2 geese (40 bts)",
+      "The Bought on the 15th of March out it"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Negroes redging of your Gwine",
+      "Enslaved people (Joe, Jane Newburry, Ceffe, Jimmy, Wm) used for deliveries and transactions",
+      "Negroes Cleaning out the French from Marsh to ye home garden",
+      "Negroe ground"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11875006.pdf_20"
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "transcription_verbatim": "Wednesday. Qutting the yo\nJoane & my Binding on\nBinding on yesterday.\nH.M. & 1.2. & 3. & 4. & 5. & 6.\nquitted the land. Also walked\nWestward & by the South\nSome Clay & Diggman &\nWestward Morning Com\ngwe our Negroes & have\nto West Hall & Mr. M.\nThe West H. grocer &\nSome time & Cloth &\nLived & waited & walked\na 3. d. & dined & come\nword & West & going of\nof gift Love) & Angust to the the by\nLette & Linnen & young & though & still\n& Mended one some with my In: &\nhome. & that Donald Will me\n& going & waiting on though & the\n1772\nJenny Duling Cotton, and then to Spirit. & The\nThe daze Come Brought home\nagain.",
+    "transcription_normalized": "Wednesday. Cutting the [unclear]. Joane and my binding on. Binding on yesterday. H.M. and 1, 2, 3, 4, 5, and 6 quitted the land. Also walked Westward and by the South. Some clay and Diggman and Westward morning [came/company]. [Gave/We] our Negroes and have to West Hall and Mr. M. The West Hall grocer and some time and cloth and lived and waited and walked. A three pence and dined and came word and West and going of gift (Love) and August to the [unclear] by letter and linen and young and though and still and mended one some with my [unclear] and home. And that Donald Will me and going and waiting on though and the 1772. Jenny Duling Cotton, and then to spirit. And the [unclear] came. Brought home again.",
+    "people": {
+      "enslaved_people": [
+        "Joane",
+        "our Negroes",
+        "Jenny Duling"
+      ],
+      "white_overseers_owners": [
+        "Mr. M.",
+        "Diggman",
+        "Donald Will"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Westward",
+      "South",
+      "West Hall"
+    ],
+    "economy": {
+      "transactions": [
+        "a 3. d. (3 pence)"
+      ],
+      "goods": [
+        "Cloth",
+        "Linnen",
+        "Cotton"
+      ],
+      "debts": null,
+      "wagers": null,
+      "professions": [
+        "grocer"
+      ]
+    },
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "our Negroes",
+      "Jenny Duling"
+    ],
+    "sex_and_sexuality": [
+      "gift Love"
+    ],
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11874544.pdf_57"
+  }
+]

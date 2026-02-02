@@ -1,0 +1,86 @@
+[
+  {
+    "transcription_verbatim": ". Gray, I. . Gray, I. . Gray, I. . Gray, I. . Gray, I. . Gray, I. . Gray, I. . Gray, I. . Gray, I. . Gray, I. . Gray, I. . Gray, I. . Gray, I. . Gray, I. . Gray, I. . Gray, I. . Gray, I. . Gray, I. . Gray, I. . Gray, I. . Gray, I. . Gray, I. . Gray, I. . Gray, I. . Gray, I. . Gray, I. . Gray, I. . Gray, I. . Gray, I. . Gray, I. . Gray, I. . Gray, I. . Gray, I. . Gray, I. . Gray, I. . Gray, I. . Gray, I. . Gray, I. . Gray, I. . Gray, I. . Gray, I. . Gray, I. . Gray, I. . Gray, I. . Gray, I. . Gray, I. . Gray, I. . Gray, I. . Gray, I. . Gray, I. . Gray, I. . Gray, I. . Gray, I. . Gray, I. . Gray, I. . Gray, I. . Gray, I. . Gray, I. . Gray, I. . Gray, I. . Gray, I. . Gray, I. . Gray, I. . Gray, I. . Gray, I. . Gray, I. . Gray, I. . Gray, I. . Gray, I. . Gray, I. . Gray, I. . Gray, I. . Gray, I. . Gray, I. . Gray, I. . Gray, I. . Gray, I. . Gray, I. . Gray, I. . Gray, I. . Gray, I. . Gray, I. . Gray, I. . Gray, I. . Gray, I. . Gray, I. . Gray, I. . Gray, I. . Gray, I. . Gray, I. . Gray, I. . Gray, I. . Gray, I. . Gray, I. . Gray, I. . Gray, I. . Gray, I. . Gray, I. . Gray, I. . Gray, I. . Gray, I. . Gray, I. Tuesday July 10th: 1764.\nWind Southerly. Andy load of Dung led out to the mule\nPen finished. Win & Booths come out this Morning, Mother 31/4\nbegan at ye Corner of ye Cattle Pen, & there Some old Dung removing.\n2\nFind Nigrous on business. Daniel brought home Jonah.\nWednesday 11th: Buding the Corn in ye new Land.\nCopper as usual. Fouthitting hom & Set a Cisterne.\n\nWoke Rope.\nSix hands getting better. & Put a Coller & Chain about Bonaby, Nick.\nWent to J: W: Did. born by Neptune. Jennings homater dangerously ill.\nWm. W: Morgans Come over: gave him Some garden Seeds.\nFind Nigrous as usual.\n\nHad 16 load, of Dung led out. Fun of thick Dirt laid upon the\nPotatoe Weir equally. 33d. load, upon the Potatoe Weir.\nVaid the other Six upon the Willowwood tree Weir.\n\nWm. Wm. & Giddie Come over, gave him a Dozen Oysters, half a Dominal\nof Gil. viz: for the Wind Nigrous &c.\n\n183\nThursday 12th: Finished Buding ye new Land.",
+    "transcription_normalized": "The phrase '. Gray, I.' is repeated one hundred times.\nTuesday, July 10th, 1764.\nWind Southerly. Andy led a load of dung out to the mule pen, which was finished. Win and Booths came out this morning. Mother (3 1/4 units of work/time) began at the corner of the cattle pen, and there some old dung was being removed.\nFound Nigrous on business. Daniel brought Jonah home.\nWednesday, 11th: Budding the corn in the new land.\nCopper as usual. [The phrase 'Fouthitting hom' is unclear in meaning] and set a cistern.\n\nWoke Rope. (This phrase is unclear in meaning).\nSix hands are getting better. And put a collar and chain about Bonaby and Nick.\nWent to J. W. Did. [Someone was] born by Neptune. Jennings [The word 'homater' is unclear in meaning] dangerously ill.\nWilliam W. Morgans came over; gave him some garden seeds.\nFound Nigrous as usual.\n\nHad 16 loads of dung led out. [The word 'Fun' is unclear in meaning] of thick dirt laid upon the Potato Weir equally. 33rd load upon the Potato Weir.\nLaid the other six [loads] upon the Willowwood Tree Weir.\n\nWilliam William and Giddie came over; gave him a dozen oysters, half a [The word 'Dominal' is unclear in meaning] of [The word 'Gil' is unclear in meaning], namely for the [likely 'Win' or 'Find'] Nigrous, etc.\n\n183\nThursday, 12th: Finished budding the new land.",
+    "people": {
+      "enslaved_people": [
+        "Andy",
+        "Win",
+        "Booths",
+        "Mother",
+        "Nigrous",
+        "Daniel",
+        "Jonah",
+        "Copper",
+        "Bonaby",
+        "Nick",
+        "Neptune"
+      ],
+      "white_overseers_owners": [
+        "J. W. Did",
+        "Jennings",
+        "Wm. W. Morgans",
+        "Wm. Wm.",
+        "Giddie"
+      ],
+      "family": []
+    },
+    "geography": [
+      "mule Pen",
+      "Cattle Pen",
+      "new Land",
+      "Potatoe Weir",
+      "Willowwood tree Weir"
+    ],
+    "economy": {
+      "transactions": [
+        "gave him Some garden Seeds",
+        "gave him a Dozen Oysters, half a Dominal of Gil."
+      ],
+      "prices_of_goods": [],
+      "debts": [],
+      "wagers": [],
+      "labor_and_resources": [
+        "Andy load of Dung led out",
+        "Mother 31/4 began at ye Corner of ye Cattle Pen",
+        "Some old Dung removing",
+        "Buding the Corn in ye new Land",
+        "Copper as usual",
+        "Fouthitting hom & Set a Cisterne",
+        "Woke Rope",
+        "Six hands getting better",
+        "Had 16 load, of Dung led out",
+        "Fun of thick Dirt laid upon the Potatoe Weir equally",
+        "33d. load, upon the Potatoe Weir",
+        "Vaid the other Six upon the Willowwood tree Weir",
+        "Finished Buding ye new Land"
+      ],
+      "quantities": [
+        "Mother 31/4",
+        "16 load",
+        "33d. load",
+        "Six [loads]",
+        "a Dozen Oysters",
+        "half a Dominal of Gil"
+      ]
+    },
+    "weather": [
+      "Wind Southerly"
+    ],
+    "punishment": [
+      "Put a Coller & Chain about Bonaby, Nick."
+    ],
+    "slavery": [
+      "Enslaved people mentioned by name: Andy, Win, Booths, Mother, Nigrous, Daniel, Jonah, Copper, Bonaby, Nick, Neptune.",
+      "Enslaved labor: leading dung, removing dung, budding corn, setting a cistern, 'Woke Rope'.",
+      "Health of enslaved people: 'Six hands getting better'.",
+      "Physical restraint/punishment: 'Put a Coller & Chain about Bonaby, Nick.'",
+      "Reference to birth: 'born by Neptune' (Neptune likely an enslaved person, possibly a midwife or parent)."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 6,
+    "entry_id": "Diary_11998629.pdf_61"
+  }
+]

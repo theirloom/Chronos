@@ -1,0 +1,65 @@
+[
+  {
+    "transcription_verbatim": "John at home, has Uhr\nto Monter at Nigrill.\nX betwixt two doght a Lamb\n81\nNegroes finished. Cleaning about the Goose, then began to fall, dang\n& dig over, the Asparagus Beds in New garden, & fac. Night from Shrubs,\nFor Hams a bitt. Aunt Mr Hayward Some asparagus.\n2\n2\n2\nRec: a State from Mr Hayward. Rec: of asparagus 3 bitts, & (Cott: bitts 20 = 584.\nMr Wilson Walked over in the Evening, & slept in Blue Room\non Miss Sally is expected to be brought to bed to Night.\nTuesday 20: X Side of Aspar: Six Shabe also ill, off Proddle, &c.\nMr Wilson breakfasted with me then Bent home, returned dined with me,\nover in Evening till near 10 o'Clock, that the two brought off Miss Sally being\nNegroes about the asparagus Beds on yesterday, & brought word she's a girl, &c.\nPlanted a bed of Shallots in New garden.\nWrote to Mr Hayward by Tubby, & rec: a Calves hafted by do.\nSent Miss Sally Some asparagus, & a little Cotton Waste.\nX ben two doghts a Lamb.\n82",
+    "transcription_normalized": "John is at home, has an hour to Montego at Negril.\n[Observation]: Between two ewes, a lamb.\nNegroes finished cleaning about the Goose, then began to clear, dung, and dig over the Asparagus Beds in New Garden, and [possibly] fence [them] at night from shrubs.\n[I sent] Mr. Hayward some asparagus.\nReceived a statement from Mr. Hayward. Received 3 bits for asparagus, and (Cotton: 20 bits = 584).\nMr. Wilson walked over in the evening and slept in the Blue Room.\nMiss Sally is expected to be brought to bed tonight.\nTuesday 20: [Observation]: On the side of the Asparagus [beds]: Six sheep also ill, [removed] from Proddle, etc.\nMr. Wilson breakfasted with me, then went home, returned, and dined with me.\n[He stayed] over in the evening till near 10 o'clock. The two Negroes, who were working about the asparagus beds yesterday, brought word that Miss Sally had given birth to a girl.\nPlanted a bed of Shallots in New Garden.\nWrote to Mr. Hayward by Tubby, and received a calf's head by the same [messenger].\nSent Miss Sally some asparagus and a little cotton waste.\n[Observation]: Between two ewes, a lamb.",
+    "people": [
+      {
+        "name": "John",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Mr Hayward",
+        "role": "white acquaintance/business associate"
+      },
+      {
+        "name": "Mr Wilson",
+        "role": "white visitor/friend"
+      },
+      {
+        "name": "Miss Sally",
+        "role": "white acquaintance"
+      },
+      {
+        "name": "Tubby",
+        "role": "enslaved person, messenger"
+      },
+      {
+        "name": "Negroes",
+        "role": "enslaved people"
+      }
+    ],
+    "geography": [
+      "Nigrill (Negril)",
+      "Monter (Montego)",
+      "Goose",
+      "New garden",
+      "Blue Room",
+      "Proddle"
+    ],
+    "economy": [
+      "For Hams a bitt (ambiguous transaction/payment)",
+      "Received a statement from Mr Hayward",
+      "Received 3 bitts for asparagus",
+      "Cotton: 20 bitts = 584 (transaction involving cotton)",
+      "Received a Calves hafted (calf's head)",
+      "Sent Miss Sally some asparagus",
+      "Sent Miss Sally a little Cotton Waste"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Negroes finished cleaning about the Goose",
+      "Negroes began to fall, dung & dig over the Asparagus Beds in New garden",
+      "Two Negroes brought word about Miss Sally's birth",
+      "Tubby acted as a messenger"
+    ],
+    "sex_and_sexuality": [
+      "Miss Sally is expected to be brought to bed to Night (childbirth)",
+      "brought word she's a girl (birth of a daughter)"
+    ],
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11872855.pdf_28"
+  }
+]

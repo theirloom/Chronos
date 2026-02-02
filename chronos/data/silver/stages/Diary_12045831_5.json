@@ -1,0 +1,82 @@
+[
+  {
+    "transcription_verbatim": "Friday 11th January 1785. Continued x for Wood a bit\n& micolas Prat a feel, & a Shovel filled Such.\n\nRiding for the Teal I Such A bits, & french Pears A bits \u2013 97 bits.\nTo Mr. Wood to the Hay, & and from Mr. Wood bins,\nWharfe, my\nbrought from once.\nTo Mr. Wood bins for 25 th of Cocoa 30 and to 20th of th\n3. Oat meal, 1/3. Paid Coth\n+ To Mr. John Moore Jun for a Just December a dollar,\na house Shrough, a bits, and a Dozen of Madeira Wine\n50 Paid Coth\n\nSaturday 15th x Gave my Negroes today.\nTo Mr. Lincoln, Ivory, Turkey, & Grenoble refreshed me, I for\nI planted all my Fairs and yesterday in New garden, except\na few open & Willow Setts, in Old garden Good Side?\nMost of the Trees Sum to be alive, the Hopes Sum to be in\nthe waft Condition.\n\n//\n\nMonday January 17th 1785 continued Lone hand, Mended\nMonday then began to work in A pond, to Now: took\nin the things at Woodbine Wharfe, & She Gut of\nat 1/2 past 9 OClock got up by Noon & Paid\nher home in Litoming, Paid in E. OClock 10 bits for hire,\n& he says the usual price is 20/p: Day, & if a Woman in hire 22/6.\ngot up my things, & P.M. got up there to hand, of\nDutton & Dilson Men assisted, & I Sold him 3 Honds,\nat 3.5 p: Hond. at 9.15. and hath dish for 3 dollar.\nChocolate apples &c. Recd. \u00a311.0.10 in full\nTo Daniel Putting up Goodberry Arbor.\nI gave Thilson Cash, to come Faith Inman, Silk &c. &c.\nNisker gold there, Dutton, & D. Smilling Hittle. Silk Honds.\n(for young young.\nRecd. a Letter from Mr. Mary Jouth, dated 6th Bell, 1784.\nK. Hall. my Large Case (if ye Good) must have been tossed\nabout on Good things, & safely found the H. Hittle, &c. &c. &c. &c.\nof Tobacco broke & all is extracted last, I hope Cotton and things\nBrakes, &c. Fias Giffords wife, &c. Side Feby 21:\n13",
+    "transcription_normalized": "Friday 11th January 1785. Continued [work] for Wood a bit, and Nicholas Pratt a field, and a shovel filled such.\n\nRiding for the tea. I [sold] such a bit, and French Pears a bit \u2013 97 bits.\nTo Mr. Wood to the hay, and from Mr. Wood's bins [at the] Wharfe, my [goods were] brought from thence.\nTo Mr. Wood's bins for 25 pounds of Cocoa, 30 [bits], and for 20 pounds of [something] 3 [bits]. Oat meal, 1/3 [bit]. Paid cash.\nTo Mr. John Moore Junior for a [debt due] just [in] December, a dollar, a house shingle, a bit, and a Dozen of Madeira Wine, 50 [bits]. Paid cash.\n\nSaturday 15th [January 1785]. Gave my Negroes today.\nTo Mr. Lincoln, Ivory, Turkey, & Grenoble refreshed me, I for [something].\nI planted all my [fruit] trees yesterday in New Garden, except a few open & Willow Setts, in Old Garden. Good side?\nMost of the trees seem to be alive, the hops seem to be in the worst condition.\n\nMonday January 17th 1785. Continued [work] alone. Mended [something]. Then began to work in a pond. Now: took in the things at Woodbine Wharfe, and she got off at 9:30. Got up by noon and paid her home in Litoming. Paid in the evening 10 bits for hire, and he says the usual price is 20 shillings per day, and if a woman [is] in hire, 22 shillings 6 pence.\nGot up my things, and in the afternoon got up there to hand [work]. Dutton & Dilson's men assisted, and I sold him 3 hogsheads at 3.5 [currency] per hogshead, at 9.15 [currency], and [he] had a dish for 3 dollars.\nChocolate, apples, etc. Received \u00a311.0.10 in full.\nTo Daniel, putting up a gooseberry arbor.\nI gave Dilson cash, to bring Faith Inman, silk, etc.\nNisker gold there, Dutton, & D. Smiling Hittle. Silk hogsheads (for young [person]).\nReceived a letter from Mrs. Mary Jouth, dated 6th December, 1784.\nK. Hall. My large case (if it is good) must have been tossed about on good things, and safely found the H. Hittle, etc. Of tobacco broken and all was inspected last. I hope cotton and things [are not] broken, etc. Mrs. Gifford, etc. Side February 21: 13.",
+    "people": {
+      "enslaved_people": [
+        "my Negroes",
+        "Dutton",
+        "Dilson",
+        "Daniel",
+        "Faith Inman"
+      ],
+      "white_overseers_owners": [
+        "Mr. Wood",
+        "Nicholas Pratt",
+        "Mr. John Moore Jun",
+        "Mr. Lincoln",
+        "Ivory",
+        "Turkey",
+        "Grenoble",
+        "Nisker gold",
+        "D. Smiling Hittle",
+        "Mrs. Mary Jouth",
+        "Mrs. Gifford"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Wharfe",
+      "New garden",
+      "Old garden",
+      "Litoming",
+      "Woodbine Wharfe",
+      "K. Hall"
+    ],
+    "economy": {
+      "transactions": [
+        "25 pounds of Cocoa for 30 bits",
+        "20 pounds of [unspecified commodity] for 3 bits",
+        "Oat meal for 1/3 bit",
+        "Dozen of Madeira Wine for 50 bits",
+        "10 bits for hire (unspecified person)",
+        "Man's hire: 20 shillings per day",
+        "Woman's hire: 22 shillings 6 pence per day",
+        "Sale of 3 hogsheads at 3.5 [currency] per hogshead, total 9.15 [currency]",
+        "Dish for 3 dollars",
+        "Received \u00a311.0.10 in full"
+      ],
+      "goods": [
+        "tea",
+        "French Pears",
+        "Cocoa",
+        "Oat meal",
+        "Madeira Wine",
+        "house shingle",
+        "Chocolate",
+        "apples",
+        "silk",
+        "Nisker gold",
+        "Tobacco",
+        "Cotton"
+      ],
+      "debts": [
+        "Payment for a debt due in December to Mr. John Moore Jun"
+      ],
+      "wagers": null
+    },
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Distribution/provision to enslaved people ('Gave my Negroes today')",
+      "Hiring out of enslaved women ('if a Woman in hire 22/6')",
+      "Use of enslaved labor ('Dutton & Dilson Men assisted')",
+      "Payment for hire of an enslaved person or their transport ('Paid her home in Litoming, Paid in E. OClock 10 bits for hire')"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_12045831.pdf_5"
+  }
+]

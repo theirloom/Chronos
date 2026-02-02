@@ -1,0 +1,85 @@
+[
+  {
+    "transcription_verbatim": "Tuesday 4th: October 1769. x Cumberland Co:\nNegroes, Do: #H.M. moln that a Cuba Seal: and Mr.M. Bactor.\nMr: Hugh Jones Sunt me 40 Nine Ellege, & I: Bmie, gave her\na bit, Write to Mr: Joncon Sunt a 4: of Cuba Seal, and a\nChild.d.\nhir Mr: Suchalter is dead, in holt.\nMr: John Rostale Sunt me 6 Ellege, & I: Bmie.\nRecd: a Letter from Mr: Hayward, by John, with da holter pima\nWrite to him, and Sunt Anson's Voyage.\n\nAbout 11 a.m. Mr: rowder come to my Joseph, cat freed Stake &\nRecd: for Indian Hale & bshoe 6 bith, and Yoppahs, 1 bott, Maher,\n464 bith.\nAbout Noon rode to Stoutte Ofridge, and wint op to Egypt with\nMr: rowder in his mor, where we din'd, Mr.M. Bent home.\n\nWednesday 5th: x Cumberland Do: x Negroes Do: x for freed 2 bith.\n# for Mr: Morning moln that 9 Cuba Seal at twice: and Mr.M. over.\n172\nSunt by Jimmy, Mr: Stephenson a 4: of Cuba Seal Mr: Hayward a\nDo: Mr: King a Yar, and Mr: Anbrobus a Do:",
+    "transcription_normalized": "Tuesday 4th: October 1769. Cumberland County: Negroes worked. #H.M. milled a Cuba Seal: and Mr. M. Bactor. Mr. Hugh Jones sent me 40 Nine Ells, and I [Bmie], gave her a bit. Wrote to Mr. Johnson, sent a quarter of a Cuba Seal, and a child. Heard Mr. Suchalter is dead, in Holt. Mr. John Rostale sent me 6 Ells, and I [Bmie]. Received a letter from Mr. Hayward, by John, with the halter pima. Wrote to him, and sent Anson's Voyage. About 11 a.m. Mr. Rowder came to my Joseph, ate fried steak and. Received for Indian meal and bush-hoe 6 bits, and [Yoppahs], 1 bottle, [Maher], 464 bits. About Noon rode to Stoutte Ofridge, and went up to Egypt with Mr. Rowder in his mare, where we dined. Mr. M. went home. Wednesday 5th: Cumberland County: Negroes worked: for feed 2 bits. # for Mr. Morning milled 9 Cuba Seals at twice: and Mr. M. oversaw. Sent by Jimmy, Mr. Stephenson a quarter of a Cuba Seal, Mr. Hayward a ditto, Mr. King a [Yar], and Mr. Anbrobus a ditto.",
+    "people": {
+      "enslaved_people": [
+        "H.M.",
+        "Bmie",
+        "Child",
+        "John",
+        "Joseph",
+        "Jimmy"
+      ],
+      "white_overseers_owners": [
+        "Thomas Thistlewood",
+        "Mr. M. Bactor",
+        "Mr. Hugh Jones",
+        "Mr. Joncon (Johnson)",
+        "Mr. Suchalter",
+        "Mr. John Rostale",
+        "Mr. Hayward",
+        "Mr. Rowder",
+        "Mr. M.",
+        "Mr. Morning",
+        "Mr. Stephenson",
+        "Mr. King",
+        "Mr. Anbrobus"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Cumberland Co (County)",
+      "Holt",
+      "Stoutte Ofridge",
+      "Egypt"
+    ],
+    "economy": {
+      "transactions": [
+        "Mr. Hugh Jones sent 40 Nine Ells to Thistlewood",
+        "Thistlewood gave Bmie a bit",
+        "Thistlewood sent Mr. Joncon a quarter of a Cuba Seal and a child",
+        "Mr. John Rostale sent 6 Ells to Thistlewood",
+        "Thistlewood sent Anson's Voyage to Mr. Hayward",
+        "Received 6 bits for Indian meal and bush-hoe",
+        "Received 464 bits (associated with Yoppahs, 1 bottle, Maher)",
+        "Paid 2 bits for feed",
+        "Mr. Morning milled 9 Cuba Seals",
+        "Thistlewood sent Mr. Stephenson a quarter of a Cuba Seal",
+        "Thistlewood sent Mr. Hayward a quarter of a Cuba Seal",
+        "Thistlewood sent Mr. King a Yar",
+        "Thistlewood sent Mr. Anbrobus a quarter of a Cuba Seal"
+      ],
+      "goods_or_currency": [
+        "Cuba Seal (currency)",
+        "Ells (unit of length for cloth)",
+        "bit (small coin)",
+        "Indian Hale (Indian meal)",
+        "bshoe (bush-hoe)",
+        "Yoppahs (goods, possibly produce)",
+        "bottle (goods)",
+        "Maher (goods)",
+        "Anson's Voyage (book)",
+        "feed (provisions)",
+        "Yar (unclear item, possibly 'yard')"
+      ],
+      "debts": null,
+      "wagers": null
+    },
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Negroes worked (general labor)",
+      "H.M. (enslaved person) milled a Cuba Seal",
+      "A child (enslaved) was sent",
+      "John (enslaved person) delivered a letter",
+      "Joseph (enslaved person, belonging to Thistlewood) was present for a meal",
+      "Jimmy (enslaved person) delivered items"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_17390945.pdf_57"
+  }
+]

@@ -1,0 +1,60 @@
+[
+  {
+    "transcription_verbatim": "Ta Mar Hoy has been in abondance of Hom Joday in of laming\nm hotate sode to De Linn and Joyned with me before We\nwent home.\n*Hear m: How's Son is Come in to Hose: that m: Anthony\nMorris is Come also: and m: John Weine and his Wife.\n\nTuesday 3d: Judice &c:\nHear m: Alex: M: Donald (Cousin M: Donald) is Come back from England.\n*Hear that through the intercession of Wesson Woole, Deing, the\nlate Collector is likely to be reinstated, and that m: Mahon\nand m: Abraham Lopez are his Suorities.\n\nWednesday 4th: Judice Digging in the garden, &c.\nHad for Lima Beans Sold by Domsel 11 Bills = 201 Bills.\n\n*Had a little Box, which Comed under the Care of Coz: i. hose, Containing\na Letter from my Kinsman Will: Whittlewood of Decbr. 6th: 1769 date.\nalong with a Shirt with various Worked Coster, Done by my Kinswomen,\nWrapped up in a Printed red and White handkerchief, (common good Whittlewood)\nalso the following Papers; The Report of M: John Grundy;\nLongley Cowdery, and John Smeaton Engineers, Concerning the present\nruinous State and Condition of ye. West Witham, &c.",
+    "transcription_normalized": "Ta Mar Hoy has been in abundance of home today, in of laming my potatoes sold to De Linn and joined with me before we went home.\n*Hear Mr. How's Son has come into the house; that Mr. Anthony Morris has come also; and Mr. John Weine and his Wife.\n\nTuesday 3rd: Judice, etc.\nHear Mr. Alex. McDonald (Cousin McDonald) has come back from England.\n*Hear that through the intercession of Wesson Woole, Deing, the late Collector is likely to be reinstated, and that Mr. Mahon and Mr. Abraham Lopez are his sureties.\n\nWednesday 4th: Judice Digging in the garden, etc.\nHad for Lima Beans sold by Domsel: 11 Bills = 201 Bills.\n\n*Had a little box, which came under the care of Cousin Thistlewood, containing a letter from my kinsman Will. Thistlewood of December 6th, 1769 date. along with a shirt with various worked collars, done by my kinswomen, wrapped up in a printed red and white handkerchief, (common good Thistlewood) also the following papers; The Report of Mr. John Grundy; Longley Cowdery, and John Smeaton, Engineers, concerning the present ruinous state and condition of the West Witham, etc.",
+    "people": {
+      "enslaved_people": [
+        "Judice",
+        "Domsel"
+      ],
+      "white_overseers_owners": [
+        "Ta Mar Hoy",
+        "De Linn",
+        "Mr. How's Son",
+        "Mr. Anthony Morris",
+        "Mr. John Weine",
+        "Mr. John Weine's Wife",
+        "Wesson Woole",
+        "Deing",
+        "Mr. Mahon",
+        "Mr. Abraham Lopez",
+        "Mr. John Grundy",
+        "Longley Cowdery",
+        "John Smeaton"
+      ],
+      "family": [
+        "Mr. Alex. McDonald",
+        "Cousin Thistlewood",
+        "Will. Thistlewood",
+        "Kinswomen"
+      ]
+    },
+    "geography": [
+      "England",
+      "garden",
+      "home",
+      "West Witham"
+    ],
+    "economy": [
+      "Sale of Lima Beans: 11 Bills = 201 Bills",
+      "Collector (Deing)",
+      "Sureties (Mr. Mahon and Mr. Abraham Lopez for Deing)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Judice digging in the garden (implied enslaved labor)",
+      "Domsel selling Lima Beans (implied enslaved labor/task management)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": [
+      "Mr. Alex. McDonald (Cousin) returned from England",
+      "Received a box from Cousin Thistlewood",
+      "Letter from Kinsman Will. Thistlewood (Dec 6, 1769)",
+      "Shirt with worked collars made by Kinswomen"
+    ],
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_17390945.pdf_24"
+  }
+]

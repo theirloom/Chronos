@@ -1,0 +1,56 @@
+[
+  {
+    "transcription_verbatim": "had yl Alligators given Waters: not of yl day Nohr and\nEllin Throwing Troft into yl. Pennis. I. Dichfow Sith.\n\nThursday 25th: # In yl. Morning Shot a Blue golding in yl. at. Ford\n+ at Night Shot a Whistling Duck in yl. great Pond.\nChuning up yl. lose Troth and Carrying it into yl. Pennis, &c.\nNote! We are forced to Water yl. Fruit Trees in yl. Garden\nDaily.\nxx\n*\nJ.M. Com J. Hibberd: at Night gone to Settle &c.\nth\nFriday 26: # Gave J. Hibberd 2 Bitts for a Donish Bitts of\nMoney Cord in 1748. laid it by\nxx\n*\nJ.M. Com J. Hibberd. * hir Veliaja Nygore Dead belonging this\nA.M. Mr. Downs, and Mr. Addison, Com D. drown a Bowl of\nPunch with one * gave Ambo to-day in yl. Room of Sunday.\n\nSaturday 27th: Employ'd all hands about yl. Thorns in yl. Morass to\nkeep it out of yl. Hoppen Corn Piece. J.M. Com J. Hibberd: &c.\n# Gave J. Hibberd on ngly. lott of Water. Middle of Jones &c.\n\n95-",
+    "transcription_normalized": "had the Alligators given Waters: not of the day. Noah and Ellin throwing trash into the pen. I. Dicksy. Sophy.\n\nThursday 25th: In the morning shot a blue goulding at the Ford. At night shot a whistling duck in the great pond. Cleaning up the loose trash and carrying it into the pen, et cetera.\nNote! We are forced to water the fruit trees in the garden daily.\n\nJohn Mills came with John Hibberd: at night gone to Settle, et cetera.\n\nFriday 26th: Gave John Hibberd 2 bitts for a Danish bitts of money cord in 1748. Laid it by.\n\nJohn Mills came with John Hibberd. His Veliaja Negro dead belonging to Abraham Martin. Mr. Downs and Mr. Addison came with D. to drink a bowl of punch with one. Gave Ambo today in place of Sunday.\n\nSaturday 27th: Employed all hands about the thorns in the morass to keep it out of the Hoppen Corn Piece. John Mills came with John Hibberd, et cetera.\nGave John Hibberd on his lot of water. Middle of Jones, et cetera.",
+    "people": {
+      "enslaved_people": [
+        "Nohr",
+        "Ellin",
+        "Dichfow (Sith)",
+        "Veliaja Nygore",
+        "Ambo"
+      ],
+      "white_overseers_owners": [
+        "J. Hibberd",
+        "J.M.",
+        "A.M.",
+        "Mr. Downs",
+        "Mr. Addison",
+        "D."
+      ],
+      "family": null
+    },
+    "geography": [
+      "Waters",
+      "Pennis",
+      "Ford",
+      "great Pond",
+      "Garden",
+      "Settle",
+      "Morass",
+      "Hoppen Corn Piece",
+      "Middle of Jones"
+    ],
+    "economy": [
+      "2 Bitts",
+      "Donish Bitts of Money Cord in 1748",
+      "Gave J. Hibberd on ngly. lott of Water"
+    ],
+    "weather": [
+      "forced to Water yl. Fruit Trees in yl. Garden Daily (implies dry conditions)"
+    ],
+    "punishment": null,
+    "slavery": [
+      "Nohr and Ellin Throwing Troft into yl. Pennis (labor)",
+      "Dichfow Sith (mention of enslaved person)",
+      "hir Veliaja Nygore Dead belonging this A.M. (death of an enslaved person, ownership noted)",
+      "gave Ambo to-day in yl. Room of Sunday (management of enslaved person's time/privileges)",
+      "Employ'd all hands about yl. Thorns in yl. Morass (use of enslaved labor force)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11871650.pdf_32"
+  }
+]

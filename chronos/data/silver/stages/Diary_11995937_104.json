@@ -1,0 +1,81 @@
+[
+  {
+    "transcription_verbatim": "Thursday Decr. 15th: 1763. + Justhe and Dourie as Before.\n* A.M. Went to gl: Way in our Canoe. Dago & Humphrey rowed.\nFlonders Sturd: + Dr. Robinson Went to Egypt with me\nin our Canoe, we yoint got home to Dinner. Dr. Robinson\nStayed ont Night here. + J.M. Flonders & Humphrey as afsd.\n\n+ Deliverd to mr. John Beech's, Sophia, the rest of Sugar,\nSugar, mr. Cope gave mr. Buck.\n\n+ Carried a Dozen Hother of Rithrop's from home to mr. Justhe\nTaken Stone for him to Sell it for me, also Two\nDozen from mr. Jnr. Buck, Stored to mr. Waters:\nWilly Hartnole Owed he has Sold 7 Hother for me\nWhich are upon the Hooks, I gave him the remaining\nFive Hother. + mr. Waters has 3 Dozen Hothers.\n\n311\n* Heard mr. Chamber has Moved to Blare mr. Cope lived in &c.\n\n* Heard mr. Richd. Lyndman has left Doradife.\n\n(Decr: 15th: 1763/\nMiscellanious Tracts relating to Natural History,\nHusbandry & Physick, to which is added the London\n& Flora. By Thos: Millingfleet. 2:Ed: 8vo: 6.\nIllustrated with Copper Plates of Some English grasses.\n2nd: 1762.\n\nThe Chemical Works of Casper Newmann. M.D. Professor of\nChemistry at Berlin. F.R.S. & Abridged & Methodized, &c.\nBy Wm Lewis. M.B. & F.R.S. 2nd: 1759. Janto. 0. 18. 0\n\nNew Elements of Optics; or, the Theory of\nThe Aberrations, Refractions & Colours of Light.\nBy Hy: W. Martin. 2nd: 1759. 3: 8vo: Stitcht\nin Blue. Some Copper Plates.\n0. 3. 0\n\nThe most Pleasant & Delightfull History\nof Reynard the Fox & Reynardine his Son,\nto which is added the History of (Cawood the Rook)\n6th Ed: 2nd: 1758.\n313\n0. 0. 6\n\nDarton's Ephemeris for the year of our Lord 1763.\n0. 0. 9",
+    "transcription_normalized": "Thursday, December 15th, 1763. Justhe and Dourie as before.\nIn the morning, went to [unclear, possibly 'Great Way'] in our canoe. Dago and Humphrey rowed.\nFlonders stirred. Dr. Robinson went to Egypt with me in our canoe; we jointly got home to dinner. Dr. Robinson stayed one night here. J.M. Flonders and Humphrey as aforesaid.\n\nDelivered to Mr. John Beech's, Sophia (an enslaved person), and the rest of the sugar that Mr. Cope gave Mr. Buck.\n\nCarried a dozen hoes of Rithrop's from home to Mr. Justhe, taken [unclear, possibly 'to store' or 'to town'] for him to sell it for me, also two dozen from Mr. Junior Buck, stored to Mr. Waters.\nWilly Hartnole owed; he has sold 7 hoes for me which are upon the hooks. I gave him the remaining five hoes. Mr. Waters has 3 dozen hoes.\n\nHeard Mr. Chamber has moved to Blare, where Mr. Cope lived, etc.\n\nHeard Mr. Richard Lyndman has left Doradife.\n\n(December 15th, 1763)\nMiscellaneous Tracts relating to Natural History, Husbandry & Physick, to which is added the London & Flora. By Thomas Millingfleet. 2nd Edition, 8vo, 6 [shillings?]. Illustrated with Copper Plates of Some English grasses. 2nd [printing?], 1762.\n\nThe Chemical Works of Casper Neumann, M.D., Professor of Chemistry at Berlin, F.R.S., & Abridged & Methodized, etc. By William Lewis, M.B. & F.R.S. 2nd [printing?], 1759. [Unclear unit, possibly 'quarto' or 'octavo']. 0 pounds, 18 shillings, 0 pence.\n\nNew Elements of Optics; or, the Theory of The Aberrations, Refractions & Colours of Light. By Henry W. Martin. 2nd [printing?], 1759. 3 volumes, 8vo, stitched in blue. Some Copper Plates. 0 pounds, 3 shillings, 0 pence.\n\nThe most Pleasant & Delightful History of Reynard the Fox & Reynardine his Son, to which is added the History of Cawood the Rook. 6th Edition, 2nd [printing?], 1758. 0 pounds, 0 shillings, 6 pence.\n\nDarton's Ephemeris for the year of our Lord 1763. 0 pounds, 0 shillings, 9 pence.",
+    "people": {
+      "enslaved_people": [
+        "Justhe",
+        "Dourie",
+        "Dago",
+        "Humphrey",
+        "Flonders",
+        "J.M. Flonders",
+        "Sophia"
+      ],
+      "white_overseers_owners": [
+        "Dr. Robinson",
+        "Mr. John Beech",
+        "Mr. Cope",
+        "Mr. Buck",
+        "Mr. Jnr. Buck",
+        "Willy Hartnole",
+        "Mr. Waters",
+        "Mr. Chamber",
+        "Mr. Richd. Lyndman"
+      ],
+      "family": null,
+      "authors_editors": [
+        "Thos: Millingfleet",
+        "Casper Newmann",
+        "Wm Lewis",
+        "Hy: W. Martin"
+      ]
+    },
+    "geography": [
+      "gl: Way",
+      "Egypt",
+      "Blare",
+      "Doradife",
+      "Berlin"
+    ],
+    "economy": {
+      "transactions": [
+        "Delivery of sugar to Mr. John Beech's",
+        "Carried a Dozen Hother (hoes) of Rithrop's to Mr. Justhe for sale",
+        "Carried Two Dozen Hother (hoes) from Mr. Jnr. Buck, stored to Mr. Waters",
+        "Willy Hartnole sold 7 Hother (hoes) for Thistlewood",
+        "Thistlewood gave Willy Hartnole 5 remaining Hother (hoes)"
+      ],
+      "goods": [
+        "Sugar",
+        "Hother (hoes)",
+        "Books (Miscellanious Tracts, The Chemical Works, New Elements of Optics, Reynard the Fox, Darton's Ephemeris)"
+      ],
+      "prices": [
+        "Miscellanious Tracts: 6 [shillings?]",
+        "The Chemical Works: 0. 18. 0 (18 shillings)",
+        "New Elements of Optics: 0. 3. 0 (3 shillings)",
+        "Reynard the Fox: 0. 0. 6 (6 pence)",
+        "Darton's Ephemeris: 0. 0. 9 (9 pence)"
+      ],
+      "debts": [
+        "Willy Hartnole Owed"
+      ],
+      "wagers": null
+    },
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Justhe and Dourie as Before (indicating routine assignments/labor)",
+      "Dago & Humphrey rowed (specific labor performed by enslaved people)",
+      "Flonders Sturd (specific labor/action by an enslaved person)",
+      "J.M. Flonders & Humphrey as afsd (reiteration of assignments)",
+      "Sophia (an enslaved person delivered to Mr. John Beech's)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11995937.pdf_104"
+  }
+]

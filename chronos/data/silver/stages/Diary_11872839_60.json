@@ -1,0 +1,78 @@
+[
+  {
+    "transcription_verbatim": "Sunday 5th October 1796. Continued. X Delivered to Mr. Hayward,\nto give John Godon Esqr. amount of that to be Sent. to Town.\nDr. Favr. off Mr. Haughton 0. 5:14:6: = \u00a32:0:0\n12: (2:15:6:)= 33:0:0\n20 it 15\n1:6:3\n0:2:11\n\nWednesday 9th X This Morning Solon was brought home by\nEgypt Jucumina, Who Catched him last Night, he attempted to\nHate Jucumina & Did Wound him born a little: gave Esqr. Jucumina\na Pollos for his trouble. Flogged Solon, Put a Chain\non the Collar about his Neck, & round mashed him in the Face,\n& Sent him in the Field.\n\nFor Sund a bill. & Med. for Asparagus, 3 bills, & behove &c: = 1070.\n\nWrote to Mr. Korrison, at Mr. Ushers Store, by Gosepey, on\nMachry base, and recd. 2 bushels of Salt for which Paid 12 bills.\nAt Noon, Served out Salt, a bushel among my Negroes.\n\nA.M. Mr. Nickwood Welhed over, & Hand a little.\n\nStarted on aligator Near Shore, among my Vows in New garden\nvery large & Did take them Fielding Jones.\n177",
+    "transcription_normalized": "Sunday 5th October 1796. Continued. Delivered to Mr. Hayward, to give John Godon Esquire the amount of that to be sent to Town.\nDebit, favor of Mr. Haughton, a sum of 0.5:14:6 [local currency] equivalent to \u00a32:0:0 sterling.\n12 units at 2 pounds, 15 shillings, 6 pence each, equals 33 pounds, 0 shillings, 0 pence.\n20 units at 15 [shillings/pence/bills each].\n1 pound, 6 shillings, 3 pence.\n0 pounds, 2 shillings, 11 pence.\n\nWednesday 9th. This morning Solon was brought home by Egypt Jucumina, who caught him last night. He attempted to hurt Jucumina and did wound him a little. Gave Esquire Jucumina a Pollos for his trouble. Flogged Solon, put a chain on the collar about his neck, and repeatedly hit him in the face, and sent him into the field.\n\nFor sundry bills and medicine for Asparagus, 3 bills, and other things, etcetera: equals 1070 [bills/units].\n\nWrote to Mr. Korrison, at Mr. Usher's Store, by Gosepey, on Machry base, and received 2 bushels of salt for which [I] paid 12 bills. At noon, served out salt, a bushel among my Negroes.\n\nIn the morning, Mr. Nickwood visited and stayed a little while.\n\nStarted on an alligator near the shore, among my cows in New Garden. [It was] very large, and Fielding Jones took them.\n177",
+    "people": {
+      "enslaved_people": [
+        "Solon",
+        "Egypt Jucumina",
+        "Asparagus",
+        "Gosepey",
+        "my Negroes"
+      ],
+      "white_overseers_owners": [
+        "Mr. Hayward",
+        "John Godon Esqr.",
+        "Mr. Haughton",
+        "Esqr. Jucumina",
+        "Mr. Korrison",
+        "Mr. Ushers",
+        "Mr. Nickwood",
+        "Fielding Jones"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Town",
+      "Mr. Ushers Store",
+      "Machry base",
+      "Near Shore",
+      "New Garden"
+    ],
+    "economy": {
+      "transactions": [
+        "Amount to be sent to Town",
+        "Debt from Mr. Haughton: 0. 5:14:6: = \u00a32:0:0",
+        "12 units at (2:15:6:) = 33:0:0",
+        "20 units at 15 [shillings/pence/bills]",
+        "1:6:3 [pounds:shillings:pence]",
+        "0:2:11 [pounds:shillings:pence]",
+        "Payment of a Pollos to Esqr. Jucumina for catching Solon",
+        "Expenses for Asparagus (sundry bills, medicine, etc.): 1070 [bills]",
+        "Purchase of 2 bushels of Salt for 12 bills"
+      ],
+      "prices": [
+        "2 bushels of Salt for 12 bills"
+      ],
+      "debts": [
+        "Dr. Favr. off Mr. Haughton 0. 5:14:6: = \u00a32:0:0"
+      ],
+      "wagers": null
+    },
+    "weather": null,
+    "punishment": [
+      "Flogged Solon",
+      "Put a Chain on the Collar about his Neck",
+      "round mashed him in the Face"
+    ],
+    "slavery": {
+      "notes": [
+        "Solon, an enslaved person, ran away and was recaptured.",
+        "Solon resisted recapture by attempting to wound Egypt Jucumina.",
+        "Payment made for the recapture of an enslaved person.",
+        "Medicine provided for Asparagus, an enslaved person.",
+        "Salt provisioned to 'my Negroes'.",
+        "Gosepey, likely an enslaved person, acted as a messenger."
+      ],
+      "resistance": [
+        "Solon attempted to wound Egypt Jucumina during recapture."
+      ],
+      "purchases": null
+    },
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11872839.pdf_60"
+  }
+]

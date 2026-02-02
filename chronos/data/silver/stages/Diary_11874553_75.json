@@ -1,0 +1,63 @@
+[
+  {
+    "transcription_verbatim": "Monday September 14th: 1767. Horders and\nand Horses at Glasgow through the &c.\nReading in ye: old Testamt. graff. Wine 786. & Port Royal.\nCarrying Come with 2. Males each 4. fe. Pago in 4: Gordon.\n+ Johnie and young Carrying out ye: Dung on ye: old Testamt. graff.\nDially and Finlayd Cleaning round ye: old Negroes Joseph Rice.\n\nExtra a Hittle from mr: Coper by John Gorgin, Whom mr:\nCoper has hired as a Shipwright at 35. Borads, &c. bn:\nDat him ye: White Peoples appontments.\n\n* Met very indifferently last Night, Pain in my Back\nto day, Receive a riduch and Commings, at ye: end of ye: Another\nExtremely on Inflection, Suspect mr: Suspendh most!\n\nA.M. mr: Cunninghoms Negroes Come, and J.M. Beat in ye: field.\nGrnoch, Dido & gllascow Wanting.\n\nRode to Jacobfield, Dido with mr: Gray, Belton, glloring,\none Mahony, Done very many effects dinner in ye: drawing roome\n226.",
+    "transcription_normalized": "Monday September 14th: 1767. Horders and horses at Glasgow through the etc. Reading in the Old Testament graff. Wine 786. and Port Royal. Carrying cane with 2 males each 4 feet. Pago in 4: Gordon. Johnie and young carrying out the dung on the Old Testament graff. Dially and Finlayd cleaning around the old Negroes Joseph Rice. Extra a little from Mr. Coper by John Gorgin, whom Mr. Coper has hired as a shipwright at 35 boards, etc. by: That him the white people's appointments. Met very indifferently last night, pain in my back today. Receive a reduction and commings, at the end of the another extremely on inflection. Suspect Mr. Suspendh most! A.M. Mr. Cunninghom's Negroes come, and J.M. beat in the field. Grnoch, Dido, and Glasgow wanting. Rode to Jacobfield, Dido with Mr. Gray, Belton, Gloring, one Mahony. Done very many effects dinner in the drawing room 226.",
+    "people": {
+      "enslaved_people": [
+        "Pago",
+        "Gordon",
+        "Johnie",
+        "Dially",
+        "Finlayd",
+        "Joseph Rice",
+        "J.M.",
+        "Grnoch",
+        "Dido",
+        "Glasgow"
+      ],
+      "white_overseers_owners": [
+        "Mr. Coper",
+        "John Gorgin",
+        "Mr. Suspendh",
+        "Mr. Cunninghom",
+        "Mr. Gray",
+        "Belton",
+        "Gloring",
+        "Mahony"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Glasgow",
+      "Port Royal",
+      "old Testamt. graff",
+      "Jacobfield",
+      "the field"
+    ],
+    "economy": [
+      "Wine 786",
+      "hired as a Shipwright at 35. Borads",
+      "White Peoples appontments",
+      "Receive a riduch and Commings",
+      "226"
+    ],
+    "weather": null,
+    "punishment": [
+      "J.M. Beat in ye: field."
+    ],
+    "slavery": [
+      "Carrying Come with 2. Males each 4. fe.",
+      "Johnie and young Carrying out ye: Dung",
+      "Dially and Finlayd Cleaning round ye: old Negroes Joseph Rice.",
+      "mr: Cunninghoms Negroes Come",
+      "Grnoch, Dido & gllascow Wanting."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": [
+      "Reading in ye: old Testamt."
+    ],
+    "chunk_id": 0,
+    "entry_id": "Diary_11874553.pdf_75"
+  }
+]

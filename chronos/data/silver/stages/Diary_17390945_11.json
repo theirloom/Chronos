@@ -1,0 +1,59 @@
+[
+  {
+    "transcription_verbatim": "Wrote to Coll: John Cope, by Jimmy, & sent him a few garden\nSeeds.\n33\nSaturday 13th: Cumberland D: & Mediod D: xx at Night (with White)\nCoated Stegen in my Ball Fast Night.\nCarried & gave D: Jospe a little folded Wastey Seed.\nBatte to Mr: David Hillock, and Sent 24 Bitter for my Negroes,\nMet besuch, allowance, by Jimmy, & returned filled at Sandwich, by Mr. Mill.\n& Mr. Gode into ye: Sasoma, and thence to Mr: Joy, gave in for\nDubr: 28th: 1769. 27 Negroes, & Stock. Mr. Conaway Clover.\nFor a St: Jago Hook allowed for Mr. Wintut, guar, 6 Bitter.\nDined at Mr: Hayward's, & did also Eat at Hogleton. and in ye:\nEvening rode home. J.M. Cost spent in Viewing objects thro\nhis Refracting Telescope, Focal Length 10 Inches, Cost 20 guineas.\nMade by Jones Short. The Great Magnifying Power, is 58 times\nequally, if not exceed, Dollond's, & I put aloft, greatest Power.\nSuch a heat in ye: Air, could not see Mr. Hagar's Power, &c.\n80. 116 & 160.",
+    "transcription_normalized": "Wrote to Colonel John Cope, by Jimmy, and sent him a few garden seeds.\nSaturday 13th: Cumberland Day and Mediod Day, twenty at night (with White).\nCoated Stegen in my Ball last night.\nCarried and gave Doctor Jospe a little folded wastey seed.\nBatted to Mr. David Hillock, and sent 24 bits for my Negroes,\nMet besuch, allowance, by Jimmy, and returned filled at Sandwich, by Mr. Mill.\nAnd Mr. Gode into the Sasoma, and thence to Mr. Joy, gave in for\nDubr: 28th: 1769. 27 Negroes, and stock. Mr. Conaway Clover.\nFor a Saint Jago Hook allowed for Mr. Wintut, guaranteed, 6 bits.\nDined at Mr. Hayward's, and did also eat at Hogleton. And in the\nevening rode home. J.M. Cost spent in viewing objects through\nhis refracting telescope, focal length 10 inches, cost 20 guineas.\nMade by Jones Short. The great magnifying power is 58 times,\nequally, if not exceeding, Dollond's, and I put aloft, greatest power.\nSuch a heat in the air, could not see Mr. Hagar's power, etc.\n80, 116, and 160.",
+    "people": {
+      "enslaved_people": [
+        "Jimmy",
+        "my Negroes",
+        "27 Negroes"
+      ],
+      "white_overseers_owners": [
+        "Coll: John Cope",
+        "White",
+        "D: Jospe",
+        "Mr: David Hillock",
+        "Mr. Mill",
+        "Mr. Gode",
+        "Mr: Joy",
+        "Mr. Conaway",
+        "Mr. Wintut",
+        "Mr: Hayward",
+        "J.M.",
+        "Jones Short",
+        "Dollond",
+        "Mr. Hagar"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Sandwich",
+      "Sasoma",
+      "Hogleton",
+      "St: Jago",
+      "home",
+      "Dubr:"
+    ],
+    "economy": [
+      "Sent a few garden Seeds",
+      "Sent 24 Bitter for my Negroes, Met besuch, allowance",
+      "27 Negroes, & Stock (as assets/inventory)",
+      "6 Bitter for a St: Jago Hook",
+      "Telescope cost 20 guineas"
+    ],
+    "weather": [
+      "Such a heat in ye: Air"
+    ],
+    "punishment": null,
+    "slavery": [
+      "Use of enslaved person Jimmy for delivery",
+      "Provision of allowance (24 Bitter) for 'my Negroes'",
+      "Listing of '27 Negroes, & Stock' as property/assets"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_17390945.pdf_11"
+  }
+]

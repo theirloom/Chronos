@@ -1,0 +1,95 @@
+[
+  {
+    "transcription_verbatim": "p. 100\n\nJenny & For Child, and Jenny y. Cost (fifft George) will Wanting.\nP.M. made them Chor at Elber to Set them hocher, and Prod each 2 Herring,\nfor To morrow and Saturday: Some more showers, more Sett, and Mr. Kovill there.\n\nAt Night had 12 Baggs of Sugar filled: * In y. Morning y. Mott Catcher,\nSombo & Jacob, brought me 1/4 Motts each, about as usual.\n\nThe Dog Sontho has now twice returned from Mr. Scott.\n\ngathered Some English Glostons, Seed at Doctor gordons, and Planted it\nunder y. Eaves off our houses at Kendal. (If the pidion Comes, have eat some Chicken allready.)\n\nFriday, July 7: 1767. Binding y. Spring Plant, finished it: Began another,\nQuick hard by? * got assisting y. Gordons, Plyber, about their houses, &c.\nJones and Will also, but had 2 in their Room in y. Field?\n\nHad 12 Baggs of Sugar Carryed down to Corn Dorcadier, on Jones Istwood.\n\na.M. Rode there myself, had Will, with me: got home before Noon.\n\nIn y. Morning Sent Lincola down to Westmorland, made him Carry Some Glostons.\n\nHeard y. great guns firing all y. Afternoon, at times, win on for as Corn, Dorcadier.\nfrom the Fleet which is to Sail for day.\n\n* About 7 a.M. Come Shabe, y. Cost, Supr: Eat: in North Room.\n\n* Began to Bear my New Stockings, tho I mong perhaps Bear Some off the\nOld Ones again.\n\nFor Syrups Put about a Pint of Water to 29 Ounces of good Clayd Sugar,\nShould Boil till about y. thickness off a Pint to 25 Ounces: enough Should when a csop\nWill Stand on y. Thumbs Nail like Shot, Power Boild Will Mother, or our Boild Smythe\nTo be ascertained by y. Froth off White off Eggs Beat up, one y. He stated all in\nrequisites.\n\n100",
+    "transcription_normalized": "Page 100\n\nJenny and her child, and Jenny the 'cost' (perhaps 'co-slave' or 'cost-slave', possibly 'first George's' Jenny) will be wanting (missing/needed).\nIn the afternoon, made them chore at Elber to set them higher/harder, and provided each with 2 herrings for tomorrow and Saturday. Some more showers, more settled weather, and Mr. Kovill was there.\n\nAt night, had 12 bags of sugar filled. In the morning, the 'Mott Catchers', Sombo and Jacob, brought me 1/4 'Motts' each, about as usual.\n\nThe dog Sontho has now twice returned from Mr. Scott.\n\nGathered some English 'Glostons' (possibly a type of plant or seed), seed from Doctor Gordon's, and planted it under the eaves of our houses at Kendal. (If the pigeon comes, I have already eaten some chicken.)\n\nFriday, July 7, 1767. Finished binding the spring plant. Began another, quickly nearby. Got assistance from the Gordons, Plyber, about their houses, etc. Jones and Will also assisted, but had 2 in their room in the field?\n\nHad 12 bags of sugar carried down to Corn Dorcadier, on Jones's Istwood.\n\nIn the morning, I rode there myself, had Will with me. Got home before noon.\n\nIn the morning, sent Lincola down to Westmorland, made him carry some Glostons.\n\nHeard the great guns firing all the afternoon, at times, continuing on for (or as far as) Corn Dorcadier, from the fleet which is to sail today.\n\nAbout 7 a.m., Shabe, the 'cost' (co-slave/cost-slave), 'Supr: Eat:' (supervisor/supper eater?), came into the North Room.\n\nBegan to wear my new stockings, though I might perhaps wear some of the old ones again.\n\nFor syrups: Put about a pint of water to 29 ounces of good 'clayed' sugar. It should boil until about the thickness of a pint to 25 ounces. Enough should, when a drop will stand on the thumb's nail like shot. Properly boiled will 'mother' (form a mother, like vinegar), or our boiled 'Smythe' (a specific preparation or ingredient). To be ascertained by the froth of white of eggs beaten up. One (person) stated all the requisites.\n\nPage 100",
+    "people": [
+      {
+        "name": "Jenny",
+        "type": "enslaved"
+      },
+      {
+        "name": "George",
+        "type": "enslaved",
+        "relationship": "child of Jenny"
+      },
+      {
+        "name": "Mr. Kovill",
+        "type": "white_associate"
+      },
+      {
+        "name": "Sombo",
+        "type": "enslaved",
+        "role": "Mott Catcher"
+      },
+      {
+        "name": "Jacob",
+        "type": "enslaved",
+        "role": "Mott Catcher"
+      },
+      {
+        "name": "Mr. Scott",
+        "type": "white_associate"
+      },
+      {
+        "name": "Doctor Gordons",
+        "type": "white_associate"
+      },
+      {
+        "name": "Plyber",
+        "type": "white_associate"
+      },
+      {
+        "name": "Jones",
+        "type": "enslaved"
+      },
+      {
+        "name": "Will",
+        "type": "enslaved"
+      },
+      {
+        "name": "Lincola",
+        "type": "enslaved"
+      },
+      {
+        "name": "Shabe",
+        "type": "enslaved",
+        "role": "y. Cost, Supr: Eat:"
+      }
+    ],
+    "geography": [
+      "Elber",
+      "Kendal",
+      "Corn Dorcadier",
+      "Jones Istwood",
+      "Westmorland",
+      "North Room"
+    ],
+    "economy": [
+      "2 Herring (provision)",
+      "12 Baggs of Sugar (goods)",
+      "1/4 Motts each (quantity of produce)",
+      "29 Ounces of good Clayd Sugar (ingredient)",
+      "Pint of Water (ingredient)"
+    ],
+    "weather": [
+      "Some more showers",
+      "more Sett"
+    ],
+    "punishment": null,
+    "slavery": [
+      "Mention of enslaved individuals: Jenny, her child, and another Jenny referred to as 'y. Cost' (possibly indicating a specific status or value, or 'co-slave').",
+      "Enslaved people (unnamed, 'them') performing chores ('Chor at Elber') and being provisioned with food ('Prod each 2 Herring').",
+      "Enslaved individuals Sombo and Jacob identified as 'Mott Catchers' and bringing produce.",
+      "Enslaved people involved in sugar production ('12 Baggs of Sugar filled', 'Carryed down').",
+      "Enslaved individuals Jones and Will assisting with work around houses and in the field, with a note about '2 in their Room in y. Field?' possibly indicating labor management or replacements.",
+      "Enslaved individual Will accompanying Thistlewood.",
+      "Enslaved individual Lincola sent on an errand to Westmorland carrying 'Glostons'.",
+      "Enslaved individual Shabe, also referred to as 'y. Cost' and 'Supr: Eat:', present in the North Room."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11874014.pdf_34"
+  }
+]

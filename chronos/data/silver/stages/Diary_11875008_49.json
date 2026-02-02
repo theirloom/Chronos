@@ -1,0 +1,49 @@
+[
+  {
+    "transcription_verbatim": "Monday September 17th: 1791. Audin, & Young, Watchman\ndick, fishing.\n\nNegroes (ongeng) Come rubbishing, till Negroes breakfast time: Then\nWinding home Garden.\n\nRode to the Hay, returned to Dinner, Mr: Wilson Dined\nwith me.\n\n+ Recd: for 70 Turnages, 7 bts = 549 bts.\n\nTuesday 18th: & (ongeng) Come rubbishing till Negroes breakfast time\nThen Winding home Garden.\n\nSent Mr: Connyon, 15 Turnages, by Shifflet.\n\nMr: Wilson & me rode to Egypt, Dined with Mr: Connyon\nand Mr: Howard, in the Swamp. Went Home, had roast fowl, the\nfinest I have Seen.\n\n+ Trimmed of the Bamboos in home Garden again, they being\nalmost blown down by the hard Rains, a few young Shoots\nyet standing, that grow upright.\n\nWednesday 19th: Returned Mr: Ashe, had Pretty Dinner, & Sent\nfor Some Osseorager. 147\nThen Winding home Garden: finished D\u00ba: Then Rode to Newport fare.",
+    "transcription_normalized": "Monday September 17th: 1791. Audin and Young, watchman Dick, fishing.\n\nEnslaved people (ongoing) came rubbishing, till enslaved people's breakfast time: Then winding home Garden.\n\nRode to The Hay, returned to dinner. Mr. Wilson dined with me.\n\nReceived for 70 turnages, 7 bottles = 549 bottles.\n\nTuesday 18th: and (ongoing) came rubbishing till enslaved people's breakfast time. Then winding home Garden.\n\nSent Mr. Connyon, 15 turnages, by Shifflet.\n\nMr. Wilson and I rode to Egypt, dined with Mr. Connyon and Mr. Howard, in the Swamp. Went home, had roast fowl, the finest I have seen.\n\nTrimmed off the bamboos in home Garden again, they being almost blown down by the hard rains, a few young shoots yet standing, that grow upright.\n\nWednesday 19th: Returned Mr. Ashe, had a pretty dinner, and sent for some Osseorager. Then winding home Garden: finished ditto: Then rode to Newport fare.",
+    "people": {
+      "enslaved_people": [
+        "Audin",
+        "Young",
+        "Dick"
+      ],
+      "white_overseers_owners": [
+        "Mr. Wilson",
+        "Mr. Connyon",
+        "Mr. Howard",
+        "Shifflet",
+        "Mr. Ashe"
+      ],
+      "family": null
+    },
+    "geography": [
+      "The Hay",
+      "home Garden",
+      "Egypt",
+      "the Swamp",
+      "Newport fare"
+    ],
+    "economy": {
+      "transactions": "Received for 70 turnages, 7 bottles = 549 bottles; Sent 15 turnages.",
+      "goods": [
+        "Turnages",
+        "bottles",
+        "Osseorager"
+      ],
+      "debts": null,
+      "wagers": null
+    },
+    "weather": [
+      "hard Rains",
+      "almost blown down"
+    ],
+    "punishment": null,
+    "slavery": "Enslaved people (Negroes) engaged in 'rubbishing' and 'winding home Garden' labor; specific enslaved individuals Audin, Young, and Dick mentioned in roles (watchman, fishing).",
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11875008.pdf_49"
+  }
+]

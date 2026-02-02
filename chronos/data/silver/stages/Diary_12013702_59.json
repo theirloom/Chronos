@@ -1,0 +1,57 @@
+[
+  {
+    "transcription_verbatim": "gave of: Nigroes, the afternoon. Dr. Johnson dined here\nhad my Will, Will Hogged for Healing Com fort Night, out\nof Rich Patrick Negroe ground.\n\n+\non ye: Swamp, on Mounton, Lying Sur: in ye: Cotton tree,\nover Abortta Bridge, by ye: North Side. & gave So: 2 Hills.\n\n* The young Cotton Tree, opposite, I am not for from ye: Swamp,\nat 3 feet from ye: ground, Girth 22 Inches, and is about 10 feet\nhigh to ye: top of ye: Topmost Twigg.\n\nSunday 21: Harry gone to So: to Mar: +\nto I. Hartende gone\ninto ye: Savonna. Sent m: Buch Some Grassthy by him\n& mich, Schiatter Some Ginter, &c for a Youfie.\n\nSent m: Cozen 12. Fannys very fine one, by Grace.\n\n* Sent mich Sally Conningham Some Ginter, Horte Julyflowers, &c\nto make a Woche, by Whibbah, Who is gone to See m: & Hinnets.\n+ m: Hinnitt would only take 14 Hills for making one & White Shirts.\nm: Saml: Hayward dined here. xx at Night Com Pris:\n+ In ye: Evening Put a Pair Whistling Ducks in ye: & Pond.\n1770",
+    "transcription_normalized": "Gave off Negroes in the afternoon. Dr. Johnson dined here.\nHad my Will, Will, hogged for healing, come fortnight, out\nof Rich Patrick's Negro ground.\n\nOn the Swamp, on Mounton, lying south in the Cotton tree,\nover Abortta Bridge, by the North Side. And gave south 2 hills.\n\nThe young Cotton Tree, opposite, I am not far from the Swamp,\nat 3 feet from the ground, girth 22 inches, and is about 10 feet\nhigh to the top of the topmost twig.\n\nSunday 21: Harry gone to south to market.\nTo I. Hartende gone\ninto the Savanna. Sent Mr. Buch some grass-thatch by him\nand Mr. Schiatter some ginger, etc. for a young female.\n\nSent my cousin 12 fannies (fans), very fine ones, by Grace.\n\nSent Mrs. Sally Conningham some ginger, heart July flowers, etc.\nto make a 'woche' (bouquet/wreath), by Whibbah, who is gone to see Mr. and Mrs. Hinnitt.\nMr. Hinnitt would only take 14 hills for making one and white shirts.\nMr. Samuel Hayward dined here. At night, come prison.\nIn the evening, put a pair of whistling ducks in the pond.\n1770",
+    "people": [
+      "Dr. Johnson (white visitor)",
+      "Will (enslaved person)",
+      "Rich Patrick (person associated with Negro ground, status unclear)",
+      "Harry (enslaved person)",
+      "I. Hartende (white person)",
+      "Mr. Buch (white person)",
+      "Mr. Schiatter (white person)",
+      "Grace (enslaved person)",
+      "Mrs. Sally Conningham (white person)",
+      "Whibbah (enslaved person)",
+      "Mr. Hinnitt (white person)",
+      "Mrs. Hinnitt (white person)",
+      "Mr. Samuel Hayward (white visitor)",
+      "Thistlewood's cousin (family member)",
+      "Thomas Thistlewood (diarist, owner)"
+    ],
+    "geography": [
+      "Rich Patrick Negroe ground",
+      "The Swamp",
+      "Mounton",
+      "Cotton tree (landmark)",
+      "Abortta Bridge",
+      "North Side",
+      "Savanna",
+      "Pond"
+    ],
+    "economy": [
+      "gave south 2 hills (payment/value)",
+      "12 fannies (fans) sent to cousin",
+      "14 hills for making one and white shirts (payment for tailoring)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "gave off Negroes (assignment/management of enslaved people)",
+      "Will hogged for healing (medical procedure on an enslaved person)",
+      "Rich Patrick's Negro ground (land associated with an enslaved person)",
+      "Harry gone to south to market (enslaved person's activity)",
+      "Harry delivering grass-thatch",
+      "Grace delivering fannies",
+      "Whibbah delivering ginger and flowers",
+      "At night, come prison (potential note on incarceration related to the estate)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": [
+      "Thistlewood's cousin"
+    ],
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_12013702.pdf_59"
+  }
+]

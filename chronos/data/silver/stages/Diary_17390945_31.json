@@ -1,0 +1,68 @@
+[
+  {
+    "transcription_verbatim": "Friday June 3: 1768. x Comberland D: x C:\nin ye Morning. Both did in ye: time. Mr French.\n\nWentlytont and 2 Dontlove\nDontlove from, out of ye: Garden into ye: Pasture\nbut hardly think they\n\nRecived a Letter from Doctor John Jones, Gofse returned on business\nand Sent him Some Garden Seeds.\n\nSaturday 4th: x Comberland dist: (odie) x dix: Bathdos or ofuel.\n\nSent Jimmy Will w: bills to my Negroes at Marmore.\n\nGotton Will more, hor got m: Ugly Hat in her Shoulder.\n\nA.M. Seeing a Negroe Sitting fish bills in my Moche.\n\nThat at him twice, with 2 distict balls in my Gun not twice\nfrom of the Hill, at above a quarter of a Mile, I suppose: but\nI suppose they Did not fly So far, however he mode out.\n94\nSent in Solon, who found, and brought me 2 bills.",
+    "transcription_normalized": "Friday, June 3, 1768. Observed Cumberland District, Cross Creek/County in the morning. Both did in the time. Mr. French.\n\nWentlytont and two Dontlove.\nDontlove [moved] from out of the Garden into the Pasture, but [I] hardly think they [did something].\n\nReceived a letter from Doctor John Jones. Gosse returned on business and sent him some garden seeds.\n\nSaturday, 4th. Observed Cumberland district (odie) cross district (dix) Bathdos or ofuel.\n\nSent Jimmy Will with bills to my Negroes at Marmore.\n\nGotten Will more. She got my Ugly Hat in her shoulder.\n\nA.M. Seeing a Negro sitting, [using] fish bills in my mouth [of a river/creek].\n\nShot at him twice, with two distinct balls in my gun, not twice from off the hill, at above a quarter of a mile, I suppose; but I suppose they did not fly so far. However, he made out [escaped].\nSent in Solon, who found and brought me two bills.",
+    "people": [
+      {
+        "name": "Mr French",
+        "role": "White associate/neighbor"
+      },
+      {
+        "name": "Doctor John Jones",
+        "role": "White professional"
+      },
+      {
+        "name": "Gosse",
+        "role": "White associate/employee"
+      },
+      {
+        "name": "Jimmy Will",
+        "role": "Enslaved person"
+      },
+      {
+        "name": "Will",
+        "role": "Enslaved person"
+      },
+      {
+        "name": "Solon",
+        "role": "Enslaved person"
+      },
+      {
+        "name": "a Negroe",
+        "role": "Enslaved person (shot at)"
+      },
+      {
+        "name": "my Negroes at Marmore",
+        "role": "Group of enslaved people"
+      }
+    ],
+    "geography": [
+      "Cumberland District",
+      "Garden",
+      "Pasture",
+      "Marmore",
+      "Hill",
+      "Mouth (of a river/creek)"
+    ],
+    "economy": [
+      "Garden Seeds (item of exchange/gift)",
+      "Bills (ambiguous: could be financial documents or tools/items, possibly related to fishing)"
+    ],
+    "weather": null,
+    "punishment": [
+      "Attempted shooting of an enslaved person (shot at him twice with two distinct balls)"
+    ],
+    "slavery": [
+      "Ownership of 'my Negroes at Marmore'",
+      "Specific enslaved individuals mentioned: Jimmy Will, Will, Solon, and an unnamed Negro",
+      "Enslaved person performing tasks ('Sent Jimmy Will with bills', 'Sent in Solon, who found, and brought me 2 bills')",
+      "Enslaved person attempting to escape ('he made out')",
+      "Violence against an enslaved person ('Shot at him twice')"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_17390945.pdf_31"
+  }
+]

@@ -1,0 +1,138 @@
+[
+  {
+    "transcription_verbatim": "Sunday Decr: 14th: 1773. x Conoe Men, and The Thatch - Cotton &c: + Part off gl: Degrace &c: + Imt Mr: North, a White Hollyd Duck, & 3 Forbidden Fruit. Also Imt Mr: Anrober, a White Hollyd Duck, & 3 Forbidden fruit, by Jess. + This Morning Imt Jimmy on Mackey Horse to Mr: Woodside State. Bill my bessaragus Hook to Josh up Mr: Copes Wood, &c: + Mr: North Imt me A Horward Oyster. For Gottes sport, It with.",
+    "transcription_normalized": "Sunday December 14th, 1773. Ten Canoe Men, and The Thatch. Cotton etcetera. Part of Glass Degrace etcetera. I met Mr. North, a White Holland Duck, and 3 Forbidden Fruit. Also I met Mr. Anrober, a White Holland Duck, and 3 Forbidden fruit, by Jess. This morning I sent Jimmy on Mackey's horse to Mr. Woodside's Estate. Bill my asparagus hook to Josh up Mr. Cope's wood, etcetera. Mr. North sent me a Horward Oyster. For God's sport, it with.",
+    "people": {
+      "enslaved_people": [
+        "Conoe Men",
+        "Jess",
+        "Jimmy",
+        "Josh",
+        "Mackey"
+      ],
+      "white_overseers_owners": [
+        "Mr: North",
+        "Mr: Anrober",
+        "Mr: Woodside",
+        "Mr: Cope"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Degrace",
+      "Mr: Woodside State",
+      "Mr: Copes Wood"
+    ],
+    "economy": [
+      "Cotton",
+      "White Hollyd Duck",
+      "Forbidden Fruit",
+      "bessaragus Hook",
+      "Horward Oyster"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Ten Canoe Men (laborers)",
+      "Jess (performing a task/delivery)",
+      "Jimmy (sent on an errand)",
+      "Josh (assigned a task)",
+      "Labor: Thatch, Part off gl: Degrace, Mr: Copes Wood",
+      "Mobility of enslaved people: Jimmy on Mackey Horse to Mr: Woodside State"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": [
+      "For Gottes sport (exclamation)"
+    ],
+    "chunk_id": 0,
+    "entry_id": "Diary_11872335.pdf_79"
+  },
+  {
+    "transcription_verbatim": null,
+    "transcription_normalized": null,
+    "people": null,
+    "geography": null,
+    "economy": null,
+    "weather": null,
+    "punishment": null,
+    "slavery": null,
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 2,
+    "entry_id": "Diary_11872335.pdf_79"
+  },
+  {
+    "transcription_verbatim": "Wrote to Mr: Hayward, by, 7immy, & Bill, & Sparagus, & rode to Mead.\nSent am Some Lima Beans.\n233\n*Last Night, I had the ague & Hurs: And am not Will\nall day.\nMr: Hayward, Sent me a little of Chese, as a present.\nVa: for Lima Beans, a bill, and Asparagus, a bill= 1171 bill.\n(E.M. Com & Abba: Ima) Say: For: by the Hording Lime hill, old Nigroe ground.\n+ gave D: 2 bills.\nGathered money ripe Sant Italy today.\nThursday 14: X once Mer, Phatish Colters, &c:\n+ In the Morning I Shot a Cuba Teal.\nRec: a Note from Mr: John Harry.\nE.M. Rode to Mordife After: Mr: Coxe up at Mr: Hundteken\nMr: Jones & the Guencal grass River, Mr: John Cunningham & Montel, &c:\non the West Side of D: Road to the Paradice, and Join, upon ye Sea\nSide Marsh. No. 60\u00bd 1890. No. 16. 345. No. 17. 667. No. 20. 237.\nNo. Ds 24. No. 15 20. No. Ds 900. No. 7. 1566 along Dihatra. Verden.\nto Where we begun. Menhorn 16 Hens, 2. Roodl, & 3. Verches.\nRode home to dinner.\nE.M. And I had the ague and Hurs: tho not Vistently\n\n234\n\nFriday December 17th: 1773. X Conod Men &c. &c.\nHad yli. Apparagus Dill, in yli: New Garden, Covered with grosh,\nto keep the Son out of yli: Cracks, off Which They are full\noff large Ones.\nI gave ma one off Colojui, Poppin, a bitt.\n\nHad: the Apparagus Frost Mended from Mr. Hayward.\nFor Wood, a bitt. & Killed a Muttett. & A.M. I Shot a coot.\n\nHad: for Lima Beans, 2 bitts. Peas, 2 bitts, & Apparagus, a bitt. \u2014 1176.\nThe Free Masons Dine at Harrys Today.\n\nHaving on: 3 Coods again by yli: Conoe to Day gove over,\nor I now have 15 Conoe Coods off Thatch, Which imagine to be\nenough.\n\nDont that night will, Wood beck, &c.\n\nSaturday 18th: X Conoe Men getting, Wathes, &c.\n\nThis Morning I had Wood hearted Fiddle Wood, Where They Stood\ntwo thick / Cut Down, to make 1031 on, for y: house Thatch, &\nShape Ver, & Fowl house.\n\n235\nCutting the grosh, in the New Garden Wathes &c.",
+    "transcription_normalized": "Wrote to Mr. Hayward, by Jimmy, & Bill, & Asparagus, & rode to Mead.\nSent him some Lima Beans.\nLast Night, I had the ague & hoarseness: And am not well all day.\nMr. Hayward, Sent me a little of Cheese, as a present.\nValue: for Lima Beans, a bill, and Asparagus, a bill = 1171 bill.\n(Early Morning. Com & Abba: Ima) Say: For: by the Hording Lime hill, old Negro ground.\nAnd gave D: 2 bills.\nGathered money ripe Saint Iago today.\nThursday 14: X once Men, Phatish Colters, etc:\nIn the Morning I Shot a Cuba Teal.\nReceived a Note from Mr. John Harry.\nEarly Morning. Rode to Mordife. Afternoon: Mr. Coxe up at Mr. Hundteken, Mr. Jones & the Guencal grass River, Mr. John Cunningham & Montel, etc: on the West Side of the Road to the Paradise, and Join, upon the Sea Side Marsh. No. 60\u00bd 1890. No. 16. 345. No. 17. 667. No. 20. 237. No. the 24. No. 15 20. No. the 900. No. 7. 1566 along Dihatra. Verden. to Where we begun. Menhorn 16 Hens, 2 Rood, & 3 Perches.\nRode home to dinner.\nEarly Morning. And I had the ague and hoarseness: though not violently.\n\nFriday December 17th: 1773. X Canoe Men etc. etc.\nHad the Asparagus bed, in the New Garden, Covered with brush, to keep the Sun out of the Cracks, of Which They are full of large Ones.\nI gave him one of Colojui, Poppin, a bit.\n\nHad the Asparagus frost protection mended from Mr. Hayward.\nFor Wood, a bit. & Killed a Mutton. & Afternoon. I Shot a coot.\n\nHad: for Lima Beans, 2 bits. Peas, 2 bits, & Asparagus, a bit. \u2014 1176.\nThe Free Masons Dine at Harry's Today.\n\nHaving on: 3 loads again by the Canoe today gone over, or I now have 15 Canoe loads of Thatch, Which I imagine to be enough.\n\nDid not sleep that night well, Wood beck, etc.\n\nSaturday 18th: X Canoe Men getting, Wattles, etc.\n\nThis Morning I had Wood cleared from Fiddle Wood, Where They Stood two thick / Cut Down, to make 1031 bundles on, for the house Thatch, & Sheepfold, & Fowl house.\n\nCutting the brush, in the New Garden Wattles etc.",
+    "people": {
+      "enslaved_people": [
+        "7immy",
+        "Bill",
+        "Sparagus",
+        "D:",
+        "Conod Men",
+        "Conoe Men"
+      ],
+      "white_overseers_owners": [
+        "Mr: Hayward",
+        "Mr: John Harry",
+        "Mr: Coxe",
+        "Mr: Hundteken",
+        "Mr: Jones",
+        "Mr: John Cunningham"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Mead",
+      "Hording Lime hill",
+      "old Nigroe ground",
+      "Mordife",
+      "Guencal grass River",
+      "Montel",
+      "Paradice",
+      "Sea Side Marsh",
+      "Dihatra",
+      "Verden",
+      "Menhorn",
+      "New Garden",
+      "Harrys",
+      "Fiddle Wood",
+      "Wood beck"
+    ],
+    "economy": [
+      "Lima Beans (goods)",
+      "Chese (goods, present)",
+      "Asparagus (goods)",
+      "bill (currency/payment)",
+      "money ripe Sant Italy (harvested item)",
+      "Cuba Teal (shot, likely for food)",
+      "Wood (goods)",
+      "bitt (currency)",
+      "Muttett (mutton, food)",
+      "coot (shot, likely for food)",
+      "Peas (goods)",
+      "Thatch (resource/material)",
+      "Hens (livestock)",
+      "Roodl (land measurement)",
+      "Verches (land measurement)",
+      "Land survey numbers (60\u00bd 1890, 16. 345, 17. 667, 20. 237, Ds 24, 15 20, Ds 900, 7. 1566)",
+      "Free Masons (social group, implies dining expense)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Enslaved people (7immy, Bill, Sparagus) used for delivery and tasks.",
+      "Reference to \"old Nigroe ground\" as a place.",
+      "Enslaved person (D:) receiving bills, possibly for work or as a personal allowance.",
+      "Enslaved labor (\"Conod Men\", \"Conoe Men\") for various tasks including getting wattles, clearing wood, cutting for thatch and structures, and gardening."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 4,
+    "entry_id": "Diary_11872335.pdf_79"
+  }
+]

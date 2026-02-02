@@ -1,0 +1,55 @@
+[
+  {
+    "transcription_verbatim": "March 1: 1784. Friday. Wrote to mr. Henderson, and Sent\nit by Susonah. P.M. Malotte Will Come to See our Sick.\nTwo Carts Employed as usuall. finishd Cutting ye Old Pleasure house\nCorn field, & begun upon ye Old Scotch grass Corn field.\n30 Cotten in ye field till Breakfast Time, afterwards 20.\nat Breakfast Time, I set about, and in ye Evening Hopped ye Mill\n& Could ye Soatch with Water, have Made 9 Potty of Sugars.\na Song hook Broke, belonging to one of our Carts.\nAmy Will.\nF.C.M. Com Thilbott \u2013 Sin ye Evening Com Susonah, in ye Evening took home.\nSaturday 2: In ye Morning Sent Joe with a Mule to\nSalt River, for a Bag of Corn, he returned just before Sunsett:\nand brought Some \u2013 60 Eggs, Sent to Salt River.\n2 Carts as usuall. Cutting in ye Old Scotch grass Corn\nJune: 28 Cotten till Breakfast Time, that we Put the\nMill att &c, afterwards 17 \u2013 afterward 26 Bottle of Sugar into ye\nCuring house.\n&c\n50",
+    "transcription_normalized": "March 1: 1784. Friday. Wrote to Mr. Henderson, and sent it by Susannah. Post meridiem (afternoon), Malotte will come to see our sick. Two carts employed as usual. Finished cutting the Old Pleasure House Corn field, and begun upon the Old Scotch Grass Corn field. 30 [enslaved people] cottoning in the field till breakfast time, afterwards 20. At breakfast time, I set about, and in the evening operated the mill and could supply the soatch with water, have made 9 pots of sugars. A cart hook broke, belonging to one of our carts. Amy will [perform a task]. F.C.M. [an abbreviation, possibly a person or event] came [with] Thilbott \u2013 In the evening came Susannah, in the evening took home. Saturday 2: In the morning sent Joe with a mule to Salt River, for a bag of corn, he returned just before sunset and brought some. 60 eggs sent to Salt River. Two carts as usual. Cutting in the Old Scotch Grass Corn [field]. June: 28 [enslaved people] cottoning till breakfast time, that we put the mill at etc., afterwards 17 \u2013 afterward 26 bottles of sugar into the curing house. Etc. 50",
+    "people": {
+      "enslaved_people": [
+        "Susannah",
+        "Amy",
+        "Joe"
+      ],
+      "white_overseers_owners": [],
+      "family": [],
+      "other_white_individuals": [
+        "Mr. Henderson",
+        "Malotte",
+        "Thilbott"
+      ]
+    },
+    "geography": [
+      "Old Pleasure House Corn field",
+      "Old Scotch Grass Corn field",
+      "Salt River",
+      "Curing house"
+    ],
+    "economy": {
+      "goods_produced": [
+        "9 pots of sugars",
+        "26 bottles of sugar"
+      ],
+      "goods_acquired_or_sent": [
+        "bag of corn",
+        "60 eggs"
+      ],
+      "transactions_or_debts": null,
+      "wagers": null
+    },
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Susannah (enslaved) sent on a task (delivering letter)",
+      "Malotte to see 'our Sick' (likely enslaved people)",
+      "30 enslaved people cottoning in the field, later 20",
+      "Amy (enslaved) mentioned for a task",
+      "Susannah (enslaved) returned home in the evening",
+      "Joe (enslaved) sent with a mule to Salt River for corn",
+      "28 enslaved people cottoning in the field",
+      "Enslaved people operating carts and working in fields"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11871650.pdf_17"
+  }
+]

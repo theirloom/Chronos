@@ -1,0 +1,60 @@
+[
+  {
+    "transcription_verbatim": "*Sventy a little Hitte Hill on y: refring, there old\nWar at yds Way, Exercised, discharged till this day & Week.\nFind at Mr: Imstons, for Punch 2 Wittes.\nTo Mr: Imston for for a Small Punch Bowl 2 Wittes, Such\na one as I never Saw before. Very handsome.\nFor y: Gentlemen & Traders Pocket Companion; or an\nAlmonack for y: year of our Lord 1756, &c. in Morbled\nPaper: Kingston: Printed for C.S. Woodham \u2013 5 Wittes.\nMr: Gown (of: Legrove Taylor) returned me y: 2 yds Scarlet\nAllopion.\nxx at Night Com Mr: Nikbak.\nTuesday 30: Imployd holing as yesterday.\nxx at Night Com Mr:\nLondon Making a ground time, finished it\nhave made 24 Fathom Thatch 2 days.\nWednesday 31: Imployd drowing Comes in y: Quinate &\nPlanting in y: old Sheep Pen \u2013 Coal Hill:\nS.M. Mr: Wheather\nA.M. Post Mogal lashing y: Comes. *Lend Mr: Polley Capd\nCorank The type at Egypt\nNew in y: Fishing Canoe & D: C: Jackie & Gown, a-Sowell.\nJosh & Fishing off Matter. Mr: Gordiner & Week &c.",
+    "transcription_normalized": "Seventy, a little Hitty Hill on the referring, there old War at yards Way, exercised, discharged till this day and week. Found at Mr. Imston's, for punch, 2 Witts. To Mr. Imston for a small punch bowl, 2 Witts, such a one as I never saw before. Very handsome. For the Gentlemen & Traders Pocket Companion; or an Almanack for the year of our Lord 1756, etc. in Marbled Paper: Kingston: Printed for C.S. Woodham \u2013 5 Witts. Mr. Gown (of Legrove, tailor) returned me the 2 yards Scarlet Allopion. At night came Mr. Nikbak. Tuesday 30: Employed holing as yesterday. At night came Mr. London. Making a ground time, finished it. Have made 24 fathom thatch in 2 days. Wednesday 31: Employed drawing canes in the Quinate & planting in the old Sheep Pen \u2013 Coal Hill. S.M. Mr. Weather. A.M. Post Mogal lashing the canes. Lent Mr. Polley Capd Corank. The type at Egypt New in the Fishing Canoe & D.C. Jackie & Gown, a Sowell. Josh & fishing off Matter. Mr. Gordiner & Week etc.",
+    "people": {
+      "enslaved_people": [
+        "Post Mogal",
+        "Capd Corank",
+        "Jackie",
+        "Gown",
+        "a-Sowell",
+        "Josh",
+        "Week"
+      ],
+      "white_overseers_owners": [
+        "Mr. Imston",
+        "C.S. Woodham",
+        "Mr. Gown (Legrove Taylor)",
+        "Mr. Nikbak",
+        "Mr. London",
+        "Mr. Wheather",
+        "Mr. Polley",
+        "Mr. Gordiner"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Hitte Hill",
+      "Kingston",
+      "Legrove",
+      "Quinate",
+      "old Sheep Pen",
+      "Coal Hill",
+      "Egypt New",
+      "Matter"
+    ],
+    "economy": [
+      "Punch 2 Wittes",
+      "Small Punch Bowl 2 Wittes",
+      "Almonack 5 Wittes",
+      "Mr. Gown returned 2 yds Scarlet Allopion",
+      "Lend Mr. Polley Capd Corank"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Enslaved people employed holing",
+      "Enslaved people making thatch (24 Fathom Thatch in 2 days)",
+      "Enslaved people employed drawing canes and planting in Quinate, old Sheep Pen, and Coal Hill",
+      "Post Mogal (enslaved person) lashing canes",
+      "Lending of enslaved person Capd Corank to Mr. Polley",
+      "Enslaved people Jackie, Gown, a-Sowell, Josh, Week mentioned in context of work (fishing canoe, fishing off Matter)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11873958.pdf_90"
+  }
+]

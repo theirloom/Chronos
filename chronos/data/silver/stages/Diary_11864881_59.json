@@ -1,0 +1,83 @@
+[
+  {
+    "transcription_verbatim": "had Madrigal,\na forbidden Fruit to be\nSunday October 8: 1792. x Called Sally Dolon, Frombe &c:\nto Josanna la Mor, Was upon the Jury\nor before. Dined at Mr: Hayward, in the turnpike rode\nMr: Day, Sent Mr: Some Hours: beans, &c: beans, &c:\nSome Food; I don't know: Somewhat like Kidney beans, but larger, Said to be\na sort of thing oped in Jamaica, And a sort of one about 3 Inches long and round\nfull of large red Seeds: he gethered them by Mr: Hills near the old hedge and Says it is best in these Climates.\nFriday 2: x ubber. Solon: Sally, Frombe &c: x Ignorant of it.\nx In the Morning in this:\nrode to Day: la Mor, Was upon the Jury on Oxford, Mr:\nDay ejected out of Mr: Fitzgerald, rode.\nDined at Mr: Hayward, in the Evening rode home.\nNote Mr: Day Come to my house in the Morning, & we rode together.\nThe sort over 6 bills. Yarrowger 2 bills. Lidney beans, a bill.\n1126 bills.\nWent Mr: Hayward, and Mr: North, Some grogim.\nSaw Mr: Hugh Jonson, for the 1: time Since he returned from N: America\n176",
+    "transcription_normalized": "had Madrigal,\na forbidden fruit to be\nSunday, October 8, 1792. Called Sally Dolon, Frombe, etc.,\nto Josanna la Mor, was upon the jury\nor before. Dined at Mr. Hayward's, in the turnpike rode\nMr. Day, sent Mr. Some Hours: beans, etc., beans, etc.\nSome food; I don't know: somewhat like kidney beans, but larger, said to be\na sort of thing opened in Jamaica, and a sort of one about 3 inches long and round\nfull of large red seeds: he gathered them by Mr. Hills near the old hedge and says it is best in these climates.\nFriday 2: rubber. Solon: Sally, Frombe, etc. Ignorant of it.\nIn the morning in this:\nrode to Day: la Mor, was upon the jury on Oxford, Mr.\nDay ejected out of Mr. Fitzgerald, rode.\nDined at Mr. Hayward's, in the evening rode home.\nNote: Mr. Day came to my house in the morning, and we rode together.\nThe sort over 6 bills. Yarrowger 2 bills. Kidney beans, a bill.\n1126 bills.\nWent Mr. Hayward, and Mr. North, some grog.\nSaw Mr. Hugh Johnson, for the first time since he returned from North America.\n176",
+    "people": [
+      {
+        "name": "Madrigal",
+        "type": "enslaved person"
+      },
+      {
+        "name": "Sally Dolon",
+        "type": "enslaved person"
+      },
+      {
+        "name": "Frombe",
+        "type": "enslaved person"
+      },
+      {
+        "name": "Josanna la Mor",
+        "type": "enslaved person"
+      },
+      {
+        "name": "Mr. Hayward",
+        "type": "white associate"
+      },
+      {
+        "name": "Mr. Day",
+        "type": "white associate"
+      },
+      {
+        "name": "Mr. Hills",
+        "type": "white associate"
+      },
+      {
+        "name": "Solon",
+        "type": "enslaved person"
+      },
+      {
+        "name": "Mr. Fitzgerald",
+        "type": "white associate"
+      },
+      {
+        "name": "Mr. North",
+        "type": "white associate"
+      },
+      {
+        "name": "Mr. Hugh Jonson",
+        "type": "white associate"
+      }
+    ],
+    "geography": [
+      "Jamaica",
+      "turnpike",
+      "old hedge",
+      "Oxford",
+      "N: America"
+    ],
+    "economy": [
+      "The sort over 6 bills",
+      "Yarrowger 2 bills",
+      "Lidney beans, a bill",
+      "1126 bills"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Madrigal (implied enslaved, referred to as 'forbidden Fruit')",
+      "Sally Dolon (enslaved person)",
+      "Frombe (enslaved person)",
+      "Josanna la Mor (enslaved person, 'Was upon the Jury')",
+      "Solon (enslaved person)"
+    ],
+    "sex_and_sexuality": [
+      "\"had Madrigal, a forbidden Fruit to be\" (suggests a sexual encounter or relationship with an enslaved woman)"
+    ],
+    "family_matters": null,
+    "religion": [
+      "Sunday October 8: 1792 (mention of Sunday, but no religious activity)"
+    ],
+    "chunk_id": 0,
+    "entry_id": "Diary_11864881.pdf_59"
+  }
+]

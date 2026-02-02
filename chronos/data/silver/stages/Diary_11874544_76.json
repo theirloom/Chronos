@@ -1,0 +1,77 @@
+[
+  {
+    "transcription_verbatim": "Morning, &c Continues Much of: Some: Cornwhlrs, also,\nto Light the Both go from J: Landnum\nCoquil found me on Good\nAcct of: Militia most\nthe &c received & Sublizd\nto allow no\noffices done here hang in suspence\nhe is appointed Withers\nto go to Lodge with her Child.\nis at gl: 7 o'Clock took\nBoth Wild fowl, Dovie that\nEye a Shilling each and a Cost, and brought\nLondon on yesterday, it is false.\nyesterday: Soon in gl: Frith.\nDozul Cathd June last\nLincoln that 2 Shilling each, gave mr: Cox one of them, and me the other\nwhich I gave Gibbed.\nD.M. took to gl: lodging, refused me her business.\nJustification and unneces: continues, &c. at Night took\nto gl: 12 and D.M. 7 Loads of Copper Wood had home = 19.\nMr. Morley. Mr. Shaw young mr. Nistoll Go to Morice Corney,\nFind her. and marry Wood Rogers. Just in my own house no Cause or Convenience.",
+    "transcription_normalized": "Morning, etc. Continues much of: Some Cornwallers, also,\nto light the. Both go from J. Landnum.\nCoquil found me on good\naccount of: Militia most\nthe, etc. received and sub-leased\nto allow no\noffices done here hang in suspense.\nHe is appointed Withers\nto go to Lodge with her child.\n[She] is at the great house at 7 o'clock. Took\nboth wild fowl, Dovie, that\neye a shilling each and a cost, and brought\nLondon on yesterday. It is false.\nyesterday: Soon in the great house Frith.\nDozul Cathd June last\nLincoln that 2 shillings each. Gave Mr. Cox one of them, and me the other,\nwhich I gave Gibbed.\nD.M. took to the great house lodging, refused me her business.\nJustification and unnecessary continues, etc. At night took\nto the great house 12 and D.M. 7 loads of Copper Wood had home = 19.\nMr. Morley, Mr. Shaw, young Mr. Nistoll go to Morice Corney,\nfind her, and marry Wood Rogers. Just in my own house, no cause or convenience.",
+    "people": [
+      {
+        "name": "J: Landnum",
+        "type": "white acquaintance"
+      },
+      {
+        "name": "Coquil",
+        "type": "enslaved person"
+      },
+      {
+        "name": "Withers",
+        "type": "white acquaintance"
+      },
+      {
+        "name": "mr: Cox",
+        "type": "white acquaintance"
+      },
+      {
+        "name": "Gibbed",
+        "type": "enslaved person"
+      },
+      {
+        "name": "D.M.",
+        "type": "enslaved woman"
+      },
+      {
+        "name": "Mr. Morley",
+        "type": "white acquaintance"
+      },
+      {
+        "name": "Mr. Shaw",
+        "type": "white acquaintance"
+      },
+      {
+        "name": "young mr. Nistoll",
+        "type": "white acquaintance"
+      },
+      {
+        "name": "Morice Corney",
+        "type": "white acquaintance"
+      },
+      {
+        "name": "Wood Rogers",
+        "type": "white acquaintance"
+      }
+    ],
+    "geography": [
+      "Lodge",
+      "London",
+      "Frith"
+    ],
+    "economy": [
+      "Wild fowl, Dovie that Eye a Shilling each (price for birds)",
+      "Lincoln that 2 Shilling each (price for an item or animal)",
+      "7 Loads of Copper Wood had home = 19 (quantity of wood, '19' possibly a total count or value)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Coquil found me (implies Coquil is an enslaved person reporting to Thistlewood)",
+      "Gibbed (recipient of an item, likely an enslaved person)",
+      "D.M. took to gl: lodging, refused me her business (D.M. is an enslaved woman, her refusal indicates agency and resistance to expected duties or sexual exploitation)",
+      "7 Loads of Copper Wood had home (implies labor by enslaved people)"
+    ],
+    "sex_and_sexuality": [
+      "D.M. took to gl: lodging, refused me her business (This phrase, in the context of Thistlewood's diaries, often implies an expectation of sexual services from an enslaved woman, which D.M. refused, indicating resistance to sexual exploitation)."
+    ],
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11874544.pdf_76"
+  }
+]

@@ -1,0 +1,59 @@
+[
+  {
+    "transcription_verbatim": "Fin and Home, when borming the words furiously, will\nHor that having frequently hind it affirmed by the Negroes, he tried\nthe experiment.\n\nTuesday 2: X Cumberland Do: X Pompey & thing.\nNegroes digging the trenches for draining the garden &c.\n\nWednesday 2: X Cumberland Do: X Negroes Do:\nWrote to mr Hayward by Jimmy and John, who went to See the\nMilitia Exercise at the Thatch Sale today: gave John a little\nTod: a Note from mr Hayward. X Wine for Potatoes, 2 bills.\nFor Mutton, 6 bills, and I had a little\n\nX & W.M. Com Phabe (nee) Sopi: Int: by mash Side, in little Afford, East\nof old Negro ground.\n\nW.M. a White Horton, who is a Well digger, Come to my house to See\nif I wanted a Well digging.\n\nx gave John, a True Tale of Robin hood &c. &c: 1195. Anno Regni, Richardi I. &c. a\nEpitaph upon\nAnd the history of the Children in the Wood. This he Entitled in the Preston Journal for\nOct 22d 1774. about 24th Oct. Chamber's 1247.\n\nIn: Song at my house, in the Evening, eat Some bread & Cheese &c.\n\nJs.",
+    "transcription_normalized": "Fin and Home, when forming the words furiously, will. For that, having frequently heard it affirmed by the enslaved people, he tried the experiment.\n\nTuesday the 2nd: At Cumberland estate, ditto. Pompey and [unclear]. Enslaved people digging the trenches for draining the garden, etc.\n\nWednesday the 2nd: At Cumberland estate, ditto. Enslaved people, ditto.\nWrote to Mr. Hayward by Jimmy and John, who went to see the Militia Exercise at the Thatch Sale today. Gave John a little toddy. Received a note from Mr. Hayward. [Recorded] two bills for wine for potatoes. [Recorded] six bills for mutton, and I had a little [unclear].\n\nI [Thistlewood] and W.M. copulated with Phoebe (formerly Sophy); intercourse occurred by the marsh side, in Little Afford, east of the old Negro ground.\n\nW.M., a white man named Horton, who is a well digger, came to my house to see if I wanted a well digging.\n\nI [Thistlewood] gave John 'A True Tale of Robin Hood', etc., from 1195, in the reign of Richard I, etc., an epitaph upon, and 'The History of the Children in the Wood'. This he [Thistlewood] recorded in the Preston Journal for October 22nd, 1774, about October 24th. Chamber's 1247.\n\nIn the evening, sang at my house, ate some bread and cheese, etc.\n\nJs.",
+    "people": {
+      "enslaved_people": [
+        "Fin",
+        "Home",
+        "Pompey",
+        "Jimmy",
+        "John",
+        "Phoebe (nee Sophy)"
+      ],
+      "white_overseers_owners": [
+        "Thomas Thistlewood",
+        "Mr. Hayward"
+      ],
+      "family": null,
+      "other_white_individuals": [
+        "W.M.",
+        "Horton"
+      ]
+    },
+    "geography": [
+      "Cumberland",
+      "Thatch Sale",
+      "mash Side",
+      "little Afford",
+      "old Negro ground",
+      "Thistlewood's house"
+    ],
+    "economy": {
+      "transactions": [
+        "Wine for Potatoes, 2 bills",
+        "Mutton, 6 bills"
+      ],
+      "services_offered": [
+        "Well digging"
+      ],
+      "debts": null,
+      "wagers": null
+    },
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Enslaved people's testimony: 'affirmed by the Negroes'",
+      "Enslaved labor: 'Negroes digging the trenches for draining the garden'",
+      "Named enslaved individuals: Pompey, Jimmy, John, Phoebe (nee Sophy)",
+      "Location reference: 'old Negro ground'"
+    ],
+    "sex_and_sexuality": [
+      "Sexual act: 'X & W.M. Com Phabe (nee) Sopi: Int: by mash Side, in little Afford, East of old Negro ground.' (Thistlewood and W.M. engaged in intercourse with Phoebe)"
+    ],
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11864879.pdf_2"
+  }
+]

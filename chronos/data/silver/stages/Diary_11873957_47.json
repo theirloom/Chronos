@@ -1,0 +1,117 @@
+[
+  {
+    "transcription_verbatim": "Monday, August 17th: 1778. X Employed in Binding Contine.\nOdin & Company Watchmen. & Lincoln, & ffishing.\n\nThos. Hom. 37 twen. 4 the Comber. 12 big Diddar. 2 young d:\nFlogged Dick for not buying the Negroes at Wash.\nX Saw about a Dozen Teal, in the Morass near Margarets Woods,\nthis Morning.\n\nA.M. Sent my young hose which I bought of Franke by\nJimmy, to the New Jersey State for Jimmy & Almost to fat:\nWho Sent me 50 Con as a Present.\n\nFor Sunds, a bill. & Sent Mr Hayward & Some Behaves.\n\nRecd for passages 5 bills Indian Hole & Behaves, 2 d: = 636 bills.\n\nPain in my right groin to Day, and right Testicle Somewhat\nSwelled, Troubles & not Well.\n\nTuesday 18th: X Though Sick at Mr Monets, gave him Almost.\nEmployed as yesterday. & Miss Sally Comeover & dined here.\n\n141\n\n+ In the Evening Shot 2 Whitting Ducke Setting, Then one Setting.\nWednesday 19: X Employed Cleaning the time between one & m's\nGoodint. In m'. Leffleys Condi: finished D's time. # Fat light in Chile: 2\n+ Sent m'. Chambers a Whitting Duck by Fronke & m'. Dobson one also.\n\nTo Mr. Wood 2 bills. + Sent m'. Hayward Some Behoor. recd a Note from him:\nRecd for Apparages at bills Indian hole & behoopd: = 64\u00bd bills.\n\nTo I. Ilening rode to Eggpt. Carried in's Cozee, the ropes belonging to\nIn's Chamber. also delivind him the Sheaths off that part of Coboretta\nGowing, that wants Casting through only 10 Chains, Would Sharten\nL. St. & a half Chains Which is above a Mile in going down.\n\nThursday 20: X Employed Cleaning the garden.\nIn m'. I. I. Ilening & m'. Wilson Walked over & Staid a While.\n\nFriday 21: X Employed D'o: + Cleaned at the house roofe, tarred defects &c.\nTransplanted Indian Pinks into flower bed in home garden.\n\nFor Wood 2 bills of Recd for Apparages 2 bills. 1 guinea Fowl Eggs, a bill.\nRecd Indian hole & outside 2 bills = 64\u00bd bills.\n\n142",
+    "transcription_normalized": "Monday, August 17th: 1778. Employed in binding Contine.\nOdin and Company were watchmen. And Lincoln was fishing.\n\nThomas Hom. 37, twenty. 4 the Comber. 12 big Diddar. 2 young ditto.\nFlogged Dick for not attending to the Negroes at Wash.\nSaw about a dozen teal in the morass near Margarets Woods this morning.\n\nA.M. Sent my young hose, which I bought of Franke, by\nJimmy, to the New Jersey State for Jimmy and Almost to fat:\nWho sent me 50 Con as a present.\n\nFor Sundries, a bill. And sent Mr. Hayward some Behaves.\n\nReceived for passages 5 bills, Indian Hole and Behaves, 2 ditto: = 636 bills.\n\nPain in my right groin today, and right testicle somewhat\nswelled, troubles and not well.\n\nTuesday 18th: Though sick at Mr. Monets, gave him Almost.\nEmployed as yesterday. And Miss Sally Comeover dined here.\n\nIn the evening shot 2 whitting ducks setting, then one setting.\nWednesday 19: Employed cleaning the time between one and Mrs.\nGoodint. In Mr. Leffley's condition: finished D's time. Fat light in Chile: 2\nSent Mr. Chambers a whitting duck by Fronke and Mr. Dobson one also.\n\nTo Mr. Wood 2 bills. Sent Mr. Hayward some Behoor. Received a note from him.\nReceived for apparages at bills Indian Hole and behoopd: = 64\u00bd bills.\n\nTo I. Ilening rode to Eggpt. Carried his cozee, the ropes belonging to\nhis chamber. Also delivered him the sheaths off that part of Coboretta\nGowing, that wants casting through only 10 chains, would shorten\nL. St. and a half chains, which is above a mile in going down.\n\nThursday 20: Employed cleaning the garden.\nMr. I. I. Ilening and Mr. Wilson walked over and stayed a while.\n\nFriday 21: Employed ditto. Cleaned at the house roof, tarred defects etc.\nTransplanted Indian Pinks into flower bed in home garden.\n\nFor Wood 2 bills. Received for apparages 2 bills. 1 guinea fowl eggs, a bill.\nReceived Indian Hole and outside 2 bills = 64\u00bd bills.",
+    "people": [
+      {
+        "name": "Contine",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Odin",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Lincoln",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Dick",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Franke",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Jimmy",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Mr. Hayward",
+        "role": "white"
+      },
+      {
+        "name": "Mr. Monets",
+        "role": "white"
+      },
+      {
+        "name": "Miss Sally Comeover",
+        "role": "white"
+      },
+      {
+        "name": "Almost",
+        "role": "unclear, possibly enslaved person or descriptor"
+      },
+      {
+        "name": "Mrs. Goodint",
+        "role": "white"
+      },
+      {
+        "name": "Mr. Leffley",
+        "role": "white"
+      },
+      {
+        "name": "Fronke",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Mr. Chambers",
+        "role": "white"
+      },
+      {
+        "name": "Mr. Dobson",
+        "role": "white"
+      },
+      {
+        "name": "Mr. Wood",
+        "role": "white"
+      },
+      {
+        "name": "I. Ilening",
+        "role": "white"
+      },
+      {
+        "name": "Mr. Wilson",
+        "role": "white"
+      }
+    ],
+    "geography": [
+      "Margarets Woods",
+      "Wash",
+      "New Jersey State",
+      "Indian Hole",
+      "Eggpt",
+      "home garden"
+    ],
+    "economy": [
+      "Sent me 50 Con as a Present.",
+      "For Sunds, a bill.",
+      "Sent Mr Hayward & Some Behaves.",
+      "Recd for passages 5 bills Indian Hole & Behaves, 2 d: = 636 bills.",
+      "To Mr. Wood 2 bills.",
+      "Sent m'. Hayward Some Behoor.",
+      "Recd for Apparages at bills Indian hole & behoopd: = 64\u00bd bills.",
+      "For Wood 2 bills of Recd for Apparages 2 bills.",
+      "1 guinea Fowl Eggs, a bill.",
+      "Recd Indian hole & outside 2 bills = 64\u00bd bills."
+    ],
+    "weather": null,
+    "punishment": [
+      "Flogged Dick"
+    ],
+    "slavery": [
+      "Employed in Binding Contine.",
+      "Odin & Company Watchmen.",
+      "Lincoln, & ffishing.",
+      "Flogged Dick for not buying the Negroes at Wash.",
+      "Sent my young hose which I bought of Franke by Jimmy, to the New Jersey State for Jimmy & Almost to fat:",
+      "Sent m'. Chambers a Whitting Duck by Fronke & m'. Dobson one also."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11873957.pdf_47"
+  }
+]

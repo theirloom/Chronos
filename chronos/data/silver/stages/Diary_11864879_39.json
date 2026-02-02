@@ -1,0 +1,48 @@
+[
+  {
+    "transcription_verbatim": "erday Noon Nine and Nancy came bits a Complaint of my (incola.\nSeating near Howler, &c. When he came out of the Marsh had been liged\n117 Saturday Evening.\nby Aston, and made Jemmy take him to old Jemmy, hide I went with them.",
+    "transcription_normalized": "Yesterday Noon, Nine and Nancy came with a complaint of my [illegible word, possibly 'insolence'].\n[He was] sitting near Howler, etc. When he came out of the Marsh, [he] had been obliged\n[Page 117] Saturday Evening.\nby Aston, and made Jemmy take him to old Jemmy, where I went with them.",
+    "people": [
+      {
+        "name": "Nine",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Nancy",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Howler",
+        "role": "unspecified"
+      },
+      {
+        "name": "Aston",
+        "role": "unspecified, possibly overseer or white individual"
+      },
+      {
+        "name": "Jemmy",
+        "role": "enslaved person"
+      },
+      {
+        "name": "old Jemmy",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Thomas Thistlewood",
+        "role": "diarist, enslaver"
+      }
+    ],
+    "geography": [
+      "Marsh"
+    ],
+    "economy": null,
+    "weather": null,
+    "punishment": null,
+    "slavery": "The text mentions enslaved individuals (Nine, Nancy, Jemmy, old Jemmy) and interactions involving complaints and obligations, typical of the daily management of an enslaved workforce by Thomas Thistlewood.",
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 1,
+    "entry_id": "Diary_11864879.pdf_39"
+  }
+]

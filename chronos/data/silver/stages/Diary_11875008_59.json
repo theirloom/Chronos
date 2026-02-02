@@ -1,0 +1,62 @@
+[
+  {
+    "transcription_verbatim": "Thursday, November 1st: 1781. x Binding Venture.\nAfter Day this Morning, (under Strep, Janny, Cesar, & Solon Set\noff for Dorodife Vareasion in the field, & they got there before\n8 O'Clock. I rode and got to Dorodife then abouts, & from\nthence rode to the Vareasion, In: Jn: Hambers with me/ new diftime\nIn: Jones, Rode the Wharffinger, 109 Cedar Board, of In: W:\nLewis!. they are in general 12 feet long, & of from 16 to 20 Inches\nWide. the Flatt left In: Wharffe at 10 A.M.\nI rode home to Dinner. x (the people from Vareasion) for Town, at 3 O'Clock\n+ Joe Shot a Year off Teal, & a Duck. and for them 5 bills.\n735 bills.\n+ Called at Mr: Roberts's going home, & he lent me, a Voyage round\nthe World, in the Refolution, in 1772. 3. 4 & 5. Of George Forster\nF.R.S. In: In 2 Voll: 4to. End: 1777.\n+ A little before 4 the Flatt Come, and got the board, up before\n8 O'Clock at Night: x Stole of Gold 114 in ye Flatt at Vareasion thing:\nbut only one: 112 So the Negroes have flung me out of Two.\nx gave In: Wilson, Gester, & a Macarone, for helping to bring them\nup.\n\n177\nFriday 2d: x Aston & Cesar a Crabfish &c:",
+    "transcription_normalized": "Thursday, November 1st: 1781. Binding Venture.\nAfter daybreak this morning, (under Strep, Janny, Cesar, and Solon) set off for Dorodife Vareasion in the field, and they got there before 8 o'clock. I rode and got to Dorodife thenabouts, and from thence rode to the Vareasion. Mr. John Hambers with me. New pastime. Mr. Jones rode the wharfinger. 109 cedar boards of Mr. W. Lewis. They are in general 12 feet long, and of from 16 to 20 inches wide. The flatboat left Mr. Wharf's at 10 A.M.\nI rode home to dinner. The people from Vareasion went for town at 3 o'clock.\nJoe shot a young teal and a duck, and for them, 5 bills.\n735 bills.\nCalled at Mr. Roberts's going home, and he lent me 'A Voyage Round the World, in the Resolution, in 1772, 1773, 1774, and 1775,' by George Forster, F.R.S., in 2 volumes, quarto, published 1777.\nA little before 4, the flatboat came and got the boards up before 8 o'clock at night. Stole of Gold 114 in the flatboat at Vareasion thing: but only one, 112. So the Negroes have flung me out of two.\nGave Mr. Wilson, Gester, and a Macarone for helping to bring them up.\n\nFriday 2nd: Aston and Cesar, a crabfish, etc.",
+    "people": {
+      "enslaved": [
+        "Strep",
+        "Janny",
+        "Cesar",
+        "Solon",
+        "Joe",
+        "Aston",
+        "the Negroes"
+      ],
+      "white_overseers_owners": [
+        "Mr. John Hambers",
+        "Mr. Jones",
+        "Mr. W. Lewis",
+        "Mr. Roberts",
+        "Mr. Wilson",
+        "Thistlewood (implied 'I')"
+      ],
+      "family": [],
+      "other": [
+        "George Forster (author)"
+      ]
+    },
+    "geography": [
+      "Dorodife Vareasion (field)",
+      "Dorodife",
+      "Vareasion",
+      "Mr. Wharf's (wharf)",
+      "Town"
+    ],
+    "economy": {
+      "transactions": [
+        "109 Cedar Boards (goods)",
+        "5 bills (price for teal and duck)",
+        "Gester (gift/payment)",
+        "Macarone (gift/payment)",
+        "Crabfish (item)"
+      ],
+      "debts": [],
+      "wagers": [],
+      "other_notes": [
+        "735 bills (currency note)",
+        "Loss of two items (attributed to 'the Negroes')"
+      ]
+    },
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Enslaved individuals (Strep, Janny, Cesar, Solon, Joe, Aston) performing labor (setting off for Vareasion, shooting game, bringing up boards).",
+      "Accusation of theft/loss attributed to 'the Negroes' ('So the Negroes have flung me out of Two')."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11875008.pdf_59"
+  }
+]

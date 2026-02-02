@@ -1,0 +1,93 @@
+[
+  {
+    "transcription_verbatim": "Thursday 6th October 1757 Employ'd in all respects as before\nYork, and Js. New Froom to Splitt Shingles Withatt.\nI give over Making Hope as We have 249 Fathom now Made.\n\nFriday 7th: Sint Lincoln to Egypt With my Hope Sint by him for\nWhibbals Come Montons ond 2 Lines: Woolls to m? Emelson, Sint\nhim a Small Peice off Soap, or a Specimen, and 6 Withs to buy Course\nFinished Planting the C. We had holed, D.M. Planted it With Corn\nand Begon to hole on Js. other Peices. Sully, this Day, in Js. opposite\nYork, Js. as usual: Sombo trimming his Hopes. Jacob brought Moho.\n\nSaturday 8: Holing on yesterday: Jacob brought Matths and Moho\nSombo brought Matths and finished trimming Js. Hopes. Js. took for door.\nJones and Will as before: York and Corson have Splitt 13 Wood.\nShingles = 11300. They brought Wood, home at Night.\n\n#\nA.M. Whibbal Come, Lincoln and Benjomen, Samuel Matthews also With\nhim. Som: brought me a Peice off York: Whibbals brought me 2 Rooves\nJs. Wood, Some Flower, Peice off York, 15 Crabbs, 9 alligators from, Some\nPotatoes, Samuel Sud, Js. Allison: a Letter from m. P. Allison on yesterday\nSully, Js. D.M. and off groats. ( ++ D.M. and at Night Com Whibbal.\n\nSunday 9: Js. goes home With him.\nBenjomen & Allisons; and Some Montons home With him.",
+    "transcription_normalized": "Thursday 6th October 1757. Employed in all respects as before.\nYork and [slave] New Froom were sent to split shingles with [slave] Withatt.\nI give over making rope as we have 249 fathoms now made.\n\nFriday 7th: Sent Lincoln to Egypt with my rope. Sent by him for\nWhibbal's [people] came, Montons and 2 lines [of rope]. Woolls was sent to Mr. Emelson. Sent\nhim a small piece of soap, or a specimen, and 6 withes to buy coarse [material].\nFinished planting the crop we had holed. D.M. planted it with corn\nand began to hole on [slave]'s other pieces [of land]. Sully, this day, in [slave]'s [field] opposite\nYork, [slave] as usual. Sombo trimming his ropes. Jacob brought Moho.\n\nSaturday 8th: Holing [continued] yesterday. Jacob brought Matthews and Moho.\nSombo brought Matthews and finished trimming [slave]'s ropes. [Slave] took [it] for the door.\nJones and Will as before. York and Corson have split 13 loads of wood for shingles, totaling 11,300. They brought wood home at night.\n\nA.M. Whibbal came, Lincoln and Benjamin, Samuel Matthews also with\nhim. Sombo brought me a piece of [produce from] York. Whibbal brought me 2 rooves\nof [slave]'s wood, some flour, a piece of [produce from] York, 15 crabs, 9 alligators, some\npotatoes. Samuel Sud, [slave] Allison. A letter from Mr. P. Allison on yesterday.\nSully, [slave] D.M. and [some] groats. (Plus D.M. and at night came Whibbal.)\n\nSunday 9th: [Slave] goes home with him.\nBenjamin and Allison's [people/group]; and some Montons home with him.",
+    "people": {
+      "enslaved_people": [
+        "York",
+        "Js. New Froom",
+        "Withatt",
+        "Lincoln",
+        "Whibbals",
+        "Montons",
+        "Woolls",
+        "D.M.",
+        "Sully",
+        "Sombo",
+        "Jacob",
+        "Moho",
+        "Matths",
+        "Jones",
+        "Will",
+        "Corson",
+        "Benjomen",
+        "Samuel Matthews",
+        "Samuel Sud",
+        "Js. Allison"
+      ],
+      "white_overseers_owners": [
+        "m? Emelson",
+        "m. P. Allison"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Egypt"
+    ],
+    "economy": {
+      "goods": [
+        "Shingles",
+        "Hope (rope)",
+        "Soap",
+        "Course (coarse material)",
+        "Corn",
+        "Wood",
+        "Flower (flour)",
+        "Crabbs (crabs)",
+        "Alligators",
+        "Potatoes",
+        "Groats"
+      ],
+      "transactions": [
+        "buy Course",
+        "received 2 Rooves Js. Wood",
+        "received Some Flower",
+        "received Peice off York",
+        "received 15 Crabbs",
+        "received 9 alligators",
+        "received Some Potatoes",
+        "received groats"
+      ],
+      "quantities": [
+        "249 Fathom (rope)",
+        "2 Lines (rope)",
+        "6 Withs (withes)",
+        "13 Wood. Shingles (11300 shingles)",
+        "2 Rooves Js. Wood",
+        "15 Crabbs",
+        "9 alligators"
+      ],
+      "debts": null,
+      "wagers": null
+    },
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Enslaved people (York, Js. New Froom, Withatt) employed in splitting shingles.",
+      "Enslaved people (Lincoln) sent to Egypt with rope.",
+      "Enslaved people (Whibbals, Montons, Woolls) involved in deliveries and errands (soap, withes).",
+      "Enslaved people (D.M.) planting corn and holing land.",
+      "Enslaved people (Sully, York, Sombo) engaged in field work and trimming ropes.",
+      "Enslaved people (Jacob) bringing other enslaved people (Moho, Matths).",
+      "Enslaved people (Jones, Will, York, Corson) splitting wood for shingles, producing 11,300 shingles.",
+      "Enslaved people bringing wood home at night.",
+      "Enslaved people (Whibbal, Lincoln, Benjomen, Samuel Matthews, Sombo, Samuel Sud, Js. Allison, Sully, D.M.) bringing various goods (produce, wood, flour, crabs, alligators, potatoes, groats).",
+      "Enslaved people (Js., Benjomen, Allisons, Montons) moving to and from home/tasks."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11874014.pdf_52"
+  }
+]

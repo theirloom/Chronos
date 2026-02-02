@@ -1,0 +1,65 @@
+[
+  {
+    "transcription_verbatim": "# A.M. J That 3 uba Gol.\nMaria Beding in the Garden.\n+ A.M. Em Thobe inla / Say: fort: in Yortland, Near\nHarding Juichun,\nWords Did & Talk. x good D: 2 Bills.\n+ gave the Grande Gribbak from St. Patrick, half a\nhalf a Shitote, for\nlonging Abba.\nIn Leicester Cont one 12 Gosh.\nThursday 9th: x Tompson D: x Maria:\n+ gave Abba. Keptone 20 gram of Felop, he has been from\nDay or two Past.\nBegan hundred winding the Hoch hole of Provision ground, then\nBegan to weed Abba ground.\nPlanted Some Cabbage Savoy, Goode & Red Cabbage Plants out.\nI. Follow the Fowl A Guinea om, in Hoch-hole Provision of.\n# In the Morning J That A uba Gol, Sent Thine 912: offe: by Janny.\nThe Fint ml. 12 Granges, and 6 prod of Lettice.\nAbbas Did Saw father, and it Sound.\n+ Recd a Letter from J. Thomas Wedderburn, Wrote to answer, Cont\nhim Some worldly Sacrafice cos to St. Fint, a Hoch-hole on once 9. groper.\n1788",
+    "transcription_normalized": "In the morning, I had three [unclear, possibly 'hogs' or 'goats'].\nMaria was bedding in the garden.\nIn the morning, [unclear, possibly 'I rode to'] Yortland, near Harding [unclear, possibly 'Junction' or a person's name].\nWords were exchanged and talked. [unclear, possibly 'examined good day'] two bills.\nGave the Grande Gribbak from St. Patrick half a [unclear, possibly 'shot' or 'shilling'], for longing Abba.\nIn Leicester, [unclear, possibly 'counted'] one 12 [unclear, possibly 'goshawks' or a unit of measure].\nThursday 9th: [unclear, possibly 'examined' or 'crossed out'] Tompson [unclear, possibly 'died' or 'day']. [unclear, possibly 'examined' or 'crossed out'] Maria.\nGave Abba. Keptone [unclear, possibly a person or a verb like 'kept on'] 20 grams of [unclear, possibly 'felon' or a substance], he has been absent for a day or two past.\nBegan [unclear, possibly 'hundred-weeding' or 'winding'] the Hoch-hole of the provision ground, then began to weed Abba's ground.\nPlanted some Cabbage Savoy, good, and Red Cabbage plants out.\nI followed the fowl, a Guinea [unclear, possibly 'hen' or 'worm'], in the Hoch-hole provision ground.\nIn the morning, I had [unclear, possibly 'a hog' or 'a goat']. Sent [unclear, possibly 'nine hundred twelve offerings'] by Janny.\nThe [unclear, possibly 'first mill' or 'fine meal'] 12 oranges, and 6 pounds of lettuce.\nAbba's father saw [unclear, possibly 'it sound' or 'it was sound'].\nReceived a letter from J. Thomas Wedderburn. Wrote to answer, containing for him some worldly sacrifice [unclear, possibly 'cost' or 'cause'] to St. Fint, a Hoch-hole on [unclear, possibly 'one's nine groper' or 'once nine groper'].\n1788",
+    "people": {
+      "enslaved_people": [
+        "Maria",
+        "Abba",
+        "Tompson",
+        "Gribbak",
+        "Janny",
+        "Keptone"
+      ],
+      "white_overseers_owners": [
+        "Harding",
+        "J. Thomas Wedderburn",
+        "Thistlewood (implicit author)"
+      ],
+      "family": []
+    },
+    "geography": [
+      "Garden",
+      "Yortland",
+      "St. Patrick",
+      "Leicester",
+      "Hoch-hole",
+      "Provision ground",
+      "Abba ground"
+    ],
+    "economy": [
+      "2 Bills",
+      "half a Shitote (unclear item/unit)",
+      "12 Gosh (unclear item/unit)",
+      "20 gram of Felop (unclear substance/unit)",
+      "worldly Sacrafice (payment/offering)",
+      "12 Granges (oranges)",
+      "6 prod of Lettice (6 pounds of lettuce)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Maria (enslaved person, mentioned in sexual context)",
+      "Abba (enslaved person, mentioned as 'longing Abba', having 'Abba ground', and 'Abba's father')",
+      "Tompson (enslaved person)",
+      "Gribbak (enslaved person, from St. Patrick)",
+      "Janny (enslaved person, delivering something)",
+      "Keptone (possibly an enslaved person, noted as absent)",
+      "Provision ground (land for enslaved people)",
+      "Weeding Abba's ground (task)",
+      "Absence of Keptone (implies control/monitoring of enslaved people)",
+      "Family relations among enslaved people ('Abba's father')"
+    ],
+    "sex_and_sexuality": [
+      "Maria Beding in the Garden (strongly implies sexual activity or exploitation, given Thistlewood's context)"
+    ],
+    "family_matters": null,
+    "religion": [
+      "St. Patrick (place name with religious origin)",
+      "St. Fint (place name with religious origin)",
+      "worldly Sacrafice (implies a religious or quasi-religious offering/payment)"
+    ],
+    "chunk_id": 0,
+    "entry_id": "Diary_11864880.pdf_63"
+  }
+]

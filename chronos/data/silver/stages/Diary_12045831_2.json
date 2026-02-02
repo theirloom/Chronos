@@ -1,0 +1,158 @@
+[
+  {
+    "transcription_verbatim": "Hoys. 2 both\nLyon dog. & Tom. Dickie. Asfile. George & Franke. Juper.\n\n\u221a I am Fitton to m: Coper \u00a310.\n\u221a To m: H. Mason a New Subscriptions.\n\u221a To m: Tho: Comman Something for Wharffage.\n\u221a To m: Yarde \u00a32.15 Subscription for a Church Organ.\nMafilled thee: Resith 37: Jewell and 37: J. Wm: Robertson.\nDo: to the m: Says & m: Raymonds States.\nJulin Dunning Esq: From Hond \u00a32123.6.0 \u00a31941.6.0 & \u00a31037.6.0\n\u221a Mefs: Arthur & Munns D: for 30 Jan of Foxwood \u00a3190.0.0\nM: John Thompson D: for Foxwood 62-14-5\nAslufastle State D: 05.3.9\n\u221a M: Jno: Robertson State up Hond Due may 119.16.9\nM: Hodgson Hond, Due 25th July 140.0.0\n\u221a Interest Due on m: Henderson Hond 10.9.11\n\u221a Due for 5 Bushes of Lime, N: 54 from Fielding Jones. 11.4.10\u00bd\nJand m: Francis States forts 12.7.6. & for 4.10. come to 7.17.6\nfor m: Murray & Tally 10.10.0\nM: H. Walker D \u00a32.15. (Lawr July!) And m: Mr. Dillon (Campbell for Sundials)\n2",
+    "transcription_normalized": "Hoys. 2 both\nLyon dog. & Tom. Dickie. Asfile. George & Frank. Jupiter.\n\nI am indebted to Mr. Cooper \u00a310.\nTo Mr. H. Mason a New Subscription.\nTo Mr. Thomas Comman Something for Wharfage.\nTo Mr. Yarde \u00a32.15 Subscription for a Church Organ.\nMafilled thee: Resith 37: Jewell and 37: J. William Robertson.\nDitto to the Mr. Says & Mr. Raymond's Estates.\nJulian Dunning Esq: From Bond \u00a32123.6.0 \u00a31941.6.0 & \u00a31037.6.0\nMessrs. Arthur & Munns Debtor for 30 January of Foxwood \u00a3190.0.0\nMr. John Thompson Debtor for Foxwood \u00a362.14.5\nAslufastle Estate Debtor \u00a305.3.9\nMr. John Robertson Estate upon Bond Due May \u00a3119.16.9\nMr. Hodgson Bond, Due 25th July \u00a3140.0.0\nInterest Due on Mr. Henderson Bond \u00a310.9.11\nDue for 5 Bushels of Lime, No. 54 from Fielding Jones. \u00a311.4.10\u00bd\nAnd Mr. Francis Estates for \u00a312.7.6. & for \u00a34.10. come to \u00a37.17.6\nFor Mr. Murray & Tally \u00a310.10.0\nMr. H. Walker Debtor \u00a32.15. (Lawrence July!) And Mr. Dillon (Campbell for Sundials)\n2",
+    "people": [
+      {
+        "name": "Tom",
+        "role": "enslaved person (likely)"
+      },
+      {
+        "name": "Dickie",
+        "role": "enslaved person (likely)"
+      },
+      {
+        "name": "Asfile",
+        "role": "enslaved person (likely)"
+      },
+      {
+        "name": "George",
+        "role": "enslaved person (likely)"
+      },
+      {
+        "name": "Frank",
+        "role": "enslaved person (likely)"
+      },
+      {
+        "name": "Jupiter",
+        "role": "enslaved person (likely)"
+      },
+      {
+        "name": "Mr. Cooper",
+        "role": "white merchant/gentleman"
+      },
+      {
+        "name": "Mr. H. Mason",
+        "role": "white merchant/gentleman"
+      },
+      {
+        "name": "Mr. Thomas Comman",
+        "role": "white merchant/gentleman"
+      },
+      {
+        "name": "Mr. Yarde",
+        "role": "white merchant/gentleman"
+      },
+      {
+        "name": "William Robertson",
+        "role": "white merchant/gentleman"
+      },
+      {
+        "name": "Mr. Says",
+        "role": "white merchant/gentleman"
+      },
+      {
+        "name": "Mr. Raymond",
+        "role": "white merchant/gentleman"
+      },
+      {
+        "name": "Julian Dunning Esq.",
+        "role": "white gentleman"
+      },
+      {
+        "name": "Mr. Arthur",
+        "role": "white merchant/gentleman"
+      },
+      {
+        "name": "Mr. Munns",
+        "role": "white merchant/gentleman"
+      },
+      {
+        "name": "Mr. John Thompson",
+        "role": "white merchant/gentleman"
+      },
+      {
+        "name": "Mr. John Robertson",
+        "role": "white merchant/gentleman"
+      },
+      {
+        "name": "Mr. Hodgson",
+        "role": "white merchant/gentleman"
+      },
+      {
+        "name": "Mr. Henderson",
+        "role": "white merchant/gentleman"
+      },
+      {
+        "name": "Fielding Jones",
+        "role": "white merchant/gentleman"
+      },
+      {
+        "name": "Mr. Francis",
+        "role": "white merchant/gentleman"
+      },
+      {
+        "name": "Mr. Murray",
+        "role": "white merchant/gentleman"
+      },
+      {
+        "name": "Mr. H. Walker",
+        "role": "white merchant/gentleman"
+      },
+      {
+        "name": "Mr. Dillon",
+        "role": "white merchant/gentleman"
+      },
+      {
+        "name": "Campbell",
+        "role": "white merchant/gentleman (associated with Mr. Dillon)"
+      }
+    ],
+    "geography": [
+      "Foxwood",
+      "Aslufastle Estate"
+    ],
+    "economy": [
+      "Debt to Mr. Cooper: \u00a310",
+      "New Subscription to Mr. H. Mason",
+      "Payment for Wharfage to Mr. Thomas Comman",
+      "Subscription for a Church Organ to Mr. Yarde: \u00a32.15",
+      "Mafilled thee: Resith 37: Jewell and 37: J. William Robertson (ambiguous financial entry)",
+      "Financial transaction/debt related to Mr. Says's Estate",
+      "Financial transaction/debt related to Mr. Raymond's Estate",
+      "Julian Dunning Esq. Bond: \u00a32123.6.0",
+      "Julian Dunning Esq. Bond: \u00a31941.6.0",
+      "Julian Dunning Esq. Bond: \u00a31037.6.0",
+      "Messrs. Arthur & Munns Debtor for 30 January of Foxwood: \u00a3190.0.0",
+      "Mr. John Thompson Debtor for Foxwood: \u00a362.14.5",
+      "Aslufastle Estate Debtor: \u00a305.3.9",
+      "Mr. John Robertson Estate upon Bond Due May: \u00a3119.16.9",
+      "Mr. Hodgson Bond, Due 25th July: \u00a3140.0.0",
+      "Interest Due on Mr. Henderson Bond: \u00a310.9.11",
+      "Due for 5 Bushels of Lime from Fielding Jones: \u00a311.4.10\u00bd",
+      "Mr. Francis Estates for: \u00a312.7.6",
+      "Mr. Francis Estates for: \u00a34.10",
+      "Mr. Francis Estates total: \u00a37.17.6",
+      "For Mr. Murray & Tally: \u00a310.10.0",
+      "Mr. H. Walker Debtor: \u00a32.15",
+      "Transaction with Mr. Dillon (Campbell for Sundials)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Tom (likely enslaved individual, listed without title alongside a dog)",
+      "Dickie (likely enslaved individual, listed without title alongside a dog)",
+      "Asfile (likely enslaved individual, listed without title alongside a dog)",
+      "George (likely enslaved individual, listed without title alongside a dog)",
+      "Frank (likely enslaved individual, listed without title alongside a dog)",
+      "Jupiter (likely enslaved individual, listed without title alongside a dog)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": [
+      "Subscription for a Church Organ"
+    ],
+    "chunk_id": 0,
+    "entry_id": "Diary_12045831.pdf_2"
+  }
+]

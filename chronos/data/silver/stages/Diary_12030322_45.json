@@ -1,0 +1,56 @@
+[
+  {
+    "transcription_verbatim": "Wednesday July 24th 1792. X Nigeon, D:\nV Mr. Launden & 7 Lond.\n\nW.M. Rode to the Shag, returned to Dinner.\n\nD.M. Wrote a Note from Mr. Saml. Dilloy.\n\nX Ehrend Wished, Gormie, Wryffouse, Harper, Moore, & Wm. Billing.\n\nThursday 25th X Nigeon D: Finished Piazza Post hobs.\nV Mr. Launden & 7 Lond.\n\nIn the Morning 3 Lond. fetched Mr. Launden, Work finished\nfrom Mr. Vache.\n\nWrote to Mr. Hamilton, both heger at Mr. Eagle Estate.\nBy Jimmy on Garythare.\n\n+A.M. Rode to Egypt, soon returned. + Told Mrs. Sally for London, 2 bits.\n\n+ The Bhatt Sailed from Sheffields: Gave Mr. Joseph on Hond, & after\nthe hill.\nA.M. Wrote to Mr. Turner by Jimmy, and in the Evening Mr. Turner.\n136",
+    "transcription_normalized": "Wednesday, July 24th, 1792. Interacted with Nigeon, D. Visited Mr. Launden and 7 enslaved people from London. In the morning, rode to The Shag, returned to dinner. In the afternoon, wrote a note from Mr. Samuel Dilloy. Interacted with Ehrend Wished, Gormie, Wryffouse, Harper, Moore, and William Billing. Thursday, 25th. Interacted with Nigeon D, who finished piazza post hubs. Visited Mr. Launden and 7 enslaved people from London. In the morning, 3 enslaved people from London fetched Mr. Launden. Work finished from Mr. Vache. Wrote to Mr. Hamilton, both [he/they] eager at Mr. Eagle Estate. Sent by Jimmy on Garythare. In the morning, rode to Egypt, soon returned. Told Mrs. Sally for London, 2 bits. The boat sailed from Sheffield's. Gave Mr. Joseph on hand, and after the hill. In the morning, wrote to Mr. Turner by Jimmy, and in the evening [met] Mr. Turner.",
+    "people": {
+      "enslaved_people": [
+        "Nigeon",
+        "7 Lond.",
+        "Ehrend Wished",
+        "Gormie",
+        "Wryffouse",
+        "Harper",
+        "Moore",
+        "Wm. Billing",
+        "3 Lond.",
+        "Jimmy"
+      ],
+      "white_overseers_owners": [
+        "Mr. Launden",
+        "Mr. Saml. Dilloy",
+        "Mr. Vache",
+        "Mr. Hamilton",
+        "Mrs. Sally",
+        "Mr. Joseph",
+        "Mr. Turner"
+      ],
+      "family": null
+    },
+    "geography": [
+      "The Shag",
+      "Mr. Eagle Estate",
+      "Egypt",
+      "Sheffields",
+      "Garythare"
+    ],
+    "economy": [
+      "2 bits",
+      "Gave Mr. Joseph on Hond"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Nigeon, D: (likely an enslaved person and a task/day notation)",
+      "7 Lond. (likely 7 enslaved people, possibly from a specific estate or group)",
+      "Ehrend Wished, Gormie, Wryffouse, Harper, Moore, & Wm. Billing (likely enslaved people)",
+      "Nigeon D: Finished Piazza Post hobs (enslaved person performing work)",
+      "3 Lond. fetched Mr. Launden (enslaved people performing work)",
+      "Jimmy (likely an enslaved person, acting as a messenger)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_12030322.pdf_45"
+  }
+]

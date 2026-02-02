@@ -1,0 +1,28 @@
+---
+title: "Analysis 1: Psychology"
+---
+```{r psychology-analysis-code}
+library(quanteda)
+library(ggplot2)
+library(dplyr)
+
+analyze_violence_psychology <- function(corpus_obj) {
+  tryCatch({
+    punishment_corpus <- corpus_subset(corpus_obj, has_punishment == 1)
+    if (ndoc(punishment_corpus) < 10) stop("Not enough documents with punishment data for analysis.")
+    toks_punishment <- tokens(punishment_corpus, remove_punct = TRUE)
+    dfm_sentiment <- dfm_lookup(dfm(toks_punishment), dictionary = quanteda::data_dictionary_LSD2015)
+    sentiment_df <- convert(dfm_sentiment, to = "data.frame") %>%
+      mutate(year = docvars(punishment_corpus, "year"), net_sentiment = positive - negative) %>%
+      group_by(year) %>% summarise(avg_sentiment = mean(net_sentiment, na.rm = TRUE), .groups = "drop") %>% filter(!is.na(year))
+    p <- ggplot(sentiment_df, aes(x = year, y = avg_sentiment)) +
+      geom_line(color = "darkred", alpha = 0.8) +
+      geom_smooth(method = "loess", se = FALSE, color = "steelblue") +
+      labs(title = "The 'Emotional Temperature' of Violent Entries Over Time", subtitle = "A downward trend may suggest a shift towards more neutral, clinical language.", x = "Year", y = "Average Net Sentiment Score per Entry") +
+      theme_minimal()
+    print(p)
+  }, error = function(e) {cat("ERROR in Analysis 1 (Violence Psychology):", e$message, "\n")})
+}
+analyze_violence_psychology(thistlewood_corpus)
+```
+

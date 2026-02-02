@@ -1,0 +1,37 @@
+project:
+  name: "Thistlewood Diaries"
+  version: "1.0.0"
+
+paths:
+  bronze: "data/bronze"
+  silver: "data/silver"
+  gold: "data/gold"
+
+extraction_schema:
+  - name: "transcription_verbatim"
+    description: "The raw text exactly as it appears in the image, preserving all spelling peculiarities and abbreviations."
+  - name: "transcription_normalized"
+    description: "A normalized version of the text in modern English, expanding abbreviations and fixing 18th-century spelling for NLP."
+  - name: "people"
+    description: "List of individuals mentioned, distinguishing between enslaved people, white overseers/owners, and family."
+  - name: "geography"
+    description: "Locations mentioned, including estates, towns, and specific fields."
+  - name: "economy"
+    description: "Economic transactions, prices of goods, debts, and wagers."
+  - name: "weather"
+    description: "Meteorological conditions, rainfall, storms, or temperature notes."
+  - name: "punishment"
+    description: "Details of punishments inflicted on enslaved people (whipping, derbys, etc.)."
+  - name: "slavery"
+    description: "General notes on the institution of slavery, slave resistance, or purchases."
+  - name: "sex_and_sexuality"
+    description: "Mentions of sexual acts, relationships, or sexual violence/exploitation."
+  - name: "family_matters"
+    description: "Interactions with Thistlewood's own family (brothers, sisters, etc.)."
+  - name: "religion"
+    description: "Church attendance, sermons, or religious observations."
+
+llm:
+  model: "models/gemini-2.5-flash"
+  temperature: 0.2
+  max_retries: 3

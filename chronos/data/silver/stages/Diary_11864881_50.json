@@ -1,0 +1,67 @@
+[
+  {
+    "transcription_verbatim": "in the Garden\nof 13 Negroes, at the above.\n1777\n+\nThis Morning rode to Cabretta State, breakfasted with\nMr. Mighler: then rode to Green Plain to see Where Mr:\nMighler intend. the fence, in Haywood, Negroes, are going to do.\nMr. Say, he only wants one Trench 4 2 feet wide, the bank to be\nStarted with Ingraham, 21 of Mr. Haywood, Negroes, those who\nare to Work at 3 bitts Cap: day each, as we cannot determine what\nit is worth a Guinea money, Hogs & Goats in the way.\n\nMr. Mighler sent one Thought on the cattle tional Ground, and light\nof f. Grown, in the Vestowal of Moses and Sampson. &c. No Title.\nCond: 1772. View 2.\nThis is well wrote & convincing\n\nThat Jimmy home, on Maching and accompanied Mr. Ingraham to see Mr.\nDead at Mr. Dobson's, as did also Mr. Herring and Mr. Zachth. Dorah\nwith Mr. Watts: in of: Evening rode home, informed Mr. Ingraham and Mr.\nTayler\nSmith to bring\nin Franklin about Mr.\nYoung house.\n\nMr. Mighler Says Whom he settled with Mr. Say Sometime ago\nMr. Say Says! Virgin! Whom Produced was Confessed Pond insufficient power\nhe allowed Mr. Say A 1000. with which he Seemed Well Satisfied.\n\nMr. Mighler affirms so Hh. She said home assigned to his Brother Such:\nMighler in Wartel from Fall River State, one year when for: Cunningham,\nSaid these States only so Hhaling. Some trod having 2 hh: to be left for in them.",
+    "transcription_normalized": "in the Garden\nof 13 Negroes, at the above.\n1777\nThis morning, [I] rode to Cabretta Estate, breakfasted with Mr. Mighler. Then [I] rode to Green Plain to see where Mr. Mighler intends the fence, which Haywood's Negroes are going to do. Mr. Say says he only wants one trench, 4 to 2 feet wide, the bank to be started with Ingraham, 21 of Mr. Haywood's Negroes, those who are to work at 3 bitts per day each, as we cannot determine what it is worth in Guinea money, [with] hogs and goats in the way.\n\nMr. Mighler sent one thought on the cattle [grazing] ground, and [some] light of [what has] grown, in the inventory of Moses and Sampson, etc. No title. Condition: 1772. View 2. This is well written and convincing.\n\nThat Jimmy [went] home, on [some] marching, and accompanied Mr. Ingraham to see Mr. Dead at Mr. Dobson's, as did also Mr. Herring and Mr. Zachariah Dorah with Mr. Watts. In the evening, [I] rode home, informed Mr. Ingraham and Mr. Tayler Smith to bring in Franklin about Mr. Young's house.\n\nMr. Mighler says that he settled with Mr. Say sometime ago. Mr. Say says, 'Virgin!' [The person] whom produced was confessed [to have] found insufficient power. He allowed Mr. Say 1000 [pounds], with which he seemed well satisfied.\n\nMr. Mighler affirms that so many hogsheads (he said he had home) were assigned to his brother, Such Mighler, in Wartel from Fall River Estate, one year when for Cunningham. [He] said these estates only [produced] so many hogsheads. Some [hogsheads] had 2 hogsheads to be left for in them.",
+    "people": {
+      "enslaved_people": [
+        "Moses",
+        "Sampson",
+        "Jimmy",
+        "Franklin"
+      ],
+      "white_overseers_owners": [
+        "Mr. Mighler",
+        "Mr. Say",
+        "Mr. Ingraham",
+        "Mr. Dead",
+        "Mr. Dobson",
+        "Mr. Herring",
+        "Mr. Zachth. Dorah",
+        "Mr. Watts",
+        "Mr. Tayler Smith",
+        "Mr. Young",
+        "Mr. Cunningham",
+        "Such: Mighler"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Garden",
+      "Cabretta State",
+      "Green Plain",
+      "Haywood",
+      "Fall River State",
+      "Wartel"
+    ],
+    "economy": {
+      "transactions": [
+        "Mr. Mighler settled with Mr. Say, allowing him A 1000.",
+        "Assignment of hogsheads to Such Mighler from Fall River Estate."
+      ],
+      "prices_of_goods": [
+        "3 bitts Cap: day each (wage for Negroes)",
+        "Hogs & Goats (mentioned as being in the way, implying value)",
+        "A 1000 (sum of money)",
+        "Hogsheads (hh:) (unit of measure for produce, implying value)"
+      ],
+      "debts": null,
+      "wagers": null
+    },
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "13 Negroes mentioned in the Garden.",
+      "Haywood, Negroes, are going to do fence work.",
+      "21 of Mr. Haywood, Negroes, are to work at 3 bitts per day each.",
+      "Moses and Sampson mentioned in an inventory, likely enslaved people.",
+      "Jimmy, likely an enslaved person, went home.",
+      "Franklin, likely an enslaved person, to be brought in.",
+      "Reference to 'States' (estates) producing 'Hh.' (hogsheads), implying enslaved labor."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11864881.pdf_50"
+  }
+]

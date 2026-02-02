@@ -1,0 +1,135 @@
+[
+  {
+    "transcription_verbatim": "* Hoten! I have killed only One Squab Duck, & 2 Doughill\nHowls, Since I Come to the Inn\n\nThings Sold from ye: Inn this last year\nwith the worth\n10 June. Mond: 5th: ye: Inn. a Whitting Duck.\n12 Sund: 28th: ye: Inn. a Whitting Duck.\n16 July. Sund: 26th: ye: Inn. a Whitting Duck & a large Cabbage.\n28\n16 Sept: Mond: 11th: ye: Jimmy. a 6d: aba Fiol.\n49 October. Sund: 9th: ye: Jimmy. 3 aba Fiol.\n24\n59\n212\nNovr: Sund: 15th: ye: Jimmy. a 6d: aba Fiol.\nNovr: 29th: ye: Jimmy. a 11d: aba Fiol & a foot.\n\nNovr: Sund: 10th: a aba Fiol to Beggt.\nJune: 17th: ye: Jimmy. 3 aba Fiol.\nMond: 27th: ye: Jimmy. a aba Fiol & a long Duck.\nOctobr: Sat: 5th: ye: Jimmy. a 11d: ye: very Ducks.\n\nNovr: Mond: 11th: a foot: to Beggt.\nSat: 19th: ye: Jimmy. 3 aba Fiol.\n292\n\nOctr: 19th Jany. a Cuba Seal.\nMond: 20th Jany. a Do. Indented.\n\n293\n\n*Note! I have killed only One Squab Duck, & 2 Doughill\nFowler; Since I Come to the Town\n\nThings Sold from ye: Town this last year\n\n10\n12\n16\n26\n16\n49\n24\n59\n212",
+    "transcription_normalized": "* Note! I have killed only one squab duck, and 2 dough-hill owls, since I came to the Inn.\n\nThings sold from the Inn this last year\nwith the worth\nJune, Monday 5th: from the Inn, a Whitting Duck.\nSunday 28th: from the Inn, a Whitting Duck.\nJuly, Sunday 26th: from the Inn, a Whitting Duck and a large Cabbage.\nSeptember, Monday 11th: from the Jimmy, a 6 pence 'aba Fiol'.\nOctober, Sunday 9th: from the Jimmy, 3 'aba Fiol'.\nNovember, Sunday 15th: from the Jimmy, a 6 pence 'aba Fiol'.\nNovember 29th: from the Jimmy, an 11 pence 'aba Fiol' and a foot.\n\nNovember, Sunday 10th: an 'aba Fiol' to Beggt.\nJune 17th: from the Jimmy, 3 'aba Fiol'.\nMonday 27th: from the Jimmy, an 'aba Fiol' and a long Duck.\nOctober, Saturday 5th: from the Jimmy, 11 pence for the very Ducks.\n\nNovember, Monday 11th: a foot to Beggt.\nSaturday 19th: from the Jimmy, 3 'aba Fiol'.\n\nOctober 19th, January: a Cuba Seal.\nMonday 20th, January: a Ditto Indented.\n\n* Note! I have killed only one squab duck, and 2 dough-hill fowler (birds); since I came to the Town.\n\nThings sold from the Town this last year",
+    "people": [
+      {
+        "name": "Beggt.",
+        "role": "Recipient of goods"
+      }
+    ],
+    "geography": [
+      "the Inn",
+      "ye: Jimmy",
+      "the Town"
+    ],
+    "economy": [
+      {
+        "item": "One Squab Duck",
+        "action": "killed"
+      },
+      {
+        "item": "2 Doughill Howls",
+        "action": "killed"
+      },
+      {
+        "item": "a Whitting Duck",
+        "action": "sold",
+        "location": "ye: Inn"
+      },
+      {
+        "item": "a Whitting Duck",
+        "action": "sold",
+        "location": "ye: Inn"
+      },
+      {
+        "item": "a Whitting Duck",
+        "action": "sold",
+        "location": "ye: Inn"
+      },
+      {
+        "item": "a large Cabbage",
+        "action": "sold",
+        "location": "ye: Inn"
+      },
+      {
+        "item": "a aba Fiol",
+        "action": "sold",
+        "price": "6d",
+        "location": "ye: Jimmy"
+      },
+      {
+        "item": "3 aba Fiol",
+        "action": "sold",
+        "location": "ye: Jimmy"
+      },
+      {
+        "item": "a aba Fiol",
+        "action": "sold",
+        "price": "6d",
+        "location": "ye: Jimmy"
+      },
+      {
+        "item": "a aba Fiol",
+        "action": "sold",
+        "price": "11d",
+        "location": "ye: Jimmy"
+      },
+      {
+        "item": "a foot",
+        "action": "sold",
+        "location": "ye: Jimmy"
+      },
+      {
+        "item": "a aba Fiol",
+        "action": "sold",
+        "recipient": "Beggt."
+      },
+      {
+        "item": "3 aba Fiol",
+        "action": "sold",
+        "location": "ye: Jimmy"
+      },
+      {
+        "item": "a aba Fiol",
+        "action": "sold",
+        "location": "ye: Jimmy"
+      },
+      {
+        "item": "a long Duck",
+        "action": "sold",
+        "location": "ye: Jimmy"
+      },
+      {
+        "item": "ye: very Ducks",
+        "action": "sold",
+        "price": "11d",
+        "location": "ye: Jimmy"
+      },
+      {
+        "item": "a foot",
+        "action": "sold",
+        "recipient": "Beggt."
+      },
+      {
+        "item": "3 aba Fiol",
+        "action": "sold",
+        "location": "ye: Jimmy"
+      },
+      {
+        "item": "a Cuba Seal",
+        "action": "sold"
+      },
+      {
+        "item": "a Do. Indented (Cuba Seal, indented)",
+        "action": "sold"
+      },
+      {
+        "item": "One Squab Duck",
+        "action": "killed"
+      },
+      {
+        "item": "2 Doughill Fowler",
+        "action": "killed"
+      }
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": null,
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11864865.pdf_97"
+  }
+]

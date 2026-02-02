@@ -1,0 +1,21 @@
+[
+  {
+    "transcription_verbatim": "Jany 17th 1793\nRecd of Mr. J.\nfor 10 days = 10\n14th 1793\nRecd of Mr. B.\nfor 14 days = 14\n17th\nRecd of Mr. S.\nfor 13 days = 13",
+    "transcription_normalized": "January 17th, 1793\nReceived of Mr. J.\nfor 10 days = 10\n14th, 1793\nReceived of Mr. B.\nfor 14 days = 14\n17th\nReceived of Mr. S.\nfor 13 days = 13",
+    "people": [
+      "Mr. J.",
+      "Mr. B.",
+      "Mr. S."
+    ],
+    "geography": null,
+    "economy": "Receipts of payment: 'Recd of Mr. J. for 10 days = 10', 'Recd of Mr. B. for 14 days = 14', 'Recd of Mr. S. for 13 days = 13'. These entries indicate payments received, likely for services or goods, with the number of days corresponding to the amount received, suggesting a daily rate of 1 unit (currency unspecified).",
+    "weather": null,
+    "punishment": null,
+    "slavery": null,
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_12045831.pdf_1"
+  }
+]

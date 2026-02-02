@@ -1,0 +1,136 @@
+[
+  {
+    "transcription_verbatim": "Sunday, June 24th 1781. After Zinn, a bit.\nMid. for Base, Sis in bitworth, 13 bit.\n\n+ George Inglis worth, has escaped from Savanna la Mar\njustly in debt.\n\n+ It is said Mr. Higdon has tried the house he lived in,\nat Dook-Dook, with some of Mr. Jones, goods in it,\nhim and his Estate Woman, made their Escape! a Negro man\n\nIn the Morning rode to the Halsey, and Saved Mr. Haywardship\n137 bit.\nRecd. for a At. of pd. Carter \u00a31.0.0. Sold Jno. Monroe.\n+ Rode from the Halsey to Mr. Richies, What the\nTivis. Said him 3 dillor or Subscription for the New Magazine,\nthat is going to be Published in the Island or Mr. Samuel Ashe\nDefunct but I had 870 are.\n\nHad Oranges &c. &c.\nMr. Defunt, Mason & Ashe, Mr. Richies & 3 Children\nMr. Thos. Tomlinson, Mr. Wm. Hodington, Mr. Samuel Ashe, myself & Mr. Huston\n2 Mac white, Whame I dont know & 2 or 3 En attotton & Five Negroes.\nHad a state from Mr. Gholson rode to Southfield & Din'd in the\nto-morrow rode home. Mr. Wieht Estate there.\n95\n\nin Mr. Hondford. Underhed\nExtenjinary: Made a good\nabouts 14. Mm: long.\n\n* Towards, tried best, &c.\n\nMonday 25th. Cued in, & Company, Watchman. & Did fishing.\nNegroes weeding New garden. X Linda Come off his night turn.\n\nMary's Jaw: Swelled with the Gumery. She has tooth.\nX Sold, 2. of Hogshead Brush Button 2 bits: Offrages, &c: Ockroes, &c: = 295 bits.\n+ Mr. Simonds rode over, to See if I would employ him, Stated 10. Days.\na White Cooper Called, gave him Dinner.\n\nMr. Wilson Come over, & Sat the Evening.\n\n* Hod. Flower & Head bed, &c. very Unwell.\n\nTuesday 26th. Finished New garden, then repairing Causeway over\nthe Land again. Linda, & Mary, his",
+    "transcription_normalized": "Sunday, June 24th, 1781. After Zinn, a bit. Midday for Base, Sis in Bitworth, 13 bits. George Inglisworth has escaped from Savanna la Mar, justly in debt. It is said Mr. Higdon has tried the house he lived in, at Dook-Dook, with some of Mr. Jones's goods in it. He, his enslaved estate woman, and an enslaved Negro man made their escape! In the morning, I rode to The Halsey, and secured Mr. Haywardship 137 bits. Received for an account of paid Carter \u00a31.0.0. Sold to John Monroe. Rode from The Halsey to Mr. Richies. What the Tivis. He mentioned 3 dollars or a subscription for the New Magazine that is going to be published in the island, or Mr. Samuel Ashe, deceased, but I had 870 [unclear unit, possibly acres or reals]. Had oranges etc. Mr. Defunct, Mason & Ashe, Mr. Richies & 3 children, Mr. Thomas Tomlinson, Mr. William Hodington, Mr. Samuel Ashe, myself & Mr. Huston, 2 white men (whose names I don't know) & 2 or 3 [unclear] & five Negroes. Had a statement from Mr. Gholson. Rode to Southfield and dined there. Tomorrow rode home. Mr. Wieht's estate is there. 95 in Mr. Hondford. Underhead. Extraordinary: Made a good [unclear item] about 14 mm long. Towards, tried best, etc. Monday, 25th. Cued in, & Company, Watchman. & Did fishing. Negroes weeding the New Garden. Linda came off his night turn. Mary's jaw swelled with gum disease. She has a toothache. Sold 2 hogshead brush buttons for 2 bits; offal, etc.; okra, etc. = 295 bits. Mr. Simonds rode over to see if I would employ him. Stated 10 days. A white cooper called; gave him dinner. Mr. Wilson came over and sat the evening. [Thistlewood] had a fever and headache, etc., very unwell. Tuesday, 26th. Finished the New Garden, then repairing the causeway over the land again. Linda and Mary, his [unclear].",
+    "people": {
+      "enslaved_people": [
+        "Base",
+        "Sis",
+        "Estate Woman",
+        "a Negro man",
+        "Linda",
+        "Mary",
+        "Five Negroes"
+      ],
+      "white_overseers_owners": [
+        "George Inglisworth",
+        "Mr. Higdon",
+        "Mr. Jones",
+        "Mr. Haywardship",
+        "Carter",
+        "Jno. Monroe",
+        "Mr. Richies",
+        "Mr. Samuel Ashe",
+        "Mr. Defunt",
+        "Mason",
+        "Mr. Thos. Tomlinson",
+        "Mr. Wm. Hodington",
+        "Mr. Huston",
+        "Mr. Gholson",
+        "Mr. Wieht",
+        "Mr. Hondford",
+        "Mr. Simonds",
+        "a White Cooper",
+        "Mr. Wilson",
+        "Thistlewood (myself)"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Savanna la Mar",
+      "Dook-Dook",
+      "The Halsey",
+      "Southfield",
+      "The Island",
+      "New Garden",
+      "Bitworth"
+    ],
+    "economy": {
+      "transactions": [
+        "Saved Mr. Haywardship 137 bit.",
+        "Recd. for a At. of pd. Carter \u00a31.0.0.",
+        "Sold Jno. Monroe.",
+        "Said him 3 dillor or Subscription for the New Magazine",
+        "Sold, 2. of Hogshead Brush Button 2 bits: Offrages, &c: Ockroes, &c: = 295 bits."
+      ],
+      "debts": [
+        "George Inglis worth, has escaped from Savanna la Mar justly in debt."
+      ],
+      "prices_wages": [
+        "13 bit",
+        "137 bit",
+        "\u00a31.0.0",
+        "3 dillor",
+        "2 bits",
+        "295 bits"
+      ],
+      "goods_services": [
+        "goods (of Mr. Jones)",
+        "New Magazine (subscription)",
+        "Oranges",
+        "Hogshead Brush Button",
+        "Offrages",
+        "Ockroes",
+        "employment (10 Days)"
+      ]
+    },
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Estate Woman, made their Escape! a Negro man",
+      "Five Negroes",
+      "Negroes weeding New garden.",
+      "Linda Come off his night turn."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 3,
+    "entry_id": "Diary_11875008.pdf_32"
+  },
+  {
+    "transcription_verbatim": "you.\n\nRice for Potatoes, 2 bits = 295 bits.\n\nIn the Morning Mr. Wilson & me rode to Lygett, breakfasted there\n& Did also Mr. Costly Cannon, & Miss Darrill Frager; Went home\nto Dinner.\n\nWorth twice to Mr. Monell, & me two enfours: Sent 2. Potatoes\nCause to get a good one made from them.\n\n96",
+    "transcription_normalized": "Rice for potatoes, two bits equals two hundred ninety-five bits. In the morning, Mr. Wilson and I rode to Lygett, breakfasted there, and did also Mr. Costly Cannon and Miss Darrill Frager. We went home to dinner. Worth twice to Mr. Monell, and to me two enfours. Sent two potatoes, because to get a good one made from them.",
+    "people": [
+      {
+        "name": "Mr. Wilson",
+        "type": "white overseer/owner"
+      },
+      {
+        "name": "Thomas Thistlewood",
+        "type": "white overseer/owner"
+      },
+      {
+        "name": "Mr. Costly Cannon",
+        "type": "white overseer/owner"
+      },
+      {
+        "name": "Miss Darrill Frager",
+        "type": "white overseer/owner"
+      },
+      {
+        "name": "Mr. Monell",
+        "type": "white overseer/owner"
+      }
+    ],
+    "geography": [
+      "Lygett"
+    ],
+    "economy": [
+      "Rice for Potatoes, 2 bits = 295 bits (transaction/value calculation)",
+      "2 bits (monetary unit)",
+      "295 bits (monetary unit)",
+      "Worth twice to Mr. Monell, & me two enfours (value statement, 'enfours' as a unit of value)",
+      "two enfours (monetary/value unit)",
+      "Sent 2. Potatoes Cause to get a good one made from them (implied transaction or production related to potatoes)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": null,
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 4,
+    "entry_id": "Diary_11875008.pdf_32"
+  }
+]

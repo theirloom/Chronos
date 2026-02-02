@@ -1,0 +1,103 @@
+[
+  {
+    "transcription_verbatim": "Thursday, April 16th: 1790. x Mr. Rython has greatly improved\nhis Place Since I was last there, got a Pretty Garden, & he\nhe gave me Some Turnips, Such as I never did See.\n* At Night from Milich O. at the South end of the Nigga.\n\nFriday 17th: x Nigroes chopping Logwood, &c. # At Night from Shabin.\nWrote to Mr. Rython Esqr. & returned his Saddle Cloth (to which\nhe lent me upon my Saddle) to buy me off from off the worst Saddle\nalso Sent him Labian Joemine, & African rope cutting.\nSent a Note from him, with a recpt. to make Bread.\n\nWrote to Mr. Hayward, by Franke, & Sent him 3 Head Cabbages.\nhe Sent me a roll off Wine to impregnate Waters with.\n\nFor Goods, a bill. Viz: for Cabbages, 3 bills, & for Oranges 3 d: = 216 bills.\n\nWrote to Mr. Jonah Blake, by Jemmy, & Sent the Mr. Thad\nof Guysing East India Gage from Ellis, Directions &c. Gage 26.\nAnd the Present State of great Britain & North America, Gage 27.\n&c. Viz: a Note from him. x Sent Mr. Woch, Vine Cuttings.\n\nWrote to Mr. Wood, by Cefor: & recd: an Answer?\nMr. Wilson has been out almost a fortnight, Come home to-day, & I order\noverland Set the Evening with one. x Shadwell Supt a Lamb.",
+    "transcription_normalized": "Thursday, April 16th, 1790. Mr. Rython has greatly improved his place since I was last there; he has a pretty garden, and he gave me some turnips, such as I never did see. At night, [received a message/item] from Milich O. at the south end of the 'Nigga' [area/settlement].\n\nFriday 17th: Negroes chopping logwood, etc. At night, [received a message/item] from Shabin. Wrote to Mr. Rython, Esquire, and returned his saddle cloth (which he lent me upon my saddle) to buy me off from the worst saddle. Also sent him Labian Joemine and African rope cutting. Sent a note from him, with a receipt to make bread.\n\nWrote to Mr. Hayward, by Franke, and sent him 3 head of cabbages. He sent me a roll of wine to impregnate waters with.\n\nFor goods, a bill. Namely: for cabbages, 3 bills, and for oranges, 3 pence, totaling 216 bills.\n\nWrote to Mr. Jonah Blake, by Jemmy, and sent the 'Mr. Thad of Guysing East India Gage' from Ellis, with directions, etc. (Gage 26). And 'The Present State of Great Britain & North America' (Gage 27). Etc. Namely: a note from him. Sent Mr. Woch vine cuttings.\n\nWrote to Mr. Wood, by Cefor, and received an answer. Mr. Wilson has been out almost a fortnight, came home today, and I ordered [something] overland. Set the evening with one. Shadwell supped a lamb.",
+    "people": [
+      {
+        "name": "Mr. Rython",
+        "status": "white owner/neighbor"
+      },
+      {
+        "name": "Milich O.",
+        "status": "enslaved person"
+      },
+      {
+        "name": "Shabin",
+        "status": "enslaved person"
+      },
+      {
+        "name": "Labian Joemine",
+        "status": "enslaved person"
+      },
+      {
+        "name": "African rope cutting",
+        "status": "enslaved person"
+      },
+      {
+        "name": "Franke",
+        "status": "enslaved person"
+      },
+      {
+        "name": "Mr. Hayward",
+        "status": "white owner/neighbor"
+      },
+      {
+        "name": "Jemmy",
+        "status": "enslaved person"
+      },
+      {
+        "name": "Mr. Jonah Blake",
+        "status": "white owner/neighbor"
+      },
+      {
+        "name": "Mr. Thad",
+        "status": "white owner/neighbor"
+      },
+      {
+        "name": "Ellis",
+        "status": "white owner/neighbor"
+      },
+      {
+        "name": "Mr. Woch",
+        "status": "white owner/neighbor"
+      },
+      {
+        "name": "Cefor",
+        "status": "enslaved person"
+      },
+      {
+        "name": "Mr. Wood",
+        "status": "white owner/neighbor"
+      },
+      {
+        "name": "Mr. Wilson",
+        "status": "white owner/neighbor"
+      },
+      {
+        "name": "Shadwell",
+        "status": "white owner/neighbor"
+      }
+    ],
+    "geography": [
+      "Mr. Rython's Place",
+      "South end of the Nigga"
+    ],
+    "economy": [
+      "Turnips (received as a gift)",
+      "Logwood (chopped, implies economic activity)",
+      "Saddle Cloth (lent and returned)",
+      "3 Head Cabbages (sent)",
+      "Roll of Wine (received)",
+      "Goods (general term for items traded)",
+      "Bill (financial document)",
+      "Cabbages (3 bills)",
+      "Oranges (3 pence)",
+      "Total value: 216 bills",
+      "Vine Cuttings (sent)",
+      "Lamb (supped, implies consumption)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Use of the derogatory term 'Nigga' to refer to an area or settlement of enslaved people.",
+      "'Nigroes chopping Logwood' indicates forced labor.",
+      "Enslaved individuals (Milich O., Shabin, Labian Joemine, African rope cutting, Franke, Jemmy, Cefor) are used as messengers or are 'sent' as property/labor.",
+      "'African rope cutting' likely refers to an enslaved person, possibly by a descriptive skill or origin."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11873957.pdf_21"
+  }
+]

@@ -1,0 +1,97 @@
+[
+  {
+    "transcription_verbatim": "Thursday December 4th: 1756. Binding lower office g: Watts's:\nFlondon & Vera D: x Mr: Chamber Jimmy D: x Sharpt D:\nDavie & Vata D: x Jago in the Garden x Watts. Con. Pide:\nMont: difused.\nx Minish J. D: x my Grocer at g: Gillman Billing, Bother, &c.\nJimmy she Sant\nwas a pe: of Sage Cheese.\nFor 4th brown Cynabrugs Thanks\nSouth Street, at 4d per.\nhe promised last Sunday: is Mr: Billing, Clerk\nin: Hartindale hope to g: I. Penn\nJohnie & Dick, vowed me, & in: Hartindale\nthe River, and to the Hythe Mouth beyond Albins Point\nI Shot 5 Small Plover. a Gray Duck. a Large White gelling\nLincoln Shot 19 Small Wood, at twice.\nFriday 5th: Fine & Cold Binding the lower office g: Watts's:\nFlondon & Vera D: x Mr: Chamber Jimmy D: x Sharpt D:\n296\nConies, & to home the wood, which Davie.\n\non yoiced I led some the Wood, Which Carie\non State have full. Half Night did twice to M. Millets Spring garden for the Plantation.\nMarch 2d: my Negroes did Eggpit Garden, for then billing\nM: Turn for * also had all of Matt Giles & Conlifing\non Tortose by Lickor (Viz) Picked up & Comid to the\nChurchward once to Put upon a Shed over & over.\nSent M: Deacon Some Mudfish & Shrimps: Write to M:\nHugh Concon & recd: a Thorp: Single Sin Nails by Jimmy\n9/4.\nG.M. Lincoln & rowed me over the River. on for as Woodnutt hill.\nfrom whence brought a plank out of the boat on Saturday.\nJ: Hostnote, rode to Sodonna la Mer Find out, &c.\nSaturday 6th: Will dis: Morsele Cutt (Viz: and Chop\nBichler in Foshill Intervals & Some in the Upper Coffee ground.\nGattis (Viz: Conoh Free Piece & Foshill Quice Nomates &c.\nG.M. Giles the Pasture South of the French\nMontori & Pero hove Splitt 510 Trading the Wick.\nM: Cramben Jenny in the Field equals 407 days in all.\n297",
+    "transcription_normalized": "Thursday, December 4th, 1756. Binding the lower office at Watts's.\nFlondon and Vera (Driver/Done). Mr. Chamber Jimmy (Driver/Done). Sharpt (Driver/Done).\nDavie and Vata (Driver/Done). Jago in the Garden. Watts. Con. Pide.\nMont: diffused.\nMinish J. (Driver/Done). My Grocer at Gillman Billing, Bother, etc.\nJimmy, she sent a piece of Sage Cheese.\nFor 4th brown Cynaburgs, thanks.\nSouth Street, at 4 pence per.\nHe promised last Sunday: is Mr. Billing, Clerk.\nIn Hartindale, hope to get I. Penn.\nJohnie and Dick vowed me, and in Hartindale.\nThe River, and to the Hythe Mouth beyond Albins Point.\nI shot 5 small Plover, a Gray Duck, a large White Gull.\nLincoln shot 19 small Wood, at twice.\nFriday, 5th: Fine and Cold. Binding the lower office at Watts's.\nFlondon and Vera (Driver/Done). Mr. Chamber Jimmy (Driver/Done). Sharpt (Driver/Done).\nConies (rabbits), and to home the wood, which Davie.\n\nOn [unclear], I led some of the wood, which Carie.\nOn state, have full. Half night did twice to Mr. Millets Spring Garden for the Plantation.\nMarch 2nd: My Negroes did Eggpit Garden, for their billing.\nMr. Turn for [unclear] also had all of Matt Giles and Conlifing.\nOn Tortoise by Lickor (namely) picked up and committed to the\nChurchward once to put upon a shed over and over.\nSent Mr. Deacon some Mudfish and Shrimps. Wrote to Mr.\nHugh Concon and received a Thorp: Single Shingle Nails by Jimmy.\n9 shillings 4 pence.\nG.M. Lincoln and rowed me over the River, on towards Woodnutt Hill.\nFrom whence brought a plank out of the boat on Saturday.\nJ. Hostnote rode to Sodonna la Mer, find out, etc.\nSaturday, 6th: Will discussed Morsele Cutt (namely: and Chop).\nBichler in Foshill Intervals and some in the Upper Coffee Ground.\nGattis (namely: Conoh Free Piece and Foshill Quice Nomates, etc.).\nG.M. Giles the Pasture South of the French.\nMontori and Pero have split 510, trading the wick.\nMr. Cramben Jenny in the field equals 407 days in all.",
+    "people": {
+      "enslaved": [
+        "Flondon",
+        "Vera",
+        "Jimmy",
+        "Sharpt",
+        "Davie",
+        "Vata",
+        "Jago",
+        "Watts",
+        "Mont",
+        "Minish J.",
+        "Bother",
+        "Carie",
+        "Montori",
+        "Pero",
+        "Jenny",
+        "my Negroes"
+      ],
+      "white_overseers_owners": [
+        "Mr. Chamber",
+        "my Grocer",
+        "Gillman Billing",
+        "Mr. Billing",
+        "Hartindale",
+        "I. Penn",
+        "Johnie",
+        "Dick",
+        "Lincoln",
+        "M. Millets",
+        "Mr. Turn",
+        "Matt Giles",
+        "Conlifing",
+        "Mr. Deacon",
+        "Mr. Hugh Concon",
+        "G.M. Lincoln",
+        "J. Hostnote",
+        "Will",
+        "Bichler",
+        "Gattis",
+        "G.M. Giles",
+        "Mr. Cramben"
+      ],
+      "family": null
+    },
+    "geography": [
+      "lower office",
+      "Garden",
+      "South Street",
+      "the River",
+      "Hythe Mouth",
+      "Albins Point",
+      "M. Millets Spring Garden",
+      "Plantation",
+      "Eggpit Garden",
+      "Tortoise",
+      "Churchward",
+      "Woodnutt Hill",
+      "Sodonna la Mer",
+      "Foshill Intervals",
+      "Upper Coffee Ground",
+      "Pasture South of the French",
+      "the Wick"
+    ],
+    "economy": [
+      "4d per (for Cynaburgs)",
+      "9/4 (for Single Shingle Nails)",
+      "Trading the Wick",
+      "407 days (labor calculation)",
+      "billing (implies accounting/payment)"
+    ],
+    "weather": [
+      "Fine & Cold"
+    ],
+    "punishment": null,
+    "slavery": [
+      "Binding lower office: Flondon & Vera D:, Mr: Chamber Jimmy D:, Sharpt D:, Davie & Vata D:, Jago in the Garden, Watts, Mont: difused, Minish J. D:, my Grocer at Gillman Billing, Bother, &c. (listing enslaved people and their tasks)",
+      "my Negroes did Eggpit Garden (enslaved labor)",
+      "Conies, & to home the wood, which Davie (enslaved person Davie performing work)",
+      "I led some the Wood, Which Carie (enslaved person Carie performing work)",
+      "Montori & Pero hove Splitt 510 Trading the Wick (enslaved people Montori and Pero performing labor)",
+      "M: Cramben Jenny in the Field equals 407 days in all (quantification of enslaved labor)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": [
+      "he promised last Sunday (implies a Sunday activity, possibly church-related)",
+      "Churchward once to Put upon a Shed over & over (suggests a religious or community context)"
+    ],
+    "chunk_id": 0,
+    "entry_id": "Diary_12016953.pdf_96"
+  }
+]

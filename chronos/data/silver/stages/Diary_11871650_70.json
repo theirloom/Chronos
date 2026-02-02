@@ -1,0 +1,61 @@
+[
+  {
+    "transcription_verbatim": "Sunday 29th Dec: 1794. 7 For 70 I bontony & Stitts.\nat Night. Com: Philbock. (form. Cope. ufer)\nMonday 30th: Mr. Anderson's Cope, Purvis, Fochie, Hope, Hazon,\nLitte Quashe, Myrtilla, Hornbe, Rido & old Philbock's Negroes.\nMr. Barnett, Cafer heuter, Cope, Ireland & Nancy Rose.\nMr. Fraziers & George & Jasminia Carpenters.\nA load Copper wood land home.\nImploy'd getting Rails to make Stakes for ye. Sheep & good then.\nWrote a letter from Mr. Cope. Wrote to Mr. Anderson.\nMade Eight Cope Bottle of Lime Shrub, & the proportion.\nwith 17 Rum, and a great deal of Sugar. 15 Micherer Zime\ngone on Mr. Barnett's Negro, a Slave Yette.\nTurning it in to Wash for Mr. Anderson's & Mr. Barnett's Negroes.\ngetting only Sorth oil today.\nTuesday 31: Mr. Anderson's\nLay to in Commencing Dron\nDigging holes for ye. Sheep & Dron Doth. getting\nCattle Dron\ngetting\nto height the Co",
+    "transcription_normalized": "Sunday 29th December 1794. 7 for 70. I [unclear word] and Stitts.\nAt night. Commander Philbock. (formerly Cope, usher)\nMonday 30th: Mr. Anderson's [enslaved people]: Cope, Purvis, Fochie, Hope, Hazon,\nLittle Quashe, Myrtilla, Hornbe, Rido and old Philbock's Negroes.\nMr. Barnett's [enslaved people]: Cafer heuter, Cope, Ireland and Nancy Rose.\nMr. Fraziers' [enslaved people]: George and Jasminia Carpenters.\nA load of copper wood was landed home.\nEmployed getting rails to make stakes for the sheep and [unclear word].\nWrote a letter from Mr. Cope. Wrote to Mr. Anderson.\nMade eight [unclear unit] bottles of lime shrub, and the proportion\nwith 17 [units of] rum, and a great deal of sugar. 15 [unclear unit] [unclear word]\n[This amount was] gone on Mr. Barnett's Negro, a slave named Yette.\nTurning it into wash for Mr. Anderson's and Mr. Barnett's Negroes.\nGetting only [unclear type of] oil today.\nTuesday 31st: Mr. Anderson's [enslaved people]\nLay to in commencing [unclear word]\nDigging holes for the sheep and [unclear words]. Getting\nCattle [unclear word]\nGetting\nto height the [unclear word]",
+    "people": {
+      "enslaved_people": [
+        "Cope (Mr. Anderson's)",
+        "Purvis",
+        "Fochie",
+        "Hope",
+        "Hazon",
+        "Litte Quashe",
+        "Myrtilla",
+        "Hornbe",
+        "Rido",
+        "old Philbock's Negroes (group)",
+        "Cafer heuter",
+        "Cope (Mr. Barnett's)",
+        "Ireland",
+        "Nancy Rose",
+        "George (Carpenter)",
+        "Jasminia (Carpenter)",
+        "Yette"
+      ],
+      "white_overseers_owners": [
+        "Mr. Anderson",
+        "Mr. Barnett",
+        "Mr. Fraziers",
+        "Mr. Cope",
+        "Com: Philbock (form. Cope. ufer)"
+      ],
+      "family": null
+    },
+    "geography": [
+      "home"
+    ],
+    "economy": [
+      "7 For 70 (unclear transaction/wager)",
+      "A load Copper wood land home (transport of goods)",
+      "Made Eight Cope Bottle of Lime Shrub",
+      "proportion with 17 Rum",
+      "great deal of Sugar",
+      "15 Micherer Zime (unclear item/amount)",
+      "gone on Mr. Barnett's Negro, a Slave Yette (cost/allocation related to enslaved person)",
+      "getting only Sorth oil today (acquisition of commodity)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Mention of 'Negroes' belonging to Mr. Anderson, old Philbock, Mr. Barnett, Mr. Fraziers.",
+      "Specific enslaved individuals named: Cope, Purvis, Fochie, Hope, Hazon, Litte Quashe, Myrtilla, Hornbe, Rido, Cafer heuter, Ireland, Nancy Rose, George, Jasminia, Yette.",
+      "Explicit identification of 'a Slave Yette'.",
+      "Provision of 'Wash' for Mr. Anderson's & Mr. Barnett's Negroes."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11871650.pdf_70"
+  }
+]

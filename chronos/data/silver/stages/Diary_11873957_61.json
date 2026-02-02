@@ -1,0 +1,79 @@
+[
+  {
+    "transcription_verbatim": "Saturday, November 7th. 1778. x gave my Higness Today.\nTo Diggy, 2 bits. Mary, 2 Do: & Sally Do: to shift them.\nMy Mary Mortons fit down, has made a Stitch to the Egypt Robin.\nLincoln Stat 3 Fiel & 2 Shovel bill Ducks. x For a Hatte of Rum 2 bits.\nRuffer 3 Fiel & a Shovel bill 7 bits. = 933 bits.\nIn ye Evening rode to Susanna la Moor. Mr. W: Blake beggd\nmy Vote in Case this Parish Should Send 3 Members or deputes.\nFrom Custom of ye Frost to fight good, (Came on as follows,\nWilson 1. Dinsbay 2. Oldman 3. Hute 4. Robertson 5. F.F. 6.\nLewis 7. Hornby 8. Lightfoot 9. Smith 10.\nIt ye: booth at 9 oClock & took an hour each, but I took all\nrighted, & upon the Platform for the most part.\nHad a Supper in Cold fowle, a Tongue, Cheese, & ale Porter\nWine, Brandy, candied Water, &c. Those I found to be found\nby Dr: Lightfoot, Mr: Smith, Mr: Lewis & Dr: Dinsbay.\n185.",
+    "transcription_normalized": "Saturday, November 7th, 1778. I gave my Highness today.\nTo Diggy, 2 bits. Mary, 2 ditto; and Sally ditto; to shift them.\nMy Mary Mortons sat down, has made a stitch to the Egypt Robin.\nLincoln sold 3 Fowls and 2 Shovel-bill Ducks. I bought a Hat of Rum for 2 bits.\nRuffer sold 3 Fowls and a Shovel-bill for 7 bits. Total = 933 bits.\nIn the evening, I rode to Susanna la Moor's. Mr. W. Blake begged my vote in case this Parish should send 3 members or deputies.\nFrom the custom of the Frost to fight well, (It came on as follows,\nWilson 1. Dinsbay 2. Oldman 3. Hute 4. Robertson 5. F.F. 6.\nLewis 7. Hornby 8. Lightfoot 9. Smith 10.\nIt was at the booth at 9 o'clock and took an hour each, but I took all righted, and upon the platform for the most part.\nHad a supper of cold fowl, a tongue, cheese, and ale, porter, wine, brandy, candied water, etc. Those I found to be provided by Dr. Lightfoot, Mr. Smith, Mr. Lewis, and Dr. Dinsbay.",
+    "people": {
+      "enslaved": [
+        "Higness",
+        "Diggy",
+        "Mary",
+        "Sally",
+        "Mary Mortons",
+        "Egypt Robin",
+        "Lincoln",
+        "Ruffer"
+      ],
+      "white_overseers_owners": [],
+      "family": [],
+      "other": [
+        "Susanna la Moor",
+        "Mr. W. Blake",
+        "Wilson",
+        "Dinsbay",
+        "Oldman",
+        "Hute",
+        "Robertson",
+        "F.F.",
+        "Lewis",
+        "Hornby",
+        "Lightfoot",
+        "Smith",
+        "Dr. Lightfoot",
+        "Mr. Smith",
+        "Mr. Lewis",
+        "Dr. Dinsbay"
+      ]
+    },
+    "geography": [
+      "this Parish"
+    ],
+    "economy": {
+      "transactions": [
+        "gave Diggy 2 bits",
+        "gave Mary 2 bits",
+        "gave Sally 2 bits",
+        "Lincoln sold 3 Fowls & 2 Shovel-bill Ducks",
+        "bought a Hatte of Rum for 2 bits",
+        "Ruffer sold 3 Fowls & a Shovel-bill for 7 bits"
+      ],
+      "prices": [
+        "2 bits (for Diggy)",
+        "2 bits (for Mary)",
+        "2 bits (for Sally)",
+        "2 bits (for a Hatte of Rum)",
+        "7 bits (for Ruffer's items)"
+      ],
+      "debts": null,
+      "wagers": null,
+      "total_sums": [
+        "933 bits"
+      ],
+      "political_economy": "Mr. W. Blake begged Thistlewood's vote for a parish election."
+    },
+    "weather": [
+      "Frost"
+    ],
+    "punishment": null,
+    "slavery": [
+      "Payments to enslaved individuals (Higness, Diggy, Mary, Sally)",
+      "\"to shift them\" (referring to Mary and Sally, possibly reassigning duties or location)",
+      "Enslaved individuals involved in domestic work (\"Mary Mortons fit down, has made a Stitch to the Egypt Robin\")",
+      "Enslaved individuals involved in sales/trade (\"Lincoln Stat 3 Fiel & 2 Shovel bill Ducks\", \"Ruffer 3 Fiel & a Shovel bill 7 bits\")"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11873957.pdf_61"
+  }
+]

@@ -1,0 +1,85 @@
+[
+  {
+    "transcription_verbatim": "Thursday, October 11th 1779. X Solon & Phoebe Do:\n13 hams, at bygett. Sat D.M. Mory at home Sich.\n\nWilliam Henry Ricketts Esqr. & R. B: Rytten Esqr. Din'd with\nme, bed in the Evening they Went away. Mr. Ricketts found\nme his Bond for my Legacy & Commission, but We Did Nothing.\nKilled a Turkey Pullet. # Wheat began to offer from Whitchurch ppp.\nMr. Wilson Come over, & Sat de Evening.\n\nFriday 22: X Solon & Phoebe Do:\n+ gave Mary a Dose of Salts. (X 12 Handi at bygett.\n= 63 \u00bd Days this Week.\n#Turned D: Tom: & Hall, & Mr. Hacks Monoscript Lectures.\n\nW.M. Rode to Savanna la Morr, (Swore to my giving in Gen\n201. M.G. 31. had off that 201. Sy: & Sat up, gave it to Mr. Chambers;\nreturned to Dinner.\n+ Mr: Hayward returned & I sent Advice to the People; he Sat one,\nMisinformation: or prejudicial assertions on the Moral Nature of Man, &c\n165",
+    "transcription_normalized": "Thursday, October 11th, 1779. Solon and Phoebe did [work/something].\n13 hams, at Bygett. Saturday, D.M. Mory at home, sick.\n\nWilliam Henry Ricketts Esquire and R. B. Rytten Esquire dined with me, and retired for the evening; they went away. Mr. Ricketts found me his bond for my legacy and commission, but we did nothing [further with it].\nKilled a turkey pullet. Wheat began to be offered from Whitchurch, [price per unit, e.g., per pound/peck].\nMr. Wilson came over and stayed the evening.\n\nFriday, 22nd: Solon and Phoebe did [work/something].\nGave Mary a dose of salts. 12 'Handi' [likely enslaved laborers] at Bygett.\n63 and a half days this week.\nTurned D. Tom and Hall, and Mr. Hack's manuscript lectures.\n\nW.M. rode to Savanna-la-Mar. Swore to my giving in General [account/report] 201, M.G. 31. Had off that 201. Sy. and sat up, gave it to Mr. Chambers; returned to dinner.\nMr. Hayward returned, and I sent advice to the people; he sat [and read/discussed] one [piece/lecture/essay titled]: 'Misinformation: or prejudicial assertions on the Moral Nature of Man, etc.'",
+    "people": [
+      {
+        "name": "Solon",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Phoebe",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Mory",
+        "role": "enslaved person (likely)"
+      },
+      {
+        "name": "William Henry Ricketts",
+        "role": "white associate"
+      },
+      {
+        "name": "R. B. Rytten",
+        "role": "white associate"
+      },
+      {
+        "name": "Mr. Wilson",
+        "role": "white associate"
+      },
+      {
+        "name": "Mary",
+        "role": "enslaved person (likely)"
+      },
+      {
+        "name": "D. Tom",
+        "role": "enslaved person (likely)"
+      },
+      {
+        "name": "Hall",
+        "role": "enslaved person (likely)"
+      },
+      {
+        "name": "Mr. Hack",
+        "role": "white associate/author"
+      },
+      {
+        "name": "W.M.",
+        "role": "white associate/Thistlewood"
+      },
+      {
+        "name": "Mr. Chambers",
+        "role": "white associate"
+      },
+      {
+        "name": "Mr. Hayward",
+        "role": "white associate"
+      }
+    ],
+    "geography": [
+      "Bygett",
+      "Whitchurch",
+      "Savanna-la-Mar"
+    ],
+    "economy": [
+      "Bond for Legacy & Commission",
+      "Wheat offering (market activity)",
+      "General account/report 201, M.G. 31",
+      "201. Sy. (account/report)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Solon and Phoebe performing work",
+      "Mory sick at home (enslaved person's health)",
+      "Mary given a dose of salts (medical care for enslaved person)",
+      "12 'Handi' (likely enslaved laborers) at Bygett",
+      "Tracking of 63.5 labor days for the week"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11873957.pdf_55"
+  }
+]

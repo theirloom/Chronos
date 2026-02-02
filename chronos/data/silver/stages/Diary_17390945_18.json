@@ -1,0 +1,72 @@
+[
+  {
+    "transcription_verbatim": "Thursday 31: March 1768. Comb\u2019d And Scraping\nfrom left the Posts in my house.\n\nNegroes Do. X (m: i: hofsleba gave me Some Noward\nNoward Huer. Dogert?\nMr: Hockmore the North: Billy Cocke Postner is dead\n\nRode to Mr: Hoy, Was not Called upon the Jury today Stretton\ndined at Mr: Hayward, as did Mr: Hofleton also: In ye: Evening\nrode home. X After Dinner both Mr: Hayward and me did\nwith drinking Some thick Porter. We imagined\nTook up, lay in Mr: Hayward a little of humber oil, 3 bills\na bottle of English Wine 2 bills.\n\nBegon to Wear Daring of New Shoes, 910:1.1768.\n\nFriday, April 1: 1768. Comberstone Painted my Bridge Posts, and\nPosts of a Stone Room, Then begon to Paint the Posts, finish",
+    "transcription_normalized": "Thursday, March 31, 1768. I combed and scraped the posts in my house, starting from the left.\n\nThe Negroes also performed work. X (Mr. I. Hofsleba gave me some Noward Huer. Dogert?)\nMr. Hockmore, from the North, [and] Billy Cocke, the Postner, is dead.\n\nI rode to Mr. Hoy's. I was not called upon the jury today in Stretton.\nI dined at Mr. Hayward's, as did Mr. Hofleton. In the evening, I rode home. X After dinner, both Mr. Hayward and I drank some thick porter. We then acquired, while at Mr. Hayward's, a little of Humber oil, costing 3 bills, and a bottle of English wine, costing 2 bills.\n\nI began to wear new shoes, daringly, on September 10, 1768.\n\nFriday, April 1, 1768. Comberstone painted my bridge posts and the posts of a stone room. Then he began to paint the posts, [and will] finish [them].",
+    "people": [
+      {
+        "name": "Negroes",
+        "category": "enslaved people"
+      },
+      {
+        "name": "m: i: hofsleba",
+        "category": "white acquaintance"
+      },
+      {
+        "name": "Mr: Hockmore",
+        "category": "white acquaintance"
+      },
+      {
+        "name": "Billy Cocke",
+        "category": "white acquaintance",
+        "occupation": "Postner",
+        "status": "deceased"
+      },
+      {
+        "name": "Mr: Hoy",
+        "category": "white acquaintance"
+      },
+      {
+        "name": "Mr: Hayward",
+        "category": "white acquaintance"
+      },
+      {
+        "name": "Mr: Hofleton",
+        "category": "white acquaintance"
+      },
+      {
+        "name": "Comberstone",
+        "category": "white worker"
+      },
+      {
+        "name": "Thomas Thistlewood",
+        "category": "diarist/owner"
+      }
+    ],
+    "geography": [
+      "my house",
+      "Mr: Hoy's",
+      "Stretton",
+      "Mr: Hayward's",
+      "the North",
+      "Bridge Posts",
+      "Stone Room"
+    ],
+    "economy": [
+      "humber oil, 3 bills",
+      "English Wine, 2 bills",
+      "New Shoes",
+      "thick Porter (consumed)",
+      "Painting work by Comberstone"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Negroes performing labor"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_17390945.pdf_18"
+  }
+]

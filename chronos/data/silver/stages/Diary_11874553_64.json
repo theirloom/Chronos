@@ -1,0 +1,55 @@
+[
+  {
+    "transcription_verbatim": "June 17. 1791, 6 young Howler & a Turkey Cock.\nWednesday 29th: Finished Marking up ye. Dill.\nHad 14. Loads of Dung led out.\nA.M. mr. Joseph Roberts Come to See me, he is going to inde=\n=avour to get 26 Negroes, &c. that now John Forward has,\nformerly Thos. Zachariah & I think, Dick Dillon's Mistress.\nThursday 30th: Cleaning out ye. Trenches, &c. in ye. Flower Tree Circle.\nHad 14. Loads of Dung led out.\n\nWeather as before. P.M. Dago in ye. garden.\nFriday 31st: + gave our Negroes to Day.\n\n* Rode to Sweet Hiver Plantation to See mr. Henry\nWick (Called at mr. Saml. Hayward's, going Did at Wilson\nand rode over ye. Little Path with mr. Wick\nDrank a Little of Cyder to my Share, in ye: Evening\nrode home, mr. Wick Accompanied me into the Savanah.\n+ Planted out a Bed of Red Cabbages, green & yellow Savoys.",
+    "transcription_normalized": "June 17, 1791, 6 young Howler monkeys and a Turkey Cock.\nWednesday 29th: Finished marking up the Dill.\nHad 14 loads of dung led out.\nA.M. Mr. Joseph Roberts came to see me, he is going to endeavor to get 26 Negroes, etc., that John Forward now has, formerly Thomas Zachariah and, I think, Dick Dillon's Mistress.\nThursday 30th: Cleaning out the trenches, etc., in the Flower Tree Circle.\nHad 14 loads of dung led out.\n\nWeather as before. P.M. Dago in the garden.\nFriday 31st: Gave our Negroes today.\n\nRode to Sweet Hiver Plantation to see Mr. Henry Wick (Called at Mr. Samuel Hayward's, going, did at Wilson and rode over the Little Path with Mr. Wick. Drank a little of cider to my share, in the evening rode home, Mr. Wick accompanied me into the Savannah.\nPlanted out a bed of red cabbages, green and yellow savoys.",
+    "people": {
+      "enslaved_people": [
+        "26 Negroes",
+        "Dago",
+        "our Negroes"
+      ],
+      "white_individuals": [
+        "mr. Joseph Roberts",
+        "John Forward",
+        "Thos. Zachariah",
+        "Dick Dillon",
+        "Dick Dillon's Mistress",
+        "mr. Henry Wick",
+        "mr. Saml. Hayward",
+        "Wilson"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Flower Tree Circle",
+      "garden",
+      "Sweet Hiver Plantation",
+      "mr. Saml. Hayward's",
+      "Wilson",
+      "Little Path",
+      "Savanah"
+    ],
+    "economy": [
+      "6 young Howler & a Turkey Cock",
+      "Marking up ye. Dill",
+      "14. Loads of Dung led out",
+      "endeavor to get 26 Negroes",
+      "Cleaning out ye. Trenches, &c. in ye. Flower Tree Circle",
+      "gave our Negroes to Day",
+      "Drank a Little of Cyder to my Share",
+      "Planted out a Bed of Red Cabbages, green & yellow Savoys"
+    ],
+    "weather": "Weather as before.",
+    "punishment": null,
+    "slavery": [
+      "Mr. Joseph Roberts is going to endeavor to get 26 Negroes, etc., that John Forward now has, formerly Thomas Zachariah and, I think, Dick Dillon's Mistress.",
+      "Dago in the garden (enslaved person working).",
+      "Gave our Negroes today (provisioning or assigning tasks to enslaved people)."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11874553.pdf_64"
+  }
+]

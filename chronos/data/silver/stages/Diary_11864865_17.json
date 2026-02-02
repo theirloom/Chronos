@@ -1,0 +1,70 @@
+[
+  {
+    "transcription_verbatim": "his own Hooks.\nviz: a Order from him\n(for 2000. 4. to be to.\nMr. Cake the Thatcher din'd here & said tile 5. U.M.\nV.M. 5 of Mr. Coppage's Negroes at Work, V.M. A only, or Linfield Waterman\nMy Negroes at dit: Din'd at Cumberland's:\nThursday 19th: Come of a Stone & Stone. (Contr.d:\nMr. Chambers Jenny in the Field. 4 of Mr. Coppage's Negroes at Work.\n* In the Morning cooled the Coaches with Water & Sent the hand in\nthe Field: about 24 Cutting for the way: at 3. V.M. Cut about again.\nMr. Saunders still to Light.\nMy Negroes at dit: Din'd at Cumberland's:\n# V.M. Shot an Alegator at the Styx (with Small Shot) long & Fat,\ngirth 17/10 Inches.\nMr. Tased Cake Song, Some hot Punch made with Cognum Vitae Gum\nfrom 50, to 100, drops of Cardamom according to ye: Strength\nof ye: Horse of Mule in the best thing he knows, for the Cholickon\nV.M. Mov'd 54 Gll. of Sugar into ye: Curing house, equally 288 in all.\n# Bishte in Gent Magazine for March, 1768. Song, 100 drops, repeated in an hour if not better, (contract hinders",
+    "transcription_normalized": "his own hooks.\nNamely: an order from him\n(for 2000 [pounds/shillings?]. 4. to be to.\nMr. Cake the Thatcher dined here and said 'til 5 P.M. (or 'until 5 Upper Meridian').\nIn the evening, 5 of Mr. Coppage's Negroes at work. In the evening, A only, or Linfield Waterman.\nMy Negroes at ditto: Dined at Cumberland's:\nThursday 19th: Came of a stone and stone. (Contracted:\nMr. Chambers's Jenny in the field. 4 of Mr. Coppage's Negroes at work.\nIn the morning, cooled the coaches with water and sent the [labor] hand in the field: about 24 [people] cutting for the way: at 3 P.M. (or '3 Upper Meridian') cut about again.\nMr. Saunders still to light.\nMy Negroes at ditto: Dined at Cumberland's:\nIn the evening, shot an alligator at the Styx (with small shot), long and fat, girth 17 and 10 inches.\nMr. Tased Cake's song. Some hot punch made with Lignum Vitae gum from 50 to 100 drops of Cardamom, according to the strength of the horse or mule, is the best thing he knows for the colic.\nIn the evening, moved 54 gallons of sugar into the curing house, equally 288 [gallons?] in all.\nBishte in Gentleman's Magazine for March, 1768. Song, 100 drops, repeated in an hour if not better, (contract hinders",
+    "people": [
+      {
+        "name": "Mr. Cake",
+        "role": "Thatcher",
+        "status": "white"
+      },
+      {
+        "name": "Mr. Coppage",
+        "role": "Slave owner",
+        "status": "white"
+      },
+      {
+        "name": "Linfield Waterman",
+        "role": "Unspecified",
+        "status": "unclear"
+      },
+      {
+        "name": "Mr. Chambers",
+        "role": "Slave owner",
+        "status": "white"
+      },
+      {
+        "name": "Jenny",
+        "role": "Enslaved person",
+        "status": "enslaved"
+      },
+      {
+        "name": "Mr. Saunders",
+        "role": "Unspecified",
+        "status": "white"
+      },
+      {
+        "name": "Bishte",
+        "role": "Author/contributor to magazine",
+        "status": "unclear"
+      }
+    ],
+    "geography": [
+      "Cumberland's",
+      "the Field",
+      "the Styx",
+      "Curing house"
+    ],
+    "economy": [
+      "Order for 2000. 4.",
+      "54 Gll. of Sugar",
+      "288 in all (sugar quantity)",
+      "Gent Magazine for March, 1768"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "5 of Mr. Coppage's Negroes at Work",
+      "My Negroes at dit:",
+      "Mr. Chambers Jenny in the Field",
+      "4 of Mr. Coppage's Negroes at Work",
+      "My Negroes at dit:",
+      "Sent the hand in the Field: about 24 Cutting for the way"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11864865.pdf_17"
+  }
+]

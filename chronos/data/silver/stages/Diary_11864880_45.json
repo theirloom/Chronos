@@ -1,0 +1,104 @@
+[
+  {
+    "transcription_verbatim": "or will need as Weschwol in any Manner it shall appear to them.\nMoit for the Intent or Convenience of my Said Wife and Children\nI do hereby appoint my beloved Wife Ann my Sole Executrix of this\nmy last Will and Testament revoking all other Wills by me made\nIn Witness Whereof I have hereunto Set my hand and Seal this\nfirst Day of September One Thousand Seven hundred and fifty Seven\nSigned Sealed and Delivered as John Grohom\nmy last Will and Testament in the Presence of James Kerr. George Hume.\nDeedimas granted by B. Moore June 15th 1758. John Radhorn\nProved before Wm Virgo Octr 3d 1758. * This Copy not Authenticated.\n\nFriday 26th x Pompy d: 1x Nigro, d:\n# A.M. Lincoln Shot a Whithap Duck: and W.M. a White fullyd dove.\n* had lash, Fwaith and Shot Will: a Coll in my bosom.\ngave Phabe a Mare? Will last Night and another this Morning?\nNigro to Dear Hume Dear of the Show, 9th 6. a hole in one of the\nupper leathers allready, and the other tore.\nxx W.M. (in blue Mica) Sugar Floor, in blue Room. x gave Jo: 2 bills.\nTo Sue Love for 30 Pints of Red Wine, 10 bills.\n\n132",
+    "transcription_normalized": "or whatsoever in any manner it shall appear to them. Most for the intent or convenience of my said wife and children, I do hereby appoint my beloved wife Ann my sole executrix of this my last Will and Testament, revoking all other wills by me made. In witness whereof I have hereunto set my hand and seal this first day of September, one thousand seven hundred and fifty-seven. Signed, sealed, and delivered as my last Will and Testament in the presence of John Grohom, James Kerr, George Hume. Dedimus granted by B. Moore, June 15th, 1758. John Radhorn. Proved before William Virgo, October 3rd, 1758. This copy not authenticated.\n\nFriday 26th. Pompy died. One Negro died.\nIn the morning, Lincoln shot a widgeon duck, and W.M. shot a white-feathered dove.\nHad a lash, Fwaith, and shot Will: a cold in my bosom.\nGave Phoebe a mare? Will [did something] last night and another this morning?\nNegro to Dear Hume. Wear of the shoes, 9 shillings 6 pence. A hole in one of the upper leathers already, and the other tore.\nW.M. (in blue mica) [worked on the] sugar floor, in the blue room. Gave Jo: two bills.\nTo Sue Love for 30 pints of red wine, 10 bills.",
+    "people": [
+      {
+        "name": "Ann",
+        "role": "Thistlewood's wife, sole executrix"
+      },
+      {
+        "name": "John Grohom",
+        "role": "Witness to will"
+      },
+      {
+        "name": "James Kerr",
+        "role": "Witness to will"
+      },
+      {
+        "name": "George Hume",
+        "role": "Witness to will"
+      },
+      {
+        "name": "B. Moore",
+        "role": "Legal official (granted Dedimus)"
+      },
+      {
+        "name": "John Radhorn",
+        "role": "Associated with Dedimus"
+      },
+      {
+        "name": "Wm Virgo",
+        "role": "Legal official (proved will)"
+      },
+      {
+        "name": "Pompy",
+        "role": "Enslaved person, died"
+      },
+      {
+        "name": "Nigro",
+        "role": "Enslaved person, died"
+      },
+      {
+        "name": "Lincoln",
+        "role": "White person, shot duck"
+      },
+      {
+        "name": "W.M.",
+        "role": "White person, shot dove, worked on sugar floor"
+      },
+      {
+        "name": "Will",
+        "role": "Enslaved person (mentioned with lash/shot, and with Phoebe)"
+      },
+      {
+        "name": "Phabe",
+        "role": "Enslaved person, received a mare?"
+      },
+      {
+        "name": "Dear Hume",
+        "role": "Person, received Negro/shoes"
+      },
+      {
+        "name": "Jo:",
+        "role": "Person, received bills"
+      },
+      {
+        "name": "Sue Love",
+        "role": "Person, sold wine"
+      },
+      {
+        "name": "Fwaith",
+        "role": "Unclear, possibly a person or item"
+      }
+    ],
+    "geography": [
+      "Sugar Floor",
+      "Blue Room"
+    ],
+    "economy": [
+      "gave Jo: 2 bills",
+      "To Sue Love for 30 Pints of Red Wine, 10 bills",
+      "Wear of the shoes, 9 shillings 6 pence (possible price/cost)"
+    ],
+    "weather": null,
+    "punishment": [
+      "had lash (implies whipping or lashing)",
+      "Shot Will (ambiguous, could be an injury, an act of violence, or a physical sensation)"
+    ],
+    "slavery": [
+      "Pompy d: 1x Nigro, d: (death of enslaved people)",
+      "gave Phabe a Mare? (transaction/gift involving an enslaved person)",
+      "Nigro to Dear Hume (transfer or assignment of an enslaved person)",
+      "W.M. (in blue Mica) Sugar Floor, in blue Room. (implies W.M. overseeing labor, likely enslaved, on the sugar floor)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": [
+      "my Said Wife and Children (Thistlewood's family mentioned in his will)",
+      "my beloved Wife Ann my Sole Executrix (Thistlewood's wife in a legal role)"
+    ],
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11864880.pdf_45"
+  }
+]

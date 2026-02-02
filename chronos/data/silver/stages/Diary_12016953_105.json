@@ -1,0 +1,49 @@
+[
+  {
+    "transcription_verbatim": "322\n\n323\n\nHock &c Sent to Prospe Estate 1766.\nJany 2d. Thund: By Hacher, & Wine. It Guinea Fowbe, & by Juliana 2 more\nGuinea Fowbe to Mr. Hughes, by Mr. over Order.\n8. Wed: By E. Tom, 44 Eggs.\n20. Mond: By Batisford, 31 Eggs.\n27. Mond: By E. Tom, 2 young Pigeons.\n31. Frid: By Batisford, 6 Chickens.\n\nFeby 4: Tuesdy: By E. Tom, 32 Eggs.\n10: Mond: By E. Tom, a goose, & by Juliana 4 young Pigeons.\n19. Wed: By Waterford, 80 Eggs.\n24. Mond: By Juliana, 15 Eggs.\n26: Wed: By Tom, 6 Eggs.\n\nMarch 3: Mond: By Hacher, 3 Ducks.\n14. Frid: By Bosfoe, 7 young Pigeons.\n17. Mond: By E. Lumina, a Turkey cock, & 2 Turkey Pullets.\n19. Wed: By E. Tom, a Guinea Fowl.\n23. Sund: By E. Lumina, 2 Turkey Pullets.\n30. Sund: By E. Tom, 35 Eggs.\n\nApril 1: Tuesdy: By Hilley, 6 Chickens.\n14. Mond: By Juliana, 30 Eggs.\n19. Frid: By E. Lumina, 5 young Pigeons.\n22. Tuesd: By E. Lumina, a Turkey cock.\n\n324",
+    "transcription_normalized": "Hogs, etc. sent to Prospect Estate 1766.\nJanuary 2nd. Thunder: By Hacher, and Wine. One Guinea Fowl, and by Juliana 2 more Guinea Fowl to Mr. Hughes, by Mr. Overseer's Order.\n8th. Wednesday: By E. Tom, 44 Eggs.\n20th. Monday: By Batisford, 31 Eggs.\n27th. Monday: By E. Tom, 2 young Pigeons.\n31st. Friday: By Batisford, 6 Chickens.\n\nFebruary 4th: Tuesday: By E. Tom, 32 Eggs.\n10th: Monday: By E. Tom, a goose, and by Juliana 4 young Pigeons.\n19th. Wednesday: By Waterford, 80 Eggs.\n24th. Monday: By Juliana, 15 Eggs.\n26th: Wednesday: By Tom, 6 Eggs.\n\nMarch 3rd: Monday: By Hacher, 3 Ducks.\n14th. Friday: By Bosfoe, 7 young Pigeons.\n17th. Monday: By E. Lumina, a Turkey cock, and 2 Turkey Pullets.\n19th. Wednesday: By E. Tom, a Guinea Fowl.\n23rd. Sunday: By E. Lumina, 2 Turkey Pullets.\n30th. Sunday: By E. Tom, 35 Eggs.\n\nApril 1st: Tuesday: By Hilley, 6 Chickens.\n14th. Monday: By Juliana, 30 Eggs.\n19th. Friday: By E. Lumina, 5 young Pigeons.\n22nd. Tuesday: By E. Lumina, a Turkey cock.",
+    "people": {
+      "enslaved_people": [
+        "Hacher",
+        "Wine",
+        "Juliana",
+        "E. Tom",
+        "Batisford",
+        "Waterford",
+        "Tom",
+        "Bosfoe",
+        "E. Lumina",
+        "Hilley"
+      ],
+      "white_overseers_owners": [
+        "Mr. Hughes",
+        "Mr. over Order"
+      ],
+      "family": []
+    },
+    "geography": [
+      "Prospe Estate"
+    ],
+    "economy": [
+      "Hock",
+      "Guinea Fowbe",
+      "Eggs",
+      "young Pigeons",
+      "Chickens",
+      "goose",
+      "Ducks",
+      "Turkey cock",
+      "Turkey Pullets"
+    ],
+    "weather": [
+      "Thund"
+    ],
+    "punishment": null,
+    "slavery": "The repeated entries of goods being delivered \"By\" named individuals (Hacher, Wine, Juliana, E. Tom, Batisford, Waterford, Bosfoe, E. Lumina, Hilley) indicate these are enslaved people performing labor and deliveries for the estate or Thistlewood.",
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_12016953.pdf_105"
+  }
+]

@@ -1,0 +1,51 @@
+[
+  {
+    "transcription_verbatim": "Wednesday 3d: X Franket Still Paid up: and Ermony of the South and\nEmployed Cottesting Stones.\nMr. M. Rode to Egypt breakfasted there, then returned.\nMr. Coper gave me 2 Cucumbers.\nRecd: a Note from Mr. Francis Brown returned on business.\nLincoln Shot a Wild Duck. X Mr. Wilson very ill.\nThursday 4th: X Employed as yesterday.\nRecd: a Note from Mr. Coper, With Some Shadock, & Melon Seed.\nI have got a bad Cold.\nFriday 5th: X Employed as yesterday.\nMr. Wilson Still very ill.\nWent to Southfield & Din'd there, Mr. Hothers Still very busy\n63 years old: She was born on X Christmas Day \u2014 1712\nMr. Lockwood and Mr. Died: Hothers & her Daughter Jenny there\nalso. in Mr. Hemings rode home.\nGave for a Turkey Gutts, 14 bit = 15 bit.\nStill have a very bad Cold.\nHard Mess Home, Hasford, a butcher at Spalding, and\non of Norges Vititions.",
+    "transcription_normalized": "Wednesday 3rd: Franket still paid up, and Ermony of the South and employed 'cottesting' stones. Mr. M. rode to Egypt, breakfasted there, then returned. Mr. Coper gave me 2 cucumbers. Received a note from Mr. Francis Brown, returned on business. Lincoln shot a wild duck. Mr. Wilson very ill. Thursday 4th: Employed as yesterday. Received a note from Mr. Coper, with some shaddock and melon seed. I have got a bad cold. Friday 5th: Employed as yesterday. Mr. Wilson still very ill. Went to Southfield and dined there. Mr. Hothers still very busy. [Mrs. Hothers, implied] 63 years old: She was born on Christmas Day \u2014 1712. Mr. Lockwood and Mr. Hothers and her daughter Jenny were there also. Mr. Hemings rode home. Gave for a turkey's guts, 14 bits = 15 bits. Still have a very bad cold. Hard Mess Home, Hasford, a butcher at Spalding, and one of Norges' 'Vititions'.",
+    "people": {
+      "enslaved_people": [
+        "Franket",
+        "Ermony",
+        "Lincoln"
+      ],
+      "white_overseers_owners": [
+        "Mr. M.",
+        "Mr. Coper",
+        "Mr. Francis Brown",
+        "Mr. Wilson",
+        "Mr. Hothers",
+        "Mr. Lockwood",
+        "Mr. Hemings",
+        "Hasford",
+        "Norges"
+      ],
+      "family": [
+        "Jenny (daughter of Mr. Hothers)"
+      ]
+    },
+    "geography": [
+      "Egypt",
+      "Southfield",
+      "Spalding",
+      "Hard Mess Home"
+    ],
+    "economy": [
+      "Franket Still Paid up (account settlement)",
+      "Gave for a Turkey Gutts, 14 bit = 15 bit (transaction, price of goods)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Enslaved people (Franket, Ermony, Lincoln) mentioned performing tasks or having accounts.",
+      "Ermony of the South and Employed Cottesting Stones (enslaved labor)",
+      "Lincoln Shot a Wild Duck (enslaved person performing a task)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": [
+      "Christmas Day (mentioned as a birth date, not an observation)"
+    ],
+    "chunk_id": 0,
+    "entry_id": "Diary_11875008.pdf_2"
+  }
+]

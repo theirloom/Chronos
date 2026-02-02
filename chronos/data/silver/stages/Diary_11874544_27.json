@@ -1,0 +1,95 @@
+[
+  {
+    "transcription_verbatim": "th\nWhitch for a bad losenest, Wrote to mor: Cope,\nhim Some Anemonie. Scortet & Furking Honanculard\n3 V. No. 30. Salli him Sending,\nprinces Some flower for Whitch, Doint Wine, Connon, &c.\nH.d. Come Well, this morning for bringing me Just yesterday afternoon\nfor gl: most Dinte on my bad. Whitch gave me a young Fowl.\nThis Morning took gl: herzing Istion, both very well, but I must\nI have got a Cold with it: Continue Sally not well.\nFor Sondrye 2 Hills: (Casting Soap, Oil may the other hold it will.\nSint in water.\nI gave Jaen on New be\nThursday May 4: 1768. Employed Cutting of Introd or before\nMonday as usual, &c. (bought 2 way at home, giving Whitch Child Suck.\nHut, Two Dounds Corriney for 7: 90: for Ducks In her day of Mine.\nbought 1 Cozee both 8 Dounds of my own; to Sell for me.\nTwo young Pidgeons, 2 Chickens & 10 Eggs, &c: with Cozee & Cabbage,\ntook to Drafifie or of: Somman, &c.\nMorningh: 37: Clean of\nA.M. with Cope & D: ? hope how they Sinto for me home, Where I\nwas with gl: Hodgson or of: Marsh, Hilly, Bury, Houghton for Sue.\n81\nI have a Cough, Somewhat thworsh; I Rest on my right Hand very\nwell: but D. M. to be better, I desire I may be Thankfull for all.",
+    "transcription_normalized": "th (header/continuation)\nWhitch for a bad looseness, Wrote to Mr. Cope,\nhim some Anemone. Scorbutic and Furking Ranunculus (interpreting 'Scortet' as 'Scorbutic' and 'Honanculard' as 'Ranunculus'; 'Furking' remains unclear but transcribed as is for lack of a better interpretation.)\n3 V. No. 30. Sally him sending,\nPrincess some flour for Whitch, Doctored Wine, Cinnamon, &c. (interpreting 'Doint Wine' as 'Doctored Wine' and 'Connon' as 'Cinnamon'.)\nHad Come Well, this morning for bringing me just yesterday afternoon\nfor girl most Dinted on my back. Whitch gave me a young Fowl. (interpreting 'Dinte on my bad' as 'Dinted on my back'.)\nThis Morning took girl Herzing's Potion, both very well, but I must (interpreting 'gl: herzing Istion' as 'girl Herzing's Potion'.)\nI have got a Cold with it: Continue Sally not well.\nFor Sundry 2 Hills: (Casting Soap, Oil may the other hold it well.\nSunk in water. (interpreting 'Sint' as 'Sunk'.)\nI gave Jane on New be (the phrase 'on New be' remains ambiguous.)\nThursday May 4: 1768. Employed Cutting of Intrenchments or before (interpreting 'Introd' as 'Intrenchments', a common agricultural task.)\nMonday as usual, &c. (bought 2 way at home, giving Whitch's Child Suck.\nHut, Two Pounds Corriney for 7 shillings, 9 pence: for Ducks in her day of mine. (interpreting 'Dounds' as 'Pounds' and '7: 90:' as '7 shillings, 9 pence'; 'Corriney' and 'in her day of mine' remain specific/unclear terms.)\nbought 1 Cozee, both 8 Pounds of my own; to sell for me. (interpreting 'Dounds' as 'Pounds'; 'Cozee' remains a specific term.)\nTwo young Pigeons, 2 Chickens & 10 Eggs, &c: with Cozee & Cabbage,\ntook to Draffy or of: Summon, &c. (interpreting 'Drafifie' as 'Draffy' and 'Somman' as 'Summon'.)\nMorning: 37 degrees. Clean off. (interpreting 'Morningh: 37:' as 'Morning: 37 degrees' and 'Clean of' as 'Clean off'.)\nA.M. with Cope & D. ? hope how they sent for me home, where I (interpreting 'Sinto' as 'sent'.)\nwas with girl Hodgson or of: Marsh, Hilly, Bury, Houghton for Sue. (interpreting 'gl: Hodgson' as 'girl Hodgson'.)\nI have a Cough, somewhat worse; I rest on my right hand very (interpreting 'thworsh' as 'worse'.)\nwell: but Deo Maximo to be better, I desire I may be thankful for all. (interpreting 'D. M.' as 'Deo Maximo'.)",
+    "people": [
+      {
+        "name": "Whitch",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Cope",
+        "role": "white associate/overseer"
+      },
+      {
+        "name": "Sally",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Princess",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Herzing",
+        "role": "unidentified (possibly a person or a brand/type of medicine)"
+      },
+      {
+        "name": "Jaen (Jane)",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Whitch's Child",
+        "role": "enslaved child"
+      },
+      {
+        "name": "D. ?",
+        "role": "unidentified person"
+      },
+      {
+        "name": "Hodgson",
+        "role": "unidentified (possibly 'girl Hodgson')"
+      },
+      {
+        "name": "Marsh",
+        "role": "unidentified person"
+      },
+      {
+        "name": "Hilly",
+        "role": "unidentified person"
+      },
+      {
+        "name": "Bury",
+        "role": "unidentified person"
+      },
+      {
+        "name": "Houghton",
+        "role": "unidentified person"
+      },
+      {
+        "name": "Sue",
+        "role": "unidentified person"
+      }
+    ],
+    "geography": [
+      {
+        "name": "2 Hills",
+        "type": "unspecified land feature"
+      }
+    ],
+    "economy": [
+      "bought 2 way at home",
+      "Two Pounds Corriney for 7 shillings, 9 pence",
+      "bought 1 Cozee, 8 Pounds of my own, to sell",
+      "Two young Pigeons, 2 Chickens & 10 Eggs, Cozee & Cabbage (items for sale/trade/consumption)",
+      "Casting Soap, Oil (production)"
+    ],
+    "weather": [
+      "Morning: 37 degrees"
+    ],
+    "punishment": null,
+    "slavery": [
+      "Whitch (enslaved person) is sick with looseness, receives medicine, and gives a young fowl to the diarist.",
+      "Princess (enslaved person) is involved in sending flour for Whitch.",
+      "Sally (enslaved person) is sick.",
+      "Jane (enslaved person) is given something.",
+      "Whitch's Child is mentioned as suckling (breastfeeding), indicating Whitch is a mother and likely enslaved."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": [
+      "D. M. (Deo Maximo) to be better, I desire I may be Thankfull for all (expression of gratitude, likely religious)"
+    ],
+    "chunk_id": 0,
+    "entry_id": "Diary_11874544.pdf_27"
+  }
+]

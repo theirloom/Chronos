@@ -1,0 +1,77 @@
+[
+  {
+    "transcription_verbatim": "Tuesday 10th October 1706. x Negroes Di:\nJoe Dorrent Di: Phabe attending him.\n+ Lincoln that a fool.\nx Mr: Hodgson breakfasted with one: the gover: Phibia\nDefend of a fine of Tortola Woman.\n+ Mr: Fippe & Mr: Sam: Dillos (came over) & I Swear Mr: Fippe\nto his Com: best:\nSent Miss Mary Dishing, Some fresh Butter.\n\nWednesday 11th x Negroes Di:\nJoe Dorrent & Phabe Di:\n+ Lincoln that a fool, Sent them home in Com: Phabe Di:\nx Mr: Hodgson & Mr: Smith came over, had Candy & Suger &c.\n+ Mr: Haywant Gravy, Sent me A Cocoa Nuts from the\nSent in the Room. Sent home Some Salthead.\nx Very ill get, & not exceeding bad O' Night.\n\nThursday 12th x Negroes Di:\nJoe Dorrent & Phabe Di:\nfa Lincoln Di:\n1706\nfinished South side.\nJoe Darrant & I habe D: finished Southfield\n+ (mede Bel a whirklich Jack.\nSent m. Woffley Some Gees, & Woffley Duck.\nSent miss Sally a fowa State & A Stout Soper.\n* Yeomgs Maria from Colloden, brought me a basket of ripe\nSwit Soper or a Youtlet. gave her 2 bits.\n+ Mr. Haydon Dind with me, & Have most of ye Day.\nGod Grime & the Harvese harfes, have removed.\n\nFriday 13th: 7 Mgeous D:\nJoe Darrant & I habe D:\n+ A.M. Imida that it Tire.\nWent to Mr. Arhon Esqr: & Sent him a G: of Seed.\nSent m. Dolpon a G: of Seed, by Mr. Auston.\nm. Auston.\n* had a Homefield bad Night, but Slight.\n175",
+    "transcription_normalized": "Tuesday 10th October 1706. X Negroes Dined/Died:\nJoe Dorrent Dined; Phabe attending him.\nLincoln, that a fool.\nMr. Hodgson breakfasted with one: the Governor Phibia, a Tortola Woman, defended a fine.\nMr. Fippe and Mr. Sam. Dillos came over, and I swore Mr. Fippe\nto his Commission best.\nSent Miss Mary Dishing some fresh butter.\n\nWednesday 11th X Negroes Dined/Died:\nJoe Dorrent and Phabe Dined.\nLincoln, that a fool. Sent them home in company. Phabe Dined.\nMr. Hodgson and Mr. Smith came over, had candy and sugar etc.\nMr. Haywant Gravy sent me a cocoa nut from the\nroom. Sent home some salted head (meat/fish).\nVery ill, and not exceedingly bad overnight.\n\nThursday 12th X Negroes Dined/Died:\nJoe Dorrent and Phabe Dined.\nLincoln Dined.\n1706\nFinished South side.\nJoe Darrant and Phabe Dined: finished Southfield.\n(Made Bell a 'whirklich Jack'.)\nSent Mr. Woffley some geese and Woffley duck.\nSent Miss Sally a 'fowa State' and a 'Stout Soper'.\nYoung's Maria from Colloden brought me a basket of ripe\nSweet Soper or a 'Youtlet'. Gave her 2 bits.\nMr. Haydon Dined with me, and had most of the day.\nGod grant and the harvest hands have removed.\n\nFriday 13th: 7 Negroes Dined/Died:\nJoe Darrant and Phabe Dined.\nIn the morning, 'Imida' that it tired.\nWent to Mr. Arhon Esquire and sent him a gallon of seed.\nSent Mr. Dolpon a gallon of seed by Mr. Auston.\nMr. Auston.\nHad a bad night at home, but slight.\n175",
+    "people": {
+      "enslaved_people": [
+        "Joe Dorrent",
+        "Phabe",
+        "Lincoln",
+        "Phibia (Tortola Woman)",
+        "Maria (from Colloden)",
+        "Bell"
+      ],
+      "white_overseers_owners": [
+        "Mr. Hodgson",
+        "Mr. Fippe",
+        "Mr. Sam. Dillos",
+        "Mr. Smith",
+        "Mr. Haywant Gravy",
+        "Mr. Woffley",
+        "Mr. Haydon",
+        "Mr. Arhon Esqr.",
+        "Mr. Dolpon",
+        "Mr. Auston"
+      ],
+      "family": [
+        "Miss Mary Dishing",
+        "Miss Sally"
+      ]
+    },
+    "geography": [
+      "Tortola",
+      "South side",
+      "Southfield",
+      "Colloden"
+    ],
+    "economy": {
+      "transactions": [
+        "Sent Miss Mary Dishing, Some fresh Butter",
+        "had Candy & Suger &c.",
+        "Sent me A Cocoa Nuts",
+        "Sent home Some Salthead",
+        "Sent m. Woffley Some Gees, & Woffley Duck",
+        "Sent miss Sally a fowa State & A Stout Soper",
+        "Maria from Colloden, brought me a basket of ripe Swit Soper or a Youtlet",
+        "gave her 2 bits",
+        "Sent him a G: of Seed",
+        "Sent m. Dolpon a G: of Seed"
+      ],
+      "prices": [
+        "2 bits"
+      ],
+      "debts": null,
+      "wagers": null
+    },
+    "weather": null,
+    "punishment": [
+      "\"(mede Bel a whirklich Jack.\" (Ambiguous, potentially a form of punishment or derogatory labeling for Bell)"
+    ],
+    "slavery": [
+      "\"x Negroes Di:\" (Refers to enslaved people, possibly Dined or Died)",
+      "\"Joe Dorrent Di: Phabe attending him.\" (Enslaved individuals, Phabe serving Joe)",
+      "\"Lincoln that a fool.\" (Derogatory remark about an enslaved person)",
+      "\"Sent them home in Com: Phabe Di:\" (Control over enslaved people's movement)",
+      "\"Yeomgs Maria from Colloden, brought me a basket of ripe Swit Soper or a Youtlet. gave her 2 bits.\" (Enslaved person performing labor and receiving a small payment)",
+      "\"God Grime & the Harvese harfes, have removed.\" (Likely refers to 'harvest hands', implying enslaved labor)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": [
+      "Sent Miss Mary Dishing, Some fresh Butter.",
+      "Sent miss Sally a fowa State & A Stout Soper."
+    ],
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_12045832.pdf_59"
+  }
+]

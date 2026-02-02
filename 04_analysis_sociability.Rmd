@@ -1,0 +1,29 @@
+---
+title: "Analysis 3: Sociability"
+---
+```{r sociability-analysis-code}
+library(quanteda)
+library(ggraph)
+library(igraph)
+
+analyze_herrenvolk_egalitarianism <- function(corpus_obj) {
+  tryCatch({
+    toks <- tokens(corpus_obj, remove_punct = TRUE) %>% tokens_tolower()
+    dfm_men <- dfm(tokens_select(toks, pattern = "mr\\.", valuetype = "regex", case_insensitive = TRUE, padding = TRUE)) %>% dfm_remove(c("mr.", "mrs.")) %>% dfm_trim(min_termfreq = 10)
+    if (nfeat(dfm_men) < 2) stop("Not enough co-occurring names of white men found to build a network.")
+    fcm_men <- fcm(dfm_men)
+    top_men_features <- names(head(sort(featfreq(fcm_men), decreasing = TRUE), 50))
+    fcm_men_vis <- fcm_select(fcm_men, pattern = top_men_features)
+    set.seed(1234)
+    social_network_graph <- as.igraph(fcm_men_vis)
+    p <- ggraph(social_network_graph, layout = "fr") +
+      geom_edge_fan(aes(alpha = weight), color = "lightblue", show.legend = FALSE) +
+      geom_node_point(size = 3, color = "darkblue") +
+      geom_node_text(aes(label = name), repel = TRUE, size = 3.5) +
+      theme_graph() + labs(title = "Social Network of White Men in Thistlewood's Diary", subtitle = "Connections represent co-mention in the same diary entry.")
+    print(p)
+  }, error = function(e) {cat("ERROR in Analysis 3 (Herrenvolk Egalitarianism):", e$message, "\n")})
+}
+analyze_herrenvolk_egalitarianism(thistlewood_corpus)
+```
+

@@ -1,0 +1,66 @@
+[
+  {
+    "transcription_verbatim": "and gave him a list of things to be Sold to Morrow\n+ Paid Mr. Gohorst \u00a31.5.0 Subscription to Mr. Knighton Journall\nto 31st March 1782. Rod a Hat.\nWent home to Dinner\nQuistor Indian Sale & A bits, & of Groger, 19 = 652 bits.\n\n+ Wrote to Miss Sophie Hayward, bot. Paking & Com: oil:\na round Piece of Mahogony thit Board, & Some old office\nboxer.\n+ for Mr. Toming Lincoln Shot a 9th of Teal.\nSaturday 20th: x gave sig. Grocers today. The old goose Did.\n+ In the Morning Joe Shot 3 Teal: Sent them to Mr. Mary Jenkins\nSent Miss Sophie Hayward a 9th of Teal, & Some Muffins.\nRode down to L. Hay in the Morning, had a Thid Quatorge in\nMr. Haywards yard, and Mr. Gohorst joined the Hondura to 10 Adr.\na great many People there they had Stately at Dinner.\nThings Went off Very Worthy Worthy Well: about half Dont one adjoined the\nSale till 4 P.M. (Mr. Sheker died with Miss Sophie, & me,\nat 4 P.M. Siger again and by Dort finished very thing Material\nweigh the Silver Candlesticks & Extinguishers.\nat Night rode home, & I bought the thit from Mr. Joseph line. - 168",
+    "transcription_normalized": "and gave him a list of things to be sold tomorrow.\nPaid Mr. Gohorst \u00a31.5.0 subscription to Mr. Knighton's Journal up\nto 31st March 1782. Rode a hat.\nWent home to dinner.\nQuistor Indian Sale and A bits, and of Groger, 19 = 652 bits.\n\nWrote to Miss Sophie Hayward, bought Packing and Common oil:\na round piece of Mahogany 'thit' board, and some old office\nboxes.\nFor Mr. Toming Lincoln, shot a quantity of Teal.\nSaturday 20th: Gave 'signature' Grocers today. The old goose died.\nIn the morning Joe shot 3 Teal: Sent them to Mr. Mary Jenkins.\nSent Miss Sophie Hayward a quantity of Teal, and some Muffins.\nRode down to L. Hay in the morning, had a 'Thid Quatorge' in\nMr. Hayward's yard, and Mr. Gohorst joined the 'Hondura' to 10 'Adrs'.\nA great many people there; they had 'Stately' at dinner.\nThings went off very well: about half 'done', one adjourned the\nsale till 4 P.M. (Mr. Sheker dined with Miss Sophie and me).\nAt 4 P.M. 'Siger' again and by 'Dort' finished everything material.\nWeighed the silver candlesticks and extinguishers.\nAt night rode home, and I bought the 'thit' from Mr. Joseph Line. - 168",
+    "people": [
+      {
+        "name": "Mr. Gohorst",
+        "role": "white associate"
+      },
+      {
+        "name": "Mr. Knighton",
+        "role": "white associate"
+      },
+      {
+        "name": "Miss Sophie Hayward",
+        "role": "white associate"
+      },
+      {
+        "name": "Mr. Toming Lincoln",
+        "role": "white associate"
+      },
+      {
+        "name": "Joe",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Mr. Mary Jenkins",
+        "role": "white associate"
+      },
+      {
+        "name": "Mr. Sheker",
+        "role": "white associate"
+      },
+      {
+        "name": "Mr. Joseph Line",
+        "role": "white associate"
+      }
+    ],
+    "geography": [
+      "L. Hay",
+      "Mr. Hayward's yard",
+      "Hondura"
+    ],
+    "economy": [
+      "Sale of things to be sold tomorrow",
+      "Paid Mr. Gohorst \u00a31.5.0 Subscription to Mr. Knighton Journall to 31st March 1782",
+      "Quistor Indian Sale & A bits, & of Groger, 19 = 652 bits",
+      "Bought Packing & Com: oil",
+      "Bought a round Piece of Mahogony thit Board",
+      "Bought Some old office boxer",
+      "Sale adjourned till 4 P.M.",
+      "Weighed the Silver Candlesticks & Extinguishers",
+      "Bought the thit from Mr. Joseph line. - 168"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Joe, likely an enslaved person, performed the task of shooting 3 Teal for Thistlewood."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11875008.pdf_56"
+  }
+]

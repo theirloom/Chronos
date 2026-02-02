@@ -1,0 +1,75 @@
+[
+  {
+    "transcription_verbatim": "Wednesday 22d June\n1795. X. Gone to Mr Inges, Shays, youd\nfor Good, 2 bits.\nX. Negrow weeding New Garden\n& Thoy, forring, Dogwood.\nRecd a letter from Mr John Lindsay, with Some young\nWhat Ac mapines, tol be an Undescribed Species\nof the Canary Birtle. X. gone the bay 2 bits, & 1/2 bit.\nto Mr Lindsay by him. In delivering Wanted them.\nout 2 honey Locusts in New garden.\nThursday 25: X. Did Turnage bid in old garden &c\nIhm hoeing over (Corn) groise. X. Lincoln & Thoy, &c.\nA.M. rode to Savanna to Mr. returned to dinner\nMaid 3 bits, for my Wile (mending on the): Instant.\nMr. M. Mr. Mailton & Mr. Suther, come over, and staid.\nthe hoeing.\nFriday 24: X. Negrow weeding in old garden.\nthe house, &c.\nX. Thoy & Lincoln lopping Dogwood.\n99.\nWrote to the Hon. John Campbell, big Jimmy on\nAnswer.\nNo Answer, but that he has the Gout in his hand\nand Cannot Conite, but will give An Answer, as Soon as he\nCan.\na Small Draught.\nSaturday 25. X Lincoln, ill, gave him a Dose of Physick.\nNegroes Weeding in an old garden.\nMr. Wilson Sent me a fine J. of Small Mutton,\n+ gave Charles, who brought it, a bit.\na young Wedden Did. I Sent for Mr. Watkins immediately.\nI Planted Thyme, Marjoram, & Wormwood, Hoder & Some Ribbon.\nA. Mr. Rode to Mr. Hays: Paid Mr. Cameron \u00a3.16.3. Who pays\nof 15\u00bd Tons of Ogwood, at 12 bits, 9: Ton, had a Cat.\nDined with Mr. Sutthe, at his house in the Savannah.\nhe Did also Mr. Sommerville, Mr. Wilson, Mr. Lebas, & Mr. Forbes.\nand Mr. Forbes Joined, very agreeable. Mr. Fleming rode home.\n100",
+    "transcription_normalized": "Wednesday 22nd June 1795. I went to Mr. Inges. Shays owed for goods, 2 bits. I had a Negro weeding in the New Garden, and Thoy felling dogwood.\nI received a letter from Mr. John Lindsay with some young [unclear, possibly 'mapines' or 'a species'] to be an undescribed species of the Canary Myrtle. I paid the boy 2 bits and 1/2 bit to Mr. Lindsay by him. In delivering [them], I wanted them. I planted two honey locusts in the New Garden.\nThursday 23rd [Note: Original text says '25', but the sequence of days suggests '23']. I had Turnage bid in the old garden, etc. I'm hoeing over (corn) ground. Lincoln and Thoy, etc. In the morning, I rode to Savannah to Mr. [unclear]. I returned to dinner. I paid the maid 3 bits for my wife (mending on the instant). Mr. M., Mr. Mailton, and Mr. Suther came over and stayed [to observe] the hoeing.\nFriday 24th. I had a Negro weeding in the old garden, around the house, etc. Thoy and Lincoln were lopping dogwood.\nI wrote to the Honorable John Campbell. Big Jimmy delivered it for an answer. No answer, but that he has the gout in his hand and cannot write, but will give an answer as soon as he can.\nA small drawing/note [or 'dose of liquid'].\nSaturday 25th. Lincoln was ill; I gave him a dose of physic (medicine). Negroes were weeding in an old garden.\nMr. Wilson sent me a fine joint of small mutton, and I gave Charles, who brought it, a bit. A young wether (castrated male sheep) died. I sent for Mr. Watkins immediately.\nI planted thyme, marjoram, wormwood, hyssop [or 'horehound'], and some ribbon.\nIn the morning, I rode to Mr. Hays. I paid Mr. Cameron \u00a316.3. He pays for 15\u00bd tons of logwood at 12 bits per ton. [The meaning of '9: Ton, had a Cat' is unclear, possibly a separate transaction or note]. I dined with Mr. Sutthe at his house in Savannah. Also present were Mr. Sommerville, Mr. Wilson, Mr. Lebas, and Mr. Forbes. Mr. Forbes joined [the conversation], which was very agreeable. Mr. Fleming rode home.",
+    "people": {
+      "enslaved_people": [
+        "Shays",
+        "Negrow",
+        "Thoy",
+        "Lincoln",
+        "Charles",
+        "big Jimmy"
+      ],
+      "white_overseers_owners": [
+        "Mr Inges",
+        "Mr John Lindsay",
+        "Mr M",
+        "Mr Mailton",
+        "Mr Suther",
+        "Hon. John Campbell",
+        "Mr Wilson",
+        "Mr Watkins",
+        "Mr Hays",
+        "Mr Cameron",
+        "Mr Sutthe",
+        "Mr Sommerville",
+        "Mr Lebas",
+        "Mr Forbes",
+        "Mr Fleming"
+      ],
+      "family": [
+        "my Wile"
+      ],
+      "other": [
+        "Maid"
+      ]
+    },
+    "geography": [
+      "New Garden",
+      "Dogwood",
+      "Savanna",
+      "old garden",
+      "Mr. Sutthe's house in the Savannah"
+    ],
+    "economy": [
+      "Shays owed for Good, 2 bits",
+      "paid the boy 2 bits, & 1/2 bit",
+      "paid Maid 3 bits, for my Wile (mending)",
+      "gave Charles a bit",
+      "Paid Mr. Cameron \u00a3.16.3",
+      "15\u00bd Tons of Ogwood, at 12 bits, 9: Ton"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Shays (enslaved) owed for goods",
+      "Negrow (enslaved) weeding New Garden",
+      "Thoy (enslaved) forring Dogwood",
+      "Lincoln (enslaved) hoeing",
+      "Thoy (enslaved) lopping Dogwood",
+      "Lincoln (enslaved) lopping Dogwood",
+      "Lincoln (enslaved) ill, given a Dose of Physick",
+      "Negroes weeding in an old garden",
+      "Charles (enslaved) brought mutton, received a bit",
+      "big Jimmy (enslaved) delivered a letter"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": [
+      "My wife's mending"
+    ],
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_12045831.pdf_34"
+  }
+]

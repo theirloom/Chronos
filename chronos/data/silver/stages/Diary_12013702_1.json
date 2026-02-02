@@ -1,0 +1,89 @@
+[
+  {
+    "transcription_verbatim": "1765.\nWindy Mong.\n\nNigron.\nLineslu Cabba\nJohnie, Cabella. Mary\nDick Johnie, Ende.\nWill Henny\nCofer Mordo\nMor Cabboh\nVerseny Sally. 15.\n\n1765. Egypt. Tuesday, January 1st: had & hardi getting linkte\nBitte, ne: Some in City Fourth old Canoe.\nLondon making Soho Hope. 4 London having Horses, &c.\n\nhad 7 Load. of Copper Wood had home, by Cyrus and Wisdom\none Cost filling while the other goes and returns.\n\nCutting Copper Wood, in the Damnte San Gior Morche.\n\nPotato yut Gonenry: was Since Tuesday Novr. 13th: 1764.\n\nBegan to Wear a Pair of Shoes from England, 11/3.\n\nFirst Tickett this year 2325 } 185 given out this last year 1764.\nLast year 2140\n\nTom # Mr: Hayward's Negroes upon the Kings Road, Five in our\nBiele. Harry and Shropshire at bathside, also Joan and Marina,\nTom in Egypt Bothouse, &c.\n\nF: Jud.\n+ R.M. Shot an Alligator in the River Styx, 4:1\u00bd long, and\n16-10 Inches girth, with Small Shott.\n\nWhat Pink Belt Flanders: Neros in the Cook room, My. Calbeck\nin the Field, &c.",
+    "transcription_normalized": "1765. Windy Monday.\n\nNigron, Lineslu, Cabba, Johnie, Cabella, Mary, Dick, Johnie, Ende, Will, Henny, Cofer, Mordo, Mor, Cabboh, Verseny, Sally. (The number 15 might refer to Sally's age or a count of individuals).\n\n1765. Egypt. Tuesday, January 1st: Had a hard time getting timber/logs linked. Bitte, ne: (unclear, possibly a name or interjection) Some (people) in City Fourth (were working on an) old Canoe.\nLondon (a location on the estate) making Soho Hope (another location/project). Four (people at) London having Horses, etc.\n\nHad seven loads of Copper Wood brought home by Cyrus and Wisdom. One (person) kept filling (the cart) while the other went and returned.\n\nCutting Copper Wood in the Damnte San Gior Morche (a specific field/area).\n\nPotato yield/output (or 'yet growing') Gonenry (unclear, possibly a name or descriptor): was (being processed/harvested) since Tuesday, November 13th, 1764.\n\nBegan to wear a pair of shoes from England, costing eleven shillings and three pence.\n\nFirst ticket (number) this year (is) 2325. 185 (tickets were) given out this last year 1764. Last year's (final ticket number was) 2140.\n\nTom (is one of) Mr. Hayward's Negroes upon the Kings Road. Five (of Mr. Hayward's Negroes are) in our Biele (unclear, possibly a field or building). Harry and Shropshire (are) at bathside, also Joan and Marina. Tom (is also mentioned separately, perhaps a different Tom, or a specific task for this Tom) in Egypt Bothouse, etc.\n\nF: Jud. (unclear abbreviation, possibly a date or a person's initial).\nR.M. shot an alligator in the River Styx, four feet, one and a half inches long, and sixteen to ten inches in girth, with small shot.\n\nWhat Pink Belt Flanders (unclear, possibly a description of an item, a type of fabric, or a place): Neros (is) in the cook room, My. Calbeck (is) in the field, etc.",
+    "people": {
+      "enslaved_people": [
+        "Nigron",
+        "Lineslu",
+        "Cabba",
+        "Johnie",
+        "Cabella",
+        "Mary",
+        "Dick",
+        "Johnie",
+        "Ende",
+        "Will",
+        "Henny",
+        "Cofer",
+        "Mordo",
+        "Mor",
+        "Cabboh",
+        "Verseny",
+        "Sally",
+        "Cyrus",
+        "Wisdom",
+        "Tom",
+        "Harry",
+        "Shropshire",
+        "Joan",
+        "Marina",
+        "Neros",
+        "My. Calbeck"
+      ],
+      "white_overseers_owners": [
+        "Mr: Hayward"
+      ],
+      "family": [],
+      "other": [
+        "R.M."
+      ]
+    },
+    "geography": [
+      "Egypt",
+      "City Fourth",
+      "London",
+      "Damnte San Gior Morche",
+      "Kings Road",
+      "bathside",
+      "Egypt Bothouse",
+      "River Styx",
+      "England",
+      "Flanders"
+    ],
+    "economy": {
+      "transactions": [
+        "Shoes from England, 11/3"
+      ],
+      "goods": [
+        "Copper Wood",
+        "Shoes",
+        "Potato"
+      ],
+      "debts": null,
+      "wagers": null,
+      "other_economic_notes": [
+        "Tickett system (2325, 185, 2140)"
+      ]
+    },
+    "weather": [
+      "Windy Mong."
+    ],
+    "punishment": null,
+    "slavery": {
+      "general_notes": [
+        "Lists of enslaved people (Nigron, Lineslu, Cabba, Johnie, Cabella, Mary, Dick, Johnie, Ende, Will, Henny, Cofer, Mordo, Mor, Cabboh, Verseny, Sally, Cyrus, Wisdom, Tom, Harry, Shropshire, Joan, Marina, Neros, My. Calbeck)",
+        "Enslaved people assigned tasks: getting linkte (timber/logs), making Soho Hope, carrying 7 loads of Copper Wood, filling carts, cutting Copper Wood, working in the Cook room, working in the Field",
+        "Ownership of enslaved people: 'Mr: Hayward's Negroes'",
+        "Location of enslaved people: Kings Road, Biele, bathside, Egypt Bothouse, Cook room, Field"
+      ],
+      "resistance": null,
+      "purchases": null
+    },
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_12013702.pdf_1"
+  }
+]

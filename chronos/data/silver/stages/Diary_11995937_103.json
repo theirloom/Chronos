@@ -1,0 +1,76 @@
+[
+  {
+    "transcription_verbatim": "+ ar light (om y hbook.\n307\nTuesday 13th: Rur: a Letter from mr: Cope G: Jimmy\na little Sweet oil in a Flask, and a find dry Kidney Beans.\n+\nBate to mr: Cope G: Jimmy, & our little Form, Sent him\nSome Immortal Eagle Flower Seed. 50 Eggs. 5 young Pigeons\n&c\nMajor Lufshe & Davie or yesterday. For Bread a little\nFlounder and homphing as usual. hired Negroes on yesterday.\n+\nEmploy'd Supplying gl: Old Negroe house, G: Cutting & Carrying\nCorn, &c. Johnie & gang weeding Old Negroes g: Rice.\n\nA.M. Rode to Jimmy Rogers in gl: Savanna, general Descript\nDay, Was Exercised, Mr. Discharg'd little G: Sunday in January.\nhad Prince with me. mr: Cope, Billy Wooling &c there, but\nnot mr: Lewis.\n\nWent to Hatfield, din'd with mr: Hayward, in gl: Evening\nrode home.\n308\n\nWednesday Decr: 14th: 1763. Employed Weeding & Supplying\nor rather replanting, almost all ye: Cone being Dead, or\nyesterday.\n+Flonders and Hemping or equal.\n\nThe Old Coming Hoesh Quiel Come: Done: afterward, drew Coal\nin ye: Calibash Tree Quiel, over Cabarthe Bridge.\n\nhired Negroes as before, mr. Chambers' Deid in ye: Field also.\n\nWrote to Dr. Wedderburn ye: Neptune, & rec: 9d. for the\nNegroes &c. Dr. Wedderburn also Called, & left a Comitt for\nGibbs's to bleed with, She immediately bled Hercules.\n\nLaughe & Davie about the Weighing Goats, &c.\n\n+Cyrus & Lucinda Hilling Come, with 2 Mules each.\n\n++R.M. Com. Douglas Eve, Says: For: in Sandy Ridge &c:\n+gave Dr. a Bill.\nNegroes 2nd.\n\n309\nDr. M. 1.5d Cost of my English Wife Hoesh, Started\nout the Mint, in Hoesh Mold, &c.",
+    "transcription_normalized": "(Marginal note: are light (from the handbook).\nTuesday 13th: Received a letter from Mr. Cope. Gave Jimmy a little sweet oil in a flask, and some fine dry kidney beans.\nWrote to Mr. Cope. Gave Jimmy, and our little Form. Sent him some Immortal Eagle Flower Seed, 50 eggs, 5 young pigeons, etc.\nMajor Lufshe and Davie were here yesterday. For bread, a little flounder and hominy as usual. Hired Negroes yesterday.\nEmployed supplying the old Negro house. Gave cutting and carrying corn, etc. Johnie and his gang weeding. Old Negroes working on rice.\nA.M. Rode to Jimmy Rogers in the Savannah. General description day. Was exercised. Mr. Discharged little Sunday in January.\nHad Prince with me. Mr. Cope, Billy Wooling, etc., were there, but not Mr. Lewis.\nWent to Hatfield, dined with Mr. Hayward. In the evening rode home.\nWednesday, December 14th, 1763. Employed weeding and supplying, or rather replanting, almost all the corn being dead, or yesterday.\nFlounders and hominy were equal.\nThe old people came hoeing quietly and finished. Afterward, drew coal in the Calibash Tree area, over Cabarthe Bridge.\nHired Negroes as before. Mr. Chambers' [people] died in the field also.\nWrote to Dr. Wedderburn by the Neptune, and received 9 pence for the Negroes, etc. Dr. Wedderburn also called, and left a compress for Gibbs's to bleed with. She immediately bled Hercules.\nLaughed and Davie about the weighing goats, etc.\nCyrus and Lucinda came hilling, with two mules each.\nR.M. came. Douglas (in the) evening says: [Work] for [him] in Sandy Ridge, etc.\nGave Dr. a bill.\nNegroes second.\nDr. M. 1 shilling 5 pence. Cost of my English wife's hoe. Started out the mint, in hoe mold, etc.",
+    "people": {
+      "enslaved_people": [
+        "Jimmy",
+        "Johnie",
+        "Prince",
+        "little Sunday",
+        "Gibbs",
+        "Hercules",
+        "Cyrus",
+        "Lucinda"
+      ],
+      "white_overseers_owners": [
+        "Mr. Cope",
+        "Major Lufshe",
+        "Davie",
+        "Jimmy Rogers",
+        "Billy Wooling",
+        "Mr. Lewis",
+        "Mr. Hayward",
+        "Mr. Chambers",
+        "Dr. Wedderburn",
+        "R.M.",
+        "Douglas",
+        "Dr. M."
+      ],
+      "family": [
+        "My English Wife"
+      ]
+    },
+    "geography": [
+      "Savanna",
+      "Hatfield",
+      "Calibash Tree Quiel",
+      "Cabarthe Bridge",
+      "Sandy Ridge"
+    ],
+    "economy": [
+      "50 Eggs",
+      "5 young Pigeons",
+      "hired Negroes",
+      "9d. for the Negroes",
+      "Weighing Goats",
+      "2 Mules each",
+      "Bill",
+      "1.5d Cost of my English Wife Hoesh"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "G: Jimmy (gave to Jimmy, an enslaved person)",
+      "hired Negroes on yesterday (hiring of enslaved labor)",
+      "Employ'd Supplying gl: Old Negroe house (maintenance of enslaved people's housing)",
+      "Johnie & gang weeding (enslaved labor)",
+      "Old Negroes g: Rice (enslaved labor)",
+      "Mr. Discharg'd little G: Sunday in January (management of enslaved people, possibly release from work or service)",
+      "had Prince with me (enslaved person accompanying Thistlewood)",
+      "hired Negroes as before (continued hiring of enslaved labor)",
+      "mr. Chambers' Deid in ye: Field also (mortality among enslaved people)",
+      "rec: 9d. for the Negroes (payment related to enslaved people, likely their hire)",
+      "She immediately bled Hercules (Hercules is an enslaved person, receiving medical treatment)",
+      "Cyrus & Lucinda Hilling Come, with 2 Mules each (enslaved people performing agricultural work with animals)",
+      "Negroes 2nd (another mention of enslaved people, possibly a group or task)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": [
+      "my English Wife"
+    ],
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11995937.pdf_103"
+  }
+]

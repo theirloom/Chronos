@@ -1,0 +1,73 @@
+[
+  {
+    "transcription_verbatim": "Thursday 25th: Two loads Dung carried out, Stones brought home?\nEnglishd landing. \u2013 Coffee landing of Major Lauffe.\nMr. Cope Died here, Saw ye. Broken Chair, &c. Ditto Wine, &c.\nalso Call\u2019d. \u2013 XX at Night Com Ship: Carried Trash into ye. Chair.\nPlanted Sugar Beans & Broad Beans in ye. garden, &c.\nHampsey go to Ditto Wine with Major Lauffe, Just ye. Broken Chair by him\n\nSaturday 26th: gave of Negroes to Day for their pleasure\ngave each Three Negroes 2 Dodd, of Tobacco, Ditto and half a Biscuit.\nBlack Eyed Peas & Planted in their grounds.\n\nA.M. here at ye. Pond ground.\ngrounds with ye. Whitlock.\nnot a little. A.M. Angled in ye.\nof Wine, Worm Bait\nand ye. Walking some at ye. Cotton Tree Comb\nto George, however took his Beheat of a batt go to Colly.\n\nMonday 27th: Went over ye. Plantation with me, &c. She gave Philis: Ditto things this\nEnglishd landing. Rec\u2019d from Stt. Wine of Mr. Jochie a Trunk said to Contain\nye. Ditto Wine from ye. George & proper, &c. Swapping Horses.\nCoffee landing Major Lauffe who is flowing of ye. Pizga?\nS. &c. on ye. 15th. My son.\ntowards Wanting. \u2013 These Negroes Zurnina Come from Salt\nCobenna, Cynthia, & Hope, away Child.\nLucy at home Still. Lucy is Ditto.\nNight Carried Trash into ye. Major Mr. Cope Died here & Shid Ditto\nNight. old Philbert landing. Lucy Com Whitlock\n& Still.",
+    "transcription_normalized": "Thursday 25th: Two loads of dung carried out, stones brought home. English landing. Coffee landing of Major Lauffe. Mr. Cope died here. Saw the broken chair, etc. Also called for wine, etc. At night, a ship came: carried trash into the chair. Planted sugar beans and broad beans in the garden, etc. Hampsey went to the same wine with Major Lauffe, just the broken chair by him.\n\nSaturday 26th: Gave to Negroes today for their pleasure. Gave each three Negroes two 'dodd' of tobacco, and also half a biscuit. Black-eyed peas planted in their grounds.\n\nA.M. here at the pond ground. Grounds with the Whitlock. Not a little. A.M. Angled in the [area] of Wine, with worm bait, and walking some at the Cotton Tree Comb. To George, however, took his 'beheat' of a 'batt' went to Colly.\n\nMonday 27th: Went over the plantation with me, etc. She gave Philis: similar things this English landing. Received from Saint Wine of Mr. Jochie a trunk said to contain the same wine from the George and proper, etc. Swapping horses. Coffee landing Major Lauffe who is flowing of the 'Pizga'? S. etc. on the 15th. My son. Towards Wanting. These Negroes Zurnina came from Salt. Cobenna, Cynthia, and Hope, away child. Lucy at home still. Lucy is similar. Night: Carried trash into the Major. Mr. Cope died here and 'shid' the same night. Old Philbert landing. Lucy came Whitlock and still.",
+    "people": {
+      "enslaved_people": [
+        "Hampsey",
+        "Philis",
+        "Zurnina",
+        "Cobenna",
+        "Cynthia",
+        "Hope",
+        "Lucy",
+        "Philbert"
+      ],
+      "white_overseers_owners": [
+        "Major Lauffe",
+        "Mr. Cope",
+        "Mr. Jochie",
+        "George",
+        "Colly"
+      ],
+      "family": [
+        "My son"
+      ]
+    },
+    "geography": [
+      "English landing",
+      "Coffee landing",
+      "garden",
+      "Pond ground",
+      "Whitlock",
+      "Cotton Tree Comb",
+      "Plantation",
+      "Stt. Wine",
+      "George",
+      "Salt",
+      "Wanting",
+      "Major"
+    ],
+    "economy": [
+      "Two loads Dung carried out",
+      "Stones brought home",
+      "Carried Trash into ye. Chair",
+      "Planted Sugar Beans & Broad Beans in ye. garden",
+      "gave each Three Negroes 2 Dodd, of Tobacco, Ditto and half a Biscuit",
+      "Black Eyed Peas & Planted in their grounds",
+      "Rec\u2019d from Stt. Wine of Mr. Jochie a Trunk said to Contain ye. Ditto Wine from ye. George & proper",
+      "Swapping Horses",
+      "Coffee landing"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "gave of Negroes to Day for their pleasure",
+      "gave each Three Negroes 2 Dodd, of Tobacco, Ditto and half a Biscuit",
+      "Black Eyed Peas & Planted in their grounds",
+      "Hampsey go to Ditto Wine with Major Lauffe",
+      "She gave Philis: Ditto things",
+      "These Negroes Zurnina Come from Salt Cobenna, Cynthia, & Hope, away Child",
+      "Lucy at home Still. Lucy is Ditto.",
+      "old Philbert landing.",
+      "Lucy Com Whitlock"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": [
+      "My son."
+    ],
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11871650.pdf_77"
+  }
+]

@@ -1,0 +1,77 @@
+[
+  {
+    "transcription_verbatim": "Thursday September 9: 1790. x For John a bitte, Avoid it among\nthe Negroe Children.\n+ John at home ill of the Fever, x he grew somby, & returned.\nWednesday 2: x John still bad off of Fever.\nEdin has got the Fever: at Night you him a Morrow Gill.\n* One of the young Bedden, Jimmy lost at Did Jones: & Now Mended.\nRecia Note from Mr. Tay, returned on business.\n+ gave John out, a D: Shoe No.4.\nMr. Wilson Come over, & Set to turning.\nFor Wood, a bitte. x Recieved of Asparagus, 2 bitte Indian Hole Rockhoe.\nAd: = 671 bills? Sent Mr. Hayword Some Behoes!\nThursday 3: x at home, then Sate out for Mr. Hombuffys\non Prince horse, going with me on Macting, Carried Fortimonthoney.\nCalled in ye Sawonna at Mr. Chambers, & Drank there again this\nMr. Habersham & me, Setout from his yard at 8 A.M. Berat\nHindstaters gate 12 Minutes past 9, and at Mr. Colphs Hombuffys.\nat Dorchester 20 Mr. past 10 o\u2019Clock. quads 3:20. gone from Mr.\nChambers.\n1791",
+    "transcription_normalized": "Thursday, September 9, 1790. For John, a bit. Avoid it among the enslaved children.\nJohn at home, ill with a fever. He grew somber and returned.\nWednesday, 2: John still suffering from fever.\nEdin has got the fever; at night, give him a Morrow Gill.\nOne of the young enslaved people, Jimmy, was lost at Did Jones, and is now mended/recovered.\nReceived a note from Mr. Tay, returned on business.\nGave John a pair of shoes, size No. 4.\nMr. Wilson came over and set to turning.\nFor wood, a bit. Received asparagus, 2 bits, from Indian Hole Rockhoe.\nAccount: 671 bills? Sent Mr. Hayword some hoes!\nThursday, 3: At home, then set out for Mr. Hombuffys' on Prince, a horse, going with me on a meeting/marketing trip. Carried forty pounds money.\nCalled in the Savanna at Mr. Chambers's, and drank there again this [day/evening].\nMr. Habersham and I set out from his yard at 8 A.M. Arrived at Hindstaters gate 12 minutes past 9, and at Mr. Colphs Hombuffys'.\nAt Dorchester 20 minutes past 10 o'clock. Quads 3:20. Gone from Mr. Chambers'.\n1791",
+    "people": [
+      {
+        "name": "John",
+        "type": "enslaved_person"
+      },
+      {
+        "name": "Edin",
+        "type": "enslaved_person"
+      },
+      {
+        "name": "Jimmy",
+        "type": "enslaved_person"
+      },
+      {
+        "name": "Mr. Tay",
+        "type": "white_contact"
+      },
+      {
+        "name": "Mr. Wilson",
+        "type": "white_contact"
+      },
+      {
+        "name": "Mr. Hayword",
+        "type": "white_contact"
+      },
+      {
+        "name": "Mr. Hombuffys",
+        "type": "white_contact"
+      },
+      {
+        "name": "Mr. Chambers",
+        "type": "white_contact"
+      },
+      {
+        "name": "Mr. Habersham",
+        "type": "white_contact"
+      },
+      {
+        "name": "Mr. Colphs Hombuffys",
+        "type": "white_contact"
+      }
+    ],
+    "geography": [
+      "Did Jones",
+      "Indian Hole Rockhoe",
+      "Sawonna (Savanna)",
+      "Dorchester",
+      "Hindstaters gate"
+    ],
+    "economy": [
+      "For John a bitte",
+      "For Wood, a bitte",
+      "Recieved of Asparagus, 2 bitte",
+      "Ad: = 671 bills?",
+      "Sent Mr. Hayword Some Behoes!",
+      "Carried Fortimonthoney"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Avoid it among the Negroe Children",
+      "John at home ill of the Fever",
+      "Edin has got the Fever",
+      "One of the young Bedden, Jimmy lost at Did Jones: & Now Mended",
+      "gave John out, a D: Shoe No.4."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11873957.pdf_49"
+  }
+]

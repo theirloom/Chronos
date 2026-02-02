@@ -1,0 +1,45 @@
+[
+  {
+    "transcription_verbatim": "Wednesday, Febry 18th: 1784. X Carrying Earth out of\nthe Pond, & upon the houp, upon the hill to assist in\nMaking a bank to Plant Schngwien on\nX Mr. Dor. Nigron as before.\nFlogged Dick, for bringing Your fish: & Cut for how tow gbits = 110.\nAnd for French fish, 4 bits = 326 bits.\n\nThursday 19th: X Employed as yesterday. X Mr. Righton, Mr. White.\nX Mr. Dor. Nigron as before. X Mr. Mr. M. & Jones, White for rode and rode away\nOne of Mr. Wilson's then had part in Morch such Your\nrepaired, and gave him cal.\n\nX Saw the Comet this Evening, but as much as I could\ndo to see it with the Naked Eye, and but faint\nthrough a Telescope. It is but a little in the North up\nthe West, and not much Clear of the Twilight.\nThe tail is Gruffly & Short, inclines a little to the North\nthus\n\nFriday 20th: X Nigron Do. X Mr. Dor. Do:",
+    "transcription_normalized": "Wednesday, February 18th, 1784. Employed carrying earth out of the pond and onto the hoop, upon the hill, to assist in making a bank to plant 'Schngwien' on. Mr. Doctor Nigron as before. Flogged Dick for bringing 'Your fish': and cut for 'how tow gbits' = 110. And for 'French fish', 4 bits = 326 bits.\n\nThursday 19th. Employed as yesterday. Mr. Righton, Mr. White. Mr. Doctor Nigron as before. Mr. M. and Jones, White, rode and rode away. One of Mr. Wilson's then had part in March such Your repaired, and gave him 'cal'.\n\nSaw the comet this evening, but it was as much as I could do to see it with the naked eye, and it was but faint through a telescope. It is but a little in the North, up the West, and not much clear of the twilight. The tail is 'gruffly' and short, inclines a little to the North, thus.\n\nFriday 20th. Nigron did the same. Mr. Doctor did the same.",
+    "people": {
+      "enslaved_people": [
+        "Dick"
+      ],
+      "white_overseers_owners": [
+        "Mr. Dor. Nigron",
+        "Mr. Righton",
+        "Mr. White",
+        "Mr. M.",
+        "Jones",
+        "Mr. Wilson"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Pond",
+      "hill"
+    ],
+    "economy": [
+      "Cut for how tow gbits = 110",
+      "French fish, 4 bits = 326 bits"
+    ],
+    "weather": [
+      "Saw the Comet this Evening",
+      "not much Clear of the Twilight"
+    ],
+    "punishment": [
+      "Flogged Dick"
+    ],
+    "slavery": [
+      "Carrying Earth out of the Pond, & upon the houp, upon the hill to assist in Making a bank to Plant Schngwien on",
+      "Flogged Dick, for bringing Your fish",
+      "Employed as yesterday"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_12045829.pdf_11"
+  }
+]

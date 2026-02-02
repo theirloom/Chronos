@@ -1,0 +1,87 @@
+[
+  {
+    "transcription_verbatim": "Sunday October 26th Continued. & Paid for Joan Anglin\nand Mary 30th ditto.\nMr. Bilsen & me rode to Three Mile Grove to See Mr.\nShays, & Ben Moore he is going away by and by.\nat Dinner, Mr. Shays, Mr. Wilson, Bigstaff, Mr. Hown\nthe Carpenter and 3 Hookers boys. Went home in the\nEvening, which was most of Pleasant & temperate.\nPaid Hown & Mr. Hooker 1/6d. for 2 Thousand Shingles\nwhich I had up here Some time ago 12/6. had a out.\n\nMonday 27th & Anten Mary Still away.\nJosephs Settlement Did offhand.\nJoel Dorrett fencing round your Tombs turn, finished ditto.\nHiggins Clearing and Mr. Amos Miller\n& I sold that 3 Bitts Billy, & a gray Such\n& I Put a gray Such and 2 Bitts Billy, Tom\na year of Fool, & Johnwood & Costy.\nRecd. for Bill Such 10 bitts. French 11 bitts. & Rodney\nborn 2 bitts. & paid bitts. & Paid Mr. Wilson 2 Costs.\n& for the turning of Wheel 2 Costs.\n\nTuesday 28th Higgins logging in Logwood over half way.\nJoel Dorrett, laying on bottomed State, on the Platte.\nTommital 5 loads thin mowing, Thus has come 2 loads 75.\nThe Common 4. Recd. on 20 13 that young 0: 20 = 12.1 Recd.\n\nBester to Mr. Charles Jayne by baby and act: 25th that\nRecd. for White flood 15 Recd. a out.\n& I sold that a Fool.\n& at Wrights Can White.\nRecd: a Note from Mr. Thos. Robinson, Wrote on business,\nand refused a deposition of my Cattle Sold him.\n& for the turning of Wheel 2 Costs, & 6 Fool.\nPaid Mr. Wilson 3 Fool.",
+    "transcription_normalized": "Sunday October 26th Continued. And paid for Joan Anglin and Mary, 30th ditto.\nMr. Bilsen and I rode to Three Mile Grove to see Mr. Shays, and Ben Moore, he is going away by and by.\nAt dinner, Mr. Shays, Mr. Wilson, Bigstaff, Mr. Hown the Carpenter, and 3 Hooker's boys. Went home in the evening, which was most pleasant and temperate.\nPaid Hown and Mr. Hooker 1 shilling, 6 pence for 2 thousand shingles which I had up here some time ago, 12 shillings, 6 pence. Had an outing.\n\nMonday 27th. And Anten Mary is still away.\nJoseph's Settlement did offhand.\nJoel Dorrett finished fencing around your Tombs turn.\nHiggins clearing, and Mr. Amos Miller.\nAnd I sold that 3 Bitts Billy, and a gray Such.\nAnd I put a gray Such and 2 Bitts Billy, Tom, a year of Fool, and Johnwood and Costy.\nReceived for Bill Such 10 bitts. French 11 bitts. And Rodney born 2 bitts. And paid bitts. And paid Mr. Wilson 2 Costs.\nAnd for the turning of the wheel 2 Costs.\n\nTuesday 28th. Higgins logging in Logwood over halfway.\nJoel Dorrett, laying on bottomed state, on the Platte.\nTommital 5 loads thin mowing. Thus has come 2 loads 75.\nThe Common 4. Received on 20 13 that young 0: 20 = 12.1 Received.\n\nBester to Mr. Charles Jayne by baby and act: 25th that. Received for White flood 15. Received an outing.\nAnd I sold that a Fool.\nAnd at Wright's Can White.\nReceived a note from Mr. Thomas Robinson, wrote on business, and refused a deposition of my cattle sold him.\nAnd for the turning of the wheel 2 Costs, and 6 Fool.\nPaid Mr. Wilson 3 Fool.",
+    "people": {
+      "enslaved_people": [
+        "Joan Anglin",
+        "Mary",
+        "Anten Mary",
+        "Billy",
+        "Such",
+        "Bill Such",
+        "Tom",
+        "Johnwood",
+        "Costy",
+        "French",
+        "Rodney",
+        "Higgins",
+        "Joel Dorrett",
+        "Tommital"
+      ],
+      "white_overseers_owners": [
+        "Mr. Bilsen",
+        "Mr. Shays",
+        "Ben Moore",
+        "Mr. Wilson",
+        "Bigstaff",
+        "Mr. Hown",
+        "Mr. Hooker",
+        "Mr. Amos Miller",
+        "Mr. Charles Jayne",
+        "Mr. Thos. Robinson"
+      ],
+      "family": [
+        "Hookers boys"
+      ]
+    },
+    "geography": [
+      "Three Mile Grove",
+      "Josephs Settlement",
+      "Tombs turn",
+      "Logwood",
+      "The Platte",
+      "The Common",
+      "Wrights Can White"
+    ],
+    "economy": [
+      "Paid for Joan Anglin and Mary",
+      "Paid Hown & Mr. Hooker 1/6d. for 2 Thousand Shingles",
+      "Shingles (previously) 12/6",
+      "Sold 3 Bitts Billy",
+      "Sold a gray Such",
+      "Put a gray Such and 2 Bitts Billy, Tom a year of Fool, & Johnwood & Costy",
+      "Recd. for Bill Such 10 bitts",
+      "Recd. for French 11 bitts",
+      "Recd. for Rodney born 2 bitts",
+      "Paid bitts",
+      "Paid Mr. Wilson 2 Costs",
+      "For the turning of Wheel 2 Costs",
+      "Recd. on 20 13 that young 0: 20 = 12.1",
+      "Recd. for White flood 15",
+      "Sold that a Fool",
+      "Refused a deposition of my Cattle Sold him",
+      "For the turning of Wheel 2 Costs, & 6 Fool",
+      "Paid Mr. Wilson 3 Fool"
+    ],
+    "weather": [
+      "most of Pleasant & temperate"
+    ],
+    "punishment": null,
+    "slavery": [
+      "Paid for Joan Anglin and Mary (implies transaction/labor of enslaved people)",
+      "Anten Mary Still away (indicates absence/resistance of an enslaved person)",
+      "Sold that 3 Bitts Billy, & a gray Such (transaction involving enslaved people or valuable property)",
+      "Put a gray Such and 2 Bitts Billy, Tom a year of Fool, & Johnwood & Costy (listing of enslaved people for work or transaction)",
+      "Recd. for Bill Such 10 bitts. French 11 bitts. & Rodney born 2 bitts. (receipts for individuals, including a newborn, indicating transactions involving enslaved people)",
+      "Higgins logging in Logwood (labor performed by likely enslaved person)",
+      "Joel Dorrett fencing round your Tombs turn, laying on bottomed State (labor performed by likely enslaved person)",
+      "Tommital 5 loads thin mowing (labor performed by likely enslaved person)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11875017.pdf_34"
+  }
+]

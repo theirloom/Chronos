@@ -1,0 +1,66 @@
+[
+  {
+    "transcription_verbatim": "Monday, May 11th: 1778. X Wrote to Mr. Mather, Seth\nFor Lund, a bit! Sent Mr. Hayward Some Turnips.\nRecd. for Asparagus, 2 bilty. & Turnips, & do: = 297 billys.\n\nMr. M. Mr. John Chambers rode over, & staid till the Evening.\nTuesday, 12th: Employed & do: Corded 2. of Halth, N. 13\u00d711=143-16=127\n141+1127=268 Deducted for Ditch, 2 Cord: 20. Rem: 258 Cord: in Halth two Days?\nCosen, Phoebe & Maria, Sift Mr. M. Jencola, & grows light.\nX About 4 o'Clock this Morning, Fanny brought to Bed of a girl.\nHad a hard time of it. (Egypt Josephs Grande).\n\nIn ye. Morning rode to Egypt, breakfasted there, Employed with Cord:\n& Close apples.\nPaid Mr. Cooper 219. Shibboks. Paid to 16: Halth: 777. Had\nhis Halth.\nRecd: a Letter from Mr. John Browning, Old Hope, by Josephie.\nWrote an Answer, & Paid Josephie 15 billys, Which Mr. Joseph Sally\nStole from him last Sunday. X Glazed her Son Josephs Collar about\nMr. Steak. X Effect by a Ginger 3d: halfpenny each from Josephie.\n83",
+    "transcription_normalized": "Monday, May 11th: 1778. Wrote to Mr. Mather, Seth.\nFor Lund, a bit! Sent Mr. Hayward some turnips.\nReceived for asparagus, 2 billies, and turnips, and ditto: = 297 billies.\n\nMr. M. and Mr. John Chambers rode over, and stayed till the evening.\nTuesday, 12th: Employed and ditto: Corded 2 [cords] of Halth. N. 13\u00d711=143-16=127. 141+1127=268. Deducted for ditch, 2 cords: 20. Remaining: 258 cords in Halth two days?\nCousin Phoebe and Maria sifted Mr. M.'s Jencola, and it grows light.\nAbout 4 o'clock this morning, Fanny brought to bed of a girl.\nHad a hard time of it. (Egypt Joseph's Grande).\n\nIn the morning rode to Egypt, breakfasted there, employed with cord [wood] and close apples.\nPaid Mr. Cooper 219 Shibboks. Paid 777 to 16 Halth. Had his health.\nReceived a letter from Mr. John Browning, Old Hope, by Josephie.\nWrote an answer, and paid Josephie 15 billies, which Mr. Joseph Sally stole from him last Sunday. Glazed her son Joseph's collar about Mr. Steak. Obtained a ginger, 3 pence halfpenny each, from Josephie.",
+    "people": {
+      "enslaved_people": [
+        "Lund",
+        "Fanny",
+        "Joseph (Fanny's son)",
+        "Josephie"
+      ],
+      "white_overseers_owners": [
+        "Mr. Mather",
+        "Mr. Hayward",
+        "Mr. John Chambers",
+        "Mr. Cooper",
+        "Mr. John Browning",
+        "Mr. Joseph Sally",
+        "Mr. Steak"
+      ],
+      "family": [
+        "Phoebe (Cousin)",
+        "Maria (Cousin)"
+      ],
+      "unspecified_role": [
+        "Seth"
+      ]
+    },
+    "geography": [
+      "Egypt",
+      "Halth",
+      "Old Hope"
+    ],
+    "economy": {
+      "transactions": [
+        "Payment 'a bit!' for Lund",
+        "Sent Mr. Hayward turnips",
+        "Received 2 billies for asparagus and turnips",
+        "Received 297 billies for asparagus and turnips (total)",
+        "Paid Mr. Cooper 219 Shibboks",
+        "Paid 777 (currency unspecified) to 16 Halth",
+        "Paid Josephie 15 billies",
+        "Transaction for ginger: 3 pence halfpenny each from Josephie"
+      ],
+      "debts_wagers": null,
+      "theft": [
+        "Mr. Joseph Sally stole 15 billies from Josephie"
+      ]
+    },
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Lund is mentioned in a transaction, implying his status as an enslaved person or a worker under Thistlewood's control.",
+      "Fanny, an enslaved woman, gave birth to a girl, indicating the reproduction of the enslaved population.",
+      "Joseph, Fanny's son, is mentioned with a 'collar' being 'glazed', which could signify a form of identification or control for enslaved individuals.",
+      "Josephie, an enslaved person, served as a messenger and was a victim of theft, highlighting the precariousness of their possessions and economic vulnerability."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": [
+      "Thistlewood's cousins, Phoebe and Maria, are mentioned engaging in an activity (sifting Jencola)."
+    ],
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11873957.pdf_27"
+  }
+]

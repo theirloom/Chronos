@@ -1,0 +1,53 @@
+[
+  {
+    "transcription_verbatim": "Thursday 11th June 1789. X getting Hats, for your, &c.\nMr. Winding, Dartard.\n\nX Rode to Southford; and I.d. Jaming with wine / carried &c.\nin Southford, took up his Portmanteau, little, white,\nBaffon & 219. 1.5 Stg, and upbraid it with a false At, for\n249. 6.6 Starting, drawn on Mrs. Southford, & James, in London.\nSouthford at Mr. Southford; then rode to Mr. Stewart, but he is\nat Montego Bay. Returned to Mr. Southford, to know how he, Mr.\nWillm. Woolley, & myself, treated with the Guinea groff, Venture\nupon the little like, &c. Stay'd at Hillhead, &c.\nlooked over many Folio Volumes of extant States, of the Island\nof Home, &c. &c. Din'd & Drank Tea.\nMr. Southford gave me some Geranium slips, Flower Buds, Ingate\nHoster, &c. in ye. Evening rode home, where got about 2 oClock Weste.\n\nat Dinner, Mr. and Mrs. Southford. Mr. W. Woolley, & his Wife,\nMr. John Lewis & his Wife. Mr. Ellison, Mr. Wilson, & myself.\nIn ye. Evening Mr. Southford, & Mr. John Lewis, & Mr. Page, at Cricket.",
+    "transcription_normalized": "Thursday 11th June 1789. [Someone] getting hats for [someone], etc.\nMr. Winding, Dartard.\n\n[I] rode to Southford; and I had a social gathering with wine carried, etc.\nIn Southford, [someone] took up his portmanteau, [a] little, white,\nBaffon, and 219 pounds, 1 shilling, 5 pence Sterling, and upbraided it with a false account for\n249 pounds, 6 shillings, 6 pence Sterling, drawn on Mrs. Southford and James in London.\n[I was at] Southford at Mr. Southford's; then rode to Mr. Stewart's, but he is\nat Montego Bay. Returned to Mr. Southford's to know how he, Mr.\nWilliam Woolley, and myself treated with the Guinea gross venture\nupon the little [something], etc. Stayed at Hillhead, etc.\nLooked over many folio volumes of extant states of the Island\nof Home, etc. etc. Dined and drank tea.\nMr. Southford gave me some geranium slips, flower buds, Ingate\nHoster, etc. In the evening rode home, where I got about 2 o'clock West.\n\nAt dinner: Mr. and Mrs. Southford, Mr. William Woolley and his wife,\nMr. John Lewis and his wife, Mr. Ellison, Mr. Wilson, and myself.\nIn the evening, Mr. Southford, Mr. John Lewis, and Mr. Page played cricket.",
+    "people": {
+      "enslaved_people": [],
+      "white_overseers_owners": [
+        "Mr. Winding",
+        "Dartard",
+        "James (in London)",
+        "Mr. Stewart",
+        "Mr. William Woolley",
+        "Mrs. Southford",
+        "Mr. Southford",
+        "Mr. John Lewis",
+        "Mr. Ellison",
+        "Mr. Wilson",
+        "Mr. Page",
+        "Thomas Thistlewood (implied by 'myself')",
+        "Mr. W. Woolley's Wife",
+        "Mr. John Lewis's Wife"
+      ],
+      "family": [],
+      "ambiguous": [
+        "Baffon"
+      ]
+    },
+    "geography": [
+      "Southford",
+      "London",
+      "Montego Bay",
+      "Hillhead",
+      "Island of Home",
+      "Weste (direction/location)"
+    ],
+    "economy": [
+      "219 pounds, 1 shilling, 5 pence Sterling",
+      "249 pounds, 6 shillings, 6 pence Sterling",
+      "Bill of exchange/debt drawn on Mrs. Southford & James in London",
+      "Guinea gross venture"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Discussion of 'Guinea gross venture' which strongly implies involvement or discussion of the transatlantic slave trade or related commerce."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11873957.pdf_33"
+  }
+]

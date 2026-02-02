@@ -1,0 +1,76 @@
+[
+  {
+    "transcription_verbatim": "In: hothict Amt me one affine Piece of flacon, by Agnes hoocher\n197\na bille\nAbout 9 A.M. Sat out for Paradise & Hale\nJimmy boille me on Hockley. Had a While at Paradise bathing\nboille in: Cope then rode to Mr: Haughtons, Where found Mr: Cope\ntrimming Vines: Bathed in ye Garden, hope Dr. Hothing boille with me &\nMr: Haughton boille me: Cope has cone, then Mr: Cope & me rode to\nDover Valley, to Mr: William Maber, his New house upon the hill, above\nhis son's Mr: Mich: Maber there also & Mr: Cumberley, we dined there.\nabout 3 P.M. drank Tea in ye: Yard & off the homing, & Stopped above\n9. Sat like about 11. then rode to Paradise & me & me\nwhere (they)\nat Dinner, had Sort 10 Sort hing tails &cory\nwhich exceed any other of the heathond hind, I ever tasted.\nP.M. we boilled to ye: Spring, to Mr: Maber Garden &c.\nWe were Wonderful boille entertained.\n\nMr: William (meir of) Cornwall, (wife & Son is buried at So:\nIn Mar, brought by Mr: Suthe, to be buried at Cornwall\n\n198",
+    "transcription_normalized": "In: [unclear word, possibly 'hot'] Amount me one fine piece of flitch of bacon, by Agnes Hoocher.\n197\na bill\nAbout 9 A.M. Set out for Paradise & Hale.\nJimmy bathed me on Hockley. Had a while at Paradise bathing, bathed with Cope. Then rode to Mr. Haughton's, where found Mr. Cope trimming vines. Bathed in the garden, hope Dr. Hothing bathed with me & Mr. Haughton bathed me. Cope has gone, then Mr. Cope & I rode to Dover Valley, to Mr. William Maber, his new house upon the hill, above his son's Mr. Michael Maber. Mr. Cumberley was there also; we dined there. About 3 P.M. drank tea in the yard & off the [unclear word, possibly 'homing'], & stopped above 9. Sat like about 11. Then rode to Paradise & [unclear] & [unclear] where (they) at dinner, had [unclear] 10 [unclear] hog tails & [unclear] which exceed any other of the [unclear] kind, I ever tasted. P.M. we bathed to the spring, to Mr. Maber's garden etc. We were wonderfully entertained.\n\nMr. William [unclear, possibly 'Maber' or 'Mayor'] of Cornwall, (wife & son is buried at [unclear]:\nIn March, brought by Mr. Suthe, to be buried at Cornwall.\n198",
+    "people": [
+      {
+        "name": "Agnes Hoocher",
+        "type": "white"
+      },
+      {
+        "name": "Jimmy",
+        "type": "enslaved"
+      },
+      {
+        "name": "Mr. Cope",
+        "type": "white"
+      },
+      {
+        "name": "Mr. Haughton",
+        "type": "white"
+      },
+      {
+        "name": "Dr. Hothing",
+        "type": "white"
+      },
+      {
+        "name": "Mr. William Maber",
+        "type": "white"
+      },
+      {
+        "name": "Mr. Michael Maber",
+        "type": "white"
+      },
+      {
+        "name": "Mr. Cumberley",
+        "type": "white"
+      },
+      {
+        "name": "Mr. Suthe",
+        "type": "white"
+      },
+      {
+        "name": "Mr. William (unclear surname, possibly Maber or Mayor of Cornwall)",
+        "type": "white"
+      }
+    ],
+    "geography": [
+      "Paradise",
+      "Hale",
+      "Hockley",
+      "Mr. Haughton's",
+      "Dover Valley",
+      "Mr. William Maber's New house upon the hill",
+      "Mr. Michael Maber's",
+      "Spring",
+      "Mr. Maber Garden",
+      "Cornwall"
+    ],
+    "economy": [
+      "one fine piece of flitch of bacon",
+      "a bill"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Jimmy, likely an enslaved person, performs the service of bathing Thistlewood on Hockley."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": [
+      "Mention of a burial for Mr. William's wife & son at Cornwall, brought by Mr. Suthe in March."
+    ],
+    "chunk_id": 0,
+    "entry_id": "Diary_11872823.pdf_67"
+  }
+]

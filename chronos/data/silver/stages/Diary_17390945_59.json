@@ -1,0 +1,75 @@
+[
+  {
+    "transcription_verbatim": "Tuesday 11th October 1768. (continued) Dined at Mr\nand in the Evening rode home. had the Fever and Headake violently\nall Night.\n\nComed in Mr. Hayward the Duch Lincola Hot.\n\nMr. Indin Isle & Osborne 6 billy. 471 bills\n\nHear Mr. Milner, (say) at brother Toments, Attorney, a dias, which I am\nvery Sorry for.\n\nWednesday 12th October D: at Mr. Good D:\n* Have the Fever and head ache all day, and very Much\nHet will.\n\nto the Morning Lincola Hot 5. (Caba Feale) and a foot.\n\nViz: by Joming, 2 billy for Osborne one for Comby also\none for Joming, and 6 for 2\nGard of Feale, maker 10 = 4011 bills\n\nWho ne: the Invoiced Goods, made from old Osborne Goods. (Osborne)\n\nFor little Timber by Cumberland, & Trade Duchy, raised from old Duch.\n178\nThursday 13th October D: at Mr. Good D:\n* Look a little better this Morning, omitted much Rock, but forced",
+    "transcription_normalized": "Tuesday 11th October 1768. (continued) Dined at Mr. [name missing] and in the evening rode home. Had the fever and headache violently all night.\n\nCame in Mr. Hayward, the Dutch [unclear, possibly 'Lincoln hat' or 'linen cloth'] hot.\n\nMr. Indin, Isle & Osborne, 6 bills. 471 bills.\n\nHeard Mr. Milner (say) at brother Toment's, Attorney, a [unclear, possibly 'death' or 'disaster'], which I am very sorry for.\n\nWednesday 12th October. Dined at Mr. Good's. Dined.\n*   Have the fever and headache all day, and very much yet ill.\n\nTo the morning [unclear, possibly 'Lincoln hat' or 'linen cloth'] hot, 5. (Caba Feale) and a foot.\n\nNamely: by Joming, 2 bills for Osborne, one for Comby, also one for Joming, and 6 for 2 [unclear, possibly 'yards' or 'guards'] of [unclear, possibly 'fallow' or 'linen'], maker 10 = 4011 bills.\n\nWho [unclear, possibly 'noted' or 'knew'] the invoiced goods, made from old Osborne's goods. (Osborne)\n\nFor little timber by Cumberland, and trade [unclear, possibly 'duchy' or 'Dutch'], raised from old [unclear, possibly 'Dutch' or 'duchy'].\n178\nThursday 13th October. Dined at Mr. Good's. Dined.\n*   Looked a little better this morning, omitted much [unclear, possibly 'work' or 'rest'], but forced [unclear, sentence incomplete].",
+    "people": [
+      {
+        "name": "Mr. Hayward",
+        "role": "white associate/planter/merchant"
+      },
+      {
+        "name": "Mr. Indin",
+        "role": "white associate/planter/merchant"
+      },
+      {
+        "name": "Isle",
+        "role": "white associate/planter/merchant"
+      },
+      {
+        "name": "Osborne",
+        "role": "white associate/planter/merchant"
+      },
+      {
+        "name": "Mr. Milner",
+        "role": "white associate/planter/merchant"
+      },
+      {
+        "name": "Toment",
+        "role": "family (Thistlewood's brother)"
+      },
+      {
+        "name": "Joming",
+        "role": "white associate/planter/merchant"
+      },
+      {
+        "name": "Comby",
+        "role": "white associate/planter/merchant"
+      },
+      {
+        "name": "Cumberland",
+        "role": "white associate/planter/merchant"
+      },
+      {
+        "name": "Mr. Good",
+        "role": "white associate/planter/merchant"
+      }
+    ],
+    "geography": [
+      "home",
+      "Duchy"
+    ],
+    "economy": [
+      "6 billy",
+      "471 bills",
+      "2 billy for Osborne",
+      "one for Comby",
+      "one for Joming",
+      "6 for 2 Gard of Feale, maker 10 = 4011 bills",
+      "Invoiced Goods",
+      "old Osborne Goods",
+      "little Timber by Cumberland",
+      "Trade Duchy",
+      "raised from old Duch"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": null,
+    "sex_and_sexuality": null,
+    "family_matters": [
+      "brother Toment"
+    ],
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_17390945.pdf_59"
+  }
+]

@@ -1,0 +1,80 @@
+[
+  {
+    "transcription_verbatim": "xx al Night Com phib:\n\n161\n\nSunday 19th: x Mon Do: x Frombe Hille. Tommy Bittle mer\n12 Kondi at Egypt. x Maggy Cow, Egypt a low Calf.\n\nAbout Sonicke Stout on Vornie Safe, Jimmy Bittle me on Grayface\nond got to behndoson 20 Min: before 10. in Smithfield Com over\nTook Willy Tennant, ond Hyt Compy to behndoson Daitos\nI Died, Oxit, & Hyt at behndoson, in the Ir voon beland Stein.\nat Dinner. Mr Settle. Mr Alexr & Hewand, Mr John Taylor. Mr Hog.\nMr Money Junr. Mr Simpson Comper of Hefflesdon, & Mr White\nComper of Sheffield, & myself.\n\nJimmy ord Boys, or loc Some love going, to Mr Jnr Settle, & gave him Some\nGarden Seed, & Sent him.\n\nWednesday 20th: x Solon Do: x Frombe Do: x 12 Kondi at Egypt.\nMr Doron Nosh, overper of Linds, Bradford Bittle as.\nabout 9 a.m. Rode to Robin Vian, Junr, Mr Settle & Mr Taylor\nBittle me, ond Viewed the heifers, (besh it at 20 a head & a\nStull at \u00a310, if Mr Hayward approves of the Ir Vies.\nDined at Holms (wer, ond in the Evening rode to behndoson.\nFor Hund 2 bitts. & Hied: for beshinger, a bitt & Indian hide \u00a32: = 94.5.\nMr Hewat him got a sertise on Collle, by Jnr Mille Esqr & End: 1796. 240.\n* The Stull is a fine young (reature, many of the heifers ongt Small at besh price.\n\n162",
+    "transcription_normalized": "all night, came home from Phoebe.\n\nSunday 19th: x Moon Do: x From the Hill. Tommy Bittle met\n12 cattle at Egypt. x Maggy Cow, Egypt, a young calf.\n\nAbout sunrise, rode on Vornie Safe, Jimmy met me on Grayface\nand got to Hendersons 20 minutes before 10 in Smithfield. Came over\nTook Willy Tennant, and his company to Hendersons. Dined\nI dined, drank, & ate at Hendersons, in the room behind the store.\nAt Dinner. Mr Settle. Mr Alexander & Hewan, Mr John Taylor. Mr Hogg.\nMr Money Junior. Mr Simpson, proprietor of Hefflesdon, & Mr White,\nproprietor of Sheffield, & myself.\n\nJimmy ordered boys, or sent some, to Mr Junior Settle, & gave him some\nGarden Seed, & sent him.\n\nWednesday 20th: x Sun Do: x From the Do: x 12 cattle at Egypt.\nMr Doran Nash, overseer of Linds, Bradford, met us.\nAbout 9 a.m. Rode to Robin Vian, Junior, Mr Settle & Mr Taylor\nmet me, and viewed the heifers, (bought it at 20 a head & a\nbull at \u00a310, if Mr Hayward approves of the purchase.\nDined at Holms (where), and in the Evening rode to Hendersons.\nFor rum 2 bitts. & paid: for beef, a bitt & Indian hide \u00a32: = 94.5.\nMr Hewan got a certificate on cattle, by Junior Miller Esqr & dated: 1796. 240.\n* The bull is a fine young creature, many of the heifers are small at this price.",
+    "people": {
+      "enslaved_people": [
+        "phib",
+        "Jimmy",
+        "Boys"
+      ],
+      "white_overseers_owners": [
+        "Tommy Bittle",
+        "Willy Tennant",
+        "Mr Settle",
+        "Mr Alexr & Hewand",
+        "Mr John Taylor",
+        "Mr Hog",
+        "Mr Money Junr",
+        "Mr Simpson",
+        "Mr White",
+        "Mr Jnr Settle",
+        "Mr Doron Nosh",
+        "Robin Vian Junr",
+        "Mr Hayward",
+        "Jnr Mille Esqr"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Egypt",
+      "Hille",
+      "behndoson",
+      "Smithfield",
+      "Hefflesdon",
+      "Sheffield",
+      "Linds, Bradford",
+      "Holms"
+    ],
+    "economy": {
+      "transactions": [
+        "12 Kondi at Egypt",
+        "Maggy Cow, Egypt a low Calf",
+        "heifers (besh it at 20 a head",
+        "Stull at \u00a310",
+        "Garden Seed given to Mr Jnr Settle",
+        "For Hund 2 bitts",
+        "for beshinger, a bitt & Indian hide \u00a32: = 94.5"
+      ],
+      "goods_and_prices": [
+        "12 Kondi (cattle)",
+        "Maggy Cow (cattle)",
+        "heifers (20 a head)",
+        "Stull (bull) (\u00a310)",
+        "Garden Seed",
+        "Hund (rum) (2 bitts)",
+        "beshinger (beef) (a bitt)",
+        "Indian hide (\u00a32)"
+      ],
+      "debts_and_wagers": null,
+      "other_economic_notes": [
+        "Mr Hewat him got a sertise on Collle"
+      ]
+    },
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "phib (likely an enslaved woman)",
+      "Jimmy ord Boys (Jimmy, likely an enslaved man, ordering other enslaved boys)",
+      "Mr Doron Nosh, overper of Linds (overseer of enslaved labor)",
+      "12 Kondi at Egypt (livestock managed by enslaved labor)"
+    ],
+    "sex_and_sexuality": [
+      "xx al Night Com phib (implies a sexual encounter with an enslaved woman)"
+    ],
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11875006.pdf_50"
+  }
+]

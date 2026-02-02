@@ -1,0 +1,48 @@
+[
+  {
+    "transcription_verbatim": "Fryday 25th February 1764. Finished Getting ye Sugars, have\nhad 20\u00bd Cypes of liquers and made 67\u00bd Ditto of Sugars, So that\nadded 31\u00bd Cypes of liqued and made 36 Ditto of Sugars: if we\nof Winding hoops, but 2 of them are forced\ngl gutter below gl: Angen, being no room.\nMr. Coze ye last Night, did by a White Candle, the\nComes to Coll: and Comes, he had her hand Pd. as\nhad her hand Pd. as\nof them, &c gave them Victuals and Drink, &c.\n* Muning Continous, but Inflammation abates. I do not all.\nSent packet in gl: I will Come will to get gl: Intime abt.\nColton, &c. I got the Coll: (stayed with him) out of\nColton, the 2 Sailors told to have 13 Dillos, such as my gl: had, and let it, to the\nDorniel out Asking, John, Come\nSaturday March 1: 1764.\n* Getting Arron, Continous, is. I had John come into gl: Coll: &c.\nEmployd in Carrying Earth into gl: Cattle Penn, &c.\nR.A. Gill with ye Cook White\nNigroes Picking Cotton\n39",
+    "transcription_normalized": "Friday 25th February 1764. Finished getting the sugars. Have had 20\u00bd casks of liquors and made 67\u00bd ditto of sugars. So that added 31\u00bd casks of liquid and made 36 ditto of sugars. If we [are] of winding hoops, but 2 of them are forced. [There is a] general ledger/ground gutter below general ledger/ground: Angen, there being no room. Mr. Coze, the last night, did by a white candle, the [matter] comes to Colonel and Comes. He had her hand paid as [he] had her hand paid as [well]. Of them, etc., gave them victuals and drink, etc. * Moaning continuous, but inflammation abates. I do not [understand] all. Sent packet in general ledger/ground. I will come to get general ledger/ground in time about Colton, etc. I got the Colonel (stayed with him) out of Colton. The 2 sailors told to have 13 dollars, such as my general ledger/ground had, and let it to the Dorniel out asking. John, come. Saturday March 1: 1764. * Getting Aaron continuous. I had John come into general ledger/ground, Colonel, etc. Employed in carrying earth into general ledger/ground cattle pen, etc. R.A. Gill with the Cook White. Negroes picking cotton. 39",
+    "people": [
+      "Mr. Coze",
+      "Coll:",
+      "Comes",
+      "Angen",
+      "John",
+      "Dorniel",
+      "Aaron",
+      "R.A. Gill",
+      "Cook White",
+      "2 Sailors",
+      "Nigroes"
+    ],
+    "geography": [
+      "Colton",
+      "Cattle Penn"
+    ],
+    "economy": [
+      "Sugar production: 20\u00bd Cypes of liquers",
+      "Sugar production: 67\u00bd Ditto of Sugars",
+      "Sugar production: 31\u00bd Cypes of liqued",
+      "Sugar production: 36 Ditto of Sugars",
+      "Payment: had her hand Pd.",
+      "Payment: 13 Dillos (dollars) to sailors",
+      "Labor: Nigroes Picking Cotton",
+      "Labor: Carrying Earth into gl: Cattle Penn"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Nigroes Picking Cotton (forced labor)",
+      "John, Come (command to an enslaved person)",
+      "Getting Arron, Continous (forced labor)",
+      "Employd in Carrying Earth into gl: Cattle Penn (forced labor)",
+      "Cook White (likely an enslaved cook)",
+      "gave them Victuals and Drink (provision for enslaved people or workers)"
+    ],
+    "sex_and_sexuality": "Mr. Coze, by a White Candle, had a woman's hand 'paid' (Pd.) repeatedly, suggesting a sexual transaction or exploitation.",
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11874544.pdf_13"
+  }
+]

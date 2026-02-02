@@ -1,0 +1,91 @@
+[
+  {
+    "transcription_verbatim": "Wednesday September 17th 1797. X. Suit & D:\nNegroes Employed D: X D: I. Sam: Bell, Breakfasted with me.\n\nRode to Susanna la Mar: Din'd at Mr: Hayward's. Drank Tea\nat Mr: Mather, after which rang with me: Hayward. Then rode\nhome. X Mr: Houghtoe & my Lord today, to Sit, but Nothing to da.\n\nRec'd: a Letter from Mr: Catherine Harris, with & g. 2. D. Due\nMr: Matthew Smith, on her Note: Wrote a Letter & gave up, her\nNote, &\n\nPaid Mr: John Tomlinson, what Mr: Smith owes him, Vizt:\n\u00a3. 6. 19. 4\u00bd had a Letter: Vizt: on my hand at 2.3.3\u00bd.\n\nMr: W: Lewis, applied to me for my Note & Interest at Saw: Letter.\nalso rec'd: a Letter from him, and another from Mr: Redford of the\nth\n11th Inst: Date.\n\nWent with Mr: Redford to Mr: Mayes, to See the young\nTouches or Gill Ifield. Mr: Redford gave Mr: Mayes 20 for it.\n\nFor bread with the: for Asparagus, a little Onion hole & radishes: = 975 with.\n\nPaid up of Mr: Dobson, a New Saddle Cloth.\n\nMr: Cadwallader Morris, Shewed me on behalf of him a\nin Hispaniola, giving her best. of\n159",
+    "transcription_normalized": "Wednesday, September 17th, 1797. [Daily entry marker, possibly 'Cross Suit and Dinner'].\nNegroes were employed [daily task/entry marker]. Sam Bell breakfasted with me.\n\nRode to Susanna la Mar. Dined at Mr. Hayward's. Drank tea at Mr. Mather's, after which [someone] rang with me: Hayward. Then rode home. Mr. Houghtoe and my Lord [came] today to sit, but nothing to do.\n\nReceived a letter from Mrs. Catherine Harris, with [possibly 'and gave' or 'and good'] 2 [unspecified currency unit, possibly pence or dollars] due to Mr. Matthew Smith on her note. Wrote a letter and gave up her note, and\n\nPaid Mr. John Tomlinson what Mr. Smith owes him, namely: \u00a36, 19 shillings, 4\u00bd pence. Had a letter, namely: on my hand at \u00a32, 3 shillings, 3\u00bd pence.\n\nMr. W. Lewis applied to me for my note and interest at [possibly 'Sawyer's'] Letter. Also received a letter from him, and another from Mr. Redford, dated the 11th instant.\n\nWent with Mr. Redford to Mr. Mayes to see the young Touches or Gill Ifield. Mr. Redford gave Mr. Mayes 20 [unspecified currency unit, likely pounds or shillings] for it.\n\nFor bread with the [meal]: for asparagus, a little onion hole, and radishes: [cryptic number/note] 975 with.\n\nPaid Mr. Dobson for a new saddle cloth.\n\nMr. Cadwallader Morris showed me on behalf of him a [document/item] in Hispaniola, giving her best. [The sentence is incomplete and unclear].",
+    "people": [
+      {
+        "name": "Sam Bell",
+        "status": "enslaved person"
+      },
+      {
+        "name": "Mr. Hayward",
+        "status": "white acquaintance"
+      },
+      {
+        "name": "Mr. Mather",
+        "status": "white acquaintance"
+      },
+      {
+        "name": "Mr. Houghtoe",
+        "status": "white acquaintance"
+      },
+      {
+        "name": "my Lord",
+        "status": "white acquaintance"
+      },
+      {
+        "name": "Mrs. Catherine Harris",
+        "status": "white acquaintance/creditor"
+      },
+      {
+        "name": "Mr. Matthew Smith",
+        "status": "white acquaintance/debtor"
+      },
+      {
+        "name": "Mr. John Tomlinson",
+        "status": "white acquaintance/creditor"
+      },
+      {
+        "name": "Mr. W. Lewis",
+        "status": "white acquaintance/creditor"
+      },
+      {
+        "name": "Mr. Redford",
+        "status": "white acquaintance/buyer"
+      },
+      {
+        "name": "Mr. Mayes",
+        "status": "white acquaintance/seller"
+      },
+      {
+        "name": "young Touches or Gill Ifield",
+        "status": "possibly enslaved person (purchased)"
+      },
+      {
+        "name": "Mr. Dobson",
+        "status": "white acquaintance/seller"
+      },
+      {
+        "name": "Mr. Cadwallader Morris",
+        "status": "white acquaintance"
+      }
+    ],
+    "geography": [
+      "Susanna la Mar",
+      "Mr. Hayward's",
+      "Mr. Mather's",
+      "Hispaniola"
+    ],
+    "economy": [
+      "Debt due from Mrs. Catherine Harris to Mr. Matthew Smith: 'g. 2. D.' (2 unspecified currency units, possibly guineas or pence)",
+      "Payment made to Mr. John Tomlinson for Mr. Smith's debt: \u00a36, 19 shillings, 4\u00bd pence",
+      "Thistlewood's own note/debt: \u00a32, 3 shillings, 3\u00bd pence",
+      "Mr. W. Lewis applied for Thistlewood's note and interest",
+      "Purchase of 'young Touches or Gill Ifield' for 20 unspecified currency units (likely pounds or shillings)",
+      "Expense for bread, asparagus, onion hole, and radishes: '975 with' (cryptic quantity or value)",
+      "Payment to Mr. Dobson for a new saddle cloth"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "General employment of enslaved people ('Negroes Employed')",
+      "Sam Bell identified as an enslaved person",
+      "Purchase of 'young Touches or Gill Ifield' (likely an enslaved person)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11872855.pdf_53"
+  }
+]

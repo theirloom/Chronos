@@ -1,0 +1,51 @@
+[
+  {
+    "transcription_verbatim": "Wednesday 29th November 1790. x Mifs.nt. Damerx. Mifs.\n7000 Untoward Accidents, and Mifsfortunes.\nTuesday, March 20th: Mr. Wilsons' Dog Watch, bit my left\nLeg, Which Was more than 6 Weeks before it Was Well,\nand half the time very Painful.\n\nSunday, May 20th: They Stabbed Madings Horse & he died.\nSaturday, June 3d: a Big Sow fatally Cut, Died.\n\nWednesday, June 20th: They Lashed out Peggy's right Eye.\nFriday, July 20th: Found Mortar Ch: of Old Iron, all Lashed out.\n\nThursday, September 7th: John, Died.\nTuesday, October 3d: The Corrieres.\nSunday, December 10th: Tony, Died.",
+    "transcription_normalized": "Wednesday 29th November 1790. Miss Damer. Miss.\n7000 Untoward Accidents, and Misfortunes.\nTuesday, March 20th: Mr. Wilson's dog, Watch, bit my left leg, which was more than 6 weeks before it was well, and half the time very painful.\n\nSunday, May 20th: They stabbed Mading's horse and it died.\nSaturday, June 3rd: A big sow was fatally cut and died.\n\nWednesday, June 20th: They lashed out Peggy's right eye.\nFriday, July 20th: Found a mortar chain of old iron, all lashed out.\n\nThursday, September 7th: John died.\nTuesday, October 3rd: The Corrieres.\nSunday, December 10th: Tony died.",
+    "people": [
+      {
+        "name": "Miss Damer",
+        "role": "family/other"
+      },
+      {
+        "name": "Mr. Wilson",
+        "role": "white overseer/owner"
+      },
+      {
+        "name": "Madings",
+        "role": "white overseer/owner"
+      },
+      {
+        "name": "Peggy",
+        "role": "enslaved person"
+      },
+      {
+        "name": "John",
+        "role": "enslaved person"
+      },
+      {
+        "name": "The Corrieres",
+        "role": "family/other"
+      },
+      {
+        "name": "Tony",
+        "role": "enslaved person"
+      }
+    ],
+    "geography": null,
+    "economy": null,
+    "weather": null,
+    "punishment": [
+      "They Lashed out Peggy's right Eye."
+    ],
+    "slavery": [
+      "The severe punishment of Peggy, an enslaved person, by having her right eye lashed out.",
+      "The deaths of John and Tony, likely enslaved people, are noted."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11875006.pdf_79"
+  }
+]

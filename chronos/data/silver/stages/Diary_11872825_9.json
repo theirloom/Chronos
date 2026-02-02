@@ -1,0 +1,87 @@
+[
+  {
+    "transcription_verbatim": "Saturday Feby 8th: Collon D: & Compy D:\nIn Case Dropt a D: of rec Combr.\nFor hair Cutting 2 bills. & Recd: for Asparagus 2 bills = 210. bills.\nRode in the Forenoon to Mr. Dodson, who gave me a Certificate\nof which the following is a Copy.\n\nJamaica\nFeby 4th. 1795.\nThis is to Certify Whom it may Concern, that\nEleonor Jayes a Mulatto Natural Daughter of Eleonor Gohel\na free Mulatto by Samuel Jayes Was born in Feby\nand baptized June 16th: 1754 in St: Josephs of Westmoreland\n& If whom aforesaid, as will further appear by the Register\nof the Said Parish.\n\nWm: Bartholomew Hector.\nMr. Bartholomew Would take nothing for this Certificate.\nSaw La Mar, dined at Mr. Dodson's or Did also Mr. Scott & Mr. Townshend,\nDrank Tea at Mr. Archer's and in the Evening rode home.\nHer Abber Sow Oats up, all my young Lambs, in indeavouring to Catch\nher to Day. She Somehow lost her, so that at Night she Died.\nGod Send her the Support of myself and Children; gave her 32\nWills to lessen her Loss.",
+    "transcription_normalized": "Saturday February 8th: Colonel D. and Company D.\nIn case dropped a D. of received Combr.\nFor hair cutting 2 bills. And received for Asparagus 2 bills, totaling 210 bills.\nRode in the forenoon to Mr. Dodson, who gave me a certificate\nof which the following is a copy.\n\nJamaica\nFebruary 4th, 1795.\nThis is to certify whom it may concern, that\nEleonor Jayes, a Mulatto natural daughter of Eleonor Gohel,\na free Mulatto, by Samuel Jayes, was born in February\nand baptized June 16th, 1754 in Saint Joseph's of Westmoreland,\nas will further appear by the register of the said parish.\n\nWilliam Bartholomew Hector.\nMr. Bartholomew would take nothing for this certificate.\nSaw La Mar, dined at Mr. Dodson's, as did also Mr. Scott and Mr. Townshend.\nDrank tea at Mr. Archer's and in the evening rode home.\nMy 'Abber Sow' ate up the oats of all my young lambs. In endeavoring to catch\nher today, she somehow lost her life, so that at night she died.\nGod send her the support of myself and children; I gave her 32 Wills to lessen her loss.",
+    "people": [
+      {
+        "name": "Collon D.",
+        "role": "unspecified"
+      },
+      {
+        "name": "Mr. Dodson",
+        "role": "unspecified"
+      },
+      {
+        "name": "Eleonor Jayes",
+        "role": "Mulatto, natural daughter"
+      },
+      {
+        "name": "Eleonor Gohel",
+        "role": "free Mulatto"
+      },
+      {
+        "name": "Samuel Jayes",
+        "role": "father of Eleonor Jayes"
+      },
+      {
+        "name": "Wm. Bartholomew Hector",
+        "role": "certifier"
+      },
+      {
+        "name": "La Mar",
+        "role": "unspecified"
+      },
+      {
+        "name": "Mr. Scott",
+        "role": "unspecified"
+      },
+      {
+        "name": "Mr. Townshend",
+        "role": "unspecified"
+      },
+      {
+        "name": "Mr. Archer",
+        "role": "unspecified"
+      },
+      {
+        "name": "Thistlewood",
+        "role": "diarist, 'myself'"
+      },
+      {
+        "name": "Thistlewood's Children",
+        "role": "family"
+      }
+    ],
+    "geography": [
+      "Jamaica",
+      "St. Josephs of Westmoreland"
+    ],
+    "economy": [
+      "Hair Cutting 2 bills",
+      "Received for Asparagus 2 bills",
+      "210 bills (total/separate transaction)",
+      "Mr. Bartholomew took nothing for the certificate (free service)",
+      "Gave her 32 Wills to lessen her Loss (payment/compensation)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Eleonor Gohel identified as a 'free Mulatto'",
+      "Eleonor Jayes identified as a 'Mulatto Natural Daughter'",
+      "Certificate issued to verify status/birth details, often crucial for free people of color in a slave society."
+    ],
+    "sex_and_sexuality": [
+      "Eleonor Jayes described as a 'Natural Daughter', indicating birth out of wedlock."
+    ],
+    "family_matters": [
+      "Thistlewood mentions 'myself and Children', indicating he has children."
+    ],
+    "religion": [
+      "Baptism of Eleonor Jayes on June 16th, 1754",
+      "Mention of the 'Register of the Said Parish' (church records)",
+      "Religious invocation: 'God Send her the Support...'"
+    ],
+    "chunk_id": 0,
+    "entry_id": "Diary_11872825.pdf_9"
+  }
+]

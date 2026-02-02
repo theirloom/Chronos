@@ -1,0 +1,60 @@
+[
+  {
+    "transcription_verbatim": "Octobr 30th 1767. Sent out Capt. Bonnice\na Craton of Sugar \u00a3. 20.\nDesmondry 31: Employing, and getting out Copper\n13. Contradicted, which equals 107. Woods now home in all.\nWindy Raining. Myson Jussher repairing under Mr. Glyn.\nDido & Neptune Making Water & trimming him.\nFood Saving Rather: A.M. Gilde, Mr. Giffiths Lime:\nW.M. Ashion of: Cotton Fine Lime Com, 16d good. Long Southills, brought\n& home in of: Coire, & put up in the Com loft: Find Jussher doors better on.\nVisited Some Tomphries to day.\n* Morning continues Stormi but little, Simon Betright. Nine Seeler get.\nMarlton South & Somerset somewhat inflamed: Bishop of: Pots Continues. Josh Helm.\nCopper.\nSome given out Since the beginning of June 727. Fiddler.\nMr. Crawford, Tochie Condemnd, and Burnt, by a Slow fire.",
+    "transcription_normalized": "October 30th, 1767. Sent out Captain Bonnice\na Crate of Sugar, \u00a320.\nDesmondry 31: Employing, and getting out copper.\n13. Contradicted, which equals 107. Woods now home in all.\nWindy, raining. Myson Jussher repairing under Mr. Glyn.\nDido and Neptune making water and trimming him.\nFood saving rather: In the morning, Gilde, Mr. Griffiths' lime:\nW.M. Ashton of: Cotton, fine lime, common, 16 pence good. Long South Hills, brought\nand home in of: Coir, and put up in the common loft: Find Jussher's doors better on.\nVisited some Tomphries today.\n* Morning continues stormy but little, Simon Betright. Nine Seeler get.\nMarlton South and Somerset somewhat inflamed: Bishop of Pots continues. Josh Helm.\nCopper.\nSome given out since the beginning of June 727. Fiddler.\nMr. Crawford, Tochie condemned, and burned, by a slow fire.",
+    "people": [
+      "Capt. Bonnice (white overseer/captain)",
+      "Myson Jussher (enslaved person)",
+      "Mr. Glyn (white overseer/owner)",
+      "Dido (enslaved person)",
+      "Neptune (enslaved person)",
+      "Mr. Giffiths (white owner/manager)",
+      "W.M. Ashion (Ashton) (white owner/manager)",
+      "Simon Betright (white individual)",
+      "Josh Helm (white individual)",
+      "Fiddler (enslaved person)",
+      "Mr. Crawford (white owner/manager)",
+      "Tochie (enslaved person)",
+      "Bishop of Pots (white individual, possibly nickname)",
+      "Copper (individual, possibly enslaved or white, name or nickname)",
+      "Tomphries (group of people visited)"
+    ],
+    "geography": [
+      "Desmondry (estate/location)",
+      "Long Southills (field/location)",
+      "Marlton South (estate/location)",
+      "Somerset (estate/location)"
+    ],
+    "economy": [
+      "Sugar (\u00a320) (commodity, transaction)",
+      "Copper (material, extraction/employment)",
+      "Cotton (commodity)",
+      "Lime (commodity)",
+      "Coir (commodity)",
+      "16d (price)",
+      "Employing, and getting out Copper (economic activity)",
+      "Some given out Since the beginning of June 727 (distribution/accounting, possibly of goods or provisions)"
+    ],
+    "weather": [
+      "Windy",
+      "Raining",
+      "Stormi (Stormy)"
+    ],
+    "punishment": [
+      "Tochie Condemnd, and Burnt, by a Slow fire (execution)"
+    ],
+    "slavery": [
+      "Myson Jussher repairing under Mr. Glyn (forced labor)",
+      "Dido & Neptune Making Water & trimming him (forced labor/tasks)",
+      "Fiddler (enslaved person's name/role)",
+      "Tochie Condemnd, and Burnt, by a Slow fire (execution of an enslaved person, extreme violence)",
+      "Woods now home in all (potentially refers to enslaved people being accounted for, or timber)",
+      "Some given out Since the beginning of June 727 (could refer to distribution of provisions to enslaved people, or tasks assigned; the number 727 is ambiguous)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11874544.pdf_79"
+  }
+]

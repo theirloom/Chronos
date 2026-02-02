@@ -1,0 +1,92 @@
+[
+  {
+    "transcription_verbatim": "Now Killed this year 1790. X Capon 3. X Chicken, Puttely, young\nCock, & 20. X Fat geese 6. X Turkey D.H. & 6.\nMoscovia Ducks 1. X Guinea Fowls 1. X (And Porttle &c\nWild Fowl Sint M. Cope to Wandche, 1790.\nJany 8th: By Jimmy, a duch a Seal 2 Small Plover.\nFeby 25th: By Jimmy, a Pair of Seal.\nAugt 22th: By Jimmy, a Whistling duch.\nOctober 16th: By Jimmy, 3 Cuba Seal.\nO: 28th: By D: a Pair of Cuba Seal, and a Black Curlew.\nNovbr 10th: By Jimmy, a Pair of White Hellyed Ducks.\nDecbr 25th: By Jimmy, a Grey duch & a Seal.\n*Duch & Seal Sint other. Mr. Stone 2. Mr. Day 1.\nMr. Chambere 7. Mr. Hogward 3. Mr. Bush 6.\nMr. Schemently, and a Farting Cock. Mr. Hughes 6.\nMr. Walton 4. Mr. Clishant 3. Mr. Latrober 1.\nMr. Worth 1. Hoops Frombe & Cosbok 3.\nMomme Choche, et Mr. Sharmelle 2. Nine 1. &c.",
+    "transcription_normalized": "Now Killed this year 1790. Capons 3. Chickens, Pullets, young Cocks, & 20. Fat geese 6. Turkeys D.H. & 6. Muscovy Ducks 1. Guinea Fowls 1. (And Partridges etc. Wild Fowl Sent Mr. Cope to Wandche, 1790. January 8th: By Jimmy, a duck, a Teal, 2 Small Plover. February 25th: By Jimmy, a Pair of Teal. August 22nd: By Jimmy, a Whistling duck. October 16th: By Jimmy, 3 Cuba Teal. October 28th: By D, a Pair of Cuba Teal, and a Black Curlew. November 10th: By Jimmy, a Pair of White-bellied Ducks. December 25th: By Jimmy, a Grey duck & a Teal. Ducks & Teal Sent to others: Mr. Stone 2. Mr. Day 1. Mr. Chambere 7. Mr. Hogward 3. Mr. Bush 6. Mr. Schemently, and a Farting Cock. Mr. Hughes 6. Mr. Walton 4. Mr. Clishant 3. Mr. Latrober 1. Mr. Worth 1. Hoops Frombe & Cosbok 3. Momme Choche, and Mr. Sharmelle 2. Nine 1. etc.",
+    "people": [
+      {
+        "name": "Jimmy",
+        "role": "enslaved person"
+      },
+      {
+        "name": "D",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Mr. Cope",
+        "role": "white individual"
+      },
+      {
+        "name": "Mr. Stone",
+        "role": "white individual"
+      },
+      {
+        "name": "Mr. Day",
+        "role": "white individual"
+      },
+      {
+        "name": "Mr. Chambere",
+        "role": "white individual"
+      },
+      {
+        "name": "Mr. Hogward",
+        "role": "white individual"
+      },
+      {
+        "name": "Mr. Bush",
+        "role": "white individual"
+      },
+      {
+        "name": "Mr. Schemently",
+        "role": "white individual"
+      },
+      {
+        "name": "Mr. Hughes",
+        "role": "white individual"
+      },
+      {
+        "name": "Mr. Walton",
+        "role": "white individual"
+      },
+      {
+        "name": "Mr. Clishant",
+        "role": "white individual"
+      },
+      {
+        "name": "Mr. Latrober",
+        "role": "white individual"
+      },
+      {
+        "name": "Mr. Worth",
+        "role": "white individual"
+      },
+      {
+        "name": "Hoops Frombe & Cosbok",
+        "role": "individuals or firm"
+      },
+      {
+        "name": "Momme Choche",
+        "role": "individual"
+      },
+      {
+        "name": "Mr. Sharmelle",
+        "role": "white individual"
+      },
+      {
+        "name": "Nine",
+        "role": "individual"
+      }
+    ],
+    "geography": [
+      "Wandche"
+    ],
+    "economy": "The text details the killing and distribution of various fowl (capons, chickens, geese, turkeys, ducks, guinea fowls, partridges, plovers, teal, curlews) throughout 1790. This represents a record of estate produce and its allocation, including gifts or sales to various individuals (Mr. Stone, Mr. Day, etc.) and potentially other estates or households (Wandche). The numbers next to the names indicate quantities of fowl distributed.",
+    "weather": null,
+    "punishment": null,
+    "slavery": "The entries 'By Jimmy' and 'By D' delivering game indicate that Jimmy and D were enslaved individuals performing labor for Thistlewood, specifically hunting or collecting and delivering fowl.",
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11864879.pdf_79"
+  }
+]

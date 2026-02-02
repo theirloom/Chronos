@@ -1,0 +1,53 @@
+[
+  {
+    "transcription_verbatim": "A.M. got home.\nXm. Elisha Joun, Mr. Gauge Marster, & myself Drew up, on lewt &c.\noff for Sugar We Surveyed Some Weeks ago. The Which in all\n171. 0. 14 Now 142. 0. 15.\nI hand off Which Wanting\nWe adudged two thindr off the Coped Sugar Wanting to be made\nGood by Mr. Warner or Mr. Wharffinger at 60/ p. Cent. & one half\nAnd one holff of the Inacocoda Wanting by Mr. at 20/ p. Cent.\nMy opinion I state to life ye not. I say More than I Charge\n&.\nX Lida Feby 25th. When Survey held.\n\nFriday 3d: Employed &c: & Solly & Prabe ill. gave each, a cop of\nMalt.\n+ A.M. I Shot 3 Gloves.\n+ Hogged, Lincoln Well. New Marked him on the right Shoulder\nlow, & shat him on the Elbow. be the Sease brought ony flesh\nand Thurland off injustice on file, that he would renounce,\na great deal more expence.\nMr. Goodrin Monday, at d: Imn Wants to keep my Maria,\nI am told. upon his disposition to me I gave my Consent.\n\n56",
+    "transcription_normalized": "A.M. got home.\nExamined. Elisha Joun, Mr. Gauge Master, and myself drew up, on levy etc.\nof for sugar we surveyed some weeks ago. The which in all\n171. 0. 14. Now 142. 0. 15.\nI hand of which wanting.\nWe adjudged two thirds of the coped sugar wanting to be made\ngood by Mr. Warner or Mr. Wharfinger at 60 shillings per cent. And one half\nand one half of the Inacocada wanting by Mr. at 20 shillings per cent.\nMy opinion I state to let you know. I say more than I charge,\netc.\nExamined, Lida, February 25th. When survey held.\n\nFriday 3rd: Employed etc. And Solly and Prabe ill. Gave each a cup of\nmalt.\n+ A.M. I shot 3 gloves.\n+ Hogged, Lincoln Well. New marked him on the right shoulder\nlow, and shot him on the elbow. By the season brought any flesh\nand Thurland of injustice on file, that he would renounce,\na great deal more expense.\nMr. Goodwin Monday, at the Inn, wants to keep my Maria,\nI am told. Upon his disposition to me I gave my consent.",
+    "people": {
+      "enslaved_people": [
+        "Solly",
+        "Prabe",
+        "Lincoln",
+        "Maria"
+      ],
+      "white_overseers_owners": [
+        "Elisha Joun",
+        "Mr. Gauge Marster",
+        "Mr. Warner",
+        "Mr. Wharffinger",
+        "Mr. Goodrin"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Lida",
+      "Lincoln Well",
+      "the Inn"
+    ],
+    "economy": [
+      "Survey of sugar for levy/duty",
+      "Sugar quantity: 171. 0. 14",
+      "Sugar quantity: 142. 0. 15",
+      "Price: 60/ p. Cent (60 shillings per cent)",
+      "Price: 20/ p. Cent (20 shillings per cent)",
+      "Adjudication for wanting sugar to be made good by Mr. Warner or Mr. Wharffinger",
+      "Agreement for Mr. Goodrin to keep Maria",
+      "Potential expense"
+    ],
+    "weather": null,
+    "punishment": [
+      "Hogged, Lincoln Well",
+      "New Marked him on the right Shoulder low",
+      "shat him on the Elbow"
+    ],
+    "slavery": [
+      "Solly & Prabe ill. gave each, a cop of Malt.",
+      "Hogged, Lincoln Well. New Marked him on the right Shoulder low, & shat him on the Elbow.",
+      "Mr. Goodrin Monday, at d: Imn Wants to keep my Maria, I am told. upon his disposition to me I gave my Consent."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 2,
+    "entry_id": "Diary_11873957.pdf_18"
+  }
+]

@@ -1,0 +1,115 @@
+[
+  {
+    "transcription_verbatim": "Tuesday 27th: May 1764.\nbegan boy'd Corging. The Post\nabout 9. oClock, the\nBoth Mr. Hother, and Sent a Suspicious Negroe to\nthat Could be Spared rode by those Egypt to Leeward about\nthe afternoon time after that they got togather.\nThe Schooner returning this morning Called and had gone upon,\n7. P.M. mostly find it.\nThe Sloop Commanded by Capta Watson this morning Called\noffen. Joseph & Fred and & Wife. The\nRussie, Larrimore, Linda, &c. got to work amongst gt: Seibay, &c.\nabout 9. or 10. A.M. got up the Straps and Rattles about the Rose?\na Report of Mr. Worthy, &c.\nShe Say Hired a Canoe. find it with Sugar &c. &c.\ngave Marie. Jonace. ad. Nannas. S. be. Plate. E. doll. &c.\nLong bushells Egypt Dung, opd. Timor. &c. &c. &c.\nDunchion of Grier. for to the ganging for to Lunge &c.\nOcc. Instructing. P.M. Came home. Diff. Dung. &c. &c. &c.\nReturn. Suppose. Supp. late P.M. turn out this that didst\nList of Matter of &c. &c. &c. &c.\nSent dito to Dora dite, her Billy lay, almost broke her times.\nIn gt: Evening 2. will Women from Hanover, &c. &c. &c.\nLayd on Mr. Pallone, and a Swarth by &c. all which I gave for them.\nand to gether, and watch all Night. then a gravex also.\nSome times with my Cloaths, on &c. I. Sight little.\nWednesday 28th: Employ'd Corging. Song out of gt: griat",
+    "transcription_normalized": "Tuesday 27th: May 1764.\nBegan employing boys for corging work. The post arrived about 9 o'clock.\nBoth Mr. Hother and [another person, implied] sent a suspicious Negro to Egypt, to Leeward. Those [people] that could be spared rode by [there] in the afternoon, after which they gathered together.\nThe schooner, returning this morning, called and had gone upon [some task]. At 7 P.M., mostly found it.\nThe sloop commanded by Captain Watson called off this morning. Joseph and Fred and [their] wife. The [enslaved people] Russie, Larrimore, Linda, etc., got to work amongst the great Seibay [field], etc.\nAbout 9 or 10 A.M., got up the straps and rattles about the Rose? [Possibly a ship or a specific area].\nA report concerning Mr. Worthy, etc.\nShe [someone] said [they] hired a canoe. Found it with sugar, etc.\nGave Marie, Jonace, and Nannas. [Possibly money or goods like] S. be. Plate, E. doll, etc.\nLong bushels of Egypt dung, opened Timor [field or area], etc.\nDunchion of Grier. For the ganging [gang of workers] for to lunge [unclear, possibly a type of work].\nOccasionally instructing. In the afternoon, came home. Different dung, etc.\nReturn. Suppose. Supposed late P.M. Turn out this that didst [unclear personal note].\nList of matter of, etc.\nSent ditto to Dora, ditto, her Billy lay, almost broke her times [possibly a difficult birth or illness].\nIn the evening, two women from Hanover [possibly enslaved women], etc.\nLaid on Mr. Pallone, and a swarth by [unclear, possibly another person or group], all which I gave for them [payment for sexual services].\nAnd together, and watch all night. Then a gravex also [unclear].\nSometimes with my clothes on, etc. I slept little.\nWednesday 28th: Employed corging. Song out of the great [unclear].",
+    "people": [
+      {
+        "name": "Mr. Hother",
+        "role": "white overseer/owner"
+      },
+      {
+        "name": "Negroe",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Captain Watson",
+        "role": "white, ship captain"
+      },
+      {
+        "name": "Joseph",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Fred",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Fred's Wife",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Russie",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Larrimore",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Linda",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Mr. Worthy",
+        "role": "white, mentioned in report"
+      },
+      {
+        "name": "Marie",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Jonace",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Nannas",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Dora",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Billy",
+        "role": "enslaved person, associated with Dora"
+      },
+      {
+        "name": "Two women from Hanover",
+        "role": "enslaved people"
+      },
+      {
+        "name": "Mr. Pallone",
+        "role": "white, involved in sexual encounter"
+      },
+      {
+        "name": "Swarth",
+        "role": "unclear, possibly another person involved in sexual encounter"
+      }
+    ],
+    "geography": [
+      "Egypt",
+      "Leeward",
+      "Seibay",
+      "Rose?",
+      "Timor",
+      "Hanover"
+    ],
+    "economy": [
+      "Hired a Canoe",
+      "Sugar",
+      "S. be. Plate",
+      "E. doll",
+      "Payment for sexual services"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Use of enslaved boys for corging work",
+      "Movement and surveillance of a 'Suspicious Negroe'",
+      "Enslaved people (Joseph, Fred, Russie, Larrimore, Linda) assigned to work in 'gt: Seibay'",
+      "Provisioning/payment to enslaved people (Marie, Jonace, Nannas)",
+      "Labor involving enslaved people with 'Egypt Dung' and 'opd. Timor'",
+      "Reference to 'ganging' (work gangs of enslaved people)",
+      "Reference to enslaved individuals Dora and Billy, possibly related to a difficult birth or illness",
+      "Mention of '2. will Women from Hanover' (enslaved women)",
+      "Sexual exploitation of enslaved women, with payment ('all which I gave for them')"
+    ],
+    "sex_and_sexuality": [
+      "\"Layd on Mr. Pallone, and a Swarth by &c. all which I gave for them.\" (Implies sexual activity, likely with enslaved women, and payment for it)"
+    ],
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11874544.pdf_33"
+  }
+]

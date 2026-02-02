@@ -1,0 +1,61 @@
+[
+  {
+    "transcription_verbatim": "Mr. Borchardtes, Mr. Rockett, Mr. Blonde, Mr. Mortimer, &\n& Wife, Came\nand Din'd with me, Was very merry.\n39\n\nP.M. we Rowed up yt. River above Egypt, and Back, in yt. Evening. They\nWent away. x Build Buff. 2. Root Fowls. Cond\nSnach and Eggs. Win Build Pudding. Bread, Cheese, your,\nAle and Punch gave yts. Cook, 1. your, Punch, Victuals, &c.\n\nMonday 8th: Mr. Plato, Mr. Minor, Lincoln & Johnie, Carrying Sand, Dwelling, &c.\n* A.M. Rode to Blue Cattle & Wife, Mr. Ellilston's. Dronch Some Peach with us.\nShepherd Who is Cooper, but going away. The Blue is gone. Mr. Ellilston not at home\ngot back to hell about 11 A.M.\n\n# P.M. Angled, got 21 good Catfish.\n+ London Hotels himself at Egypt (not mortal) being ill, used by Some: Matthew\nTuesday 9th: the Negroes Employ'd on yesterday.\n\n# P.M. Angled, got a large Snapper, 17 or 8 Catfish, & a few Drummer.\n\nWednesday 10: the Negroes Employ'd as before.\nRd. Mrs. Mifflin by Walnut St. Canoe. No. 32.\n\n# A.M. Angled, got 6 or 7 Catfish, and Some Drummer.\nThursday 11: the Negroes Employ'd on yesterday.\n\nBing bathis People, filled away theirs, 6 Mifflin &c. brought 24: April.\n\nP.M. Sold to hell Sea Side: him much not well.\n\n40",
+    "transcription_normalized": "Mr. Borchardtes, Mr. Rockett, Mr. Blonde, Mr. Mortimer, and his Wife, came and dined with me, [and we] was very merry.\n[Page 39]\n\nP.M. we rowed up that river above Egypt, and back, in that evening. They went away. [Provisions/Payments:] Build Buff. 2. Root Fowls. Condiments, Snacks, and Eggs. Win Build Pudding. Bread, Cheese, [unclear item], Ale and Punch gave to the Cook, one [unclear item], Punch, Victuals, etc.\n\nMonday 8th: Mr. Plato, Mr. Minor, Lincoln and Johnie, carrying sand, [for a] dwelling, etc.\n* A.M. Rode to Blue Cattle and Wife, Mr. Ellilston's. Drank some Peach [drink] with us.\nShepherd, who is a cooper, but going away. The Blue [person or animal, possibly related to 'Blue Cattle'] is gone. Mr. Ellilston not at home.\nGot back to [Thistlewood's estate, possibly 'Hell' as a place name or colloquialism] about 11 A.M.\n\n# P.M. Angled, got 21 good Catfish.\n+ London [enslaved person] housed himself at Egypt (not mortally ill) being ill, attended by some: Matthew [enslaved person].\nTuesday 9th: The Negroes employed on yesterday.\n\n# P.M. Angled, got a large Snapper, 17 or 18 Catfish, and a few Drummer [fish].\n\nWednesday 10: The Negroes employed as before.\nReceived [from] Mrs. Mifflin by Walnut Street Canoe. No. 32.\n\n# A.M. Angled, got 6 or 7 Catfish, and some Drummer [fish].\nThursday 11: The Negroes employed on yesterday.\n\nBing [person's name] and his people, filled away their [items/portions], 6 [items from/to] Mifflin etc. brought [on] 24th April.\n\nP.M. Sold to [Thistlewood's estate, possibly 'Hell'] Sea Side: he [the item or person sold] was much not well.\n[Page 40]",
+    "people": {
+      "enslaved_people": [
+        "Lincoln",
+        "Johnie",
+        "London",
+        "Matthew"
+      ],
+      "white_overseers_owners": [
+        "Mr. Borchardtes",
+        "Mr. Rockett",
+        "Mr. Blonde",
+        "Mr. Mortimer",
+        "Mr. Plato",
+        "Mr. Minor",
+        "Mr. Ellilston",
+        "Mrs. Mifflin"
+      ],
+      "family": [
+        "Mortimer's Wife"
+      ],
+      "other_individuals": [
+        "Shepherd (Cooper)",
+        "Blue Cattle & Wife",
+        "Bing (possibly a person)"
+      ]
+    },
+    "geography": [
+      "River (unnamed)",
+      "Egypt",
+      "Blue Cattle (estate/property)",
+      "Walnut St. Canoe (route/location)",
+      "hell (Thistlewood's estate or specific place name)",
+      "Sea Side (location)"
+    ],
+    "economy": [
+      "Provisions/Payments to Cook: Build Buff, 2 Root Fowls, Condiments, Snacks and Eggs, Win Build Pudding, Bread, Cheese, [unclear item], Ale, Punch, Victuals.",
+      "Labor: Lincoln & Johnie carrying sand for dwelling.",
+      "Labor: Negroes employed on various days.",
+      "Receipt/Delivery: Received from Mrs. Mifflin by Walnut St. Canoe (No. 32).",
+      "Transaction: Sold to hell Sea Side (item/person was unwell)."
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Enslaved individuals named: Lincoln, Johnie, London, Matthew.",
+      "Enslaved labor: 'Carrying Sand, Dwelling, &c.'",
+      "General employment of enslaved people: 'the Negroes Employ'd on yesterday/before.'",
+      "Illness of enslaved person: London 'Hotels himself at Egypt (not mortal) being ill, used by Some: Matthew'.",
+      "Possible sale of an enslaved person: 'Sold to hell Sea Side: him much not well.' (the 'him' could refer to an enslaved person)."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11874015.pdf_14"
+  }
+]

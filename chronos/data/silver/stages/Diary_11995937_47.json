@@ -1,0 +1,73 @@
+[
+  {
+    "transcription_verbatim": "Saturday 18th: June 1768. Recd on Order from Mr: Cox & Schioedt\nto Costa Corlings Wort, 2 Tierces of Sugar. Markd I.C.\nNo: 91.12.2.0.112\n92.12.0.14.112} 2534.\nNo: 24.2.14.224.\n& Joy At Love\nRuts: Signed, Law: Goppleton.\n\n*Cyrus, Jago & London Hitting, Fond from Hill in the Small Canoe.\nJuly 5 tumd.\nMr: George Mary Called in the afternoon, Says he hears amongst the\nNegroes, that Mr: Says Nine is kept by Mr: Hunthy Driver Some\n*Negroe and that the Wint to his house lately, to See him.\nMr: David, Quoil kept Mr: Smith grace, brought her a Coffe from Topta, When he Came first:\n\nSunday 19th: For 75 Gallontons 3 Stillts.\n\nSent Mr: Samuel Huston 5 Muffish & Mr: Prince.\n\nMr: Saml: Hayward, and Mr: Sam: Joy Din'd with me.\nhad a Roast Pig, &c.\n\n*Sent Mr: Hayward Culpepper's English Physician.\n\nMonday 20th: Von of # a Cistorn, & At a Cistorn.\n\nFinished Winding the rood Side Juice, begun to haul Ropes\nJuice - & Dovie & Golato getting After, &c.\n\n141\n\nKludes & Kompany kowing, binding, Stitching up Tierces, &c.\nMahon Jachte Stitching the Own Shed, Griffitha attending Wine.",
+    "transcription_normalized": "Saturday 18th: June 1768. Received an order from Mr. Cox & Schioedt to Costa Corlings Wort, 2 Tierces of Sugar. Marked I.C. No: 91.12.2.0.112 92.12.0.14.112} 2534. No: 24.2.14.224. & Joy at Love Ruts: Signed, Law: Goppleton.\n\nCyrus, Jago & London Hitting, found from Hill in the small canoe. July 5th turned.\nMr. George Mary called in the afternoon, says he hears amongst the Negroes, that Mr. Says Nine is kept by Mr. Hunthy, a Driver, and some Negro, and that they went to his house lately, to see him.\nMr. David Quoil kept Mr. Smith's Grace, brought her a coffee from Topta, when he came first:\n\nSunday 19th: For 75 gallons, 3 stills.\n\nSent Mr. Samuel Huston 5 muffins and Mr. Prince.\n\nMr. Samuel Hayward, and Mr. Samuel Joy dined with me. Had a roast pig, etc.\n\nSent Mr. Hayward Culpepper's English Physician.\n\nMonday 20th: One of a cistern, and at a cistern.\n\nFinished winding the road side juice, begun to haul ropes juice - and Dovie & Golato getting after, etc.\n\nKludes & Company working, binding, stitching up tierces, etc.\nMahon Jachte stitching the own shed, Griffitha attending wine.",
+    "people": {
+      "white_individuals": [
+        "Mr: Cox",
+        "Schioedt",
+        "Costa Corlings Wort",
+        "Law: Goppleton",
+        "Mr: George Mary",
+        "Mr: Says Nine",
+        "Mr: Hunthy Driver",
+        "Mr: David Quoil",
+        "Mr: Smith",
+        "Mr: Samuel Huston",
+        "Mr: Prince",
+        "Mr: Samuel Hayward",
+        "Mr: Samuel Joy",
+        "Thistlewood (implied 'me')"
+      ],
+      "enslaved_people": [
+        "Cyrus",
+        "Jago",
+        "London",
+        "Some Negroe",
+        "Grace",
+        "Dovie",
+        "Golato",
+        "Kludes",
+        "Kompany",
+        "Mahon Jachte",
+        "Griffitha"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Love Ruts",
+      "Hill",
+      "Topta",
+      "Cistorn (Cistern)",
+      "Own Shed"
+    ],
+    "economy": [
+      "Order for 2 Tierces of Sugar",
+      "Sugar quantities (91.12.2.0.112, 92.12.0.14.112, 24.2.14.224)",
+      "75 Gallontons (gallons) 3 Stillts (stills) (likely for rum production)",
+      "Sent 5 Muffish (muffins) & Mr: Prince",
+      "Sent Mr: Hayward Culpepper's English Physician (book)",
+      "Winding the rood Side Juice (sugar production)",
+      "Haul Ropes Juice (sugar production)",
+      "Binding, Stitching up Tierces (sugar production)",
+      "Attending Wine"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Mentions enslaved people by name: Cyrus, Jago, London, Grace, Dovie, Golato, Kludes, Mahon Jachte, Griffitha.",
+      "Mentions 'Negroes' and 'Some Negroe'.",
+      "Enslaved people performing labor: moving in a canoe, sugar production (winding/hauling juice, preparing tierces), shed work, attending wine.",
+      "Rumors circulating amongst 'Negroes' regarding relationships involving white individuals and enslaved people.",
+      "The phrase 'is kept by' implies dependent or exploitative relationships involving enslaved individuals."
+    ],
+    "sex_and_sexuality": [
+      "Rumor that 'Mr: Says Nine is kept by Mr: Hunthy Driver Some *Negroe', implying a sexual or dependent relationship involving a white individual, an overseer, and an enslaved person.",
+      "Mr: David Quoil 'kept Mr: Smith grace', implying a sexual or dependent relationship between a white individual and an enslaved woman (Grace)."
+    ],
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11995937.pdf_47"
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "transcription_verbatim": "in all, but Scotland. I Saw a M. yesterday, but this soon flew\naway.\n\nA.M. Write to Mr. Froncis Allwood by Mr. Saml. Espie, who has\ngot the Copy: and: a letter from him, with the Order, for him or\nColin Still willing gave him a dose of Salts.\n\nFor Sund, a bill Salt Sport, 2 bills. Salt Suth, a bill.\nQe: for teffanger, 2 bills. ucomben a bill & Indian Sale 4 bills = 2/6.\n\nWrite to Mr. Jomer Allton, Mr. J.R. Pearson and for Mightly\nby Jimmy.\n\nWednesday D: ix. Lincoln D: ix. Groves D: Finished Fronting\nthe Penguin finished to J. Stone Miller.\ngave John a Junce of Writing Paper for a Copy Book.\n\nQe: for Indian Sale, 2 bills. = 2/6d bills.\n\nQe: a Letter from Mr. William Higman, Dated March 24th: 1778.\n\nH. of Mr. Says Higman D: Cutting & Cogwood home.\nnot at lefford and the Suth D:\n\n166",
+    "transcription_normalized": "In all, but Scotland. I saw a fleeting thought yesterday, but this soon flew away.\nIn the morning, I wrote to Mr. Francis Allwood by Mr. Samuel Espie, who has got the copy; and a letter from him, with the order, for him or Colin Still. [Someone] willing gave him a dose of Salts.\nFor Sunday, a bill for Salt Sport, two bills. Salt South, one bill. Query: for [teffanger], two bills. [uncommon?] a bill & Indian Sale, four bills, totaling two shillings and sixpence.\nI wrote to Mr. Jomer Allton, Mr. J.R. Pearson, and for [Mightly] by Jimmy.\nWednesday, day nine. Lincoln, day nine. Groves, day. Finished fronting 'The Penguin'; finished to J. Stone Miller.\nI gave John a quantity of writing paper for a copy book.\nQuery: for Indian Sale, two bills, totaling two shillings and sixpence.\nQuery: a letter from Mr. William Higman, dated March 24th, 1778.\nHeard of Mr. Says Higman [day]: Cutting & Cogwood home. Not at [Lefford] and the South [day].",
+    "people": {
+      "enslaved_people": [
+        "Jimmy",
+        "John",
+        "Cutting",
+        "Cogwood"
+      ],
+      "white_overseers_owners": [
+        "Mr. Froncis Allwood",
+        "Mr. Saml. Espie",
+        "Colin Still",
+        "Mr. Jomer Allton",
+        "Mr. J.R. Pearson",
+        "J. Stone Miller",
+        "Mr. William Higman",
+        "Mr. Says Higman"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Scotland",
+      "Lincoln",
+      "Groves",
+      "Lefford",
+      "South"
+    ],
+    "economy": [
+      "Write to Mr. Froncis Allwood by Mr. Saml. Espie, who has got the Copy",
+      "a letter from him, with the Order",
+      "gave him a dose of Salts",
+      "a bill Salt Sport, 2 bills",
+      "Salt Suth, a bill",
+      "Qe: for teffanger, 2 bills",
+      "ucomben a bill",
+      "Indian Sale 4 bills = 2/6",
+      "gave John a Junce of Writing Paper for a Copy Book",
+      "Qe: for Indian Sale, 2 bills. = 2/6d bills"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": "Mention of individuals likely enslaved: Jimmy, John, Cutting, Cogwood.",
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11872335.pdf_56"
+  }
+]

@@ -1,0 +1,78 @@
+[
+  {
+    "transcription_verbatim": "Monday 27th: Wrote to Mr Henderson. Sent up a Holifion begoung Duck, and 16 Fatlings. Recd a Letter from Billy by Love at Mr Wm. Bells before the day flee\nTuesday 28: Made over my Estate + gave Amboa Ticket for her Maintenance who is dangerous by all the to morrow Morning.\nStatute to Sett Kevin at: H: pM: by 4 oclock, 5 Cobler & a Whiting Duck, Hoget brought\nWednesday 29: Made over gl: Estate to a Negro Man With a gun in ye. Harbour ground say he belongs to Clondly thereby drove him out it of ye. Estate.\nMr. William Wood Called, gave him Dinner, & he Went for Davonpa la Moss.\nThursday 30: Made over ye. Estate. + Dickenmanny. & garting. Gave one lot of Molletto Tom's Sister a little Wood rode Wm Wood Joyed and on and Show'd all the first Love.\nFriday 31: Made over gl: Estate &! Wrote to Mr: Rustith ye. by Simpson & Hynes Boy to godly we stated yesterday, tomorrow get ye. Corn they gave Simpson for 6. Bitter. I did not go you to. Norwich to day. *tt: 10 per gun of Corn.\nSaturday 1: Apl: 1793. Made over ye. Estate. * gave Jimmy & Watts for 2 Weeks. am Samuel Matheny took and din'd with me. Will be returnd to Do. Dick one of his acquaintance at Johny Diamond's also Did bro. # This Morng recd 2: of Post by of Negroes Son. Matheny hunts or a Simpson. * Will a Black Indep.",
+    "transcription_normalized": "Monday 27th: Wrote to Mr. Henderson. Sent up a Holifion begoung Duck, and 16 Fatlings. Received a letter from Billy by Love at Mr. William Bell's before the day fled.\nTuesday 28: Made over my estate and gave Amboa a ticket for her maintenance, who is dangerous by all accounts, to tomorrow morning.\nStatute to set Kevin at: H: p.m. by 4 o'clock, 5 Cobler and a Whiting Duck. Hoget brought [them/it].\nWednesday 29: Made over the estate to a Negro man with a gun in the Harbour ground. [He] said he belongs to Clondly, thereby drove him out of the estate.\nMr. William Wood called, gave him dinner, and he went for Davonpa la Moss.\nThursday 30: Made over the estate. And Dickenmanny and garting. Gave one lot of Mulatto Tom's sister a little. William Wood rode on and showed all the first love.\nFriday 31: Made over the estate. Wrote to Mr. Rustith by Simpson and Hynes' boy to [confirm] what we stated yesterday. Tomorrow, get the corn they gave Simpson for 6 bitters. I did not go to Norwich today. *Note: 10 per gun of corn.\nSaturday 1: April 1793. Made over the estate. Gave Jimmy and Watts for 2 weeks. Samuel Matheny took and dined with me. Will be returned to Dick, one of his acquaintances at Johnny Diamond's. Also, did brother [do something]. This morning received 2 [letters] of post by a Negro's son. Matheny hunts or a Simpson. Will, a Black Independent.",
+    "people": {
+      "enslaved_people": [
+        "Love",
+        "Amboa",
+        "Kevin",
+        "Hoget",
+        "a Negro Man",
+        "Dickenmanny",
+        "Molletto Tom's Sister",
+        "Hynes Boy",
+        "Jimmy",
+        "Watts",
+        "Negroes Son"
+      ],
+      "white_overseers_owners": [
+        "Mr Henderson",
+        "Mr Wm. Bells",
+        "Clondly",
+        "Mr. William Wood",
+        "Mr. Rustith",
+        "Samuel Matheny",
+        "Johny Diamond",
+        "Billy",
+        "Dick",
+        "Simpson"
+      ],
+      "family": [
+        "Billy",
+        "Thistlewood's brother"
+      ]
+    },
+    "geography": [
+      "Mr Wm. Bells",
+      "Harbour ground",
+      "Estate",
+      "Davonpa la Moss",
+      "Norwich",
+      "Johny Diamond's"
+    ],
+    "economy": [
+      "Sent up a Holifion begoung Duck, and 16 Fatlings",
+      "Amboa Ticket for her Maintenance",
+      "5 Cobler & a Whiting Duck",
+      "Corn transaction",
+      "6. Bitter (currency/unit)",
+      "10 per gun of Corn (price)",
+      "recd 2: of Post (receiving mail)"
+    ],
+    "weather": null,
+    "punishment": [
+      "drove him out it of ye. Estate (action against a Negro Man with a gun)"
+    ],
+    "slavery": [
+      "Amboa given a Ticket for her Maintenance (possible manumission or specific care arrangement)",
+      "Kevin assigned work/time ('Sett Kevin at: H: pM: by 4 oclock')",
+      "A Negro Man with a gun in the Harbour ground (potential resistance or trespassing)",
+      "Molletto Tom's Sister (identification of an enslaved person by relation and race)",
+      "Hynes Boy (identification of an enslaved person by owner and status)",
+      "Jimmy & Watts assigned for 2 Weeks (assignment of enslaved labor)",
+      "Negroes Son (delivery by an enslaved person)",
+      "Will a Black Indep. (mention of a free Black individual, contrasting with enslaved status)"
+    ],
+    "sex_and_sexuality": [
+      "Wm Wood Joyed and on and Show'd all the first Love (suggestive of a sexual encounter, possibly exploitative, involving Molletto Tom's Sister)"
+    ],
+    "family_matters": [
+      "Received a Letter from Billy (possible family member)",
+      "Mention of 'bro.' (Thistlewood's brother)"
+    ],
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11871649.pdf_38"
+  }
+]

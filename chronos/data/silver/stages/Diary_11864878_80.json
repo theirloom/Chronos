@@ -1,0 +1,43 @@
+[
+  {
+    "transcription_verbatim": "Copy of my Commission.\n\nJamaica fs\nSeal\n\nBy his Excellency Sir William Trelawny\nBart: Captain General and Governor in\nChief of his Majesty's Island of Jamaica\nand the Territories thereon depending in\nAmerica Chancellor and Vice Admiral of the Same\n\nTo Thomas Hyttlewood Gentleman Greeting\n\nBy Virtue of the Power and Authority to me derived from his most\nExcellent Majesty George the Third of Great Britain France and Ireland\nKing and of Jamaica Lord Defender of the Faith &c and reposing\nSpecial Trust and Confidence in your good Experience Courage Conduct and Fidelity\nand Skill in Military Affairs I have Constituted and appointed and by\nthese Presents do Constitute and appoint you the Said Thomas\nHyttlewood to be Lieutenant of the Garrison for Mas Fort in the\nParish of Westmoreland you are therefore to take upon you\nthe duty and Charge of Lieutenant of the Said Fort and to Command\nthe Inferior Officers Gunners and Soldiers\nto use your best Endeavours to keep them\nin good Order and Discipline and all Inferior Officers Gunners and\n\nthat is to use your best Endeavours to keep them\nin good Order and Discipline And all Inferior Officers Gunners and\nSoldiers belonging to the said Fort are hereby Strictly Commanded\nto Obey you as their Lieutenant And you are to Observe and follow\nall Such Orders and Directions as you Shall from Time to Time\nReceive from his Majesty Myself or any Other your Superior\nOfficer in Pursuance of the Trust Reposed in you\n\nGiven under my hand and Seal at Arms at Saint Jago\nde la Vega the Twenty first day of December in the\nForth year of his Majestys Reign Annoq Domini 1769\n\nBy his Excellency's Command\nHenry Trelawny\n\nW Trelawny",
+    "transcription_normalized": "Copy of my Commission.\n\nJamaica, *f.s.* [for instance, or to wit]\n[Seal]\n\nBy His Excellency Sir William Trelawny,\nBaronet, Captain General and Governor in\nChief of His Majesty's Island of Jamaica\nand the Territories thereon depending in\nAmerica, Chancellor and Vice Admiral of the Same.\n\nTo Thomas Thistlewood, Gentleman, Greeting.\n\nBy virtue of the power and authority to me derived from His most\nExcellent Majesty George the Third of Great Britain, France, and Ireland,\nKing and of Jamaica, Lord Defender of the Faith, *etc.*, and reposing\nspecial trust and confidence in your good experience, courage, conduct, and fidelity,\nand skill in military affairs, I have constituted and appointed, and by\nthese presents do constitute and appoint you, the said Thomas\nThistlewood, to be Lieutenant of the Garrison for Mas Fort in the\nParish of Westmoreland. You are therefore to take upon you\nthe duty and charge of Lieutenant of the said Fort and to command\nthe inferior officers, gunners, and soldiers to use your best endeavours to keep them\nin good order and discipline. And all inferior officers, gunners, and\nsoldiers belonging to the said Fort are hereby strictly commanded\nto obey you as their Lieutenant. And you are to observe and follow\nall such orders and directions as you shall from time to time\nreceive from His Majesty, myself, or any other your superior\nofficer in pursuance of the trust reposed in you.\n\nGiven under my hand and seal at arms at Saint Jago\nde la Vega the twenty-first day of December in the\nfourth year of His Majesty's reign, Anno Domini 1769.\n\nBy His Excellency's Command,\nHenry Trelawny\n\nW. Trelawny",
+    "people": [
+      {
+        "name": "Sir William Trelawny",
+        "type": "white overseers/owners"
+      },
+      {
+        "name": "Thomas Hyttlewood (Thistlewood)",
+        "type": "white overseers/owners"
+      },
+      {
+        "name": "George the Third",
+        "type": "white overseers/owners"
+      },
+      {
+        "name": "Henry Trelawny",
+        "type": "white overseers/owners"
+      }
+    ],
+    "geography": [
+      "Jamaica",
+      "America",
+      "Mas Fort",
+      "Westmoreland",
+      "Great Britain",
+      "France",
+      "Ireland",
+      "Saint Jago de la Vega"
+    ],
+    "economy": null,
+    "weather": null,
+    "punishment": null,
+    "slavery": null,
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11864878.pdf_80"
+  }
+]

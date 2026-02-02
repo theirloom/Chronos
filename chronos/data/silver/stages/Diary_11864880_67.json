@@ -1,0 +1,65 @@
+[
+  {
+    "transcription_verbatim": "Friday 8th November 1791. x Pomfroy Dr:\nBegon to Make a lime kiln about 10 feet Dr: upon\nNorth from the Jack Side Provision ground.\n\nFor Dried a bill, and Tea fill a bill.\n\n+ A.M. Lincoln Shot 6 Cuba Seal, and W.M. Dr:\n\nQue: for 3 6d. Cuba Seal, 9 bills. for Peas, 2 bills. Cucumber, 1 bill\nand Weed Melons a bill. \u2014 72\u00bd bills.\n\nNoon after Sun rise this Morning, Mr: and Mr: Collingwood, &\nMrs, rode to my house, Drank Tea, Walked about, &c. & Said\n2 or 3 hours.\n\na good Drigged 2 the hill. + In the Evening Mr: Parker rode over.\n+ Wrote a Letter from Mr: Victor Richardson, Wrote for Answer.\n\nSent Mr: Thombers a load of Gunpowder to Egypt.\n+ In the Evening, Lincoln Shot 3 Cuba Seal, and a Grey Duck.\n\nSaturday 9th x Pomfroy Dr: x gave my Negroes today.\n+ gave Abba, a dose of Jallops today. - 199\n+ gave Nine, a Wild Duck. And Sent Mr: Hughn, a C. Cuba\ngove assa, a op\ngove Nine a Wild Duck. & Bad Tint 97? Hughy, a 10. Caba\nFerl, bez Gally.\nce: for Cabbage, a Gitt. 725 Gitt.\n* D.M. had a Childy followed by the Fever, but betwour 7 and 8\nin the Evening had a Violente thaining first and hot twer & Inadbeh\noat of the Night.\n\nMonday 10: X Foffula J. 5 Gitts. J. a Gitt.\nce: a Letter from W.m. Willer 7/9: J. of op 3: Juftont date aching\nfor my Kobe.\n\n# This Morning incola Chot by Caba Ferl, at 3 times: gave him\n2 Gitts for the Loss of Time.\n\nColor and Suky, hroing took 3 Mrariel Gills each gorende\na dose of Jallap this Morning. Also gave John Sue, ont took one\nmyself.\n\n# ce: for 3 Dair of Caba Ferl, 9 Gitts from which Jestructing the\n2 qwon incola 732 Gitts.\nX hwer, Adam Hall, who lived a good while, at Kirkpatrick\nin Tally town.\n\n200",
+    "transcription_normalized": "Friday 8th November 1791. Pomfroy Debtor:\nBegan to make a lime kiln about 10 feet in diameter upon\nNorth from the Jack Side Provision ground.\n\nFor dried [something], a bill; and tea, fill a bill.\n\n+ A.M. Lincoln shot 6 Cuba Fowl, and William Debtor:\n\nQuery/Account: for 3 sixpence worth of Cuba Fowl, 9 bills. For peas, 2 bills. Cucumber, 1 bill\nand weed melons, a bill. \u2014 72\u00bd bills.\n\nNoon after sunrise this morning, Mr. and Mrs. Collingwood, and\nMrs. [Collingwood], rode to my house, drank tea, walked about, etc., and stayed\n2 or 3 hours.\n\nA good [something] dragged to the hill. + In the evening Mr. Parker rode over.\n+ Wrote a letter from Mr. Victor Richardson, wrote for answer.\n\nSent Mr. Thombers a load of gunpowder to Egypt.\n+ In the evening, Lincoln shot 3 Cuba Fowl, and a grey duck.\n\nSaturday 9th. Pomfroy Debtor: gave my Negroes today.\n+ gave Abba a dose of Jallap today. - 199\n+ gave Nine a wild duck. And sent Mr. Hughn a [quantity] Cuba [something].\ngave Assa a [something].\ngave Nine a wild duck. And [note about] Bad Tint 97? Hughy, a 10 [quantity] Cuba\nFowl, without galls.\nReceived: for cabbage, a Gitt. 725 Gitt.\n* [Someone] had a chill followed by the fever, but between 7 and 8\nin the evening there was violent raining first and hot weather, and [something] out\nof the night.\n\nMonday 10th: Foffula Journal 5 Gitts. Journal a Gitt.\nReceived: a letter from William Willer 7/9: Journal of operation 3: just on that date asking\nfor my [personal item/robe].\n\n# This morning Lincoln shot [some] Cuba Fowl, at 3 times: gave him\n2 Gitts for the loss of time.\n\nColor and Suky, having took 3 Marial Pills each, were given\na dose of Jallap this morning. Also gave John Sue, and took one\nmyself.\n\n# Received: for 3 pair of Cuba Fowl, 9 Gitts, from which deducting the\n2 given Lincoln, 732 Gitts.\nHere, Adam Hall, who lived a good while, at Kirkpatrick\nin Trelawny Town.\n\n200",
+    "people": {
+      "enslaved_people": [
+        "Lincoln",
+        "Abba",
+        "Nine",
+        "Assa",
+        "Color",
+        "Suky",
+        "John Sue"
+      ],
+      "white_overseers_owners": [
+        "Mr. Collingwood",
+        "Mrs. Collingwood",
+        "Mr. Parker",
+        "Mr. Victor Richardson",
+        "Mr. Thombers",
+        "Mr. Hughn",
+        "W.m. Willer",
+        "Adam Hall"
+      ],
+      "family": []
+    },
+    "geography": [
+      "Pomfroy",
+      "Jack Side Provision ground",
+      "Egypt",
+      "Kirkpatrick",
+      "Tally town (Trelawny Town)"
+    ],
+    "economy": [
+      "Pomfroy Dr:",
+      "W.M. Dr:",
+      "Que: for 3 6d. Cuba Seal, 9 bills. for Peas, 2 bills. Cucumber, 1 bill and Weed Melons a bill. \u2014 72\u00bd bills.",
+      "Sent Mr: Thombers a load of Gunpowder to Egypt.",
+      "Foffula J. 5 Gitts. J. a Gitt.",
+      "gave him 2 Gitts for the Loss of Time.",
+      "ce: for Cabbage, a Gitt. 725 Gitt.",
+      "ce: for 3 Dair of Caba Ferl, 9 Gitts from which Jestructing the 2 qwon incola 732 Gitts."
+    ],
+    "weather": [
+      "had a Childy followed by the Fever",
+      "Violente thaining first and hot twer & Inadbeh oat of the Night"
+    ],
+    "punishment": null,
+    "slavery": [
+      "gave my Negroes today.",
+      "gave Abba, a dose of Jallops today.",
+      "gave Nine, a Wild Duck.",
+      "Lincoln Shot 6 Cuba Seal",
+      "Lincoln Shot 3 Cuba Seal, and a Grey Duck",
+      "incola Chot by Caba Ferl, at 3 times: gave him 2 Gitts for the Loss of Time.",
+      "Color and Suky, hroing took 3 Mrariel Gills each gorende a dose of Jallap this Morning.",
+      "Also gave John Sue, ont took one myself."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11864880.pdf_67"
+  }
+]

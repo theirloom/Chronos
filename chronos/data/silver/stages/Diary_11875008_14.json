@@ -1,0 +1,50 @@
+[
+  {
+    "transcription_verbatim": "s off Pond = 9 Turnas.\n\nIn ye Morning rode over to Mr. Robert & Settled with him.\nPaid him for Subscription of ye Royal gazette from Novr. 1st. 80,\nto May 1st. 1781. \u00a31.5. Then to be discontinued, and ordered\nthe Kingston Journall to Commence March 31: Paid him \u00a31.5.\nfor the first 6 Months Subscription, and had his Receipt.\nFor one off Sam Woolhead, Poole Almanacks in Marble paper 7781. 3/9.\nHad: off Mr. John & 3:11:3 for the large Chart the had of\nMine to Sell, Delivered to him they. &c. and 10 to Mr. Hettar\n#ort 3.15.0.\n\nTo a Negroe Man for Cutting my hair, 2/1. Right and &c.\n\n42",
+    "transcription_normalized": "s off Pond = 9 Turnips.\n\nIn the morning rode over to Mr. Robert and settled with him.\nPaid him for subscription of the Royal Gazette from November 1st, 1780,\nto May 1st, 1781. \u00a31.5. Then to be discontinued, and ordered\nthe Kingston Journal to commence March 31st: Paid him \u00a31.5.\nfor the first 6 months subscription, and had his receipt.\nFor one of Sam Woolhead, Poole Almanacs in Marble paper 1781. 3 shillings 9 pence.\nHad: off Mr. John and \u00a33.11.3 for the large chart they had of\nmine to sell, delivered to him they. etc. and 10 to Mr. Hettar\n[amount] \u00a33.15.0.\n\nTo a Negro Man for cutting my hair, 2 shillings 1 pence. Right and etc.\n\n42",
+    "people": [
+      {
+        "name": "Mr. Robert",
+        "type": "white_acquaintance"
+      },
+      {
+        "name": "Sam Woolhead",
+        "type": "white_business_contact"
+      },
+      {
+        "name": "Mr. John",
+        "type": "white_business_contact"
+      },
+      {
+        "name": "Mr. Hettar",
+        "type": "white_business_contact"
+      },
+      {
+        "name": "Negroe Man",
+        "type": "enslaved_person"
+      }
+    ],
+    "geography": [
+      "Pond",
+      "Kingston"
+    ],
+    "economy": [
+      "Subscription of ye Royal gazette from Novr. 1st. 80, to May 1st. 1781. \u00a31.5",
+      "Subscription of the Kingston Journall for the first 6 Months. \u00a31.5",
+      "Poole Almanacks in Marble paper 7781. 3/9",
+      "Payment from Mr. John for large Chart. \u00a33.11.3",
+      "Payment to Mr. Hettar. \u00a33.15.0",
+      "Payment to a Negroe Man for Cutting my hair. 2/1"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "A 'Negroe Man' is mentioned performing a service (haircutting) for payment, indicating an enslaved person's labor."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 1,
+    "entry_id": "Diary_11875008.pdf_14"
+  }
+]

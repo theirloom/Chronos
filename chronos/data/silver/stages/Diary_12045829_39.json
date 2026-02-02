@@ -1,0 +1,65 @@
+[
+  {
+    "transcription_verbatim": "Fantall 27: hill Some Prerunge, & Funchill Vin by Frache. 115\nR\nJu Hr Songs a bit, & Bidney beans, a bit = 1778 bits.\nIn the koming killed a Fat Sander for Money Sherber\nSunday 25th of Fr: 20\nFr:30\nof Money Sherber for 33 bits of Mutton (Wight of Mr. D.D.)\n91 bits = Still bits.\nyose Jammy 2 bits for loss of time\nA.M. Rode to ye Way, & wood at Haywall, 21.9 = & returned.\nRed 14 bits for Angliens. Wages.\nThis afternoon it blus off something have off from the Cattle for a five",
+    "transcription_normalized": "Fantall 27: hill. Some Prerunge, and Funchill wine by Frache. 115. R. Just here [?] Songs a bit, and Kidney beans, a bit = 1778 bits. In the morning killed a fat sander for Money Sherber. Sunday 25th of February [or Friday?]. 20. [Possibly Friday 30th or February 30th, which is impossible]. Of Money Sherber for 33 bits of mutton (weight of Mr. D.D.). 91 bits = still bits. Gave Jammy 2 bits for loss of time. A.M. Rode to the Way, and wood at Haywall, 21.9 = and returned. Received 14 bits for Angliens' wages. This afternoon it blew off something. [I] have [taken] off from the cattle for a five [bits/shillings].",
+    "people": {
+      "enslaved_people": [
+        "Jammy"
+      ],
+      "white_overseers_owners": [
+        "Frache",
+        "Money Sherber",
+        "Mr. D.D."
+      ],
+      "family": null,
+      "other_laborers": [
+        "Angliens"
+      ]
+    },
+    "geography": [
+      "Fantall",
+      "Haywall",
+      "The Way"
+    ],
+    "economy": {
+      "transactions": [
+        "Killed a Fat Sander for Money Sherber",
+        "33 bits of Mutton (Wight of Mr. D.D.)",
+        "yose Jammy 2 bits for loss of time",
+        "Red 14 bits for Angliens. Wages.",
+        "have off from the Cattle for a five"
+      ],
+      "prices_and_values": [
+        "1778 bits (for Songs and Bidney beans)",
+        "33 bits (for Mutton)",
+        "2 bits (for Jammy's loss of time)",
+        "14 bits (for Angliens' wages)",
+        "a five (for cattle, likely 5 bits/shillings)"
+      ],
+      "debts": [
+        "91 bits = Still bits"
+      ],
+      "goods_and_services": [
+        "Prerunge",
+        "Funchill Vin",
+        "Songs",
+        "Bidney beans",
+        "Fat Sander",
+        "Mutton",
+        "Cattle",
+        "wood",
+        "Wages"
+      ]
+    },
+    "weather": [
+      "it blus off something"
+    ],
+    "punishment": null,
+    "slavery": "Jammy, likely an enslaved person, received 2 bits for 'loss of time', a common practice for compensating enslaved laborers for specific tasks or time away from regular duties. The general context of Thistlewood's diaries implies the presence and labor of enslaved people on his estate, involved in activities like managing cattle and other agricultural tasks.",
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_12045829.pdf_39"
+  }
+]

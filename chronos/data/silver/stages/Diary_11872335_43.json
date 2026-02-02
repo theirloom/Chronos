@@ -1,0 +1,97 @@
+[
+  {
+    "transcription_verbatim": "Thursday, July 15th 1793. Entend. & Mr Hayward, Mr\nDobson, Mr Scott and Mr. Dasher, Dined with me on Hard\nTurtle, & O'Stock in the Evening. Mr. Nicholls, also Colled in\nthe Evening and Sat a While and had at Dinner Court Soda\nand Veget, egales Sauce. Steward gibttte: Strand Mudfish,\nFroiled D: Ossoragas, Orrumjes, Crush &c\nForbidden Fruit, Mock & Water Melon.\nPunch, grog, Porter, Brandy, &c\nXX.M. Com Honne Inca in Coch-hole Negroes g: Hms.\nIn d: Morning recd: a Note from Mr Alexr: Porter, Wrote on business.\n10 of Mr. Sagi Negroes at Work. Cedonia & Louisa ill.\nFriday 16th x Lincoln D: Negroes hoe plowing in New Garden.\nBought D:\nWrote to Mr. Fronce, Ellwood, Six adonis and Ocuja for Mr. Medecmes.\n151 11/2: at Work.\nMr. Lancaster Sent me Some Cocoa.\nx Planted Yams all over the North Field: 3000 and.\n+ Wrote to Mr. Samuel Huston by Sammy Sent him 4\nMudfish and Some Shrimps. and one: a few Tower Oranges.\n127\nAbout Noon took at a Swarm of Bees that is",
+    "transcription_normalized": "Thursday, July 15th, 1793. Entertained Mr. Hayward, Mr. Dobson, Mr. Scott, and Mr. Dasher. Dined with me on Hard Turtle and other stock in the evening. Mr. Nicholls also called in the evening and sat a while, and had at dinner Court Soda and Vegetables, egales sauce. Steward gave: Strand Mudfish, Broiled [D:] Asparagus, Oranges, Crush, etc. Forbidden Fruit, Mock and Water Melon. Punch, grog, Porter, Brandy, etc.\nXX.M. [Unclear entry, possibly 'Come home, Inca'] in 'Coch-hole'. Enslaved people [g: Hms. - possibly 'gave him/them' or 'going home/house'].\nIn the morning, received a note from Mr. Alexander Porter, written on business.\nTen of Mr. Sagi's enslaved people at work. Cedonia and Louisa are ill.\nFriday, 16th. Lincoln's enslaved people hoe plowing in New Garden.\nBought D: [Unclear, possibly 'Bought Day' or 'Bought Dozen'].\nWrote to Mr. Fronce, Ellwood, Six adonis and Ocuja for Mr. Medecmes.\n151 11/2: at work. [Possibly 151 and a half people, or a quantity of something].\nMr. Lancaster sent me some cocoa.\nPlanted yams all over the North Field: 3000 and [unclear unit].\nWrote to Mr. Samuel Huston by Sammy. Sent him 4 Mudfish and some shrimps, and a few Tower Oranges.\nAbout noon, took at a swarm of bees that is [incomplete sentence].",
+    "people": [
+      {
+        "name": "Mr Hayward",
+        "role": "Guest"
+      },
+      {
+        "name": "Mr Dobson",
+        "role": "Guest"
+      },
+      {
+        "name": "Mr Scott",
+        "role": "Guest"
+      },
+      {
+        "name": "Mr Dasher",
+        "role": "Guest"
+      },
+      {
+        "name": "Mr Nicholls",
+        "role": "Visitor"
+      },
+      {
+        "name": "Mr Alexr: Porter",
+        "role": "Correspondent"
+      },
+      {
+        "name": "Mr. Sagi",
+        "role": "Owner of enslaved people"
+      },
+      {
+        "name": "Cedonia",
+        "role": "Enslaved person",
+        "status": "ill"
+      },
+      {
+        "name": "Louisa",
+        "role": "Enslaved person",
+        "status": "ill"
+      },
+      {
+        "name": "Lincoln",
+        "role": "Owner of enslaved people"
+      },
+      {
+        "name": "Mr. Fronce",
+        "role": "Correspondent"
+      },
+      {
+        "name": "Ellwood",
+        "role": "Recipient of goods/letter"
+      },
+      {
+        "name": "Mr. Medecmes",
+        "role": "Recipient of goods"
+      },
+      {
+        "name": "Mr. Lancaster",
+        "role": "Supplier of goods"
+      },
+      {
+        "name": "Mr. Samuel Huston",
+        "role": "Correspondent"
+      },
+      {
+        "name": "Sammy",
+        "role": "Messenger"
+      }
+    ],
+    "geography": [
+      "New Garden",
+      "North Field",
+      "Coch-hole"
+    ],
+    "economy": [
+      "Bought D: [unclear transaction]",
+      "Sent 4 Mudfish and Some Shrimps and a few Tower Oranges to Mr. Samuel Huston",
+      "Mr. Lancaster Sent me Some Cocoa"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "10 of Mr. Sagi Negroes at Work",
+      "Cedonia & Louisa ill",
+      "Lincoln D: Negroes hoe plowing in New Garden",
+      "Com Honne Inca in Coch-hole Negroes g: Hms."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11872335.pdf_43"
+  }
+]

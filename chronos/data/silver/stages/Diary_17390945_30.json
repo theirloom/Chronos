@@ -1,0 +1,58 @@
+[
+  {
+    "transcription_verbatim": "Miles off Postmouth, Worth mony thoughts & I remain\nIn ye Morning bothered as usual.\n88\nFriday 27: X. Cuejoe & D:o of Cumberlands about q:t of this Coony.\nIn ye Morning bothered at Lime Kiln.\n\nW.M. Wrote to mr Robinson the Compy brother, insisting on treating\nye Matter & did by Jimmy and udjoe in 2 days 4 Sillymoters.\n5 Oysters, one Onila, 2 Icthyometria or dogwood, 2 Crotons or\nWild Lemon. 5 unknown Plants, and a Cactus.\nSeeds of Guilandia, or yellow Mielker, Jiquine or Wild Liquorie,\n2 Lima Beans, Mock & Kilt &c. Mangrove.\nIn ye Morning rode to Jos: ta Mor, Called to See mr Robinson\nHeard that at mr Haywards lite about 8 o'Clock P.M. then rode home.\nSaturday 28th X. Cumberland D:o X. Cuejoe, & D:o:\n\nSent Jimmy to Maermuse with 14 bills, for my Negroes, who gone\nMirtillas, and Sohey a bill each.\nIn ye Morning bothered as usual & X. for Head, a bill. X. that Night Tom.\nWrote to mr Hayward by Jimmy and Sent Machey to get his Shoes now a doing\nrec'd a bill from mr Hayward. 89 (W.M.m.T.Jn: hostades rod over here.",
+    "transcription_normalized": "Miles off Postmouth, Worth money thoughts, and I remain.\nIn the morning, bothered as usual.\nFriday 27: Examined Cuejoe and Ditto from Cumberlands about a question of this company.\nIn the morning, bothered at Lime Kiln.\n\nW.M. Wrote to Mr. Robinson, the Company's brother, insisting on treating the matter, and did so by Jimmy and Udjoe in 2 days, delivering 4 Sillymoters.\n[Collected/Observed] 5 Oysters, one Onila, 2 Icthyometria or dogwood, 2 Crotons or Wild Lemon, 5 unknown Plants, and a Cactus.\nSeeds of Guilandia, or yellow Milker, Jiquine or Wild Liquorice, 2 Lima Beans (Mock and Kilt, etc.), Mangrove.\nIn the morning, rode to Joseph's to Mor. Called to see Mr. Robinson. Heard that at Mr. Hayward's late about 8 o'clock P.M. then rode home.\nSaturday 28th: Examined Cumberland Ditto, Examined Cuejoe, and Ditto.\n\nSent Jimmy to Maermuse with 14 bills for my Negroes, who have gone to Mirtillas, and Sohey a bill each.\nIn the morning, bothered as usual and Examined for Head, a bill. Examined that night Tom.\nWrote to Mr. Hayward by Jimmy and sent Machey to get his shoes, which are now being made. Received a bill from Mr. Hayward.\n(W.M.m.T.Jn: hostades rode over here.",
+    "people": {
+      "enslaved_people": [
+        "Cuejoe",
+        "Jimmy",
+        "Udjoe",
+        "My Negroes",
+        "Sohey",
+        "Head",
+        "Tom",
+        "Machey"
+      ],
+      "white_overseers_owners": [
+        "Mr. Robinson",
+        "Mr. Hayward"
+      ],
+      "family": [],
+      "other": [
+        "Cumberlands (referring to people associated with an estate/group)",
+        "W.M.m.T.Jn: hostades"
+      ]
+    },
+    "geography": [
+      "Postmouth",
+      "Lime Kiln",
+      "Jos: ta Mor (Joseph's to Mor)",
+      "Mr. Hayward's",
+      "Maermuse",
+      "Mirtillas"
+    ],
+    "economy": [
+      "Worth money thoughts",
+      "question of this company (implying economic inquiry or share)",
+      "4 Sillymoters (items delivered/collected)",
+      "Collection of natural resources (Oysters, Onila, Icthyometria/dogwood, Crotons/Wild Lemon, unknown Plants, Cactus, Guilandia/yellow Milker, Jiquine/Wild Liquorice, Lima Beans, Mangrove)",
+      "14 bills for my Negroes (financial documents related to enslaved people)",
+      "Sohey a bill each (bill for an enslaved person)",
+      "Received a bill from Mr. Hayward (financial transaction/debt)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Examination of enslaved people (Cuejoe, Ditto of Cumberlands, Cumberland Ditto, Head, Tom)",
+      "Enslaved people performing tasks (Jimmy and Udjoe delivering Sillymoters, Jimmy sent to Maermuse, Machey sent to get shoes)",
+      "Reference to enslaved people as property/workforce ('my Negroes')",
+      "Enslaved people sent to a specific location for work ('who gone Mirtillas')",
+      "Bills associated with enslaved individuals ('14 bills, for my Negroes', 'Sohey a bill each', 'X. for Head, a bill')"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_17390945.pdf_30"
+  }
+]

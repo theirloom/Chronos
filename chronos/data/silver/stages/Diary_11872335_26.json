@@ -1,0 +1,85 @@
+[
+  {
+    "transcription_verbatim": "Alexander Worker & George Murray, from White hall to Egypt.\n73\nSaturday May 1st: 1773. X. Lincoln. Discharged the Cake come into Satisfaction.\n21. If Mr. Tony H.groes on yesterday. Honey & Venus, boys are yet.\n* I had on exceeding bad Night, Such a Violent Looseness: Which\nContinued all day.\nYode to Saw: to Mr. Hior, Dinid at Mr. Hayward, was at y. Fort.\ntransacted Some of Mr. Tony's business, the Cattle and Paid Mr.\nGot Moody, Mr. Sarah Elephant for. in the Evening rode home.\n* Egypt Lover brought home\nSunday 2.ix. Saved my H.f: 29. Still. by the Wild Nigroes, letold\n(upon the Mountain).\nat Mr. Tony's H.f: Egypt H.f: the first with mine.\n* a Looseness, & much not Well all day. (Mr. Nicholls Bouch\n(Note brock, 7 days\nMonday 3. X. Lincoln Tithing and Doing Sundrys as usual.\nSally Hill at home Some, & the Night at Flucorth.\n+ With the Dr. Allwood by Sancho, bod of the Foolish hill.\n22. If Mr. Tony H.groes at Work, Some taking Physick.\nH.f. took a ride to Egypt, Mr. Worker has made a fresh\nagreement with Mr. Cope, and has his Wages advanced.\n74\n\nSunday, May 4th. 1773. X Lincoln D.o: X For\nAsparagus 2 bitts = 33/4 bitts. X Killed a Chicken.\nM. Defries Cart, by his leave, brought me a K. of Porter\nfrom M. Haywood, 10 g.d to my house about 2 oClock.\nI gave the Cartman 4 bitts.\n\n23 of M. Sagi H.S. at Bath.\n\nIn the Evening Wrote to M. Cope, by Lincoln & Sent her the\nGoose, Which She had long had since a fattning, viz: for barrow.\n\n* I am get greatly not Well.\n\nWednesday 5th. X Lincoln D.o: X 22 of M. Chapel Negroes at Work.\nFlora Sick?\nWent to Savonna to M. Sined, and Drank Tea with M.\nHayward, in the Evening rode Home.\n\nTo Barber, Estate for Hair Cutting 2 bitts.\n\nFor a ball of Twine a bitt: Which gave John for his hite.\n\n* That oye on a courtigement that I had 20 goods to Chee for\n2.10 Cash: in the Long Stores?\n\n* Wm Hill greatly not Well.",
+    "transcription_normalized": "Alexander Worker and George Murray, from Whitehall to Egypt.\nSaturday May 1st: 1773. Lincoln. Discharged the cake, come into satisfaction.\n21. Of Mr. Tony's Negroes on yesterday. Honey and Venus, boys are yet.\nI had an exceedingly bad night, such a violent looseness, which continued all day.\nRode to Savanna-la-Mar: to Mr. Hior, dined at Mr. Hayward's, was at the Fort.\nTransacted some of Mr. Tony's business, the cattle, and paid Mr. Got Moody, Mr. Sarah Elephant for. In the evening rode home.\nEgypt Lover brought home.\nSunday 2nd. Saved my half: 29. Still. by the Wild Negroes, let out (upon the Mountain).\nAt Mr. Tony's half: Egypt half: the first with mine.\nA looseness, and much not well all day. (Mr. Nicholls Bouch (Note broke, 7 days)).\nMonday 3rd. Lincoln tithing and doing sundries as usual.\nSally Hill at home some, and the night at Flucorth.\nWith Dr. Allwood by Sancho, bought of the foolish hill.\n22. Of Mr. Tony's Negroes at work, some taking physic.\nHalf took a ride to Egypt, Mr. Worker has made a fresh agreement with Mr. Cope, and has his wages advanced.\n\nSunday, May 4th. 1773. Lincoln. Ditto. For\nAsparagus 2 bitts = 3 and 3/4 bitts. Killed a chicken.\nMr. Defries' cart, by his leave, brought me a keg of porter from Mr. Hayward, 10 gallons to my house about 2 o'clock.\nI gave the cartman 4 bitts.\n\n23 of Mr. Sagi's H.S. at Bath.\n\nIn the evening wrote to Mr. Cope, by Lincoln, and sent her the goose, which she had long had since a fattening, namely: for market/sale.\n\nI am getting greatly not well.\n\nWednesday 5th. Lincoln. Ditto. 22 of Mr. Chapel's Negroes at work.\nFlora sick?\nWent to Savanna-la-Mar to Mr. Sined, and drank tea with Mr. Hayward, in the evening rode home.\n\nTo Barber Estate for hair cutting 2 bitts.\n\nFor a ball of twine a bitt: which gave John for his hire.\n\nThat I owe on a court judgment that I had 20 goods to Chee for 2 pounds 10 shillings cash: in the Long Stores?\n\nWilliam Hill greatly not well.",
+    "people": {
+      "enslaved_people": [
+        "Lincoln",
+        "Honey",
+        "Venus",
+        "Sancho",
+        "Flora",
+        "John",
+        "Egypt Lover"
+      ],
+      "white_overseers_owners": [
+        "Alexander Worker",
+        "George Murray",
+        "Mr. Tony",
+        "Mr. Hior",
+        "Mr. Hayward",
+        "Mr. Got Moody",
+        "Mr. Sarah Elephant",
+        "Mr. Nicholls Bouch",
+        "Dr. Allwood",
+        "Mr. Cope",
+        "M. Defries",
+        "M. Sagi",
+        "M. Chapel",
+        "M. Sined"
+      ],
+      "family": null,
+      "unclear_status": [
+        "Sally Hill",
+        "Cartman",
+        "Wm Hill",
+        "Chee"
+      ]
+    },
+    "geography": [
+      "Whitehall",
+      "Egypt",
+      "Saw (Savanna-la-Mar)",
+      "The Fort",
+      "Mountain",
+      "Flucorth",
+      "Bath",
+      "Barber Estate",
+      "Savonna (Savanna-la-Mar)",
+      "Long Stores"
+    ],
+    "economy": [
+      "Discharged the Cake come into Satisfaction (debt/payment settlement)",
+      "Paid Mr. Got Moody",
+      "Mr. Worker has made a fresh agreement with Mr. Cope, and has his Wages advanced (wage negotiation)",
+      "Asparagus 2 bitts = 33/4 bitts (price)",
+      "K. of Porter from M. Haywood, 10 g.d (purchase/value of porter)",
+      "Gave the Cartman 4 bitts (payment for service)",
+      "Goose ... for barrow (fattening for market/sale)",
+      "Hair Cutting 2 bitts (payment for service)",
+      "For a ball of Twine a bitt (price)",
+      "Gave John for his hite (payment for hire/task)",
+      "That oye on a courtigement that I had 20 goods to Chee for 2.10 Cash: in the Long Stores (debt/court judgment)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Mr. Tony H.groes (Mr. Tony's Negroes) mentioned",
+      "Honey & Venus, boys are yet (enslaved boys mentioned)",
+      "Saved my H.f: 29. Still. by the Wild Nigroes, letold (encounter with maroons/runaway enslaved people)",
+      "at Mr. Tony's H.f: Egypt H.f: the first with mine (likely referring to groups/gangs of enslaved people or their quarters)",
+      "Lincoln Tithing and Doing Sundrys as usual (enslaved person performing tasks)",
+      "Mr. Tony H.groes at Work, Some taking Physick (enslaved people working, some ill)",
+      "H.f. took a ride to Egypt (likely an enslaved person, possibly a driver or trusted individual, or a horse)",
+      "M. Chapel Negroes at Work (enslaved people working)",
+      "Flora Sick? (enslaved person, ill)",
+      "Wrote to M. Cope, by Lincoln & Sent her the Goose (Lincoln, an enslaved female, acting as a messenger/carrier)",
+      "Gave John for his hite (John, an enslaved person, paid for a task or hired out)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11872335.pdf_26"
+  }
+]

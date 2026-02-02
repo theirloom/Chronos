@@ -1,0 +1,80 @@
+[
+  {
+    "transcription_verbatim": "Thursday, Decbr: 6th: 1790. x Tommy and Dick, D:\n+\nThis Morning, Martilla begging to be let out of the Bilboes,\nAnd that She found herself well enough to go to Work, let her\nout and Sent her to Hinnendings.\n+ A.M. I Shot a Cuba Teal: bind in the Evening a Pair, then 2 Single ones.\n* I have got a Sad Cold; am very unwell: & at Night gave Phia: 1/2 Gill.\n+\nTo the Evening, Tolon come home, but no News of Cabbah.\nSuspect the Wife Spends hir Time, had him Haggd, then gave him\na fresh Jacket, & Sent him out again.\n(Here)\n+\nMorning and Dick D:\n+\nTo Day, is Fish, at the Old Hope, Sent him a Bunches of\nGrapes by Nine.\n\nThis Morning, gave Shibbah a Board, and Gill, Barked her ground.\nThat Some Corn out of the Rock hole ground gone lost Night\n+ In the Evening Shot a Pair Cuba Teal.\nSuspect Tolon.\nSorrowed of Shibbah. 2. fresh Wound Geese, & 2 doubloons, equally",
+    "transcription_normalized": "Thursday, December 6th, 1790. Tommy and Dick died.\nThis morning, Martilla begging to be let out of the bilboes, and stating that she found herself well enough to go to work, I let her out and sent her to Hinnendings.\nIn the morning, I shot a Cuba Teal; I bagged in the evening a pair, then two single ones.\nI have got a severe cold; I am very unwell; and at night, I gave Phia half a gill.\nIn the evening, Tolon came home, but no news of Cabbah. I suspect his wife spends her time idly. I had him flogged, then gave him a fresh jacket, and sent him out again.\nMorning and Dick died.\nToday, Fish is at the Old Hope. I sent him a bunch of grapes by Nine.\nThis morning, I gave Shibbah a board and a gill. She barked her ground.\nSome corn out of the Rock Hole ground went missing last night.\nIn the evening, I shot a pair of Cuba Teal.\nI suspect Tolon.\nA matter of concern regarding Shibbah. Two fresh wound geese, and two doubloons, equally.",
+    "people": [
+      {
+        "name": "Tommy",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Dick",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Martilla",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Phia",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Tolon",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Cabbah",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Nine",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Shibbah",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Fish",
+        "role": "enslaved person/worker"
+      },
+      {
+        "name": "Thistlewood",
+        "role": "diarist/owner"
+      }
+    ],
+    "geography": [
+      "Hinnendings",
+      "Old Hope",
+      "Rock hole ground"
+    ],
+    "economy": [
+      "gave Phia: 1/2 Gill (provision)",
+      "gave Shibbah a Board, and Gill (provision)",
+      "fresh Jacket (provision)",
+      "2 doubloons (currency)"
+    ],
+    "weather": null,
+    "punishment": [
+      "Bilboes (restraint/imprisonment)",
+      "Haggd (flogged/beaten)"
+    ],
+    "slavery": [
+      "Death of enslaved people (Tommy, Dick)",
+      "Imprisonment/restraint of enslaved person (Martilla in Bilboes)",
+      "Deployment/movement of enslaved people (Martilla to Hinnendings, Tolon sent out)",
+      "Absence/potential runaway of enslaved person (Cabbah)",
+      "Suspicion of idleness/unauthorized absence (Tolon's wife)",
+      "Provision of clothing to enslaved person (Tolon's fresh jacket)",
+      "Agricultural labor/tasks (Shibbah barked her ground)",
+      "Theft/loss of goods (Corn missing, suspicion of Tolon)",
+      "Ambiguous concern/complaint regarding enslaved person (Sorrowed of Shibbah)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11864879.pdf_73"
+  }
+]

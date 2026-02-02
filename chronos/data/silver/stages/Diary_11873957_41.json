@@ -1,0 +1,66 @@
+[
+  {
+    "transcription_verbatim": "Ne for Asparagus & bitte, Indein Bele & Ochre 3d. 120 4/9 bitte.\nX About Noon Domfel, brought to bed off a girl.\n\nWent over to Mr. Willson, Dined there, & Did also in Mr. Hucks drew.\nSaturday 18th: X Employed Jo: X Mary laid up off Schoodbeh.\n\nX\nMr. Compbells Mulatto Jemmy over her offered to Din my tolle\nbut I berke out into Mr. Lishays Jantao, & 30 then into\nMr. Wilsons, however Orand Marked 7 young Cattle.\n\nXX At Night Com Mr. White:\n\nSunday 19th X To buy Provisions for Mary & Peggy, A bitte.\nTo Josphiba to buy her Goods; for the Most back, 3 bitte.\n\nMr. Hayward Sent me a Juice off a Leg off Veal, by Bob, gave\nhim a bitte, & Sent Hezie Hayward 2 bunches off Genger.\n\nFor 300 Com, 12 bitte. X For 12 Crobi, a bitte.\nA.M. Walked over to Mr. Willson, & Staied a While.\n\nMr. Willson & Mr. Hart Dined With me & Staied till the Evening.\nMr. Willson home & 5th: of Swights Work, Very Indee. End: 1781.\n\n124",
+    "transcription_normalized": "Note for Asparagus and a bitt, Indian Bale and Ochre 3d. 120 4/9 bitt.\nAbout Noon Domfel, brought to bed of a girl.\n\nWent over to Mr. Willson, Dined there, and did also in Mr. Hucks's draw.\nSaturday 18th: Employed Jo: Mary laid up with 'Schoodbeh' (an illness or injury).\n\nMr. Campbells Mulatto Jemmy offered to dine with me,\nbut I broke out into Mr. Lishay's 'Jantao' (a social event or place), and then into\nMr. Wilsons, however Orand marked 7 young cattle.\n\nAt Night came Mr. White:\n\nSunday 19th: To buy provisions for Mary and Peggy, a bitt.\nTo Josphiba to buy her goods; for the most part, 3 bitts.\n\nMr. Hayward sent me a piece of a leg of veal, by Bob, gave\nhim a bitt, and sent Hezie Hayward 2 bunches of Ginger.\n\nFor 300 Corn, 12 bitts. For 12 'Crobi' (an unknown item), a bitt.\nA.M. Walked over to Mr. Willson, and stayed a while.\n\nMr. Willson and Mr. Hart dined with me and stayed till the evening.\nMr. Willson home and 5th: of 'Swights' work, very indeed. End: 1781.",
+    "people": {
+      "enslaved_people": [
+        "Domfel",
+        "Jo",
+        "Mary",
+        "Jemmy (Mulatto)",
+        "Orand",
+        "Peggy",
+        "Josphiba",
+        "Bob"
+      ],
+      "white_overseers_owners": [
+        "Mr. Willson",
+        "Mr. Hucks",
+        "Mr. Compbell",
+        "Mr. Lishay",
+        "Mr. White",
+        "Mr. Hayward",
+        "Hezie Hayward",
+        "Mr. Hart"
+      ],
+      "family": []
+    },
+    "geography": [
+      "Mr. Willson's",
+      "Mr. Hucks's",
+      "Mr. Lishay's Jantao",
+      "Mr. Wilsons"
+    ],
+    "economy": [
+      "Asparagus & bitte",
+      "Indein Bele & Ochre 3d.",
+      "120 4/9 bitte",
+      "Marked 7 young Cattle",
+      "Provisions for Mary & Peggy, A bitte",
+      "Josphiba to buy her Goods; for the Most back, 3 bitte",
+      "gave him a bitte (to Bob)",
+      "For 300 Com, 12 bitte",
+      "For 12 Crobi, a bitte"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Domfel, brought to bed off a girl (birth of an enslaved child)",
+      "Employed Jo (labor of an enslaved person)",
+      "Mary laid up off Schoodbeh (illness of an enslaved person)",
+      "Mr. Compbells Mulatto Jemmy (identification of an enslaved person by race and owner)",
+      "Orand Marked 7 young Cattle (labor of an enslaved person)",
+      "Provisions for Mary & Peggy (provision for enslaved people)",
+      "Josphiba to buy her Goods (enslaved person buying goods)",
+      "Bob (enslaved person, receiving a bitt)",
+      "Swights Work (likely referring to the labor of enslaved people)"
+    ],
+    "sex_and_sexuality": [
+      "Domfel, brought to bed off a girl (childbirth)"
+    ],
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11873957.pdf_41"
+  }
+]

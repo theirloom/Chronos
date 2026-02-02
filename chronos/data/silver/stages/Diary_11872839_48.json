@@ -1,0 +1,63 @@
+[
+  {
+    "transcription_verbatim": "Saturday August 10th: 1796. X Gave my Negroes to day\ngave Peggy 2 bills. For Provisions for White: & Joe 5 bills.\nMr Richwood Dined With me, & Staid till Evening.\n\nSunday 11th: X For Crobs a bill. X Killed a Margril Duck on\nrother Drake / between a Muscovia Duck & English Duck.\nX Bad Solon flogged.\nHe: a Note from Mr Cager, Wrote to answer by Joe.\n\nX Afternoon 10 & 11 A.M. John Coming home from Morgans Bridge\nWhere he had been buying goods (intending to Call at Mr Wilson's)\nhis horse fell With him upon the Flat-rock, near Mr Wilson's.\nNegroe horses, & bruised him badly &c.\n\nIn ye Evening Mr Wilson Walked over, & Staid a While.\n\nMonday 12th: X This Morning a Negro Man of Mr Commells\nNamed Sharper, Come With a Complaint; Wrote to Mr Singleton &c.\n& Sent him home by Jenny. He had 10000 of 10 bills &c.\nX Solon Tilling. X Phoebe laid up lame: & Joe Still lame.\n\nLincoln & Cudjoe finished Calling the Copsewood fence again Mr Goodin.\n1796",
+    "transcription_normalized": "Saturday, August 10th, 1796. Gave my Negroes today; gave Peggy 2 bills. For provisions for White, and Joe 5 bills. Mr. Richwood dined with me and stayed until evening.\n\nSunday, 11th. For Crobs, a bill. Killed a Margril Duck, or rather Drake, a cross between a Muscovy Duck and an English Duck. Bad Solon was flogged. Received a note from Mr. Cager; wrote an answer by Joe.\n\nIn the afternoon. Between 10 and 11 A.M., John was coming home from Morgans Bridge where he had been buying goods (intending to call at Mr. Wilson's). His horse fell with him upon the Flat-rock, near Mr. Wilson's Negro horses, and bruised him badly, etc.\n\nIn the evening, Mr. Wilson walked over and stayed a while.\n\nMonday, 12th. This morning, a Negro man of Mr. Commells, named Sharper, came with a complaint. Wrote to Mr. Singleton, etc., and sent him home by Jenny. He had 10,000 of 10 bills, etc. Solon was tilling. Phoebe was laid up lame, and Joe was still lame.\n\nLincoln and Cudjoe finished working on the Copsewood fence bordering Mr. Goodin's property. 1796",
+    "people": {
+      "enslaved_people": [
+        "Peggy",
+        "Joe",
+        "Crobs",
+        "Solon",
+        "John",
+        "Sharper",
+        "Jenny",
+        "Phoebe",
+        "Lincoln",
+        "Cudjoe"
+      ],
+      "white_overseers_owners": [
+        "Mr Richwood",
+        "Mr Cager",
+        "Mr Wilson",
+        "Mr Commells",
+        "Mr Singleton",
+        "Mr Goodin"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Morgans Bridge",
+      "Flat-rock (near Mr Wilson's)",
+      "Mr Wilson's",
+      "Copsewood fence"
+    ],
+    "economy": [
+      "Gave Peggy 2 bills (for provisions)",
+      "Gave Joe 5 bills (for provisions)",
+      "Gave Crobs a bill",
+      "Sharper had 10000 of 10 bills"
+    ],
+    "weather": null,
+    "punishment": [
+      "Bad Solon flogged"
+    ],
+    "slavery": [
+      "Gave my Negroes to day",
+      "Provisions for White",
+      "Bad Solon flogged",
+      "Wrote to answer by Joe (use of enslaved person for communication)",
+      "John Coming home from Morgans Bridge Where he had been buying goods (enslaved person performing tasks)",
+      "Negroe horses",
+      "a Negro Man of Mr Commells Named Sharper, Come With a Complaint (inter-estate interaction regarding enslaved person's complaint)",
+      "Sent him home by Jenny (use of enslaved person for transport)",
+      "Solon Tilling (enslaved labor)",
+      "Phoebe laid up lame: & Joe Still lame (condition of enslaved people)",
+      "Lincoln & Cudjoe finished Calling the Copsewood fence (enslaved labor)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11872839.pdf_48"
+  }
+]

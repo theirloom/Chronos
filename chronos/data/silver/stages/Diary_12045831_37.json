@@ -1,0 +1,58 @@
+[
+  {
+    "transcription_verbatim": "Thursday 12th July 1785. X My Sons Din:\nYe. M. order to the Hay, and Sent a letter to Mr. Jone\nWatkins of the Hay, date to goe by the Shelburne\nPacket. Paid 2 bits in Land Postage.\n\nAlso a letter to Mr. Henry Hewitt of this day date\nwith 2 bills of Exchange inclosed, the one for \u00a3. 300 Sterling,\nthe other for \u00a3. 71.19.3. Sterling, drawn by Mr. James Madin\non my Sons, & on Mr. Munckley Esqr. with the Packet.\nJa. set up sundry shirts bombd, also inclosed\nPaid 4 bits in Land Postage, to go by Do. Jaquette.\n\nReturned to Dinner.\n\nFor Bread 2 bits. X Killed a young Capon\nPaid Mrs. Younger 11 bits = 194 bits.\n\nThis Morning Miss Effie Brown Come, & her Child Soon\nafter 7 o'Clock. She means the Hay Some time.\n\nX Ye. M. Alledged Sick, & I put him in Irons, for bringing only 3 Sale\nHay, Paid Lincoln for that Purpose.",
+    "transcription_normalized": "Thursday, 12th July 1785. My sons dined.\nYesterday morning, [I] ordered [an enslaved person] to The Hay, and sent a letter to Mr. John Watkins of The Hay, dated to go by the Shelburne Packet. Paid 2 bits in land postage.\n\nAlso a letter to Mr. Henry Hewitt of this day's date with two bills of exchange enclosed, one for \u00a3300 Sterling, the other for \u00a371.19.3 Sterling, drawn by Mr. James Madin on my sons, and on Mr. Munckley Esquire, with the packet.\nJames set up sundry shirts, also enclosed. Paid 4 bits in land postage, to go by the same Jaquette.\n\nReturned to dinner.\n\nFor bread, 2 bits. Killed a young capon.\nPaid Mrs. Younger 11 bits, which equals 194 bits.\n\nThis morning, Miss Effie Brown came, and her child soon after 7 o'clock. She intends to go to The Hay sometime.\n\nYesterday morning, [the enslaved person] alleged sickness, and I put him in irons for bringing only 3 sale hay. Paid Lincoln for that purpose.",
+    "people": {
+      "enslaved_people": [
+        "Ye. M.",
+        "Ja. (likely enslaved)",
+        "Do. Jaquette (likely enslaved)",
+        "Lincoln (likely enslaved)"
+      ],
+      "white_associates_or_owners": [
+        "Mr. Jone Watkins",
+        "Mr. Henry Hewitt",
+        "Mr. James Madin",
+        "Mr. Munckley Esqr.",
+        "Mrs. Younger",
+        "Miss Effie Brown",
+        "Child of Miss Effie Brown"
+      ],
+      "family": [
+        "My Sons"
+      ]
+    },
+    "geography": [
+      "the Hay (field/location)",
+      "Shelburne Packet (ship/route)"
+    ],
+    "economy": [
+      "Paid 2 bits in Land Postage",
+      "2 bills of Exchange inclosed",
+      "\u00a3. 300 Sterling",
+      "\u00a3. 71.19.3. Sterling",
+      "Paid 4 bits in Land Postage",
+      "For Bread 2 bits",
+      "Paid Mrs. Younger 11 bits = 194 bits",
+      "Paid Lincoln for that Purpose"
+    ],
+    "weather": null,
+    "punishment": [
+      "I put him in Irons (referring to Ye. M.)"
+    ],
+    "slavery": [
+      "Ye. M. order to the Hay (direction of enslaved labor)",
+      "Ye. M. Alledged Sick (potential resistance/malingering by an enslaved person)",
+      "I put him in Irons, for bringing only 3 Sale Hay (punishment for perceived poor performance/resistance)",
+      "Paid Lincoln for that Purpose (payment related to the management/punishment of an enslaved person)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": [
+      "My Sons Din:",
+      "drawn by Mr. James Madin on my Sons"
+    ],
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_12045831.pdf_37"
+  }
+]

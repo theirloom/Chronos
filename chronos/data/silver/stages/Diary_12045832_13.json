@@ -1,0 +1,73 @@
+[
+  {
+    "transcription_verbatim": "Wednesday 22: Feby 1796. Continued &c * the Wind\nthat the Waft, without Savanna la Gran harbour can\nGrove frequently blow, which used to be frequently dry\nSo that a Vessel on\nDraught walk along it, is now\ndays under water: and the Option & Observe, that\nthe Place where the Ships lie, is much rougher than\nit used to be formerly. the water is higher and\nthe Sea rougher at the Wharf, also.\nThe Sea, almost Continually, roars very much.\n\nThursday 23d x Negroes D: 10 & Jimmy 3/4.\nWrote & Sent a Letter to Edward Gifford Esqr. at\nGood rock, by Franke.\nXen Lowe died. And a Goose died for salt Fish, &c bits.\n\n35\nFriday 24th x Negroes D: 11 & Jimmy 3/4 = 57 3/4 days\n\nFriday 24th x Hogsons\nDecr. 11 & Jonny 3/4 = 57th days\nheard the guns find at Montgo. bay,\nthe Cus: Governor being there.\n\nSaturday 25th x gave the Negroes to day\nfor a bit of faith, a bits.\nfind guns from Montgo. bay, this afternoon again.\n\nSunday 26th x Maria that from Mr: (Mr: Lewis\nRobatson\nBiste her bosom. that died by the Adlong hook injury, for the thing\nFor limes a bit.\n\nMarjusting in rose Wht in flower.\nhas life against West 9.2.6. ought to be double yellow, but Devon Red.\n\nA.M. Rode to the Hay, With Mr: Wilson: We dined with\nMr: Charles Lewis Robatson, I in ye Evening rode home.\nMr: Lewis Robatson, & his Wife & Son. Mr: James Robatson Junr:\nCoby Robatson. With Hilty & Miss Peggy Robatson. Miss Scott. & Mr:\nMr: In: Evans bad: Mr: Wilson & myself.\n36",
+    "transcription_normalized": "Wednesday 22nd February 1796. Continued, etc. The wind from the west, outside Savanna-la-Mar harbour, can frequently blow through the Grove, which used to be frequently dry. So that a vessel, which could previously walk along it (when dry), is now days under water. It is observed that the place where the ships lie is much rougher than it used to be formerly. The water is higher and the sea is rougher at the wharf also. The sea almost continually roars very much.\n\nThursday 23rd. Ten Negroes and Jimmy worked three-quarters of a day. Wrote and sent a letter to Edward Gifford Esquire at Good Rock, by Franke. Xen Lowe died. And a goose died, for which salt fish and other provisions/small payments were given.\n\nFriday 24th. Eleven Negroes and Jimmy worked three-quarters of a day, totaling 57 and three-quarter days (cumulative).\n\nFriday 24th. Hogsons (group/individual) worked 11 days and Jonny worked three-quarters of a day, totaling 57 days (cumulative). Heard guns fired at Montego Bay, the Custos Governor being there.\n\nSaturday 25th. Gave the Negroes today a small payment or provision. Heard guns fired from Montego Bay again this afternoon.\n\nSunday 26th. Maria, who was from Mr. Lewis Robatson, had her bosom injured (or burst). She died from an injury caused by an 'Adlong hook', due to the incident. For limes, a small payment was made.\n\nMarigolds (or similar plant) in white rose are in flower. There is a plant (or financial note) against West, valued at 9 pounds, 2 shillings, and 6 pence. It ought to be double yellow, but is Devon Red.\n\nIn the morning, rode to The Hay with Mr. Wilson. We dined with Mr. Charles Lewis Robatson. I rode home in the evening. Present were Mr. Lewis Robatson, his wife and son, Mr. James Robatson Junior, Coby Robatson, Hilty, Miss Peggy Robatson, Miss Scott, Mr. John Evans (who was unwell), Mr. Wilson, and myself.",
+    "people": {
+      "enslaved_people": [
+        "Jimmy",
+        "Franke",
+        "Maria",
+        "Jonny",
+        "Negroes D: 10",
+        "Negroes D: 11",
+        "Hogsons Decr. 11"
+      ],
+      "white_overseers_owners": [
+        "Edward Gifford Esqr.",
+        "Xen Lowe",
+        "Mr: Wilson",
+        "Mr: Charles Lewis Robatson",
+        "Mr: Lewis Robatson",
+        "Mr: James Robatson Junr:",
+        "Coby Robatson",
+        "Hilty",
+        "Miss Peggy Robatson",
+        "Miss Scott",
+        "Mr: In: Evans"
+      ],
+      "family": [
+        "Mr: Lewis Robatson's Wife",
+        "Mr: Lewis Robatson's Son"
+      ]
+    },
+    "geography": [
+      "Savanna la Gran harbour",
+      "Grove",
+      "Wharf",
+      "Good rock",
+      "Montgo. bay",
+      "The Hay"
+    ],
+    "economy": [
+      "Labor accounting (Negroes D: 10 & Jimmy 3/4)",
+      "Labor accounting (Negroes D: 11 & Jimmy 3/4 = 57 3/4 days)",
+      "Labor accounting (Hogsons Decr. 11 & Jonny 3/4 = 57th days)",
+      "Provision/payment for goose (salt Fish, &c bits)",
+      "Payment/provision to Negroes (a bit of faith, a bits)",
+      "Payment for limes (a bit)",
+      "Financial note/value (9.2.6, possibly 9 pounds, 2 shillings, 6 pence)"
+    ],
+    "weather": [
+      "Wind from the west",
+      "Area used to be dry, now under water",
+      "Water is higher",
+      "Sea rougher at the Wharf",
+      "Sea almost continually roars very much"
+    ],
+    "punishment": null,
+    "slavery": [
+      "Labor of enslaved people (Negroes D: 10, Jimmy 3/4, Negroes D: 11, Jonny 3/4, Hogsons Decr. 11)",
+      "Use of enslaved person as messenger (Franke)",
+      "Provision/payment to enslaved people",
+      "Death of enslaved person (Maria) due to injury (Adlong hook injury)",
+      "Ownership of enslaved person (Maria from Mr: Lewis Robatson)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": [
+      "Sunday (day of the week)"
+    ],
+    "chunk_id": 0,
+    "entry_id": "Diary_12045832.pdf_13"
+  }
+]

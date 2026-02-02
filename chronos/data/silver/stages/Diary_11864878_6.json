@@ -1,0 +1,75 @@
+[
+  {
+    "transcription_verbatim": "Salisbury Jany 21: 1769. x Cumberland D: x For bread a bill. Finished Petiteung Dicks house, then getting Watts, betting, &c. Finished the Pond in ye: Garden, however all I shall do abot it at present: Cleaned out the Trenches, carrying the dirt into the Watts, &c. For Lima Beans, Jany 22: 3 bills. and for Cucumbers a bill = 87. D6-bith. Went to Mr: Hayward and returned his Howard Dogen. Cut up, a stone made of a Shingle and stuck it at Mr: at ye: top of my look out, upon the hill behind my Hoofe. Gathered a many dry Chimbs, Nothing for Seed Stented Nov: 23. 69 days. Sunday 28: Wrote to Mr: Andrews Little Junr: 10th of Jany for which Paid a bill by Jimmy. x Also for Water Melons a bill = 8D. Had English Dinner at dinner, also Sent Mr: Hayward Some by Jimmy Hosanna brought to bed at Egypt last Night of a boy: and this afternoon Ghibbst went to Egypt to See her.",
+    "transcription_normalized": "Salisbury, January 21, 1769. Cross, Cumberland, Debit. Cross. For bread, a bill. Finished Petiteung Dick's house, then getting Watts, betting, et cetera. Finished the pond in the garden; however, that is all I shall do about it at present. Cleaned out the trenches, carrying the dirt into the Watts, et cetera. For Lima Beans, January 22: three bills. And for cucumbers, a bill, totaling 87 [currency unit], 6 [smaller unit], and 'bith' (unclear fractional unit). Went to Mr. Hayward and returned his Howard Dogen. Cut up a stone made of a shingle and stuck it at [unclear name] at the top of my lookout, upon the hill behind my house. Gathered many dry 'Chimbs' (possibly chimes or dry wood/brush), nothing for seed. Stented November 23. 69 days. Sunday 28: Wrote to Mr. Andrews Little Junior, 10th of January, for which I paid a bill by Jimmy. Cross. Also for watermelons, a bill, totaling 8 [currency unit]. Had an English dinner at dinner. Also sent Mr. Hayward some by Jimmy. Hosanna brought to bed at Egypt last night of a boy. And this afternoon, Ghibbst went to Egypt to see her.",
+    "people": [
+      {
+        "name": "Petiteung Dick",
+        "role": "Enslaved person"
+      },
+      {
+        "name": "Watts",
+        "role": "Unclear, possibly an enslaved person or a place/thing"
+      },
+      {
+        "name": "Mr. Hayward",
+        "role": "White acquaintance/neighbor"
+      },
+      {
+        "name": "Howard Dogen",
+        "role": "Unclear, possibly a person or an object/animal"
+      },
+      {
+        "name": "Mr. Andrews Little Junr",
+        "role": "White acquaintance"
+      },
+      {
+        "name": "Jimmy",
+        "role": "Unclear, possibly an enslaved person or a servant"
+      },
+      {
+        "name": "Hosanna",
+        "role": "Enslaved woman"
+      },
+      {
+        "name": "Ghibbst",
+        "role": "Unclear, possibly an enslaved person or a servant"
+      }
+    ],
+    "geography": [
+      "Salisbury",
+      "Cumberland",
+      "Garden",
+      "Egypt",
+      "hill behind my Hoofe"
+    ],
+    "economy": [
+      "bill for bread",
+      "betting",
+      "3 bills for Lima Beans",
+      "bill for Cucumbers = 87. D6-bith",
+      "Paid a bill by Jimmy",
+      "bill for Water Melons = 8D"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Petiteung Dicks house",
+      "getting Watts",
+      "carrying the dirt into the Watts",
+      "Paid a bill by Jimmy",
+      "Sent Mr: Hayward Some by Jimmy",
+      "Hosanna brought to bed at Egypt last Night of a boy",
+      "Ghibbst went to Egypt to See her"
+    ],
+    "sex_and_sexuality": [
+      "Hosanna brought to bed at Egypt last Night of a boy"
+    ],
+    "family_matters": null,
+    "religion": [
+      "Sunday 28"
+    ],
+    "chunk_id": 0,
+    "entry_id": "Diary_11864878.pdf_6"
+  }
+]

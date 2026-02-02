@@ -1,0 +1,55 @@
+[
+  {
+    "transcription_verbatim": "Friday, August 9th: 1782. Continued & her Wind, to Sell,\nThe Soop, Green house no Business ffor, having a Sloop, We\nand the gloves Can't get on. Gave his heuten\n\nWill Then her gete Bodley, goved or Athed on the for phant\nget him into the Sin, & God him roped / but the Negroes Let\nhim get away from them, With two roper on his head.\n\nRec'd a Stateff from Mr. Jenifor.\n\nSaturday 10th: X Negroes Do:\nV Mr. Saunders, & 6 hands: only 5, Can but find that Can\nGod a hole day for Lightening, Woke, &c.\n\nXX In the Night Can Whey Plea by New Garden, East Side\nMom. Arche. X gave Do: 2 bits.\n\nSunday 11th: X for 150 Cottones, 12 bits.\n\nMode to the hay Called at Mr. Johns, & Mr. hay going\ndown: Sound Mr. haywood, Negroes, &c. Mr. W. W. Wether gave me",
+    "transcription_normalized": "Friday, August 9th: 1782. Continued and her wind, to sell the sloop. Green House had no business for, having a sloop. We and the goods can't get on. Gave his orders then to get Bodley, goaded or tied on the forehead, get him into the pen, and got him roped. But the Negroes let him get away from them, with two ropes on his head.\n\nReceived a statement from Mr. Jenifer.\n\nSaturday 10th: [Number] Negroes [worked/did the same]. Visited Mr. Saunders, and 6 hands. Only 5 can [work], but find that [they] can [work] a whole day for lightning. Woke, etc.\n\nIn the night, came [something] by New Garden, East Side. Morning, Archy. [Someone] gave [Archy] 2 bits.\n\nSunday 11th: [Someone] for 150 cottons, 12 bits.\n\nMade to the way. Called at Mr. Johns, and Mr. Hay going down. Found Mr. Haywood, Negroes, etc. Mr. W. W. Weather gave me [something].",
+    "people": {
+      "enslaved_people": [
+        "Bodley",
+        "Archy",
+        "Negroes"
+      ],
+      "white_overseers_owners": [
+        "Mr. Jenifor",
+        "Mr. Saunders",
+        "Mr. Johns",
+        "Mr. Hay",
+        "Mr. Haywood",
+        "Mr. W. W. Wether"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Green house",
+      "New Garden",
+      "East Side"
+    ],
+    "economy": [
+      "to Sell, The Soop (sloop)",
+      "2 bits (payment)",
+      "150 Cottones (cottons)",
+      "12 bits (payment)",
+      "Rec'd a Stateff (received a statement, likely financial)"
+    ],
+    "weather": [
+      "Wind",
+      "Lightening"
+    ],
+    "punishment": [
+      "Attempted restraint of Bodley with ropes, involving being 'goved or Athed on the for phant' (goaded or tied on the forehead) and put 'into the Sin' (into a pen/bin), and 'roped'."
+    ],
+    "slavery": [
+      "Sloop (likely for slave trade or plantation goods)",
+      "Negroes Let him get away from them (slave resistance/collective action)",
+      "6 hands (enslaved laborers)",
+      "X Negroes Do: (reference to enslaved laborers)",
+      "Bodley (enslaved person)",
+      "Archy (enslaved person)",
+      "Mr. Haywood, Negroes, &c. (presence of enslaved people on an estate)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_12030322.pdf_49"
+  }
+]

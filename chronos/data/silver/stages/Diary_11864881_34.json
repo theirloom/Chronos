@@ -1,0 +1,75 @@
+[
+  {
+    "transcription_verbatim": "Water in the great Pond, and 9175\nMore Hights\nopinning ca\nbb\nTouch So Sie if it would fill that way is\nHat m: Gurtnode by Jimmy Some Asparagus, & 12. bunches of Grapes.\nH.M. The dog Cofton, Catched a hog in Hock-hole Provision ground\nProon to belong, to old Honibal and Venus at Archie Good Coromaste\nBond, or old Jenny, Gill: Sent them Bond, and let them take it Away!\n\nNote! Commonly drink Magnolia short Tea for Bushfort now O Manning.\nSaturday 6th: x Domney Ji: Coobah & did: good themselfe afternoon\nTrimmed Hops Hights and Sweet Sargon by garden gate.\nCobbs Corn to Night and 2 or 3 Nights & Sort, very thick.\n\nX Rode to Savanna la Mar, being Wounded or a shore at Mr. Willons\nTrial for inveighing a Negro Wench, but the Oath of the Court\nCalling Robert Young Carpenter Which sung a Alis nomy Could not howed\nto Trial, To wine discharged. X for the read a little York a butt fall of fish, 2 butts.\nDrink and drunk Tea at Mr. Hayward: in the Evening rode home.\nMr. Graham Killed one of the heifers, &c: Good against Mr. Hayward.\nKilled a Widdow goat. X Mr. Stafford sent 2 butts. Goodie 2 butts \u2013 643 butts\n100",
+    "transcription_normalized": "Water in the great pond, and [a number, possibly a measurement or page reference] 9175. More heights. Opening barrels. Touched so, see if it would fill that way. Had Mr. Gurtnode, by Jimmy, some asparagus and 12 bunches of grapes. Had my dog Cofton catch a hog in Hock-hole Provision Ground. [The hog] proved to belong to old Honibal and Venus at Archie Good Coromaste Bond, or old Jenny Gill. Sent them [to] Bond, and let them take it away! Note! Commonly drink Magnolia short tea for Bushfort, now [owned by] O. Manning. Saturday 6th: Domney, Ji, and Coobah did good themselves in the afternoon. Trimmed hop heights and sweet sargon by the garden gate. Cobbed corn tonight and for 2 or 3 nights, and sorted it, very thick. Rode to Savanna la Mar, being wounded or ashore at Mr. Willons'. Trial for inveighing a Negro wench, but the oath of the court, calling Robert Young, a carpenter, who sang an alias name, could not be brought to trial, [so he was] discharged. For the record, a little York, a butt-full of fish, 2 butts. Drank and drank tea at Mr. Hayward's; in the evening rode home. Mr. Graham killed one of the heifers, etc. [This is] good against Mr. Hayward. Killed a 'widow' goat. Mr. Stafford sent 2 butts. Goodie [sent] 2 butts \u2013 [total] 643 butts. [Page number] 100.",
+    "people": {
+      "enslaved_people": [
+        "Jimmy",
+        "Honibal",
+        "Venus",
+        "Jenny Gill",
+        "Domney",
+        "Ji",
+        "Coobah",
+        "Negro Wench"
+      ],
+      "white_overseers_owners": [
+        "Mr. Gurtnode",
+        "O Manning",
+        "Mr. Willons",
+        "Robert Young",
+        "Mr. Hayward",
+        "Mr. Graham",
+        "Mr. Stafford",
+        "Goodie"
+      ],
+      "family": [],
+      "other": [
+        "Cofton (dog)",
+        "Archie Good Coromaste Bond"
+      ]
+    },
+    "geography": [
+      "great Pond",
+      "Hock-hole Provision ground",
+      "Archie Good Coromaste Bond",
+      "Bushfort",
+      "garden gate",
+      "Savanna la Mar",
+      "York"
+    ],
+    "economy": {
+      "transactions": [
+        "Asparagus (goods delivered)",
+        "12 bunches of Grapes (goods delivered)",
+        "hog (ownership dispute)",
+        "a butt fall of fish, 2 butts (fish quantity)",
+        "one of the heifers (killed)",
+        "a Widdow goat (killed)",
+        "2 butts (sent by Mr. Stafford)",
+        "2 butts (sent by Goodie)",
+        "643 butts (total/running count)"
+      ],
+      "debts_wagers": [
+        "Good against Mr. Hayward (implies a financial or legal advantage/transaction)"
+      ],
+      "prices": null
+    },
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Enslaved people mentioned by name (Jimmy, Honibal, Venus, Jenny Gill, Domney, Ji, Coobah)",
+      "Reference to 'Negro Wench' as the subject of a trial",
+      "Mention of 'Hock-hole Provision ground' (land for enslaved people's provisions)",
+      "Enslaved people performing labor ('did good themselfe afternoon', 'Cobbs Corn')",
+      "Ownership dispute over a hog involving enslaved individuals"
+    ],
+    "sex_and_sexuality": [
+      "Trial for inveighing a Negro Wench (This phrase, in the context of 18th-century Jamaica and Thistlewood's diaries, often implies sexual misconduct, enticement, or an accusation related to sexual behavior involving an enslaved woman.)"
+    ],
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11864881.pdf_34"
+  }
+]

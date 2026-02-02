@@ -1,0 +1,90 @@
+[
+  {
+    "transcription_verbatim": "Monday February 9th 1779. X Joe paid oy. Jane.\nCadgin & Compying With him. X Lincoln Filling. Fathued, 2 bitts.\nWhabe gone into Itt Field, to the ant, who are folling,\nSawing & Chipping Logwood or Int. Toul.\n\nRec'd a Note from Mr. Cope: Int her two Shadocks. Pint\nHad David Threw & Staid till H. Evening: Had a Colozur off\nJane given Fathur &c. Mr. Gee was working Stath Combs.\nStiff up equal quantities of Sperma Cate, Thus Wax, & Tallow.\n\n* a Cow Did, having been often bogged, & very Meager. She has\na Calf of Hampshams. X Rec'd 18 Cocoa Nuts, 9 bitts, 23 bitts from D: = 66.\n\nTuesday 10th: X Negroes employed D:\nSint Miss Sally, a Cocoa Nuts.\nX youd out Cake up 11:1 of this year.\nIn the long foot up 2 Hats, of year = 9.\nX ben Ewd. Drest a\n\nWednesday 11th: X Employed D: X Sint Mr. Hayward, Lima Beans.\nSint Miss Sally a little Honey. X/Rec'd right for phibs:)\n\nRec'd for 3 bitts of Honey, 6 bitts. = 72 bitts.\n25\n\n25\nFor Hand, a bill. X Mr. for 3 bottles of Honey, 6 bills \u2013 12 bills.\nTo Barber Shistet, for Hair Cutting, 2 bills X To ditch for a Cow, 5 bills.\nRecd: a Letter from Mr. W: Cepear off yesterday date by Mr. Holdington.\nRecd to Savanna la Mar, Dined with Mr. Hayward & Wife.\nIn G.s Company rode home.\nBought of Cap.t Chas.s Churnside a gun at \u00a33.10. Cost 35/ Hatting.\n\nMr. Richard Watt is arrived. Mr. Thos. Tomlinson's Son, Jr.\n\nThursday 12th: X Negroes employed Jr.\n\nIn following took up a Stock of Corn = 10. a Flower Ground from\nWhich got 31 bottles off Honey besides what given the Negroes, & G.s people was.\n\nFriday 13th: X Employed Jr. X For Bread, 2 bills.\n\nThe Calf Died, belonging to the Cow, Which Died last Monday.\n\nReffar Jima Beans, 3 bills, & 2 bottles of Honey, 8 bills \u2013 13 bills.\n\n26",
+    "transcription_normalized": "Monday February 9th 1779. Joe paid on behalf of Jane. Caging and accompanying with him. Lincoln filling. Fathomed [something], 2 bitts. [The hands] have gone into Itt Field, to the ants, who are felling, sawing, and chipping logwood or into [the] tool [shed]. Received a note from Mr. Cope: Sent her two shaddocks. Pint [of something]. Had David there and stayed till late evening: Had a discussion/report about Jane given to father etc. Mr. Gee was working stiff combs. Stirred up equal quantities of spermaceti, beeswax, and tallow. A cow died, having been often bogged, and very meagre. She has a calf by Hampson's [bull/cow]. Received 18 cocoa nuts, 9 bitts, 23 bitts from ditto: Total 66 bitts.\n\nTuesday 10th: Negroes employed as before. Sent Miss Sally a cocoa nut. Hoed out cane up 11 acres, 1 chain of this year. In the long field, measured up 2 heaps/huts, of year = 9. Ben Edward dressed a [something].\n\nWednesday 11th: Employed as before. Sent Mr. Hayward, Lima Beans. Sent Miss Sally a little honey. Received payment for fees. Received for 3 portions of honey, 6 bitts. Total 72 bitts. For [a] hand, a bill. Mr. [someone] for 3 bottles of honey, 6 bills \u2013 12 bills. To Barber Shister, for hair cutting, 2 bills. To [someone for] a ditch for a cow, 5 bills. Received a letter from Mr. W. Cope of yesterday's date by Mr. Holdington. Rode to Savanna-la-Mar, dined with Mr. Hayward and wife. In G.'s company rode home. Bought of Captain Charles Churnside a gun at \u00a33.10. Cost 35 shillings [for] fitting. Mr. Richard Watt is arrived. Mr. Thomas Tomlinson's son, junior.\n\nThursday 12th: Negroes employed as before. In [the] following [area], took up a stock of corn = 10 [units]. A flower ground from which [we] got 31 bottles of honey besides what was given to the Negroes and G.'s people.\n\nFriday 13th: Employed as before. For bread, 2 bills. The calf died, belonging to the cow which died last Monday. Received Lima Beans, 3 bills, and 2 bottles of honey, 8 bills \u2013 total 13 bills.",
+    "people": {
+      "enslaved_people": [
+        "Joe",
+        "Jane",
+        "Lincoln",
+        "David",
+        "Ben Edward"
+      ],
+      "white_overseers_owners": [
+        "Mr. Cope",
+        "Mr. Gee",
+        "Hampson",
+        "Miss Sally",
+        "Mr. Hayward",
+        "G.",
+        "Captain Charles Churnside",
+        "Mr. Richard Watt",
+        "Mr. Thomas Tomlinson's Son, Jr.",
+        "Mr. W. Cope",
+        "Mr. Holdington",
+        "Barber Shister"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Itt Field",
+      "Savanna-la-Mar",
+      "Long Field",
+      "Flower Ground"
+    ],
+    "economy": {
+      "transactions": [
+        "Joe paid Jane (2 bitts implied for Lincoln filling)",
+        "Received 18 Cocoa Nuts, 9 bitts, 23 bitts (total 66 bitts)",
+        "Sent Miss Sally a Cocoa Nut",
+        "Sent Mr. Hayward Lima Beans",
+        "Sent Miss Sally a little Honey",
+        "Received payment for fees",
+        "Received for 3 portions of Honey, 6 bitts (total 72 bitts)",
+        "Payment for a hand (a bill)",
+        "Mr. [someone] for 3 bottles of Honey, 6 bills \u2013 12 bills",
+        "To Barber Shister, for Hair Cutting, 2 bills",
+        "To [someone for] a ditch for a Cow, 5 bills",
+        "Bought a gun from Captain Charles Churnside at \u00a33.10 (cost 35 shillings for fitting)",
+        "For Bread, 2 bills",
+        "Received Lima Beans, 3 bills, and 2 bottles of Honey, 8 bills (total 13 bills)"
+      ],
+      "goods": [
+        "Logwood",
+        "Shadocks",
+        "Spermaceti",
+        "Beeswax",
+        "Tallow",
+        "Cocoa Nuts",
+        "Cane",
+        "Lima Beans",
+        "Honey",
+        "Gun",
+        "Bread",
+        "Corn"
+      ],
+      "currency": [
+        "bitts",
+        "bills",
+        "\u00a3 (pounds)",
+        "shillings"
+      ]
+    },
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Joe paid on behalf of Jane (implying a transaction or service involving enslaved people)",
+      "Lincoln Filling (task for an enslaved person)",
+      "Enslaved people working in Itt Field, felling, sawing, and chipping logwood",
+      "Negroes employed daily (D:)",
+      "Enslaved people hoeing out cane",
+      "Ben Edward dressed a [something] (labor of an enslaved person)",
+      "Provisioning of enslaved people and G.'s people with honey"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11873957.pdf_8"
+  }
+]

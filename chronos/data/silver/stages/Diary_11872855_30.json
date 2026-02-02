@@ -1,0 +1,109 @@
+[
+  {
+    "transcription_verbatim": "Want Mr. Hayward Some Assparagus, & sent him Dunstley as ler,\n2. bits. no\n87\n\nHastend a bit. of Much the Assparagus bo bits \u2013 604 bits.\nAbout 7 in the Morning It ants on Jume's Hope for Canaan, & had\nJimmy with me, on Mocking Hope, found Mr. Nicholls at home\nStart a bwhile, then rode by the Silver Mine, & old water to\nthe Christ Ister. When Edward John March Williams Esqr.\nyes, his father, 3 Yards, & I gave him a Satisfaction to enter\nDaniel Shaw, as Did also Mr. Joseph Williams, Gaby Williams, &\nShewed them the Gritte in the Son, &c. Hast hill near\nSunfit then rode home.\n\nHote Mr. Hayward Came to my house to See me, in the\nforenoon, but Did not Stay as I was out.\n\nSaturday 31: X gave my Negroes to day at Sunfit at Tommy\nout of the Hillbon. & Had Valley bled by Botsford, gave him 2 bits.\n\nX Q.M. Com abbasmens hazeiterte, under Shed, in New gardens, gave d: 2 bits.\n\nMr. Nicholls dined with me, & told me of Mr. Immorsilly Suing\nBob Nicholls at the Ister: he did him.\n\nRecommend the Mistrove Others for the land bably or others however\nComy County\n88",
+    "transcription_normalized": "Wanted Mr. Hayward some asparagus, and sent him Dunstley as well,\n2 bits. No.\n87\n\nHasted a bit. Of much the asparagus, both bits \u2013 604 bits.\nAbout 7 in the morning, I went on Jume's Hope for Canaan, and had\nJimmy with me, on Mocking Hope. Found Mr. Nicholls at home.\nStayed a while, then rode by the Silver Mine, and old water to\nthe Christ River. When Edward John March Williams Esquire,\nyes, his father, 3 yards, and I gave him a satisfaction to enter\nDaniel Shaw, as did also Mr. Joseph Williams, Gaby Williams, and\nshowed them the Gritte in the sun, etc. Hasted up a hill near\nsunset, then rode home.\n\nNote: Mr. Hayward came to my house to see me in the\nforenoon, but did not stay as I was out.\n\nSaturday 31: I gave my Negroes today at sunset at Tommy's\nout of the Hillbon. And had Valley bled by Botsford, gave him 2 bits.\n\nQuartermaster came to Abba's men's quarters, under a shed, in New Gardens, gave them 2 bits.\n\nMr. Nicholls dined with me, and told me of Mr. Immorsilly suing\nBob Nicholls at the River: he did him.\n\nRecommend the Mistress Others for the land probably or others, however.\nComy County\n88",
+    "people": [
+      {
+        "name": "Mr. Hayward",
+        "role": "white owner/overseer"
+      },
+      {
+        "name": "Dunstley",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Jimmy",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Mr. Nicholls",
+        "role": "white owner/overseer"
+      },
+      {
+        "name": "Edward John March Williams Esqr.",
+        "role": "white owner/landowner"
+      },
+      {
+        "name": "Daniel Shaw",
+        "role": "white individual"
+      },
+      {
+        "name": "Mr. Joseph Williams",
+        "role": "white individual"
+      },
+      {
+        "name": "Gaby Williams",
+        "role": "white individual"
+      },
+      {
+        "name": "Tommy",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Valley",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Botsford",
+        "role": "white medical practitioner"
+      },
+      {
+        "name": "Mr. Immorsilly",
+        "role": "white individual"
+      },
+      {
+        "name": "Bob Nicholls",
+        "role": "white individual"
+      },
+      {
+        "name": "my Negroes",
+        "role": "enslaved people"
+      },
+      {
+        "name": "Abba's men",
+        "role": "enslaved people"
+      },
+      {
+        "name": "Mistress Others",
+        "role": "white individual"
+      }
+    ],
+    "geography": [
+      "Jume's Hope",
+      "Canaan",
+      "Mocking Hope",
+      "Silver Mine",
+      "Christ Ister",
+      "Christ River",
+      "Hillbon",
+      "New gardens",
+      "Comy County"
+    ],
+    "economy": [
+      "2 bits (currency)",
+      "604 bits (currency)",
+      "3 Yards (measurement, likely for land)",
+      "Satisfaction to enter Daniel Shaw (legal/property transaction)",
+      "Suing Bob Nicholls (legal/economic action)",
+      "gave my Negroes (provision/payment)",
+      "gave him 2 bits (payment for service)",
+      "gave d: 2 bits (payment)",
+      "Recommend the Mistress Others for the land (land transaction/recommendation)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Dunstley sent on an errand (labor)",
+      "Jimmy accompanying Thistlewood (labor/attendance)",
+      "Thistlewood giving provisions/payment to 'my Negroes'",
+      "Valley receiving medical treatment (care for enslaved person)",
+      "Quartermaster giving payment to 'Abba's men' (provision/payment for enslaved people)",
+      "General management and interaction with enslaved people."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11872855.pdf_30"
+  }
+]

@@ -1,0 +1,105 @@
+[
+  {
+    "transcription_verbatim": "Thursday November 11th: X Nigenen Bending home Garden,\nJoe corrent about the brbronz.\nEmejin\u00e9 Howells and come down, by Nighting to work today.\n& Linula Shot a peing of Tool. and J.M. a Journin\nTool & a foot. (the offer of J. Tool 8 bits \u2013 10775\nHe: is a other from Mr. Forens Jate of 9: 6: 8: Jate. Jate\nDied 2 bits Postage.\n\nWednesday 12th: X Nigenen To: also corrent of some\nof the Logwood bough across the Confeway.\nJoe corrent about the brbronz. XX fat Night from Phil:\n& Linula Shot a 1/2 of White filly. I make three\na pair of good Dusters.\na She Comb died. (God Jate) I hole 2 bits, I borrowd a bit\nRe: for Formel, Jens 4 bits and J. White makes 10 bits = 10019\nIn the Evening Mr. Chambers & Mr. Cunningham come\nover & staid a while.\n\nThursday 13th: X Nigenen Bending home Garden.\nJoe corrent about brbronz.\n& Linula Shot 5 Tool, and a guy guch.\nRe: for Field Duster, 7 bits = 1996 bits.\n\nThursday 14th: X Nigenen To:\nJoe corrent To:\n& Linula Shot 3 Tool, at five Shots.\nX Exceeding bad last Night, is an Inflammation of the\nHowells, and continue very bad. Kidney & Heel by the Howser\ninformed also.\nMedischer ass. 1/2 of Tool 3, bits, & Bracker 5 bits = 1904 bits\nMr. John Coppe Junr: (come home in the Evening) Supperd & slept\nin H.L. room\n210",
+    "transcription_normalized": "Thursday, November 11th: Nigenen was bending home garden. Joe was clearing about the bronze. Emejin\u00e9 Howells came down, working by night today. Linula shot a piece of tool. And J.M. a journeyman tool and a foot. (The offer for J. Tool was 8 bits \u2013 10775). He: is another from Mr. Forens' estate of 9 pounds, 6 shillings, 8 pence. Died 2 bits postage.\n\nWednesday, November 12th: Nigenen also cleared some of the logwood bough across the causeway. Joe was clearing about the bronze. At night, from Phil: Linula shot a half of a white filly. I make three, a pair of good duster. A she-comb died. (God's will). I owe 2 bits, I borrowed a bit. Received for Formel, Jens 4 bits, and J. White makes 10 bits = 10019. In the evening, Mr. Chambers and Mr. Cunningham came over and stayed a while.\n\nThursday, November 13th: Nigenen was bending home garden. Joe was clearing about the bronze. Linula shot 5 tools, and a 'guy guch' (unclear, possibly a type of bird or small animal). Received for Field Duster, 7 bits = 1996 bits.\n\nThursday, November 14th: Nigenen was [working]. Joe was clearing. Linula shot 3 tools, at five shots. Exceedingly bad last night, an inflammation of the Howells, and continues very bad. Kidney and heel by the 'Howser' (unclear, possibly a person or location) informed also. Medical assistance: half of a tool, 3 bits, and Bracker 5 bits = 1904 bits. Mr. John Coppe Junior (came home in the evening) supped and slept in H.L.'s room.",
+    "people": [
+      {
+        "name": "Nigenen",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Joe",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Emejin\u00e9 Howells",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Linula",
+        "role": "enslaved person"
+      },
+      {
+        "name": "J.M.",
+        "role": "unspecified"
+      },
+      {
+        "name": "Mr. Forens",
+        "role": "white owner/overseer"
+      },
+      {
+        "name": "Phil:",
+        "role": "unspecified"
+      },
+      {
+        "name": "Formel",
+        "role": "unspecified"
+      },
+      {
+        "name": "Jens",
+        "role": "unspecified"
+      },
+      {
+        "name": "J. White",
+        "role": "unspecified"
+      },
+      {
+        "name": "Mr. Chambers",
+        "role": "white visitor"
+      },
+      {
+        "name": "Mr. Cunningham",
+        "role": "white visitor"
+      },
+      {
+        "name": "Bracker",
+        "role": "unspecified"
+      },
+      {
+        "name": "Mr. John Coppe Junr:",
+        "role": "white visitor"
+      }
+    ],
+    "geography": [
+      "home Garden",
+      "Confeway",
+      "H.L. room"
+    ],
+    "economy": [
+      "offer of J. Tool 8 bits",
+      "estate of 9: 6: 8:",
+      "Died 2 bits Postage",
+      "I hole 2 bits",
+      "I borrowd a bit",
+      "Re: for Formel, Jens 4 bits",
+      "J. White makes 10 bits",
+      "Re: for Field Duster, 7 bits",
+      "Medischer ass. 1/2 of Tool 3, bits",
+      "Bracker 5 bits"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Nigenen Bending home Garden",
+      "Joe corrent about the brbronz",
+      "Emejin\u00e9 Howells and come down, by Nighting to work today",
+      "Linula Shot a peing of Tool",
+      "Nigenen To: also corrent of some of the Logwood bough across the Confeway",
+      "Joe corrent about the brbronz",
+      "Linula Shot a 1/2 of White filly",
+      "Nigenen Bending home Garden",
+      "Joe corrent about brbronz",
+      "Linula Shot 5 Tool, and a guy guch",
+      "Nigenen To:",
+      "Joe corrent To:",
+      "Linula Shot 3 Tool, at five Shots"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": [
+      "God Jate"
+    ],
+    "chunk_id": 5,
+    "entry_id": "Diary_11875017.pdf_35"
+  }
+]

@@ -1,0 +1,75 @@
+[
+  {
+    "transcription_verbatim": "Friday July 8th: 1769. & Nigrom D:\nCumberland Yatting, age a Water for Frome, &c. & the said room.\n\n* I have got a bad Cold, Lord Throat, & hope inclined to\nit, and Much not well.\n\nW.M. The Jew. (on Hattle, Mr: Jewy Myer (come here, and gove\nme Notice that to morrow, is a fasting and giving in Joy, &c.\n\nIn J: Laming, Mr: John Hastude rode over here.\n\nSaturday 9th: I gove my Nigrom Foloy, & Cumberland, & giving\nBester to Mr: Samuel Joy, by Jimmy on Mackie hopes, and\nsaid: in Answer.\n\nEsqr: Daniel brought me a fine Eel, Ant it Mr:\nSommett up by Golly. & In J: Laming, Mr: Jo: Hastude Called.\n\nSunday 10th: for 10 to of Truth, Just to Mr: Jos: Moodie, 10 bty:\n* W.M. Mr: Robert Chamber Called at y: Inn, 118 and I rode with\n\nhim to Egypt, Where we dined with Mr: John Hastude, in J:\n& Mr: Chamber, back with Mr:",
+    "transcription_normalized": "Friday July 8th, 1769. And [regarding] Nigrom D.\nCumberland was yoked, [to fetch] water for Frome, etc., and the said room.\n\n* I have got a bad cold, [with a] sore throat, and [am] inclined to it, and much unwell.\n\nW.M. The Jew (on Hattle), Mr. Jewy Myer, came here and gave me notice that tomorrow is a day of fasting and giving in joy, etc.\n\nIn J. Laming, Mr. John Hastude rode over here.\n\nSaturday 9th: I gave my enslaved people Foloy and Cumberland [instructions/tasks], and gave Bester to Mr. Samuel Joy, by Jimmy on Mackie's hopes, and said in answer.\n\nEsquire Daniel brought me a fine eel. And it was Mr. Sommett, up by Golly. And in J. Laming, Mr. Jo. Hastude called.\n\nSunday 10th: for 10 [units] of Truth, just to Mr. Jos. Moodie, 10 [units].\n* W.M. Mr. Robert Chamber called at the Inn, [room] 118, and I rode with him to Egypt, where we dined with Mr. John Hastude, in J. And Mr. Chamber [rode] back with Mr. [Hastude].",
+    "people": [
+      {
+        "name": "Nigrom D",
+        "status": "enslaved"
+      },
+      {
+        "name": "Cumberland",
+        "status": "enslaved"
+      },
+      {
+        "name": "Jewy Myer",
+        "status": "white"
+      },
+      {
+        "name": "John Hastude",
+        "status": "white"
+      },
+      {
+        "name": "Foloy",
+        "status": "enslaved"
+      },
+      {
+        "name": "Bester",
+        "status": "enslaved"
+      },
+      {
+        "name": "Samuel Joy",
+        "status": "white"
+      },
+      {
+        "name": "Jimmy",
+        "status": "unclear status"
+      },
+      {
+        "name": "Mackie",
+        "status": "unclear status"
+      },
+      {
+        "name": "Esquire Daniel",
+        "status": "white"
+      },
+      {
+        "name": "Mr. Sommett",
+        "status": "white"
+      },
+      {
+        "name": "Jos. Moodie",
+        "status": "white"
+      },
+      {
+        "name": "Robert Chamber",
+        "status": "white"
+      }
+    ],
+    "geography": [
+      "Frome",
+      "J. Laming",
+      "Egypt",
+      "The Inn"
+    ],
+    "economy": "A transaction or payment is noted: 'for 10 [units] of Truth, just to Mr. Jos. Moodie, 10 [units]', though the exact nature and units are unclear.",
+    "weather": null,
+    "punishment": null,
+    "slavery": "The diary mentions 'Nigrom D', 'my Nigrom Foloy, & Cumberland', indicating ownership of enslaved people. Cumberland is noted as 'Yatting, age a Water for Frome', implying forced labor (yoking to a water cart). The entry 'giving Bester to Mr: Samuel Joy' suggests the transfer or assignment of an enslaved person.",
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": "A religious or community observance is mentioned: 'to morrow, is a fasting and giving in Joy'.",
+    "chunk_id": 0,
+    "entry_id": "Diary_17390945.pdf_39"
+  }
+]

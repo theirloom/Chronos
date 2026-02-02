@@ -1,0 +1,75 @@
+[
+  {
+    "transcription_verbatim": "Tuesday 12th July 1702. X Mr. over at Gifford.\n\u2713 Mr. Turner, & 3 (honds.\n\u2713 Mr. Sanders, & 1 (hond here, but hear he is sick.\n+ Wrote to Mr. Woolley, pr. to by Aubrey, & Sent 32 lb\ndue for my Milk there: had a letter this Morning is the\nfirst of a New text.\nSo Did for a young Cock, 2 bits: had it killed.\n* Milk much the Same: but an indifferent Night.\n\nWednesday 13th X Mr. over imployed. Di: X Josephs Child Di:\n\u2713 Mr. Turner, & 3 (honds. Di:\n\u2713 Mr. Sanders, & 1 (hond, Di: X Mr. Jeacob Hop, & his wife & family all well.\n+ Wrote to Mr. Hannah Blake, & Sent home a runaway\nMan boy, Named Horton. She gave Jimmy 4th.\n* Flour I now quite of, took but one dop of Wash\nContinued Dead sick. got little or no rest all Night.\n\nSaturday 16th Febry 1782. X. Gr: imployed Di: Had the\nMangetor gout & Vistion (washed, or they begin to decay some\nof them.\n\u221a Mr. Turner 2 3 hand.\n\u221a Mr. Anderson 4 hand. Di:\n+gave greene Justitia, who Comitted himself to god 2 dollar.\nX.J.M. Mr. Mitchel, Come over to See me.\n* outed it, have got a fresh Cold & Sore Throat.\nBilt Water And Act a very indispt: Night.\n+Thiber her also got a bad Cold & Sore Throat &c.\n\nSunday 17th X For Limes, 2 bit.\n+ Posted to miss Sophie Hayward by Honte, and Falitet 16\nin dollar, and 3 in bits & Fioch Mange.\n+Killed a She Comb.\n*Gave Dizzy a dose of Statoil Mural bitter powder\nfelt Might, and Sumitt & exceedingly, &c.\n\n33",
+    "transcription_normalized": "Tuesday 12th July 1702. Mr. [Thistlewood] was over at Gifford's.\nMr. Turner [had] 3 hands.\nMr. Sanders [had] 1 hand here, but [I] hear he is sick.\nWrote to Mr. Woolley, [delivered] by Aubrey, and sent 32 pounds due for my milk there. Had a letter this morning as the first of a new text.\nSo [I] paid for a young cockerel, 2 bits; had it killed.\nMilk [was] much the same, but an unremarkable night.\n\nWednesday 13th. Mr. [Thistlewood] was employed. [He] dined. Joseph's child died.\nMr. Turner [had] 3 hands. [They] dined.\nMr. Sanders [had] 1 hand. [He] dined. Mr. Jacob Hope, and his wife and family [were] all well.\nWrote to Mrs. Hannah Blake, and sent home a runaway man-boy named Horton. She gave Jimmy 4 bits.\nFlour I am now quite out of; took but one drop of wash.\nContinued very sick. Got little or no rest all night.\n\nSaturday 16th February 1782. Groom was employed. He dined. [I] had the mangos, or grapes, and provisions washed, or they began to decay, some of them.\nMr. Turner [had] 2 or 3 hands.\nMr. Anderson [had] 4 hands. [They] dined.\nGave Greene Justitia, who committed himself to God, 2 dollars.\nMr. Mitchell came over to see me.\n[I] went out; [I] have got a fresh cold and sore throat.\n[I] boiled water and acted very indisposed that night.\nThibault also got a bad cold and sore throat, etc.\n\nSunday 17th. For limes, 2 bits.\nPosted to Miss Sophie Hayward by Honte and Falitet, 16 dollars and 3 bits, and Fioch Mange [unclear item].\nKilled a she-comb [hen].\nGave Dizzy a dose of stomachic bitter powder; [he] felt mightily, and vomited exceedingly, etc.",
+    "people": {
+      "enslaved_people": [
+        "Joseph",
+        "Horton",
+        "Jimmy",
+        "Greene Justitia",
+        "Thibault",
+        "Dizzy"
+      ],
+      "white_overseers_owners": [
+        "Mr. Gifford",
+        "Mr. Turner",
+        "Mr. Sanders",
+        "Mr. Woolley",
+        "Aubrey",
+        "Mr. Jacob Hope",
+        "Mrs. Hannah Blake",
+        "Mr. Anderson",
+        "Mr. Mitchell",
+        "Miss Sophie Hayward",
+        "Honte",
+        "Falitet"
+      ],
+      "family": []
+    },
+    "geography": [
+      "Gifford's (estate/residence)",
+      "here (Thistlewood's location, likely Egypt Estate)",
+      "home (Mrs. Hannah Blake's residence)"
+    ],
+    "economy": {
+      "transactions": [
+        "32 pounds due for milk",
+        "young cockerel, 2 bits",
+        "Jimmy received 4 bits",
+        "Greene Justitia received 2 dollars",
+        "Limes, 2 bits",
+        "Sent 16 dollars and 3 bits to Miss Sophie Hayward"
+      ],
+      "debts": [
+        "32 pounds due for milk"
+      ],
+      "wagers": null
+    },
+    "weather": null,
+    "punishment": null,
+    "slavery": {
+      "general_notes": [
+        "Mention of 'hands' (enslaved laborers) working for Mr. Turner and Mr. Sanders.",
+        "Death of Joseph's child (child of an enslaved person).",
+        "Return of a runaway man-boy named Horton.",
+        "Payment to Jimmy (likely an enslaved person or servant).",
+        "Payment to Greene Justitia (likely an enslaved person or servant).",
+        "Mention of 'hands' working for Mr. Turner and Mr. Anderson.",
+        "Dizzy, likely an enslaved person or servant, given medicine."
+      ],
+      "resistance": [
+        "Horton, a runaway man-boy."
+      ],
+      "purchases_sales": null
+    },
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": [
+      "First of a new text (possibly a sermon or religious reading).",
+      "Greene Justitia committed himself to God."
+    ],
+    "chunk_id": 0,
+    "entry_id": "Diary_12030322.pdf_11"
+  }
+]

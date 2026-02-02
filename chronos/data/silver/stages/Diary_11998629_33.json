@@ -1,0 +1,114 @@
+[
+  {
+    "transcription_verbatim": "97\nOur Sow at the Pigeon Horse, wibe ruin\nCalico one cat as 2 of their fowls in her stye to say.\n3 hundd of Flour Hordle of Suger to Cap. Andrews Aginst. Hood\nThe latter which m. hid m. Que Sold him at 30\u00a3. & hind.\nAC 9141.2.0.0\n2.2.1.0 993 to 1777. There no Allowance for Fore, barach\n3.2.1.0 the Havells, hists, &c were bolmand Bitt\n4.2.0.21\n0:2:21\nVester Signifer John Heke.\n\nBout 20 Catters in the Frist. Codi or final.\nCoopers Do. & Ellin Do: Junay Do: & Crimes. Still to light.\nLanochd out Suger.\nRuby, Hoot, Gt: Tho: Poole, 2 hhd of Suger,\n2. 2. 24. 2. 24. 2392 to 1777.\n20: 14: 184: 114\n20:3:0:220\nnear Yorston Venn Did last Night at Catter Salt fair.\n\nAdimes this Morning Sate my tree to William m: & Cooper ineteded\nin a 2 Lthr. to him, by Prince, on my Jose.\nAlso recd: a Letter from m: Henry hassitt Jun: Dated Feby 18th: 1764.\nby the Prince Frederick, Gt: John\u017fon for Postage 3 hitte.\nAlso recd: a Letter from m: John Innis. Dated Jany 25th: 1764.\nby the Duke of Malborough. 98 Postage 7 hitte from Montego",
+    "transcription_normalized": "Page 97.\nOur sow at the Pigeon House will be ruined.\nCalico, one cat, has two of their fowls in her sty, so they say.\nThree hundredweight of flour, a hogshead of sugar to Captain Andrews, against Hood.\nThe latter, which Mr. Hyde, Mr. Que sold him at 30 pounds, and [unclear, possibly 'hogshead' or 'hand'].\nAccount entry 9141.2.0.0.\n2.2.1.0, 993 to 1777. There is no allowance for [unclear, possibly 'fire' or 'fare'], barrack.\n3.2.1.0, the havels, hoists, etc., were [unclear, possibly 'bolted and bit' or 'baled and bound'].\nAccount entry 4.2.0.21.\nAccount entry 0:2:21.\nVester Signifer John Heke.\n\nAbout 20 cutters in the first [unclear, possibly 'code' or 'coda'] or final.\nCoopers, ditto; Ellen, ditto; Junay, ditto; and crimes still to light.\nLanded out sugar.\nRuby, Hoot, Great Thomas Poole, two hogsheads of sugar.\nAccount entries: 2.2.24.2.24, 2392 to 1777.\nAccount entries: 20:14:184:114.\nAccount entries: 20:3:0:220.\nNear Yorston Venn died last night at Catter Salt Fair.\n\nAt times this morning, set my tree to William M. and Cooper intended\nin a two-leather [item] to him, by Prince, on my [unclear, possibly 'house' or 'journal'].\nAlso received a letter from Mr. Henry Hassitt Junior, dated February 18th, 1764,\nby the Prince Frederick, Great Johnson, for postage three bits.\nAlso received a letter from Mr. John Innis, dated January 25th, 1764,\nby the Duke of Marlborough. Page 98. Postage seven bits from Montego Bay.",
+    "people": [
+      {
+        "name": "Captain Andrews",
+        "role": "white overseer/owner"
+      },
+      {
+        "name": "Hood",
+        "role": "white overseer/owner"
+      },
+      {
+        "name": "Mr. Hyde",
+        "role": "white overseer/owner"
+      },
+      {
+        "name": "Mr. Que",
+        "role": "white overseer/owner"
+      },
+      {
+        "name": "John Heke",
+        "role": "white overseer/owner"
+      },
+      {
+        "name": "Coopers",
+        "role": "enslaved people"
+      },
+      {
+        "name": "Ellin",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Junay",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Ruby",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Hoot",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Thomas Poole",
+        "role": "white overseer/owner"
+      },
+      {
+        "name": "William M.",
+        "role": "white overseer/owner"
+      },
+      {
+        "name": "Cooper",
+        "role": "white overseer/owner"
+      },
+      {
+        "name": "Prince",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Mr. Henry Hassitt Junior",
+        "role": "white overseer/owner"
+      },
+      {
+        "name": "Johnson",
+        "role": "white overseer/owner"
+      },
+      {
+        "name": "Mr. John Innis",
+        "role": "white overseer/owner"
+      }
+    ],
+    "geography": [
+      "Pigeon House",
+      "Yorston Venn",
+      "Catter Salt Fair",
+      "Montego Bay"
+    ],
+    "economy": [
+      "3 hundredweight of flour",
+      "Hogshead of sugar",
+      "Sale at 30 pounds",
+      "Account entry 9141.2.0.0",
+      "Account entry 2.2.1.0",
+      "Account entry 3.2.1.0",
+      "Account entry 4.2.0.21",
+      "Account entry 0:2:21",
+      "2 hogsheads of sugar",
+      "Account entry 2.2.24.2.24",
+      "Account entry 2392 to 1777",
+      "Account entry 20:14:184:114",
+      "Account entry 20:3:0:220",
+      "Postage 3 bits",
+      "Postage 7 bits",
+      "Prince Frederick (ship)",
+      "Duke of Marlborough (ship)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Implied animal husbandry likely performed by enslaved people.",
+      "\"20 cutters\" possibly refers to enslaved people working in cane fields.",
+      "Mentions of enslaved individuals: Coopers, Ellin, Junay, Ruby, Hoot, Prince.",
+      "Note about \"crimes still to light\" possibly related to enslaved people or their actions."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11998629.pdf_33"
+  }
+]

@@ -1,0 +1,216 @@
+[
+  {
+    "transcription_verbatim": "gese. 8. gander 5. (Besiden a goof, & a gander, on a Statining) \u2013 15 in all\nMonovia Ducks 11, 10. Nist. 3 dreken. 3. Ducks, & A Sparbe.\nWhithing Ducks. 6.\n\nJorkigs, 22. Nist. 2 old Cocks. 5 Hems & 15 young Cocks.\nJungill Fowls, 20. Nist. 4 old Cocks. 3. Hems. 13. a Cocks. a young Cock, & 2 Pullets.\nGuinea Fowls. 6. & the half of 9 young ones.\n\nDogs 2 Nist: Celsus & Whitefoot.\nCatt 4. Nist: yellow Gosh. Hitty Gosh, Molly Gosh, & Mock Gosh.\n\nx that to Bill M: Hewitt, I hope about even.\nM: Hering D: for ofoder for 2 years.\nM: Chamber Hill D: to me for Nigroe Labour: but I also owe him a\nV\nD: to me for Nigroe Labour: but I also owe him a\nV\nM: Richardson Estate money Sent home by him & 3 offoe: Pullets &\nM: Benjamins Estate D: for Nigroe Labour.\nM: Astrive Estate D: for Nigroe Labour.\nM: John hinton Estate D: for a horse.\nM: Dobson & Hart Estate D: for Nigroe Labour.\nM: John Cope D: for 2 Hems\nM: Hayward for my lawr off Jamaica. Estate Joems 2 Nott: & genter Chain.\n\n2\n\u00a31:1:3\n\u00a36:15:33\n70:0:0\n25:0:0\n-28: 2:6\n20:0:0\n\nMr. James Widdowson Dr. Harl. State 4 Vol:\nMr. Robotham Dr. Mr. Mr. Bullys history of England 5 Vol:\nMr. Grange July 22d. a Ham:\nHoughton Journal Subscription Paid to April 21st. 1776.\nMiss Sophia Howers (her Money) I heard is in my Fists by Betty Rogers?\nThe: Witts Mr. Jays Estate.\n\nI owe Mr. Cooper for the Philidelphia Wine to Novr: 16 Cost: 0:13:0 for\nSugar & Rum 11 or 12 Gallons more.\n\nI owe Mr. Drummond for that Sundrys.\nI owe Mr. Cooper for a Saddle.",
+    "transcription_normalized": "Geese: 8. Ganders: 5. (Besides a goose and a gander being fattened) - 15 in all.\nMonovia Ducks: 11, 10. Stock: 3 drakes, 3 ducks, and a sparrow.\nWhiting Ducks: 6.\n\nTurkeys: 22. Stock: 2 old cocks, 5 hens, and 15 young cocks.\nJungle Fowls: 20. Stock: 4 old cocks, 3 hens, 13 cocks, a young cock, and 2 pullets.\nGuinea Fowls: 6, and half of 9 young ones.\n\nDogs: 2. Names: Celsus and Whitefoot.\nCats: 4. Names: Yellow Gosh, Hitty Gosh, Molly Gosh, and Mock Gosh.\n\nCharge that to Bill Mr. Hewitt, I hope it's about even.\nMr. Hering is debtor for fodder for 2 years.\nMr. Chamber Hill is debtor to me for Negro labor, but I also owe him a...\nMr. Richardson's Estate: money sent home by him, and 3 of his pullets.\nMr. Benjamin's Estate is debtor for Negro labor.\nMr. Astrive's Estate is debtor for Negro labor.\nMr. John Hinton's Estate is debtor for a horse.\nMr. Dobson & Hart's Estate is debtor for Negro labor.\nMr. John Cope is debtor for 2 hens.\nMr. Hayward for my lawyer from Jamaica. Estate items: 2 Notts and a genter chain.\n\n\u00a31 1s 3d\n\u00a36 17s 9d (originally \u00a36 15s 33d)\n\u00a370 0s 0d\n\u00a325 0s 0d\n-\u00a328 2s 6d\n\u00a320 0s 0d\n\nMr. James Widdowson is debtor for Harleian Miscellany, 4 volumes.\nMr. Robotham is debtor for Mr. Bully's History of England, 5 volumes.\nMr. Grange, July 22nd, a ham.\nHoughton Journal subscription paid to April 21st, 1776.\nMiss Sophia Howers (her money), I heard, is in my possession by Betty Rogers.\nThe Witts, Mr. Jay's Estate.\n\nI owe Mr. Cooper for the Philadelphia wine until November 16th, costing 13 shillings, for sugar and 11 or 12 gallons more of rum.\n\nI owe Mr. Drummond for those sundries.\nI owe Mr. Cooper for a saddle.",
+    "people": [
+      "Mr. Hewitt",
+      "Mr. Hering",
+      "Mr. Chamber Hill",
+      "Mr. Richardson",
+      "Mr. Benjamin",
+      "Mr. Astrive",
+      "Mr. John Hinton",
+      "Mr. Dobson",
+      "Mr. Hart",
+      "Mr. John Cope",
+      "Mr. Hayward",
+      "Mr. James Widdowson",
+      "Mr. Robotham",
+      "Mr. Bully",
+      "Mr. Grange",
+      "Miss Sophia Howers",
+      "Betty Rogers",
+      "Mr. Jay",
+      "Mr. Cooper",
+      "Mr. Drummond"
+    ],
+    "geography": [
+      "Jamaica",
+      "Philadelphia"
+    ],
+    "economy": {
+      "debts": [
+        "Mr. Hering owes for fodder for 2 years.",
+        "Mr. Chamber Hill owes Thistlewood for Negro labor, but Thistlewood also owes him.",
+        "Mr. Benjamin's Estate owes for Negro labor.",
+        "Mr. Astrive's Estate owes for Negro labor.",
+        "Mr. John Hinton's Estate owes for a horse.",
+        "Mr. Dobson & Hart's Estate owes for Negro labor.",
+        "Mr. John Cope owes for 2 hens.",
+        "Mr. James Widdowson owes for Harleian Miscellany (4 volumes).",
+        "Mr. Robotham owes for Mr. Bully's History of England (5 volumes).",
+        "Thistlewood owes Mr. Cooper for Philadelphia wine (cost 13 shillings), sugar, and 11 or 12 gallons of rum.",
+        "Thistlewood owes Mr. Drummond for sundries.",
+        "Thistlewood owes Mr. Cooper for a saddle."
+      ],
+      "transactions_goods": [
+        "Fodder",
+        "Negro Labour",
+        "Money",
+        "Pullets",
+        "Horse",
+        "Hens",
+        "Estate items (2 Notts, genter Chain)",
+        "Harleian Miscellany (4 volumes)",
+        "Mr. Bully's History of England (5 volumes)",
+        "Ham",
+        "Houghton Journal Subscription",
+        "Philadelphia Wine",
+        "Sugar",
+        "Rum",
+        "Sundries",
+        "Saddle"
+      ],
+      "prices_amounts": [
+        "\u00a31 1s 3d",
+        "\u00a36 15s 33d",
+        "\u00a370 0s 0d",
+        "\u00a325 0s 0d",
+        "-\u00a328 2s 6d",
+        "\u00a320 0s 0d",
+        "0:13:0 (for wine)"
+      ],
+      "livestock_inventory": {
+        "Geese": 8,
+        "Ganders": 5,
+        "Goose": 1,
+        "Gander": 1,
+        "Monovia Ducks": "11, 10",
+        "Drakes": 3,
+        "Ducks": 3,
+        "Whiting Ducks": 6,
+        "Turkeys": 22,
+        "Old Cocks (Turkeys)": 2,
+        "Hens (Turkeys)": 5,
+        "Young Cocks (Turkeys)": 15,
+        "Jungle Fowls": 20,
+        "Old Cocks (Jungle Fowls)": 4,
+        "Hens (Jungle Fowls)": 3,
+        "Cocks (Jungle Fowls)": 13,
+        "Young Cock (Jungle Fowls)": 1,
+        "Pullets (Jungle Fowls)": 2,
+        "Guinea Fowls": 6,
+        "Young Guinea Fowls": 4.5
+      },
+      "pet_inventory": {
+        "Dogs": 2,
+        "Dog Names": [
+          "Celsus",
+          "Whitefoot"
+        ],
+        "Cats": 4,
+        "Cat Names": [
+          "yellow Gosh",
+          "Hitty Gosh",
+          "Molly Gosh",
+          "Mock Gosh"
+        ]
+      }
+    },
+    "weather": null,
+    "punishment": null,
+    "slavery": "Multiple mentions of 'Nigroe Labour' as a debt owed to Thistlewood by various estates/individuals, indicating the provision or hiring out of enslaved labor.",
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11872839.pdf_2"
+  },
+  {
+    "transcription_verbatim": "and 3:0:0\nI owe Mr. John for a Saddle.\nI owe Mr. Thos: Townsend for a Cool Water Making.\nI owe Mr. Richard Vinton for Jaquin. Hungary & Castile.\nI have of Mr. James Widdowson Encyclopedia Britannica, 3 Vol. Folio. &c.\nI have of Mr. Tommells Pills & Herbals.\n3\n\nQuad Helle, Monday, January 1st 1776.\nX Fast Titht (This year 4760) 213 gwen out in 1775)\n(Ent year 4555)\nBegon to Wear New W: & off Shoes, 9:6. imported 7774.\nLincoln, Salon & Throy getting Hall Thatch to ridge the Cookroom better.\nBegun repairing the fence between Mr. Wilson & me, in March West\nfrom my house.\nSolly & Jemmy, Dufting for y: Rob yours. X X Fastlight from Phil:\nMr. Jones Ewis Webb, died with me, & in ye. Swamp Went away.\nRec: a Note from Mr. Jones Buddlecom, with Jervis; letter return'd\nand 3. & 4th Vol: of y: Josh Note. Write to him again, & I sent him\nblowered and hamet Vol: And Chroy on the teacher, & off bren 2 Vol:\nRec: for lima beans, 4 bills. Eggs, 1 bill. Asparagor 2 bills. Sidney\n2 bills. 4",
+    "transcription_normalized": "and 3:0:0\nI owe Mr. John for a saddle.\nI owe Mr. Thomas Townsend for a cool water making.\nI owe Mr. Richard Vinton for Jaquin, Hungary, and Castile.\nI have from Mr. James Widdowson, Encyclopedia Britannica, 3 volumes, Folio, etc.\nI have from Mr. Tommells, pills and herbals.\n3\n\nQuad Helle, Monday, January 1st, 1776.\nX Fast Titht (This year 4760) (213 went out in 1775)\n(Entering year 4555)\nBegan to wear new [unclear abbreviation, possibly 'waistcoat'] and off shoes, 9 shillings, 6 pence. Imported 1774.\nLincoln, Salon, and Throy are getting more thatch to ridge the cookroom better.\nBegan repairing the fence between Mr. Wilson and me, in March West, from my house.\nSolly and Jemmy, dusting for the [unclear, possibly 'robbers' or 'robber's'] [unclear, possibly 'yours']. X X Fastlight from Philadelphia.\nMr. Jones Ewis Webb died with me, and in the swamp went away.\nReceived a note from Mr. Jones Buddlecom, with Jervis; letter returned and 3rd and 4th volumes of the Josh Note. Write to him again, and I sent him [unclear, possibly 'flowered and Hamlet'] volume, and [unclear, possibly 'Chroy on the teacher'], and off [unclear, possibly 'brand'] 2 volumes.\nReceived for lima beans, 4 bills. Eggs, 1 bill. Asparagus, 2 bills. Sidney, 2 bills. 4",
+    "people": {
+      "enslaved_people": [
+        "Lincoln",
+        "Salon",
+        "Throy",
+        "Solly",
+        "Jemmy"
+      ],
+      "white_overseers_owners": [
+        "Mr. John",
+        "Mr. Thos: Townsend",
+        "Mr. Richard Vinton",
+        "Mr. James Widdowson",
+        "Mr. Tommells",
+        "Mr. Wilson",
+        "Mr. Jones Ewis Webb",
+        "Mr. Jones Buddlecom",
+        "Jervis"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Quad Helle",
+      "March West (field/area)",
+      "Swamp",
+      "Phil: (Philadelphia)"
+    ],
+    "economy": [
+      "Debt to Mr. John for a Saddle",
+      "Debt to Mr. Thos: Townsend for a Cool Water Making",
+      "Debt to Mr. Richard Vinton for Jaquin, Hungary & Castile",
+      "New W: & off Shoes, 9:6. imported 7774 (cost/value of shoes)",
+      "Rec: for lima beans, 4 bills",
+      "Rec: for Eggs, 1 bill",
+      "Rec: for Asparagor, 2 bills",
+      "Rec: for Sidney, 2 bills"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Lincoln, Salon & Throy getting Hall Thatch to ridge the Cookroom better (labor of enslaved people)",
+      "Solly & Jemmy, Dufting for y: Rob yours (labor of enslaved people)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": [
+      "X Fast Titht (This year 4760) (religious/cultural observance)"
+    ],
+    "chunk_id": 2,
+    "entry_id": "Diary_11872839.pdf_2"
+  },
+  {
+    "transcription_verbatim": "bills. X gwen in hapwood some sidney beans, & I took just a bill.\ngave out a Coke off the Pope 9:21. Being 9:1, of the year.",
+    "transcription_normalized": "Bills. Gave in to Hapwood some Sidney beans, and I took just a bill. Gave out [the enslaved person] Coke, [who was] from [the enslaved person] Pope, [with a value/reference of] 9:21. This entry is for September 1st of the year.",
+    "people": {
+      "enslaved_people": [
+        "Coke",
+        "Pope"
+      ],
+      "white_overseers_owners": [
+        "Thistlewood"
+      ],
+      "family": null,
+      "other": [
+        "Hapwood"
+      ]
+    },
+    "geography": null,
+    "economy": {
+      "transactions": [
+        "Gave in to Hapwood some Sidney beans",
+        "took just a bill",
+        "gave out a Coke off the Pope 9:21"
+      ],
+      "goods": [
+        "Sidney beans"
+      ],
+      "prices_debts_wagers": [
+        "9:21"
+      ]
+    },
+    "weather": null,
+    "punishment": null,
+    "slavery": {
+      "general_notes": [
+        "The phrase 'gave out a Coke off the Pope' indicates the transfer or assignment of an enslaved person named Coke, who was previously associated with or 'from' an enslaved person named Pope, highlighting the treatment of enslaved individuals as transferable labor or property."
+      ]
+    },
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 3,
+    "entry_id": "Diary_11872839.pdf_2"
+  }
+]

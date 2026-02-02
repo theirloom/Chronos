@@ -1,0 +1,26 @@
+[
+  {
+    "transcription_verbatim": "long\nd it at: 3 PM.\natter\nyesterday\nLondon along\neach\nBond Coffee\nnut tree\nwill re\n\nI\nfor inston tiles\nat\nLord Mair\nFrom\nJinnery. Supr. W\nto War New C\nH. to it. of. I.",
+    "transcription_normalized": "landed it at 3 PM. After yesterday. London along each. Bond Coffee. nut tree. will return. I for Inston tiles at Lord Mayor. From Jinnery. Superior W. to Warwick New C. H. to it. of. I.",
+    "people": [
+      "Lord Mayor"
+    ],
+    "geography": [
+      "London",
+      "Jinnery",
+      "Warwick New C. H."
+    ],
+    "economy": [
+      "Bond Coffee",
+      "Inston tiles"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": null,
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11871644.pdf_87"
+  }
+]

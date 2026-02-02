@@ -1,0 +1,64 @@
+[
+  {
+    "transcription_verbatim": "returned the Whitsomer; sent him Chamberlayns\nJoseph Infant Hate.\nof great petition.\n\nA So Bolt at flight no. gathert any unt; Monday, Whaly alio.\n\nWednesday 24th: x Tommy d: x Chas. & Tommy d: x Negroes d:\n\nFor Luck, Luck, a little for Fatt, Fatt, a little.\n\nTommy, sent him a little of J.C.\n\nJu: for Asparagos 7. bells 737 bells.\n\nSent to Mr. Haywood and see: In Inwar.\n\nVery Soft & Agreeable Weather.\n\nThursday 25th: x Tommy d: x Chas. & Tommy d: Jimmy also\nIll to gt. gave him a Word for Will.\n\nNegroes d: finished Digging Trench & Planting Penguins to ye. ogwood.\n\nTo flight that Tommy in the Bilboes for not coming any\nfurther yet.",
+    "transcription_normalized": "returned the Whitsun mare; sent him Chamberlayn's Joseph, [possibly an item or person named] Infant Hate, of great petition.\n\nA so-bolt at flight, no [one] gathered any [unspecified item]; Monday, Whalley also.\n\nWednesday 24th: Tommy worked; Charles and Tommy worked; Negroes worked.\n\nFor luck, luck, a little; for fat, fat, a little.\n\nTommy, sent him a little of J.C.\n\nJune/Julian: for Asparagus, 7 bells, 737 bells.\n\nSent to Mr. Haywood and see: Inward.\n\nVery soft and agreeable weather.\n\nThursday 25th: Tommy worked; Charles and Tommy worked; Jimmy also ill to get, gave him a word for Will.\n\nNegroes worked: finished digging trench and planting 'penguins' (Bromelia pinguin) to the logwood/hogwood area.\n\nTo put that Tommy in the bilboes for not coming any further yet.",
+    "people": [
+      {
+        "name": "Chamberlayns Joseph",
+        "role": "Ambiguous, possibly a person or part of an item's description"
+      },
+      {
+        "name": "Infant Hate",
+        "role": "Highly ambiguous, could be a person or a descriptive term"
+      },
+      {
+        "name": "Tommy",
+        "role": "Enslaved person"
+      },
+      {
+        "name": "Chas.",
+        "role": "Charles, likely an enslaved person or overseer"
+      },
+      {
+        "name": "Jimmy",
+        "role": "Enslaved person"
+      },
+      {
+        "name": "Will",
+        "role": "Enslaved person"
+      },
+      {
+        "name": "Mr. Haywood",
+        "role": "White person, likely a neighbor or business contact"
+      },
+      {
+        "name": "Negroes",
+        "role": "Collective term for enslaved people"
+      },
+      {
+        "name": "Whaly",
+        "role": "Ambiguous, possibly a person named Whalley"
+      }
+    ],
+    "geography": [
+      "ye. ogwood (logwood/hogwood area)"
+    ],
+    "economy": [
+      "Ju: for Asparagos 7. bells 737 bells (possible transaction or quantity record)"
+    ],
+    "weather": "Very Soft & Agreeable Weather.",
+    "punishment": [
+      "Tommy in the Bilboes for not coming any further yet."
+    ],
+    "slavery": [
+      "Negroes d: (daily labor of enslaved people)",
+      "Tommy in the Bilboes for not coming any further yet (punishment for non-compliance/resistance)",
+      "Negroes d: finished Digging Trench & Planting Penguins to ye. ogwood (specific tasks performed by enslaved people)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11864881.pdf_38"
+  }
+]

@@ -1,0 +1,65 @@
+[
+  {
+    "transcription_verbatim": "Tuesday, November 30th, 1793. X. Minicle Dr.\n+ Phebe Fronke, Mistella, & Shay Jr.\n\nKept Hoeding as yesterday.\nTomator & 2. M. recot & D: about 4. P.M. they begon to Shingle.\n* Gathered 2000. Spathet Seed. Note. They bus and Seldom a bove 15 or\n16 Inches circumference, altho 30 or 35 feet high.\n\nPlanted a Pine Apple top in New Garden.\nFood Fred a bill: Oak, 2 bills, and Fatt fiff a bill.\n* Recd. for asparagus 2 bills. Indian hole & Cahoon a bill = 1132.\n\n* Began to Shear to New Night Con.\n\nNote. Mr. Cook was Married to the Diwardi, the Evening\nbefore he Sailed, at the Gafsons house. he is allready Paid\nto have 2 wives, (She ys. 30. and to have run away with a\nNegull, &c. Com in Rhode Island; a Mixture of Indian.\nThis is a Cheat as yet.",
+    "transcription_normalized": "Tuesday, November 30th, 1793. X. Minicle Debtor.\nPhebe Fronke, Mistella, and Shay Junior.\n\nKept hoeing as yesterday.\nTomator and 2 men received and delivered about 4 P.M. they began to shingle.\nGathered 2000 Spathet Seeds. Note: They are bushy and seldom above 15 or 16 inches in circumference, although 30 or 35 feet high.\n\nPlanted a pineapple top in New Garden.\nPaid Fred a bill: Oak, 2 bills, and Fatt Fiff a bill.\nReceived for asparagus 2 bills. Indian Hole and Cahoon a bill = 1132.\n\nBegan to shear to New Night Common.\n\nNote: Mr. Cook was married to the Diwardi the evening before he sailed, at the Gafsons' house. He is already said to have 2 wives (she is 30) and to have run away with a 'Negull' (Negro), etc., common in Rhode Island; a mixture of Indian. This is a cheat as yet.",
+    "people": {
+      "enslaved": [
+        "Phebe Fronke",
+        "Mistella",
+        "Shay Jr.",
+        "Tomator",
+        "Fred",
+        "Oak",
+        "Fatt Fiff",
+        "Indian Hole",
+        "Cahoon",
+        "Negull"
+      ],
+      "white_overseers_owners": [
+        "Minicle",
+        "Mr. Cook",
+        "Diwardi",
+        "Gafsons"
+      ],
+      "family": null
+    },
+    "geography": [
+      "New Garden",
+      "New Night Con",
+      "Rhode Island",
+      "Gafsons house"
+    ],
+    "economy": [
+      "Minicle Dr.",
+      "Gathered 2000. Spathet Seed",
+      "Planted a Pine Apple top",
+      "Food Fred a bill",
+      "Oak, 2 bills",
+      "Fatt fiff a bill",
+      "Recd. for asparagus 2 bills",
+      "Indian hole & Cahoon a bill",
+      "Began to Shear"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Mention of enslaved people (Phebe Fronke, Mistella, Shay Jr., Tomator, Fred, Oak, Fatt Fiff, Indian Hole, Cahoon)",
+      "Enslaved labor (Hoeding, Shingle, Shear)",
+      "Derogatory term 'Negull' used in context of running away",
+      "Mention of 'Mixture of Indian' in relation to a 'Negull' in Rhode Island"
+    ],
+    "sex_and_sexuality": [
+      "Mr. Cook was Married to the Diwardi",
+      "he is allready Paid to have 2 wives",
+      "to have run away with a Negull"
+    ],
+    "family_matters": [
+      "Mr. Cook's marriage"
+    ],
+    "religion": [
+      "Marriage (implied ceremony)"
+    ],
+    "chunk_id": 0,
+    "entry_id": "Diary_11872335.pdf_75"
+  }
+]

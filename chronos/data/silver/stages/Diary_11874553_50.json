@@ -1,0 +1,72 @@
+[
+  {
+    "transcription_verbatim": "+ In gl: Evening mr: Coper \u2013 mr: Ruth. Longstaff had\nDorwood Cald going toward gl: Gylly from\nLongstaffs.\n+ In gl: Evening Sent & Kond, Ditts 3 leading Steer to Dorodife.\nSaturday 13th. Finishd Diding the upper Cother g: Cother ys:\nWonders as before (about 7 b.M. mr: Seins Went away.\nMr: W: Allinton here all day, Lincoln out Seeking his\nMare, But Could not find her.\n+ In gl: Evening Shott a Whistling Duck of flying over gl:\ngreat Pond. / Had 2 Ditts of mr: Allinton for Swingd Tud.\n+ About 10 Minutes before 4 in gl: Morning, I Satt out\nfor Dorodife, Was at Salt River before mr: Cunnington\nWas up, and at Dorodife a good While before Sunsh:\nBreakfasted and dine there, the Through Cattle out\nin Blue Hole & very Wild, only got 6, Which made\nour Honds fatt to Egypt. I got home before Night.\nat Night Was took With a Violent Purging and\nVomitting, and had gl: Fever. + Owing to Some surly\nBeef Stater I eat at Dorodife, Which Could not digest.",
+    "transcription_normalized": "In the evening, Mr. Cooper and Mr. Ruth Longstaff had Dorwood called, going toward the Gully from Longstaff's.\nIn the evening, Sent and Cond, (and) three leading steers (were taken) to Dorodife.\nSaturday 13th. Finished digging the upper Cother ground, Cother's Wonders, as before (about 7 a.m.). Mr. Seins went away.\nMr. William Allington here all day. Lincoln out seeking his mare, but could not find her.\nIn the evening, shot a Whistling Duck flying over the great Pond. Had two items from Mr. Allington for 'Swinged Tud'.\nAbout 10 minutes before 4 in the morning, I set out for Dorodife. Was at Salt River before Mr. Cunnington was up, and at Dorodife a good while before sunrise.\nBreakfasted and dined there. The cattle were out in Blue Hole and very wild. Only got 6, which made our hands work hard to Egypt. I got home before night.\nAt night, was taken with a violent purging and vomiting, and had the fever, owing to some tough beef steak I ate at Dorodife, which could not digest.",
+    "people": [
+      {
+        "name": "Mr. Coper",
+        "role": "white overseer/owner"
+      },
+      {
+        "name": "Mr. Ruth. Longstaff",
+        "role": "white overseer/owner"
+      },
+      {
+        "name": "Dorwood",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Sent",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Kond",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Mr. Seins",
+        "role": "white overseer/owner"
+      },
+      {
+        "name": "Mr. W. Allinton",
+        "role": "white overseer/owner"
+      },
+      {
+        "name": "Lincoln",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Mr. Cunnington",
+        "role": "white overseer/owner"
+      },
+      {
+        "name": "Tud",
+        "role": "potentially enslaved person"
+      }
+    ],
+    "geography": [
+      "Longstaffs",
+      "Gylly",
+      "Dorodife",
+      "upper Cother g: Cother ys: Wonders",
+      "great Pond",
+      "Salt River",
+      "Blue Hole",
+      "Egypt"
+    ],
+    "economy": "Received 2 items/payments from Mr. Allington for 'Swingd Tud'.",
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Dorwood was called/ordered to go toward the Gully from Longstaffs.",
+      "Sent and Kond were involved in leading 3 steers to Dorodife, indicating assigned labor.",
+      "Lincoln was sent out to seek a mare, an assigned task for an enslaved person.",
+      "The phrase 'made our Honds fatt to Egypt' implies hard labor performed by enslaved people ('hands') in managing wild cattle and driving them to a specific location ('Egypt')."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11874553.pdf_50"
+  }
+]

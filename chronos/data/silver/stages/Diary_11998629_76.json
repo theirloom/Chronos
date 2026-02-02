@@ -1,0 +1,60 @@
+[
+  {
+    "transcription_verbatim": "Love Thin\npigroc dang, (about 15 or 16 grocheme\nay\n225\nRecd. a Letter from Mr. West & Cont. Cate in\nPart to Sandife bey, house from the 8 young Marines.\nFriday 31: Employed Writing as usual: gave the Planters Mr. Oslopur.\nMade men as before. 1/2 a Colum. & Cabbage, &e lining out ground.\nZufale all off his Wood got. (Cooper brought fishing &e.\nMajor Lufkin's Letter, from and Davie Fleming, Reed, &e.\nRecd. 12. Martine Trosth, Padd, by Jamina, &e from Joseph, very Small\nand indifferent.\nWrote to Mr. Ove by Ditto, that a Letter from him a Hog of 10m. H. Mart\n& Potatoes, to buy Manting for his Wife, and in order to acquaint Mr. Wightson & Mr. Wardle &e.\nD. Pigrover as before.\n* J. T. Complained of a Swine at his Hamock. Then a Swine in her Side, then\na Seizure, griping Mr. Hugh. Linnen.\nWanted Some Stock. by Mr.\nDoney, Henry, Jr, in ye. Garden.\n\n226",
+    "transcription_normalized": "Love Thin [unclear, possibly a name or a note]\nPigroc [possibly a person or animal] dang, (about 15 or 16 grocheme [unclear unit of measure])\nReceived a Letter from Mr. West and Contents [of] Cate in Part to Sandiford by house from the 8 young Marines.\nFriday 31: Employed Writing as usual: gave the Planters Mr. Oslopur.\nAssigned tasks to men as before. Half a Column [of land or produce] & Cabbage, etc. lining out ground.\nZufale [unclear, possibly a name or task] all off his Wood got. (Cooper brought fishing etc.\nMajor Lufkin's Letter, from and Davie Fleming, Received, etc.\nReceived 12 [units of] Martine Trosth [unclear item, possibly fish or produce], Paid, by Jamina, etc. from Joseph, very Small and indifferent.\nWrote to Mr. Ove by Ditto [the same messenger], that a Letter from him [mentioned] a Hog of 10-month-old [or 10 pounds weight, or a specific market term] & Potatoes, to buy Matting for his Wife, and in order to acquaint Mr. Wightson & Mr. Wardle etc.\nD. Pigrover as before.\n* J. T. Complained of a Swelling at his Hamock [possibly hip/hamstring]. Then a Swelling in her Side, then a Seizure, griping Mr. Hugh. Linnen [possibly a person's name or a type of cloth].\nWanted Some Stock [livestock or supplies]. by Mr. Doney, Henry, Junior, in the Garden.",
+    "people": {
+      "enslaved_people": [
+        "Pigroc",
+        "Jamina",
+        "Joseph",
+        "Henry Jr."
+      ],
+      "white_overseers_owners": [
+        "Mr. West",
+        "Mr. Oslopur",
+        "Cooper",
+        "Major Lufkin",
+        "Davie Fleming",
+        "Mr. Ove",
+        "Mr. Wightson",
+        "Mr. Wardle",
+        "Mr. Doney",
+        "Mr. Hugh",
+        "Linnen"
+      ],
+      "family": [
+        "J. T. (Thomas Thistlewood)",
+        "Mr. Ove's Wife"
+      ]
+    },
+    "geography": [
+      "Garden",
+      "ground"
+    ],
+    "economy": [
+      "1/2 a Colum.",
+      "Cabbage",
+      "fishing",
+      "12 Martine Trosth",
+      "Hog of 10m. H. Mart",
+      "Potatoes",
+      "Manting (Matting)",
+      "Stock"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Made men as before (assigning tasks to enslaved men)",
+      "Jamina (involved in delivery/transaction)",
+      "Joseph (involved in delivery/transaction)",
+      "Henry, Jr, in ye. Garden (enslaved person working)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": [
+      "Mr. Ove's Wife (mentioned in context of a purchase)"
+    ],
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11998629.pdf_76"
+  }
+]

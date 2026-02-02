@@ -1,0 +1,65 @@
+[
+  {
+    "transcription_verbatim": "Friday 12th: X Employed Reading Pasture, &c. X See Ashton Phil: Rec: a Note from him, Copy by James, Wrote on business, & sent 3 Copies. This Morning I Planted Servants out. X J.M. Joyed to See my father, betterd to day. In ye Afternoon, Dr. Hall, & Mr. Wilson Come over & Staid a while. J.M. Rec: a Note from Mr. Isaac King. X Sent him, 2 bills. + Rec: for Honey, 2 bills, by Aspergen, It bills, & Kidney beans, 2 di: before, Do: 350 bills. Saturday 13th: X Gave my Pigeons today. One of my best fatt Willson gone, must be Stolen or go Sign off his being Dead. X Inquest intended. God bless us. good bye Monday, &c. Gave Dominy a bill for a Calf Stotle. Rec: a Note from Jacob Johnson, Yrs: &c: &c: &c: Jati. J.M. Mr. Cope, & Miss Davison: rode over, & Drank Tea with me, Walked in ye Garden, &c. at Night I rode back with them quite to Egypt, then returned home. Mr. Willson's Harry, fetched a Whitting Duck in a Hollow. (Harry upon her legs) in Mr. Willson's Provision ground, by the Pond: he did her & her legs to defalsify for A bill. May God bless us on if any Some Omer.",
+    "transcription_normalized": "Friday 12th: Employed reading pasture, etc. See Ashton Philips. Received a note from him, copied by James, wrote on business, and sent 3 copies. This morning I planted servants out. J.M. rejoiced to see my father, who was better today. In the afternoon, Dr. Hall and Mr. Wilson came over and stayed a while. J.M. received a note from Mr. Isaac King. Sent him 2 bills. Received for honey, 2 bills, by Aspergen, 8 bills, and kidney beans, 2 days before, also 350 bills. Saturday 13th: Gave my pigeons today. One of my best fat pigeons, Willson, is gone, must be stolen or gone. Sign off his being dead. An inquest is intended. God bless us. Good bye Monday, etc. Gave Dominy a bill for a calf stolen. Received a note from Jacob Johnson, yours, etc., Jati. Mr. Cope and Miss Davison rode over and drank tea with me, walked in the garden, etc. At night I rode back with them quite to Egypt, then returned home. Mr. Willson's Harry fetched a 'whitting' duck in a hollow. (Harry upon her legs) in Mr. Willson's provision ground, by the pond. He altered her and her legs to disguise her for a bill. May God bless us on if any some other.",
+    "people": {
+      "enslaved_people": [
+        "James",
+        "Aspergen",
+        "Dominy",
+        "Harry (Mr. Willson's)"
+      ],
+      "white_overseers_owners": [
+        "Ashton Phil",
+        "Dr. Hall",
+        "Mr. Wilson",
+        "Mr. Isaac King",
+        "Jacob Johnson",
+        "Mr. Cope",
+        "Miss Davison"
+      ],
+      "family": [
+        "J.M. (Thistlewood)",
+        "my father"
+      ]
+    },
+    "geography": [
+      "Reading Pasture",
+      "Egypt",
+      "Mr. Willson's Provision ground",
+      "the Pond (in Mr. Willson's Provision ground)",
+      "Garden (Thistlewood's)"
+    ],
+    "economy": [
+      "Wrote on business",
+      "Sent him, 2 bills",
+      "Rec: for Honey, 2 bills",
+      "by Aspergen, It bills (8 bills)",
+      "Kidney beans, 2 di: before, Do: 350 bills (350 bills for kidney beans)",
+      "Gave Dominy a bill for a Calf Stotle (stolen)",
+      "he did her & her legs to defalsify for A bill (payment for the duck)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "I Planted Servants out (assigning tasks to enslaved people)",
+      "Copy by James (skilled labor by enslaved person)",
+      "by Aspergen (enslaved person involved in transactions)",
+      "Gave Dominy a bill for a Calf Stotle (enslaved person involved with livestock, possibly theft or transaction)",
+      "Mr. Willson's Harry (ownership of enslaved person)",
+      "Harry fetched a Whitting Duck (task performed by enslaved person)",
+      "Mr. Willson's Provision ground (land for enslaved people's sustenance)",
+      "He altered her and her legs to disguise her for a bill (Harry's action, potentially related to illicit trade or resistance)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": [
+      "J.M. Joyed to See my father, betterd to day"
+    ],
+    "religion": [
+      "God bless us",
+      "May God bless us on if any Some Omer"
+    ],
+    "chunk_id": 0,
+    "entry_id": "Diary_11873957.pdf_34"
+  }
+]

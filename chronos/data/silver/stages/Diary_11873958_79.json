@@ -1,0 +1,118 @@
+[
+  {
+    "transcription_verbatim": "October 1785 Mr. Belt, Mr. Gosh, Miss Stoen & one\nMiss Browne all Died here.\nttt at Wight Com Whis:\n*Had ye Head Ach all Day, and ye. Fever a little in ye. Evening.\nMr. Cope get Sick.\nWhilbeck Somewhat Better.\n\nThursday 30: Employ'd Building ye. home Calebosh Free\nCone set.\nP.M. Coffee leading home Home.\n\nRondon got out: Come home at Night.\n\n+ In ye. Morning I rode to Colo. Nichette; (Concan Plant:)\nTo enquire if his Son Who is very lately arrived here\nfrom Old England, Could give me any information abt. Mr.\nThos. Vormille, but he Could not: Drink Tea With Col:\nNichette, Mr. Nichette, and one Miss Bennet.\n\nThe Colo: extreme Civil, I got home att: 10 P.M.\nand Soon had ye. Fever, Headach, and Nidiant Purging &\nVomiting.\n234\n\nP.M. That a Drain of Coba Seal is in ye. Pond back of\nye. Cookroom.\n\none soos had yst Hewer, Treadwell, ond Nicient Verging &\nHomiting.\nA.M. Shot a Pair of Cuba Teal in yst Pond... back of\nyst Cookroom.\n\nAt Night Nided had another Bottle of Lamp Oil, being\n2\u00bd Time She has laid in\n\nAt Night had Sand, & he Corged to yst Curing house door,\nIn yst Evening recd: a Vomit from Dr: Gooch, took it,\nand it operated Very Well.\n\nGot a large Rat in my house at Night.\n\nFriday 31: Weeding yst Corn as yesterday. Coffee beding home from\nwe brought home from yst Couch, Whipped and Chained.\nW.C. Discharged mr Cope, his discharge given him, I Begged for him.\nThe Corn in yst Sea D: Tophill tooke in a Cart load and about\nTen Tooth Shuttles full in yst Rushd.\n\nD.M. Billing yst Portate, and filling yst Hill house (Hiram) he\nhad yst Fever in yst Evening, and rested badly at Night.\n\n235",
+    "transcription_normalized": "October 1785 Mr. Belt, Mr. Gosh, Miss Stoen and one Miss Browne all died here.\nThomas Thistlewood at Wight, Company Whist:\nHad the head ache all day, and the fever a little in the evening.\nMr. Cope got sick.\nWhilbeck somewhat better.\n\nThursday 30: Employed building the house. Calebosh Free Cone set.\nP.M. Coffee leading home.\n\nRondon got out: Came home at night.\n\nIn the morning I rode to Colonel Nichette; (Concan Plantation:)\nTo enquire if his son, who is very lately arrived here from Old England, could give me any information about Mr. Thomas Vormille, but he could not: Drank tea with Colonel Nichette, Mr. Nichette, and one Miss Bennet.\n\nThe Colonel extremely civil, I got home at 10 P.M.\nand soon had the fever, headache, and nauseating purging and vomiting.\n\nP.M. That a drain of Cuba Teal is in the pond back of the cookroom.\n\nOne [person] also had the fever, headache, and nauseating purging and vomiting.\nA.M. Shot a pair of Cuba Teal in the pond back of the cookroom.\n\nAt night Nided had another bottle of lamp oil, being 2\u00bd times she has laid in.\n\nAt night had Sand, and he carried to the curing house door.\nIn the evening received a vomit from Dr. Gooch, took it, and it operated very well.\n\nGot a large rat in my house at night.\n\nFriday 31: Weeding the corn as yesterday. Coffee bringing home from where we brought home from the couch, whipped and chained.\nWeeding Corn. Discharged Mr. Cope, his discharge given him. I begged for him.\nThe corn in the Sea D. Tophill took in a cart load and about ten tooth shuttles full in the Rushed.\n\nD.M. Bailing the potatoes, and filling the Hill House. Hiram had the fever in the evening, and rested badly at night.",
+    "people": [
+      {
+        "name": "Mr. Belt",
+        "category": "white"
+      },
+      {
+        "name": "Mr. Gosh",
+        "category": "white"
+      },
+      {
+        "name": "Miss Stoen",
+        "category": "white"
+      },
+      {
+        "name": "Miss Browne",
+        "category": "white"
+      },
+      {
+        "name": "Mr. Cope",
+        "category": "white_overseer_owner"
+      },
+      {
+        "name": "Whilbeck",
+        "category": "enslaved"
+      },
+      {
+        "name": "Calebosh",
+        "category": "enslaved"
+      },
+      {
+        "name": "Coffee",
+        "category": "enslaved"
+      },
+      {
+        "name": "Rondon",
+        "category": "enslaved"
+      },
+      {
+        "name": "Colo. Nichette",
+        "category": "white_overseer_owner"
+      },
+      {
+        "name": "Mr. Nichette",
+        "category": "white"
+      },
+      {
+        "name": "Miss Bennet",
+        "category": "white"
+      },
+      {
+        "name": "Mr. Thos. Vormille",
+        "category": "white"
+      },
+      {
+        "name": "Nided",
+        "category": "enslaved"
+      },
+      {
+        "name": "Sand",
+        "category": "enslaved"
+      },
+      {
+        "name": "Dr. Gooch",
+        "category": "white"
+      },
+      {
+        "name": "D. Tophill",
+        "category": "white"
+      },
+      {
+        "name": "Hiram",
+        "category": "enslaved"
+      },
+      {
+        "name": "Thomas Thistlewood",
+        "category": "white_owner"
+      }
+    ],
+    "geography": [
+      "Wight",
+      "Concan Plant (Concan Plantation)",
+      "Old England",
+      "Pond back of ye. Cookroom",
+      "Curing house door",
+      "Sea D:",
+      "Rushd",
+      "Hill house"
+    ],
+    "economy": [
+      "Labor for building a house (Calebosh)",
+      "Labor for leading home (Coffee)",
+      "Discharge of an employee (Mr. Cope)",
+      "Harvesting corn (Cart load and Ten Tooth Shuttles full)",
+      "Bailing potatoes and filling the Hill house (Hiram)"
+    ],
+    "weather": null,
+    "punishment": [
+      "Whipped and Chained (Coffee)"
+    ],
+    "slavery": [
+      "Enslaved people mentioned: Whilbeck, Calebosh, Coffee, Rondon, Nided, Sand, Hiram.",
+      "Labor performed by enslaved people: building, leading home, weeding corn, bailing potatoes, filling hill house.",
+      "Illness among enslaved people: Whilbeck \"Somewhat Better\", Hiram \"had yst Fever... rested badly\".",
+      "Absence and return of an enslaved person: Rondon \"got out: Come home at Night.\"",
+      "Punishment of an enslaved person: Coffee \"Whipped and Chained.\"",
+      "Provision for an enslaved person: Nided \"had another Bottle of Lamp Oil.\""
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11873958.pdf_79"
+  }
+]

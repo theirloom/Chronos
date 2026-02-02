@@ -1,0 +1,71 @@
+[
+  {
+    "transcription_verbatim": "H.S. of M.r Som. & Qua, a geon: Wagey for Abba\nSeptember 1794. gave a\ngiven the grinde\nfor 3 wishes, have if a Note.\nrec.d\nI gle. Deming the Q: Mimber out of the Hat box, at\nrequest.\nher Serv. Bond.\nSaturday 30th. About 24 Cutters in the Field. Tome Cut as before.\nFlenden, Min & C. Dott as usual. Hon of a Cistom & Sett one.\nLumbo Cooled Copper: gave our Surding about Sumpt.\nhave ground 35 Copper of Quar & made 87 Coth the Buck.\n\nFor Fish=hook, to Mifs Fitzgerold 2 Hills 10 for a Stitch.\nM.r Emetfon gave me a Dozen of Red Herrings.\nJas. Dolphin at Colchester\nx Bridge the Morning.\nH.H. Rode to Tow: to Glad about Chiffham Shooting, riding by\nbeing in m.r Lindfoy Town, with m.r Hosford & drinking Some Punch.\nHyptone rode Down on Whilbeter, and after this was Something offter.\n11 o'Clock ont took one my Limmon, Beat upon the Cover, a Shooting\none Wor not returnd, but the Cover found const. &c.\nI rode home on foot as I Could, and was informed about 9 o'Clock\nhe Called Young out of the Mill house, and desind he would look\n66\nat Night Com Club:\nx Flenden & C. Dott as usual.",
+    "transcription_normalized": "Hogshead of Mr. Somers & Quash, a surgeon: Wager for Abba.\nSeptember 1794. gave a [something] given the grind\nfor 3 wishes, have if a note.\nReceived.\nI glean. Deming the Quarter Member out of the hat box, at request.\nHer Servant Bond.\nSaturday 30th. About 24 cutters in the field. Tom cut as before.\nFlanden, Min & Company Dot as usual. Hogshead of a custom & set one.\nLumbo cooled copper: gave our sounding about sumpt.\nHave ground 35 coppers of sugar & made 87 hundredweight the buck.\n\nFor fish-hook, to Miss Fitzgerold 2 shillings 10 for a stitch.\nMr. Emmetson gave me a dozen of red herrings.\nJames Dolphin at Colchester Bridge the morning.\nHis Honour rode to town: to be glad about Chiffham shooting, riding by\nbeing in Mr. Lindsay's town, with Mr. Hosford & drinking some punch.\nHylton rode down on Whilbeter, and after this was something after.\n11 o'clock and took one of my lemons, beat upon the cover, a shooting\none who was not returned, but the cover found constant &c.\nI rode home on foot as I could, and was informed about 9 o'clock\nhe called Young out of the Mill house, and desired he would look\nat Night Come Club:\nFlanden & Company Dot as usual.",
+    "people": {
+      "enslaved_people": [
+        "Abba",
+        "Deming",
+        "Tome",
+        "Flenden",
+        "Min",
+        "Lumbo",
+        "Young"
+      ],
+      "white_overseers_owners": [
+        "M.r Som.",
+        "Qua",
+        "Mifs Fitzgerold",
+        "M.r Emetfon",
+        "Jas. Dolphin",
+        "m.r Lindfoy",
+        "m.r Hosford",
+        "Hyptone"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Colchester Bridge",
+      "Chiffham",
+      "m.r Lindfoy Town",
+      "Mill house"
+    ],
+    "economy": {
+      "transactions": [
+        "For Fish=hook, to Mifs Fitzgerold 2 Hills 10 for a Stitch."
+      ],
+      "prices_of_goods": [
+        "2 Hills 10 for a Stitch"
+      ],
+      "debts": null,
+      "wagers": [
+        "Wagey for Abba"
+      ],
+      "goods": [
+        "Fish=hook",
+        "Red Herrings",
+        "Copper of Quar",
+        "Coth the Buck"
+      ],
+      "production": [
+        "ground 35 Copper of Quar & made 87 Coth the Buck"
+      ]
+    },
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Wagey for Abba (implies Abba is an enslaved person)",
+      "her Serv. Bond (likely referring to an enslaved person's bond)",
+      "24 Cutters in the Field (enslaved labor)",
+      "Tome Cut as before. Flenden, Min & C. Dott as usual. (enslaved labor)",
+      "Lumbo Cooled Copper (enslaved labor)",
+      "ground 35 Copper of Quar & made 87 Coth the Buck (sugar production, implies enslaved labor)",
+      "he Called Young out of the Mill house (Young is an enslaved person)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_12013702.pdf_23"
+  }
+]

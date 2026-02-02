@@ -1,0 +1,44 @@
+[
+  {
+    "transcription_verbatim": "Friday 29th: October 1793. X imeln Do: & Thobe Do:\nThibbah Somewhat copier this Morning, gave her a dose of the Rhubarb.\nBut She is very Weak, &c\n\n* I have the Head Ach, Euck in my Neck, & pains all over, &c.\n\nHarlsend a bill. Hemide Shott a Coat.\n\nRu\u00df for Asparagus, 2 bills = 1000 bills.\n\n* Mr. Leicester Sint me a fine Jarsell of Cocoa or Chocolate.\nI gave the Boy a bill. Sint her Some Indian bole roots. Kidney Beans.\nIndian Pink Seed. Marvel of Peru Seed. Flowers. and a forbidden\nFruit.\nN.B: for Water Melon, 2 bills = 1002 bills.\n\nSaturday 30th X imeln Do: Thobe Do: gave her y. afternoon.\n# imeln Shott a white Willys Waist.\n\nThibbah has a looseness yet and pain below her Navel, &c\n\n* a Cold in my Head & Side and read both &c\n\nShe Received a Throtting and Hitting in the Flatter, and",
+    "transcription_normalized": "Friday 29th: October 1793. X [mark for] Imeln [enslaved person] ditto: & Thobe [enslaved person] ditto:\nThibbah [enslaved person] somewhat sicker this morning, gave her a dose of the Rhubarb.\nBut she is very weak, etc.\n\nI have a headache, ache in my neck, and pains all over, etc.\n\nHarlsend [enslaved person] a bill. Hemide [enslaved person] cut/made a coat.\n\nRuss [enslaved person] for Asparagus, 2 bills = 1000 bills [running total].\n\nMr. Leicester sent me a fine jar of Cocoa or Chocolate.\nI gave the boy a bill. Sent her some Indian bole roots, Kidney Beans, Indian Pink Seed, Marvel of Peru Seed, Flowers, and a forbidden fruit.\nN.B: for Water Melon, 2 bills = 1002 bills [running total].\n\nSaturday 30th X [mark for] Imeln [enslaved person] ditto: Thobe [enslaved person] ditto: gave her [Thobe] in the afternoon.\nImeln [enslaved person] cut/made a white Willy's waist [garment].\n\nThibbah has a looseness yet and pain below her navel, etc.\n\nI have a cold in my head and side and read both [unclear meaning] etc.\n\nShe [Thibbah] received a throttling and hitting in the flatter, and",
+    "people": {
+      "enslaved_people": [
+        "Thibbah",
+        "Imeln",
+        "Thobe",
+        "Harlsend",
+        "Hemide",
+        "Russ",
+        "the Boy"
+      ],
+      "white_overseers_owners": [
+        "Thomas Thistlewood",
+        "Mr. Leicester"
+      ],
+      "family": null
+    },
+    "geography": null,
+    "economy": [
+      "Harlsend a bill",
+      "Ru\u00df for Asparagus, 2 bills = 1000 bills",
+      "I gave the Boy a bill",
+      "N.B: for Water Melon, 2 bills = 1002 bills"
+    ],
+    "weather": null,
+    "punishment": [
+      "She Received a Throtting and Hitting in the Flatter"
+    ],
+    "slavery": [
+      "Mentions of enslaved individuals: Thibbah, Imeln, Thobe, Harlsend, Hemide, Russ, the Boy.",
+      "Thibbah's illness and subsequent punishment.",
+      "Enslaved people performing tasks: Hemide 'Shott a Coat', Imeln 'Shott a white Willys Waist'.",
+      "Transactions involving enslaved people (e.g., Russ for Asparagus, the Boy receiving a bill)."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11872335.pdf_68"
+  }
+]

@@ -1,0 +1,43 @@
+[
+  {
+    "transcription_verbatim": "Hedeffer Biswany beans 10. 2.6\nW. Jult took a Dose of Salts this Morning.\nFor the Asparagus lately Planted out is Candy & Stated\nSedlions, &c. in the Bed.\nIn the Evening Mr. John Cope Junr. Called, & Paid bill\nSunday 31: X Negroes Jo:\nFlogged Jimmy for letting the Negroes quarrel last Night.\nPlanted Cabbage this year, 505 \u2013 2730 Count in all\nMr. John Cope Junr. & David Called to me. Mr. Scott has ye Fever again.",
+    "transcription_normalized": "Hedeffer Biswany beans 10. 2.6\nW. Jult took a dose of salts this morning.\nFor the asparagus lately planted out is cankered and stunted\nseedlings, etc., in the bed.\nIn the evening Mr. John Cope Junior called and paid a bill.\nSunday, October 31st. Negroes: Jo.\nFlogged Jimmy for letting the Negroes quarrel last night.\nPlanted cabbage this year, 505 \u2013 2730 count in all.\nMr. John Cope Junior and David called to me. Mr. Scott has the fever again.",
+    "people": {
+      "enslaved_people": [
+        "Jo",
+        "Jimmy",
+        "the Negroes"
+      ],
+      "white_overseers_owners": [
+        "W. Jult",
+        "Mr. John Cope Junr.",
+        "David",
+        "Mr. Scott"
+      ],
+      "family": null
+    },
+    "geography": [
+      "the Bed"
+    ],
+    "economy": [
+      "Hedeffer Biswany beans 10. 2.6",
+      "Paid bill"
+    ],
+    "weather": null,
+    "punishment": [
+      "Flogged Jimmy"
+    ],
+    "slavery": [
+      "Negroes Jo:",
+      "Flogged Jimmy for letting the Negroes quarrel last Night.",
+      "Planted Cabbage this year, 505 \u2013 2730 Count in all"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": [
+      "Sunday 31: X"
+    ],
+    "chunk_id": 0,
+    "entry_id": "Diary_12030322.pdf_80"
+  }
+]

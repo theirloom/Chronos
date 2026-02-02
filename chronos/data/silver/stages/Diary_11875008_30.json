@@ -1,0 +1,148 @@
+[
+  {
+    "transcription_verbatim": "et Mon Snod, erf Wigeons & Gints of Engliffe hien, each\nMock de gute dag.\n\nSaturday 16th X gave my Wigeon today.\nRecd: a Att.th from Wm. Foot Esqr: and recd: a Att.th\n100.10.3.3/4\nBills off Exch: for \u00a3100 Sterling, for Mr. Gadner.\nWrite to Mr. Foot & Sent the Balance \u00a331.9.8\u00be in Coffe.\n\nRode to Savanna la mor, recd: from John Reed: Darborn Esqr:\na Sett of Bills off Exch: for Mr. Gadner order, for 201: 15. 8\u00bd\nSterling: Write a Sett on the back of the order.\n\nPaid Garber London Rect.th for Shaving. \u00a31.13.4\n\nWrite to Mr. John Alland, Merchant in London, in closed Copy of\nMr. Hayward's Will, in his own hand Writing, and the first of\n3 Bills of Exch: for 500 Stg. 100 Stg. & 201.15.8\u00bd Stg. = 801.15.8\u00bd\nSterling. By the Cornish Mory, Capt. Wm. Arthur. X Also, Copy of\nMr. Will, the 3 Sums of Exch: for sd: Sent by Capt. to Town,\nto goe by the Comodore, who Conveys this Sheet home: Paid Postage\nto Town 3 bits: Dated June 17th & 17th: 1701.\n\nPaid Dawne 20 bits, in Mr. Crofts order, and him for Sugar.\nPaid 20 bits, in Dawne's hand, to buy one Kettle with.\n\n88",
+    "transcription_normalized": "And Monday Snod, perhaps Wigeons and Gents of English men, each 'make the good day'.\n\nSaturday 16th, I gave my Wigeon today.\nReceived an account from William Foot Esquire and received an account for 100 pounds, 10 shillings, 3 and three-quarter pence.\nBills of Exchange for 100 Pounds Sterling, for Mr. Gardner.\nWrote to Mr. Foot and sent the balance of 31 pounds, 9 shillings, 8 and three-quarter pence in Coffee.\n\nRode to Savanna-la-Mar, received from John Reed Darborn Esquire a set of Bills of Exchange for Mr. Gardner's order, for 201 pounds, 15 shillings, 8 and a half pence Sterling. Wrote a set on the back of the order.\n\nPaid Garber, London, a receipt for shaving. 1 pound, 13 shillings, 4 pence.\n\nWrote to Mr. John Alland, merchant in London, enclosed a copy of Mr. Hayward's will, in his own handwriting, and the first of three Bills of Exchange for 500 Sterling, 100 Sterling, and 201 pounds, 15 shillings, 8 and a half pence Sterling, totaling 801 pounds, 15 shillings, 8 and a half pence Sterling. By the Cornish Mary, Captain William Arthur. Also, a copy of Mr. Will's will, the three sums of Exchange for said [purpose], sent by the Captain to town, to go by the Commodore, who conveys this sheet home. Paid postage to town, 3 bits. Dated June 17th, 1701.\n\nPaid Dawne 20 bits, on Mr. Croft's order, and to him for sugar.\nPaid 20 bits, into Dawne's hand, to buy one kettle with.",
+    "people": [
+      {
+        "name": "Wigeon",
+        "role": "Enslaved person",
+        "relationship_to_thistlewood": "Owned by Thistlewood"
+      },
+      {
+        "name": "Wm. Foot",
+        "role": "White overseer/owner",
+        "relationship_to_thistlewood": "Correspondent/Business associate"
+      },
+      {
+        "name": "Mr. Gadner",
+        "role": "White overseer/owner",
+        "relationship_to_thistlewood": "Business associate"
+      },
+      {
+        "name": "John Reed Darborn",
+        "role": "White overseer/owner",
+        "relationship_to_thistlewood": "Business associate"
+      },
+      {
+        "name": "Garber",
+        "role": "Tradesperson",
+        "relationship_to_thistlewood": "Service provider"
+      },
+      {
+        "name": "Mr. John Alland",
+        "role": "Merchant",
+        "relationship_to_thistlewood": "Business associate"
+      },
+      {
+        "name": "Mr. Hayward",
+        "role": "Deceased individual",
+        "relationship_to_thistlewood": "Subject of a will"
+      },
+      {
+        "name": "Capt. Wm. Arthur",
+        "role": "Ship Captain",
+        "relationship_to_thistlewood": "Carrier of documents"
+      },
+      {
+        "name": "Mr. Will",
+        "role": "Deceased individual",
+        "relationship_to_thistlewood": "Subject of a will (possibly same as Hayward)"
+      },
+      {
+        "name": "Dawne",
+        "role": "Individual",
+        "relationship_to_thistlewood": "Recipient of payment/agent"
+      },
+      {
+        "name": "Mr. Crofts",
+        "role": "Individual",
+        "relationship_to_thistlewood": "Giver of order for payment"
+      }
+    ],
+    "geography": [
+      "Savanna-la-Mar",
+      "London",
+      "Town"
+    ],
+    "economy": [
+      {
+        "type": "Receipt",
+        "item": "Account",
+        "value": "100.10.3.3/4"
+      },
+      {
+        "type": "Bills of Exchange",
+        "item": null,
+        "value": "\u00a3100 Sterling",
+        "for": "Mr. Gadner"
+      },
+      {
+        "type": "Payment",
+        "item": "Balance",
+        "value": "\u00a331.9.8\u00be",
+        "in_kind": "Coffee"
+      },
+      {
+        "type": "Bills of Exchange",
+        "item": null,
+        "value": "201: 15. 8\u00bd Sterling",
+        "for": "Mr. Gadner order"
+      },
+      {
+        "type": "Payment for service",
+        "item": "Shaving",
+        "value": "\u00a31.13.4"
+      },
+      {
+        "type": "Bills of Exchange",
+        "item": null,
+        "value": "500 Stg.",
+        "total_part_of": "801.15.8\u00bd Sterling"
+      },
+      {
+        "type": "Bills of Exchange",
+        "item": null,
+        "value": "100 Stg.",
+        "total_part_of": "801.15.8\u00bd Sterling"
+      },
+      {
+        "type": "Bills of Exchange",
+        "item": null,
+        "value": "201.15.8\u00bd Stg.",
+        "total_part_of": "801.15.8\u00bd Sterling"
+      },
+      {
+        "type": "Total Bills of Exchange",
+        "item": null,
+        "value": "801.15.8\u00bd Sterling"
+      },
+      {
+        "type": "Payment for service",
+        "item": "Postage to Town",
+        "value": "3 bits"
+      },
+      {
+        "type": "Payment",
+        "item": "Sugar",
+        "value": "20 bits",
+        "to": "Dawne"
+      },
+      {
+        "type": "Payment for goods",
+        "item": "Kettle",
+        "value": "20 bits",
+        "to": "Dawne's hand"
+      }
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "X gave my Wigeon today."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11875008.pdf_30"
+  }
+]

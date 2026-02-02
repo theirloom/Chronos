@@ -1,0 +1,100 @@
+[
+  {
+    "transcription_verbatim": "Wednesdy, March 8th 1780. & Mess. a Wolbachson in Mr.\nJenny with me. John & Franke Paid ys. The having Comed for\nGrant, in her & Maria Down Throwing Down a Wail.\n12 Loads at Mr. Albers.\n\nIn Mr. Grammp in Mr. Godington & me rode to Greenwich, & rode to\nThe Mango Tree, Which thrives Well, is now about 3/4 foot high.\nHer Branches out at 3/4 feet. Seems thriving.\n\nBreakfasted, & Dined at Greenwich. about 5 in the Evening with\nleave of Mr. Godington, Mr. Cathober rode my horse, & I rode with\nMr. Chambers in his Kittarine into the Savanna, Staid there a\nWhile, Then rode home, When got before 8 OClock.\n\nMr. Godington Says he has made above 130 Hhds. and has about\n190 Acres of Corn got the Cat, So hopes to reach 300 at Greenwich\n& Greenwich, all Which is This Crop took off at Greenwich Works.\n\nMr. William Odell, Called at Greenwich this day.\n\nThursday 9th. John & Franke at home, Paid ys.\n13 Loads at Mr. Albers. At Night in Mr. Whitcher.\n+Rode to Mr. Whitcher, by Franke, & he Qld. him.\n\n39\nEvening Drank Tea with Mr. North, Then rode home.\nMr. Hayward is now a good deal better: Mr. Little Thriving following.",
+    "transcription_normalized": "Wednesday, March 8th, 1780. Messrs. Wolbachson [were] in [with] Mr.\nJenny with me. John and Franke paid us. [There was an incident concerning] Grant, in which she and Maria [were involved in] throwing down a wall.\n12 loads [were delivered/received] at Mr. Albers'.\n\n[I was] in [with] Mr. Grammp, in [with] Mr. Godington, and I rode to Greenwich, and rode to\nThe Mango Tree, which thrives well, is now about 3/4 foot high.\nIts branches [spread] out at 3/4 feet. [It] seems thriving.\n\n[I] breakfasted and dined at Greenwich. About 5 in the evening, with\nleave of Mr. Godington, Mr. Cathober rode my horse, and I rode with\nMr. Chambers in his 'Kittarine' (a type of carriage) into the Savanna. [We] stayed there a\nwhile, then rode home, when [we] got [back] before 8 o'clock.\n\nMr. Godington says he has made above 130 hogsheads [of sugar] and has about\n190 acres of corn [harvested] (got the Cat - possibly a specific stage of harvest or a tool), so [he] hopes to reach 300 at Greenwich\nand Greenwich, all of which is this crop taken off at Greenwich Works.\n\nMr. William Odell called at Greenwich this day.\n\nThursday 9th. John and Franke [were] at home, [and] paid us.\n13 loads [were delivered/received] at Mr. Albers'. At night, [I was] in [with] Mr. Whitcher.\n[I] rode to Mr. Whitcher, [accompanied] by Franke, and he called him.\n\nEvening [I] drank tea with Mr. North, then rode home.\nMr. Hayward is now a good deal better. Mr. Little [is] thriving [and] following [well].",
+    "people": [
+      {
+        "name": "Mess. a Wolbachson",
+        "role": "white associates"
+      },
+      {
+        "name": "Mr. Jenny",
+        "role": "white associate"
+      },
+      {
+        "name": "John",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Franke",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Grant",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Maria",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Mr. Grammp",
+        "role": "white associate"
+      },
+      {
+        "name": "Mr. Godington",
+        "role": "white planter/associate"
+      },
+      {
+        "name": "Mr. Cathober",
+        "role": "white associate"
+      },
+      {
+        "name": "Mr. Chambers",
+        "role": "white associate"
+      },
+      {
+        "name": "Mr. William Odell",
+        "role": "white associate"
+      },
+      {
+        "name": "Mr. Whitcher",
+        "role": "white associate"
+      },
+      {
+        "name": "Mr. North",
+        "role": "white associate"
+      },
+      {
+        "name": "Mr. Hayward",
+        "role": "white associate"
+      },
+      {
+        "name": "Mr. Little",
+        "role": "white associate"
+      },
+      {
+        "name": "Thomas Thistlewood",
+        "role": "diarist/planter (implied 'me', 'I')"
+      }
+    ],
+    "geography": [
+      "Greenwich (estate)",
+      "The Mango Tree",
+      "Savanna",
+      "Greenwich Works",
+      "Mr. Albers' (implied residence/estate)",
+      "Mr. Whitcher's (implied residence/estate)"
+    ],
+    "economy": [
+      "John & Franke Paid ys. (Payment from enslaved people to Thistlewood, likely for labor or goods)",
+      "12 Loads at Mr. Albers. (Delivery/receipt of goods)",
+      "13 Loads at Mr. Albers. (Delivery/receipt of goods)",
+      "made above 130 Hhds. (Sugar production)",
+      "190 Acres of Corn got the Cat (Corn cultivation/harvest)",
+      "hopes to reach 300 at Greenwich & Greenwich, all Which is This Crop took off at Greenwich Works. (Crop production target/achievement)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "John & Franke Paid ys. (Economic interaction involving enslaved people)",
+      "The having Comed for Grant, in her & Maria Down Throwing Down a Wail. (Incident involving enslaved people, possibly resistance or destruction of property)",
+      "by Franke (Franke, an enslaved person, accompanying Thistlewood)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11875006.pdf_13"
+  }
+]

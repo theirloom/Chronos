@@ -1,0 +1,53 @@
+[
+  {
+    "transcription_verbatim": "Monday 25th: Aspeil 1762. Continued! Hud: 17 bills Shibbah\ncont\nalso huu, Br dampl\n13 bills for Ima Hicons Sold. = 149 bills.\nBegon to bear Thuo Asria drab Quakey, every day, & fair.\nTuesday 26th: Tudjoe, Sold:\nth\nWednesday 27: Tudjoe Sold: Cumberland Sold: X for bread a bill.\nfor Ima Hicons, Compel Sold 9 bills. = 150 bills in all.\nth\nW: a Letter from Mr. Henry Hewitt Jon: Dated Febry 2d: 1762.\nCome by Thue Westmorlond\nPostage froml ington 7\u00bd\n+ Laid down a South Sea Rose and a rosh Layer in ye Garden.\nMy Morosh Bank Wond is now Washelly dry, not a drop of Water\nleft in it, but the Mud will not bear a serhon to Belt quite\nall over it yett.\nAt Night from Whit: & Violent Hashing, &c about 11 o'Clock.\nth\nThursday 28: Tudjoe Sold: Cumberland Sowing Paths from off the\nedges, by ye: & ready for setting the Shed.",
+    "transcription_normalized": "Monday 25th: April 1762. Continued! Hud: 17 bills for Shibbah.\nContinued.\nAlso [unclear: huu, Br dampl].\n13 bills for Ima Hicons sold. Total = 149 bills.\nBegan to bear [unclear: Thuo Asria drab Quakey] every day, and fair weather.\nTuesday 26th: Tudjoe sold.\nWednesday 27th: Tudjoe sold. Cumberland sold. A bill for bread.\nFor Ima Hicons, Compel sold, 9 bills. Total = 150 bills in all.\nReceived a letter from Mr. Henry Hewitt Junior, dated February 2nd, 1762.\nCame by the Westmorland [ship or person].\nPostage from Kingston 7\u00bd [pence/shillings].\nLaid down a South Sea Rose and a rose layer in the garden.\nMy Moorish Bank Pond is now wholly dry, not a drop of water\nleft in it, but the mud will not bear a [unclear: sertion/setting] to cover quite\nall over it yet.\nAt night, from [unclear: Whit:] and violent hashing [rain/storm], etc., about 11 o'clock.\nThursday 28th: Tudjoe sold. Cumberland sowing paths from off the\nedges, by the [unclear: ye:] and ready for setting the seed.",
+    "people": {
+      "enslaved_people": [
+        "Shibbah",
+        "Ima Hicons",
+        "Tudjoe",
+        "Cumberland",
+        "Compel"
+      ],
+      "white_overseers_owners": [
+        "Mr. Henry Hewitt Jon"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Kingston",
+      "Westmorland",
+      "Garden",
+      "Morosh Bank Wond (Moorish Bank Pond)"
+    ],
+    "economy": [
+      "17 bills for Shibbah",
+      "13 bills for Ima Hicons Sold",
+      "Total 149 bills",
+      "X for bread a bill",
+      "Compel Sold 9 bills",
+      "Total 150 bills in all",
+      "Postage from Kingston 7\u00bd"
+    ],
+    "weather": [
+      "fair",
+      "Morosh Bank Wond is now Washelly dry, not a drop of Water left in it",
+      "Violent Hashing"
+    ],
+    "punishment": null,
+    "slavery": [
+      "Hud: 17 bills Shibbah",
+      "13 bills for Ima Hicons Sold",
+      "Tudjoe, Sold",
+      "Cumberland Sold",
+      "Compel Sold 9 bills",
+      "Cumberland Sowing Paths from off the edges, by ye: & ready for setting the Shed"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_17390945.pdf_23"
+  }
+]

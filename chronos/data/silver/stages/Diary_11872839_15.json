@@ -1,0 +1,94 @@
+[
+  {
+    "transcription_verbatim": "Sunday 10th March 1776. x Recd a Note from Mr. Marshall, & I did.\nSurvey my Negroes 20 bills x for 200 Com, I Bills.\n+ Bills to send\nfrom 3 Weeks.\nHester Child not Dead yett although given over last Monday by\nGrannie Lord, Rebech & Hester; God Knows indeed.\nMr. Houghton Said yesterday, he gave me Credit for the Guinea first\nSince the first he has Seen in the Island.\nMr. Wilson Assisted with me, & I went out & dined with him.\n* It is very Strange that my Estate Should Continue to long So,\nas to be at times hacklesome, being Scarce able to further for it:\nEspecially Sometimes in D: Night.\n\nMonday 11th x Lincoln Fishing. & I Employed Doug Sandrys in New garden.\nFranklin, Burning Logwood, & in D: Partons at Cudjoe at D: Drummonds.\nI Sh in the Strand on 13 hand, at the Castle Estate.\n+ Soshop 2. Mochs\nHester Child Died about Noon today: had it boned. Iester 9: 11 & 12.\nhaving Sold to Mr. Wilson that my things Come out in this year for 20\nSut it ever to his house. None of D: Hogs in D: Hyes Died. God Almighty.\n* Stant Walder Hite & Wilson Wohlt, my Sums Come out in, in more.\n#3",
+    "transcription_normalized": "Sunday 10th March 1776. Received a note from Mr. Marshall, and I did.\nSurvey my Negroes, 20 bills for 200 Common, 1 bill.\nBills to send from 3 weeks.\nHester's child not dead yet, although given over last Monday by\nGranny Lord, Rebecca, and Hester; God knows indeed.\nMr. Houghton said yesterday, he gave me credit for the Guinea, the first\nsince the first he has seen in the island.\nMr. Wilson assisted with me, and I went out and dined with him.\nIt is very strange that my estate should continue so long,\nas to be at times troublesome, being scarce able to further for it:\nEspecially sometimes in the night.\n\nMonday 11th. Lincoln fishing. And I employed Doug Sandrys in New Garden.\nFranklin, burning logwood, and in the Partons at Cudjoe at the Drummonds.\nI shot in the Strand on 13 hands, at the Castle Estate.\nSoshop 2. Mochs.\nHester's child died about noon today: had it boned. Hester 9: 11 & 12.\nHaving sold to Mr. Wilson that my things come out in this year for 20,\nset it ever to his house. None of the hogs in the sties died. God Almighty.\nStant Walder Hite & Wilson Wohlt, my sums come out in, in more.",
+    "people": [
+      {
+        "name": "Mr. Marshall",
+        "role": "white associate"
+      },
+      {
+        "name": "Grannie Lord",
+        "role": "enslaved person, possibly healer/midwife"
+      },
+      {
+        "name": "Rebech (Rebecca)",
+        "role": "enslaved person, possibly healer/midwife"
+      },
+      {
+        "name": "Hester",
+        "role": "enslaved person, mother of deceased child"
+      },
+      {
+        "name": "Hester Child",
+        "role": "enslaved person, deceased infant"
+      },
+      {
+        "name": "Mr. Houghton",
+        "role": "white associate"
+      },
+      {
+        "name": "Mr. Wilson",
+        "role": "white associate"
+      },
+      {
+        "name": "Lincoln",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Doug Sandrys",
+        "role": "enslaved person or laborer"
+      },
+      {
+        "name": "Franklin",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Cudjoe",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Stant Walder Hite",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Wilson Wohlt",
+        "role": "enslaved person"
+      }
+    ],
+    "geography": [
+      "Island (Jamaica)",
+      "New garden",
+      "D: Partons (the Partons)",
+      "D: Drummonds (the Drummonds)",
+      "the Strand",
+      "Castle Estate"
+    ],
+    "economy": [
+      "Survey of Negroes for 20 bills for 200 Common currency, 1 bill.",
+      "Credit received for one Guinea from Mr. Houghton.",
+      "Sale of 'things' to Mr. Wilson for 20 (currency implied).",
+      "General financial accounting note: 'my Sums Come out in, in more.'"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Survey of enslaved people ('Negroes') for inventory or valuation purposes.",
+      "Death of Hester's child, an enslaved infant, attended by enslaved women Grannie Lord, Rebecca, and Hester.",
+      "Note about the deceased child being 'boned', likely a record-keeping or burial practice.",
+      "Enslaved person Lincoln assigned to fishing.",
+      "Enslaved person Doug Sandrys employed in New Garden.",
+      "Enslaved people Franklin and Cudjoe assigned tasks: burning logwood and working in specific areas (Partons, Drummonds).",
+      "Thistlewood worked 'on 13 hand' (with 13 enslaved laborers) in the Strand at Castle Estate, likely for surveying or other labor.",
+      "Mention of enslaved people Stant Walder Hite and Wilson Wohlt in a financial context."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": [
+      "Expression of faith: 'God Knows indeed.'",
+      "Expression of faith: 'God Almighty.'"
+    ],
+    "chunk_id": 0,
+    "entry_id": "Diary_11872839.pdf_15"
+  }
+]

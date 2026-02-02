@@ -1,0 +1,50 @@
+[
+  {
+    "transcription_verbatim": "X 80\nWe attended also. Nothing\nwent home with me. Went home\nIn ye Evening rode home.\n\nThursday 9th X Employed about de Logwood, & Fonas Laid up.\n+ In. That a ha dove.\n\nFriday 10:X Employed D: finished felling Logwood or open Faitas.\nMr. Alle breakfasted with me. Sent him on Thing on Mon\n2 Vol: NO.\nFor Grind 2 bills. M.C. for Asparagas a bill = 1010 bills.\n\nRode to Mr. Fidler at Twelthour, Jommy with me on Horseby.\nWhen I got about 10 AM. Called at Mr. Yebury, or I went and\nDetermined to Work out my Cost, & this years allotments on ye\nrood, or Soon as I conveniently Can. Also at Mr. Chamber, &\nlent him a Jay: to a Music: yeoman, Concerning the Law regarding Indians.\nDined with Mr. Nofoll, & staid all Night. Mr. Jos: Waddleton\nCame there in ye Evening, & staid a While.\nX Mr. Nofoll Says, the Thanner Coppens the better for exemple Tea-kettle.\nSeares was bout out.\n\n60",
+    "transcription_normalized": "We attended also. Nothing went home with me. Went home. In the evening, rode home.\n\nThursday 9th: Employed about the logwood, and Fonas laid up. In. That I had a dove.\n\nFriday 10th: Employed. Finished felling logwood or opening Faitas. Mr. Alle breakfasted with me. Sent him one thing on Monday. Two volumes, no. For grinding two bills. M.C. for asparagus, a bill equals 1010 bills.\n\nRode to Mr. Fidler at Twelthour, Jommy with me on horseback. When I got there about 10 AM. Called at Mr. Yebury's, where I went and determined to work out my cost, and this year's allotments on the rood, as soon as I conveniently can. Also at Mr. Chamber's, and lent him a 'Jay' (possibly a document or specific item) to a music yeoman, concerning the law regarding Indians. Dined with Mr. Nofoll, and stayed all night. Mr. Joseph Waddleton came there in the evening, and stayed a while. Mr. Nofoll says, the tanner's coppice is the better, for example, a tea-kettle. Seares was bought out.",
+    "people": {
+      "enslaved_people": [
+        "Fonas",
+        "Jommy"
+      ],
+      "white_overseers_owners": [
+        "Mr. Alle",
+        "Mr. Fidler",
+        "Mr. Yebury",
+        "Mr. Chamber",
+        "Mr. Nofoll",
+        "Mr. Joseph Waddleton"
+      ],
+      "family": [],
+      "other_individuals": [
+        "Music yeoman",
+        "Thanner (possibly a person or profession)",
+        "Seares (possibly a person or property/business)"
+      ]
+    },
+    "geography": [
+      "Twelthour",
+      "Faitas",
+      "rood"
+    ],
+    "economy": [
+      "For Grind 2 bills.",
+      "M.C. for Asparagas a bill = 1010 bills.",
+      "Work out my Cost, & this years allotments",
+      "lent him a Jay:",
+      "Seares was bout out."
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Fonas Laid up (implies Fonas is an enslaved person, possibly ill or injured, and thus unable to work)",
+      "Jommy with me on Horseby (Jommy, likely an enslaved person, accompanying Thistlewood, indicating his role)",
+      "Concerning the Law regarding Indians (relevant to broader colonial legal frameworks concerning non-white populations)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11873957.pdf_20"
+  }
+]

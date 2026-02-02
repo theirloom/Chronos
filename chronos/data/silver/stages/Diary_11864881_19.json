@@ -1,0 +1,54 @@
+[
+  {
+    "transcription_verbatim": "55\nWednesday April 1st: 1792. X Homey, Do: Ligroe, Benon, costed 2.\nRec: a Note from Mr: Hayward by Jimmy. The 30s: L: Hurt\n+ for the Evening, & I had a light Rather. sat Night of that Life.\nHegan to Wear Pair of New Shoes, from baggard, lost 2. Hall at Mr: Homes &\nViz. 2. Alio 6. Do: Thong White Thread Stockings, 6. Marked Linnen Cloths.\nHarrison 2: 8. Homey, Do: XX all Night from Chester.\nRode to the Hoy, dined at Mr: haywards in qe: Wening rode Home.\nThe govenor, dined at Mr: Junior, at Halliwell, today.\nLife of Old Cain, with Mr: Dickie.\nTuesday 2d: X Homey, Do: X watched Do: for half an Hour, & bats.\nJohn, very ill with the Fever, &c gave him a word, and well.\n* I had the Fever and head-ach, and asted exceeding badly, Post Night.\nand feel much not well today.\nMr: York sent me a fine Piece of Snood, &c. for Dinner.\nnear the govenor, dined at Howthown this day.\n36",
+    "transcription_normalized": "Wednesday, April 1st, 1792. [Symbol X] Homey, ditto Ligroe, Benon, cost 2.\nReceived a note from Mr. Hayward by Jimmy. The 30 shillings, L. Hurt.\n[Symbol +] For the evening, and I had a light rather. Sat night of that life.\nBegan to wear a pair of new shoes, from Baggard, lost 2. Hall at Mr. Homes and\nNamely, 2. Also 6. Ditto Thong White Thread Stockings, 6. Marked Linen Cloths.\nHarrison 2:8. Homey, ditto [Symbol XX] all night from Chester.\nRode to the Hoy, dined at Mr. Hayward's in the evening, rode home.\nThe Governor dined at Mr. Junior's, at Halliwell, today.\nLife of Old Cain, with Mr. Dickie.\nTuesday, 2nd. [Symbol X] Homey, ditto [Symbol X] watched ditto for half an hour, and bats.\nJohn, very ill with the fever, etc. Gave him a word, and he was well.\n[Symbol *] I had the fever and headache, and rested exceedingly badly, last night.\nAnd feel much not well today.\nMr. York sent me a fine piece of snood, etc. for dinner.\nNear the Governor, dined at Howthown this day.",
+    "people": {
+      "enslaved": [
+        "Homey",
+        "Ligroe",
+        "Benon",
+        "Jimmy",
+        "Harrison",
+        "Chester",
+        "Old Cain",
+        "John"
+      ],
+      "white_overseers_owners": [
+        "Mr: Hayward",
+        "Mr: Homes",
+        "The govenor",
+        "Mr: Junior",
+        "Mr: Dickie",
+        "Mr: York"
+      ],
+      "family": []
+    },
+    "geography": [
+      "Home",
+      "Hoy",
+      "Halliwell",
+      "Howthown"
+    ],
+    "economy": [
+      "costed 2.",
+      "The 30s: L: Hurt",
+      "lost 2.",
+      "Pair of New Shoes, from baggard",
+      "Viz. 2. Alio 6. Do: Thong White Thread Stockings, 6. Marked Linnen Cloths.",
+      "Mr: York sent me a fine Piece of Snood, &c. for Dinner."
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "X Homey, Do: Ligroe, Benon, costed 2.",
+      "Homey, Do: XX all Night from Chester.",
+      "Homey, Do: X watched Do: for half an Hour, & bats.",
+      "John, very ill with the Fever, &c gave him a word, and well."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11864881.pdf_19"
+  }
+]

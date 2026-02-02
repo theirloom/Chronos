@@ -1,0 +1,68 @@
+[
+  {
+    "transcription_verbatim": "Sunday 15th March 1787 x 22 Cutters in y. Field. 3 Cutts employ'd. Job Turner as Boatswain off ys. Mill in room off a have made a Mother of London, and he dont Worthy + have a Bad Cold yet, Somewhat better in ys. Afternoon, Din and Swelling in my rightt groin Continues & Swelling now Dimin * This Evening Jackie Come home, and took his Shall in ys. Mill-house. Wednesday 16th x 22 Cutters in ys. Field. 3 Cutts employ'd as usuall. One of Jacob Whikitts Negroe Men Come ond. Acquainted us they Did took up a Man in ys. Saltz Savanna, belonging m? Gardt, and that They had him at Whithers Clump: Sent for him and he Provid to be a Man nom'd Dick, Thogied out off ys. Dime by Tonys mony years ago: m? Cope gave ys. Negro 10 Shillinge + ys. Gospie, m? Gospe, and m?. Charles Cook Biffe, all Did here, also Will Honey Dibbin 3 Shilling Num, put to Small Jarrs into ys. 2: Watts. Memoranded Tom: Matthews to pay Worthy Much about 1. fe Thursday 17th x 21 Cutters in ys. Field, 3 Cutts employ'd as usuall. m? Cope Died and Supped out: Come home in the Night, m?. Christopher Senior with him. 39 The Measure of ys. Boiling-house Did by Tomes Whikitt Clifton with McGuire.",
+    "transcription_normalized": "Sunday 15th March 1787: 22 cutters in the field. 3 cuts employed. Job Turner as boatswain of this mill in room of a [person]. [Someone] has made a Mother of London, and he doesn't [seem] worthy. [I] have a bad cold yet, somewhat better in this afternoon, dined. And swelling in my right groin continues & swelling now diminishing. This evening Jackie came home, and took his shell in this mill-house. Wednesday 16th: 22 cutters in this field. 3 cuts employed as usual. One of Jacob Whikitt's Negro men came and acquainted us they did take up a man in this Saltz Savanna, belonging to Mr. Gardt, and that they had him at Whithers Clump. Sent for him and he proved to be a man named Dick, bought out of this Dime by Tony's money many years ago. Mr. Cope gave this Negro 10 shillings. This Gospie, Mr. Gospe, and Mr. Charles Cook Biffe, all did [meet] here, also Will Honey Dibbin [with] 3 shillings worth of rum, put to small jars into these 2 vats. Memorandumed Tom Matthews to pay Worthy much about 1 [pound/fee]. Thursday 17th: 21 cutters in this field, 3 cuts employed as usual. Mr. Cope dined and supped out: Came home in the night, Mr. Christopher Senior with him. The measure of this boiling-house was done by Tomes Whikitt Clifton with McGuire.",
+    "people": {
+      "enslaved_people": [
+        "Job Turner",
+        "Jackie",
+        "Jacob Whikitt's Negroe Men",
+        "Dick",
+        "Tony"
+      ],
+      "white_overseers_owners": [
+        "Mr. Gardt",
+        "Mr. Cope",
+        "Mr. Gospe",
+        "Mr. Charles Cook Biffe",
+        "Will Honey Dibbin",
+        "Tom Matthews",
+        "Mr. Christopher Senior",
+        "Jacob Whikitt",
+        "Tomes Whikitt Clifton",
+        "McGuire"
+      ],
+      "family": [
+        "Thistlewood"
+      ],
+      "other_ambiguous": [
+        "Mother of London",
+        "Worthy"
+      ]
+    },
+    "geography": [
+      "y. Field",
+      "ys. Mill",
+      "ys. Mill-house",
+      "ys. Saltz Savanna",
+      "Whithers Clump",
+      "ys. Dime",
+      "ys. Boiling-house"
+    ],
+    "economy": [
+      "22 Cutters in y. Field. 3 Cutts employ'd",
+      "m? Cope gave ys. Negro 10 Shillinge",
+      "Will Honey Dibbin 3 Shilling Num",
+      "Memoranded Tom: Matthews to pay Worthy Much about 1. fe",
+      "21 Cutters in ys. Field, 3 Cutts employ'd as usuall"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "22 Cutters in y. Field. 3 Cutts employ'd",
+      "Job Turner as Boatswain off ys. Mill",
+      "One of Jacob Whikitts Negroe Men",
+      "took up a Man in ys. Saltz Savanna, belonging m? Gardt",
+      "Provid to be a Man nom'd Dick, Thogied out off ys. Dime by Tonys mony years ago",
+      "m? Cope gave ys. Negro 10 Shillinge",
+      "21 Cutters in ys. Field, 3 Cutts employ'd as usuall"
+    ],
+    "sex_and_sexuality": [
+      "have made a Mother of London"
+    ],
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11874014.pdf_13"
+  }
+]

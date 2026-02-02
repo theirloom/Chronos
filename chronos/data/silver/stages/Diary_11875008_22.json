@@ -1,0 +1,101 @@
+[
+  {
+    "transcription_verbatim": "Friday, May 4th: 1791. x habe d..\nAgron Coming Portone.\nm\nMr: Wilson Sent me Some fine rice and Coffee.\nHui: for shperague, a bit, & Water Melons, 2 d. \u2013 126 bits.\n* Foor, Hund Act, & not all.\nSaturday 5th: x gave the Agron today.\n* As yesterday.\nSunday 6th: x Mr: Wilson Sent me a pind of: gt: Small\nMutton. x I gave Jack, who brought it sa bit.\nFor 35 Cinn, a bit. x good Sally 2 bit, to Christ her.\nGave Eggie & Flondon a bit, for Splitting & hewing 53\nRed Mangrove Shingles for to See how they took. De\na little befor 2. M. Rode to Mr: Meighler & Dinid ther\ndid also Mr: I. Murray, Mr: & Mr: B: M: habe, Mr: Wade\nond gt: Chas: I. Doneldi: also a Captain of a Ship: (the Jefferson) of the\nIn I. Sunday rode home. Joe Casted upon me.\n* As before.\n65\nMonday 4th: x Whale Eyes in. & Comping & Cudia With him.\nNegroes Weeding Worton. Ha he Comb Supt.\nPP.M. Ginilen, & Solon, began to Cut the Logwood by Mechelside.\nRecd. for a Water Melon, a bit, & Offsenger & d\u00ba: = 131 bits.\nRecd: for Water Melons, another bit = 132 bits.\n* Weather Better, I saw any fewer Today.\n* The Sun before it Set When 3 or 4 Diameters high appeared\nvery large & Red. Like a fire Coal and Might be looked at without\noffence to the Eye. Today I saw no Suoths.\nLord Being full Moon, about 7 this Evening When the sett. Sun\nlarge & Red, just as the Setting Sun Was very remarkable.\nTuesday 5th: x Shabod & x Ginilen & Solon Logging Logwood.\nNegroes Cleaning Worton. + PP.M. made Ditch Work in ye field this\nAfternoon\nIn the Morning rode to Mr. Robt. Jones, & Drank Tea, staid a\nWhile & returned.\nHad a great Quantity of Arabian Jasmine Flowers Picked &c.\nSent to Mrs. Effelch Sent with Solly, Mrs. Cogen, Mrs. Penster, Mrs. Mond,\nand Mrs. Effelch, each a Knot of Jasmine full.\nat Night Com Shibi\n* Tolerable today, I saw Woodlieved the from. 66",
+    "transcription_normalized": "Friday, May 4th, 1791: I had...\nAgron coming.\nMr. Wilson sent me some fine rice and coffee.\nPaid for asparagus, one bit, and watermelons, two pence \u2013 a running total of 126 bits.\n* Poor, hard work, and not all.\nSaturday 5th: I gave Agron today.\n* As yesterday.\nSunday 6th: Mr. Wilson sent me a pound of good small mutton. I gave Jack, who brought it, one bit.\nFor 35 cents, one bit. I gave good Sally two bits, to christen her.\nGave Eggie and Flondon one bit, for splitting and hewing 53 Red Mangrove shingles to see how they took.\nThen, a little before 2 PM, rode to Mr. Meighler's and dined there. Also present were Mr. I. Murray, Mr. and Mr. B. M. Habe, Mr. Wade, and good Charles I. Doneldi, also a Captain of a ship (the Jefferson).\nIn the evening, rode home. Joe waited upon me.\n* As before.\nMonday 7th: Whale Eyes came in, and Comping and Cudia with him.\nNegroes weeding Worton. He had his comb. (The phrase 'Ha he Comb Supt' remains ambiguous).\nIn the afternoon, Ginilen and Solon began to cut the logwood by Mechelside.\nReceived for a watermelon, one bit, and for another and ditto, a running total of 131 bits.\nReceived for watermelons, another bit, a running total of 132 bits.\n* Weather better, I saw fewer today.\n* The sun, before it set, when three or four diameters high, appeared very large and red, like a fire coal, and might be looked at without offense to the eye. Today I saw no sunspots.\nBeing full moon, about 7 this evening, when the setting sun, large and red, just as the setting sun was very remarkable.\nTuesday 8th: Shabod, Ginilen, and Solon logging logwood.\nNegroes cleaning Worton. In the afternoon, made ditch work in the field this afternoon.\nIn the morning, rode to Mr. Robert Jones and drank tea, stayed a while, and returned.\nHad a great quantity of Arabian Jasmine flowers picked, etc.\nSent to Mrs. Effelch; sent with Solly, Mrs. Cogen, Mrs. Penster, Mrs. Mond, and Mrs. Effelch, each a knot of jasmine full.\nAt night, came Shibi.\n* Tolerable today, I saw wood-leaved from. (The phrase 'Woodlieved the from' remains ambiguous).",
+    "people": {
+      "enslaved": [
+        "Agron",
+        "Jack",
+        "Sally",
+        "Eggie",
+        "Flondon",
+        "Whale Eyes",
+        "Comping",
+        "Cudia",
+        "Ginilen",
+        "Solon",
+        "Joe",
+        "Shabod",
+        "Solly",
+        "Shibi"
+      ],
+      "white_overseers_owners": [
+        "Mr. Wilson",
+        "Mr. Meighler",
+        "Mr. I. Murray",
+        "Mr. B. M. Habe",
+        "Mr. Wade",
+        "Chas. I. Doneldi",
+        "Captain of a Ship (the Jefferson)",
+        "Mr. Robt. Jones",
+        "Mrs. Effelch",
+        "Mrs. Cogen",
+        "Mrs. Penster",
+        "Mrs. Mond"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Worton",
+      "Mechelside",
+      "Mr. Meighler's",
+      "Mr. Robt. Jones'"
+    ],
+    "economy": {
+      "goods": [
+        "rice",
+        "coffee",
+        "asparagus",
+        "watermelons",
+        "mutton",
+        "Red Mangrove Shingles",
+        "logwood",
+        "Arabian Jasmine Flowers"
+      ],
+      "transactions": [
+        "Paid for asparagus (1 bit) and watermelons (2 pence), running total 126 bits.",
+        "Gave Jack 1 bit for bringing mutton.",
+        "Exchanged 1 bit for 35 cents.",
+        "Gave Sally 2 bits for christening.",
+        "Gave Eggie & Flondon 1 bit for splitting & hewing 53 Red Mangrove Shingles.",
+        "Received 1 bit for a watermelon, running total 131 bits.",
+        "Received another bit for watermelons, running total 132 bits."
+      ],
+      "currency": [
+        "bit",
+        "pence (d.)",
+        "cents (Cinn)"
+      ],
+      "labor": [
+        "Splitting & hewing Red Mangrove Shingles",
+        "Weeding Worton",
+        "Cutting Logwood",
+        "Logging Logwood",
+        "Cleaning Worton",
+        "Ditch Work",
+        "Picking Arabian Jasmine Flowers",
+        "Waiting upon (Joe)"
+      ]
+    },
+    "weather": [
+      "Weather Better, I saw any fewer Today.",
+      "The Sun before it Set When 3 or 4 Diameters high appeared very large & Red. Like a fire Coal and Might be looked at without offence to the Eye. Today I saw no Suoths.",
+      "Lord Being full Moon, about 7 this Evening When the sett. Sun large & Red, just as the Setting Sun Was very remarkable.",
+      "Tolerable today, I saw Woodlieved the from."
+    ],
+    "punishment": null,
+    "slavery": [
+      "Mentions of enslaved individuals by name (Agron, Jack, Sally, Eggie, Flondon, Whale Eyes, Comping, Cudia, Ginilen, Solon, Joe, Shabod, Solly, Shibi).",
+      "Enslaved people performing various tasks: coming, bringing items, splitting and hewing shingles, weeding, cutting/logging logwood, cleaning, ditch work, waiting upon, delivering items.",
+      "Payments made to enslaved individuals for their labor or for specific events ('to Christ her').",
+      "Use of the general term 'Negroes' for enslaved laborers."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": [
+      "Sally was given 2 bits 'to Christ her' (likely for a christening/baptism)."
+    ],
+    "chunk_id": 0,
+    "entry_id": "Diary_11875008.pdf_22"
+  }
+]

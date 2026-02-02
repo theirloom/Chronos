@@ -1,0 +1,42 @@
+[
+  {
+    "transcription_verbatim": "For 2 Doz: Almanacks for 1762. Printed at St. Jago de la Vega,\n12 Ditto bought of Mr. Cost. Baker. 330\n\nTo Mr. Lauder and Mr. Livingston for on Ord: by Mr. Reid Viner.\nMr. In Mr. F: Toming Com: Lusheba Sup: Floor in Mr. Dom:\ngave D: a Ditto.\ngave Ditto and Rosonna, cocth a New Bill, and Lodde.\n\n331",
+    "transcription_normalized": "For 2 dozen Almanacs for 1762. Printed at St. Jago de la Vega,\n12 [more] Almanacs bought of Mr. Cost. Baker.\n\nTo Mr. Lauder and Mr. Livingston for an Order by Mr. Reid Viner.\nMr. In, Mr. F. Toming, Company, Lusheba, Supervisor, Floor in Mr. Dom[inic's/ain]:\ngave D. a [copy of the] Order.\ngave [a copy of the Order] and Rosonna, concocted a New Bill, and Lodged [it].",
+    "people": {
+      "enslaved_people": [
+        "Lusheba",
+        "D",
+        "Rosonna"
+      ],
+      "white_overseers_owners": [
+        "Mr. Cost. Baker",
+        "Mr. Lauder",
+        "Mr. Livingston",
+        "Mr. Reid Viner",
+        "Mr. In",
+        "Mr. F. Toming"
+      ],
+      "family": null
+    },
+    "geography": [
+      "St. Jago de la Vega",
+      "Mr. Dom"
+    ],
+    "economy": [
+      "Purchase of 2 dozen Almanacs for 1762",
+      "Purchase of 12 additional Almanacs",
+      "Order by Mr. Reid Viner",
+      "New Bill concocted and lodged"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Mention of enslaved individuals: Lusheba, D, Rosonna"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11874553.pdf_110"
+  }
+]

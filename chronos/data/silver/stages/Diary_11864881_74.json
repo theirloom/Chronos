@@ -1,0 +1,103 @@
+[
+  {
+    "transcription_verbatim": "and Cut tattly, it James in ded! Doutte he has not been\nFriday 15th: x Cabbah Dift from he Do: x Negroes\nAbout 9. A.M. Mr Smith and me rode to Savanna la Mar\nHurt up Advertisements for Mr: Ings Creditors to render in their\nAccounts &c. also Sold Taylor Tom to Mr: Sol: Cook for \u00a390.\nfor which he took his Bond due April 1: 1793. O.M. due: a\nNote from Mr: Cook by a Negroe Man of his, and delivered Tom\nto him.\nMr: Smith and me rode home to Dinner.\nall the afternoon, and sitt late at Night Examin'd Papers &c.\n\nFl. Mr. Lincoln that 3 Seal.\nLent Mr: Matt: Smith 2/6 to Day for a Silver Spoon Madam.\nPaid my Negroes 9 bits, that is 4/6 & Crab, I have bought of them\nSince Mr: Smith has been with me. x. For Sugar, a bit.\n+ For the Appraiser, 2 bits. Anna Jeans, a bit, Sugar Gum, a bit &\nIndian hale a bit.\n#470 bits. 1497 July\nall Persons having any Demands against the Estate of Samuel Cox\ndec'd, are requested to bring their Accounts to the Subscribers, and all\nPersons indebted to the said Estate are requested to settle & pay in\nDischarging the same, Westmoreland Decbr: 15th: 1792.\nTho: Whitewood\nMatthies Smith\nExrs. to said Estate.\n222",
+    "transcription_normalized": "And cut tattily, it James indeed! Doubt he has not been.\nFriday 15th: [unclear] Cabbah [unclear] from he ditto: [unclear] Negroes.\nAbout 9 A.M., Mr. Smith and I rode to Savanna la Mar.\nPosted advertisements for Mr. Ings' creditors to render in their accounts, etc. Also sold Taylor Tom to Mr. Sol. Cook for \u00a390, for which he took his bond due April 1, 1793. [Unclear abbreviation] due: a note from Mr. Cook by a Negro man of his, and delivered Tom to him.\nMr. Smith and I rode home to dinner.\nAll the afternoon, and sat late at night, examined papers, etc.\n\nFl. Mr. Lincoln, that 3 seal.\nLent Mr. Matthew Smith 2 shillings, 6 pence today for a silver spoon, madam.\nPaid my Negroes 9 bits, that is 4 shillings, 6 pence, and crab, I have bought of them since Mr. Smith has been with me. For sugar, a bit.\nFor the appraiser, 2 bits. Anna Jeans, a bit, sugar gum, a bit, and Indian hail, a bit.\n470 bits. 1497 July.\nAll persons having any demands against the estate of Samuel Cox, deceased, are requested to bring their accounts to the subscribers, and all persons indebted to the said estate are requested to settle and pay in discharging the same. Westmoreland, December 15th, 1792.\nThomas Whitewood\nMatthias Smith\nExecutors to said estate.",
+    "people": [
+      {
+        "name": "James",
+        "role": "enslaved person",
+        "context": "Cut tattly, it James in ded!"
+      },
+      {
+        "name": "Mr Smith",
+        "role": "white overseer/owner",
+        "context": "Mr Smith and me rode to Savanna la Mar"
+      },
+      {
+        "name": "Mr: Ings",
+        "role": "white, debtor/deceased",
+        "context": "Advertisements for Mr: Ings Creditors"
+      },
+      {
+        "name": "Taylor Tom",
+        "role": "enslaved person",
+        "context": "Sold Taylor Tom to Mr: Sol: Cook"
+      },
+      {
+        "name": "Mr: Sol: Cook",
+        "role": "white, buyer of enslaved person",
+        "context": "Sold Taylor Tom to Mr: Sol: Cook"
+      },
+      {
+        "name": "Mr: Cook",
+        "role": "white, buyer of enslaved person",
+        "context": "Note from Mr: Cook by a Negroe Man of his"
+      },
+      {
+        "name": "Mr. Lincoln",
+        "role": "white",
+        "context": "Fl. Mr. Lincoln that 3 Seal."
+      },
+      {
+        "name": "Mr: Matt: Smith",
+        "role": "white, Thistlewood's associate",
+        "context": "Lent Mr: Matt: Smith 2/6"
+      },
+      {
+        "name": "Anna Jeans",
+        "role": "enslaved person",
+        "context": "Anna Jeans, a bit"
+      },
+      {
+        "name": "Samuel Cox",
+        "role": "white, deceased",
+        "context": "Estate of Samuel Cox dec'd"
+      },
+      {
+        "name": "Tho: Whitewood",
+        "role": "white, executor",
+        "context": "Tho: Whitewood Exrs. to said Estate."
+      },
+      {
+        "name": "Matthies Smith",
+        "role": "white, executor",
+        "context": "Matthies Smith Exrs. to said Estate."
+      }
+    ],
+    "geography": [
+      "Savanna la Mar",
+      "Westmoreland"
+    ],
+    "economy": [
+      "Advertisements for Mr: Ings Creditors to render in their Accounts",
+      "Sold Taylor Tom for \u00a390.",
+      "Bond due April 1: 1793.",
+      "Note from Mr: Cook",
+      "Lent Mr: Matt: Smith 2/6",
+      "Paid my Negroes 9 bits (4/6)",
+      "Bought Crab from Negroes",
+      "Payment for Sugar, a bit",
+      "Payment for the Appraiser, 2 bits",
+      "Payment for Anna Jeans, a bit",
+      "Payment for Sugar Gum, a bit",
+      "Payment for Indian hale, a bit",
+      "Demands against the Estate of Samuel Cox dec'd",
+      "Persons indebted to the said Estate are requested to settle & pay"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Mention of \"Negroes\"",
+      "Sale of \"Taylor Tom\" to Mr: Sol: Cook for \u00a390.",
+      "Delivery of \"Tom\" to Mr: Cook.",
+      "Mention of \"a Negroe Man of his\" (Mr. Cook's).",
+      "Payment to \"my Negroes\" for goods (Crab, Sugar, etc.).",
+      "Transaction involving \"Anna Jeans\"."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11864881.pdf_74"
+  }
+]

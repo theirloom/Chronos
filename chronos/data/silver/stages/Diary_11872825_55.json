@@ -1,0 +1,106 @@
+[
+  {
+    "transcription_verbatim": "Thursday 24th: August 1775: Lincoln Dist: Pompey, &c: Do: Jimmy at home this Morning: Had him flogged, Then gave him a New rifle & New hoes and Sent him by Lincoln to the Glocester State, to work with the rest of my Negroes. \u2014 Wrote to Mr. Jn: Hustis to by Lincoln gave each a Jacket, and gave Jimmy a bill, to buy Provisions till Sunday: & Ralph Grand washed him, on the type Shoulder, He meas",
+    "transcription_normalized": "Thursday, 24th August 1775: Lincoln District: Pompey, et cetera: Ditto: Jimmy was at home this morning. I had him flogged, then gave him a new rifle and new hoes, and sent him by Lincoln to the Gloucester Estate, to work with the rest of my Negroes. I wrote to Mr. John Hustis, and by Lincoln, I gave each [of them] a jacket, and gave Jimmy a bill to buy provisions until Sunday. Ralph Grand washed him on the [unclear] shoulder. He meas[ured/examined/etc. - incomplete].",
+    "people": {
+      "enslaved_people": [
+        "Jimmy",
+        "Lincoln",
+        "Pompey",
+        "Ralph Grand",
+        "my Negroes"
+      ],
+      "white_overseers_owners": [
+        "Thomas Thistlewood",
+        "Mr. Jn: Hustis"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Lincoln Dist",
+      "Glocester State"
+    ],
+    "economy": [
+      "gave him a New rifle & New hoes",
+      "gave each a Jacket",
+      "gave Jimmy a bill, to buy Provisions till Sunday"
+    ],
+    "weather": null,
+    "punishment": [
+      "Had him flogged"
+    ],
+    "slavery": [
+      "Sent him by Lincoln to the Glocester State, to work with the rest of my Negroes.",
+      "Had him flogged",
+      "gave him a New rifle & New hoes",
+      "gave each a Jacket",
+      "gave Jimmy a bill, to buy Provisions till Sunday",
+      "Ralph Grand washed him, on the type Shoulder"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 5,
+    "entry_id": "Diary_11872825.pdf_55"
+  },
+  {
+    "transcription_verbatim": "ures near 5 feet 3 Inches, high.\nThey Set out half Post 10 A.M.\n\na He Comb died.\nX Cleared out Library effectually.\nXX I.M. (or Abbess) teaching in Hosh Room, Aunt Jack D: &c: quod &c: & 2 bills.\n\nFriday 25th: Lincoln Dist: Pompey, &c: Do:\nMr. Townshend Sent a Dunghill hen, & 15 young Game Fowls\nto raise for Halves. Write to her.\nEd: a Note from Mr. Hayward, Will Bartbys, hinting at Mr. Man.\nWrite an Answer by Charles, and Sent him Kimber on Trinket good.\nBilson on lightening, on way to Prolong life.\nAlso returned after Sundays four, about the Metropolis.\n163",
+    "transcription_normalized": "[Someone] measures near 5 feet 3 inches high.\nThey set out at half past 10 A.M.\n\nA he-comb died.\nCleared out the library effectually.\nI.M. (or Abbess) teaching in the Hosh Room, Aunt Jack D, and so on, which and so on, and 2 bills.\n\nFriday 25th: Lincoln District: Pompey, and so on. Do.\nMr. Townshend sent a dunghill hen and 15 young game fowls\nto raise for halves. Write to her.\nReceived a note from Mr. Hayward, Will Bartbys, hinting at Mr. Man.\nWrote an answer by Charles, and sent him Kimber on Trinket, which is good.\nBilson on lightning, on the way to prolong life.\nAlso returned after four Sundays, about the Metropolis.",
+    "people": [
+      {
+        "name": "Pompey",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Mr. Townshend",
+        "role": "white overseer/owner"
+      },
+      {
+        "name": "Mr. Hayward",
+        "role": "white overseer/owner"
+      },
+      {
+        "name": "Will Bartbys",
+        "role": "white overseer/owner"
+      },
+      {
+        "name": "Mr. Man",
+        "role": "white overseer/owner"
+      },
+      {
+        "name": "Charles",
+        "role": "enslaved person/servant"
+      },
+      {
+        "name": "I.M. (or Abbess)",
+        "role": "white person"
+      },
+      {
+        "name": "Aunt Jack D",
+        "role": "family"
+      }
+    ],
+    "geography": [
+      "Hosh Room",
+      "Lincoln Dist",
+      "Metropolis"
+    ],
+    "economy": [
+      "Dunghill hen, & 15 young Game Fowls to raise for Halves",
+      "2 bills"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Pompey (enslaved person, associated with Lincoln District)",
+      "Charles (likely an enslaved person or servant, sent on an errand)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": [
+      "Aunt Jack D"
+    ],
+    "religion": null,
+    "chunk_id": 6,
+    "entry_id": "Diary_11872825.pdf_55"
+  }
+]

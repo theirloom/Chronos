@@ -1,0 +1,91 @@
+[
+  {
+    "transcription_verbatim": "z: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for do: Viz: for\n\n(Sunday 15th Augt: 1775. x Lincoln Dists: Company &c):\nMy Cattle are very troublesome, in getting into of: Irish Love, &c:\nGreedily destroying almost every thing.\n\nTwo of my Whistling Ducks, Wanting, I suspect, & I shall never\nSee them again. They went into of: Penguin some bottoms &c\nIt is Said Mr: Walter home is going to be Married to one of the\nMiss Donaldsons.\n\nIt is Said John Young has carried away 3 of of: Higgins's M.t\nDonnells, bought of him, but that Mr: Young aboud M.t: Donnells.\n\nWednesday 16th x Lincoln Dists: Company, &c:\n\nFor Threed, a bitt.\n\nThe Forthly passenger, A bitt. Deon 2 D: Indian hale & Behroe 2 D:\nRidney Deons: D: & Tiffle 2 D: = 1150 bitts.\n\nRecd: a Letter of 11th: in the Date from Mr: M. Smith, Said Hatiye\nRecd: a Letter from John Cordon, Esqr: of 9th: in the Date\nWith an office of 712 of the appointment. Paid Postage of bitts.\n\n* Jemmy has lost my Letter & News bag today: it seems.\n\n159.",
+    "transcription_normalized": "Sunday, 15th August 1775. (Lincoln Districts Company, etc.):\nMy cattle are very troublesome, getting into 'Irish Love', etc., greedily destroying almost everything.\n\nTwo of my whistling ducks are missing, I suspect, and I shall never see them again. They went into 'Penguin' some bottoms, etc.\nIt is said Mr. Walter Home is going to be married to one of the Miss Donaldsons.\n\nIt is said John Young has carried away three individuals from Higgins's Mount Donnells, bought from him, but that Mr. Young about Mount Donnells.\n\nWednesday, 16th (Lincoln Districts Company, etc.):\n\nFor thread, one bitt.\n\nThe fourthly passenger, one bitt. Deon two dollars; Indian Hale and Behroe two dollars; Ridney Deons: one dollar; and Tiffle two dollars = 1150 bitts.\n\nReceived a letter dated 11th from Mr. M. Smith, who said Hatiye received a letter from John Cordon, Esquire, dated 9th, with an office of 712 of the appointment. Paid postage of bitts.\n\nJemmy has lost my letter and news bag today, it seems.\n\n159.",
+    "people": [
+      {
+        "name": "Mr: Walter home",
+        "role": "white overseer/owner/other"
+      },
+      {
+        "name": "Miss Donaldsons",
+        "role": "white overseer/owner/other"
+      },
+      {
+        "name": "John Young",
+        "role": "white overseer/owner/other"
+      },
+      {
+        "name": "Higgins",
+        "role": "white overseer/owner/other"
+      },
+      {
+        "name": "Deon",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Indian hale",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Behroe",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Ridney Deons",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Tiffle",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Mr: M. Smith",
+        "role": "white overseer/owner/other"
+      },
+      {
+        "name": "Hatiye",
+        "role": "enslaved person"
+      },
+      {
+        "name": "John Cordon, Esqr:",
+        "role": "white overseer/owner/other"
+      },
+      {
+        "name": "Jemmy",
+        "role": "enslaved person"
+      }
+    ],
+    "geography": [
+      "Lincoln Dists:",
+      "Irish Love",
+      "Penguin",
+      "M.t Donnells"
+    ],
+    "economy": [
+      "For Threed, a bitt.",
+      "The Forthly passenger, A bitt.",
+      "Deon 2 D:",
+      "Indian hale & Behroe 2 D:",
+      "Ridney Deons: D:",
+      "Tiffle 2 D:",
+      "Total 1150 bitts",
+      "office of 712 of the appointment",
+      "Paid Postage of bitts.",
+      "bitt (currency)",
+      "D (currency, likely Dollar)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "John Young carried away 3 individuals from Higgins's M.t Donnells, bought from him, implying transfer of enslaved people as property.",
+      "Payments made to enslaved individuals (Deon, Indian hale, Behroe, Ridney Deons, Tiffle) for labor or allowances.",
+      "Jemmy, an enslaved person, lost the letter and news bag, indicating a role in domestic or administrative tasks."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 7,
+    "entry_id": "Diary_11872825.pdf_53"
+  }
+]

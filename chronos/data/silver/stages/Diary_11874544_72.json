@@ -1,0 +1,80 @@
+[
+  {
+    "transcription_verbatim": "Poetet undertrich. 6.\nFine Red & White Twisted ditto.\nhet, Spore helt Wonde.\nMaglia. 6 yds. 40\u00bd Inches Wide.\nCombrich. 4 yds. 29\u00bd Inches Wide.\nRussia Drab 27\u00bd yds. 29 Inches Wide.\nBlue Broad Cloth. 5\u00bd yds. Lining &c.\nWriting Paper. 10 Quire &c.\nSelling Box. 6 Shite.\nBefor\nInk Powder. 2 Dozen.\nDimity. 28 Pounds.\nhope having Husbandry. By F. Hare Hill Esqre. 3.3. D: Land: 1761. Copper Colls.\na Compleat System of his bandry. Compiled from his Original Papers.\nInts. of: F: Folia. 2 Quire &c. Printed for S: Birt in Avemary Lane, 1756. Copper Colls.\nThe Compleat Distiller. By Hy. U. Copper Distiller. 8vo. Lond: 1759. Copper Colls.\nThe British Herdsman. By pt: Hy. and Martha Bradley. 2 Vol: 8vo. Lond: Copper Colls.\nShortest Rules in Arithmetic. By H. Wilson. Land & Practical Surveyor for J. & K. Knapton in Ludgate Street.\n215\n1750.\nThe Koran, Commonly Call'd Alcoran of Mahommed; Translated &c. by\nGeorge Sale. &c. &c.",
+    "transcription_normalized": "Poetet undertrich. 6.\nFine Red and White Twisted [fabric/item].\nHeat, Spore, held Wound.\nMaglia. 6 yards, 40\u00bd inches wide.\nCambric. 4 yards, 29\u00bd inches wide.\nRussia Drab. 27\u00bd yards, 29 inches wide.\nBlue Broadcloth. 5\u00bd yards. Lining, etc.\nWriting Paper. 10 Quire, etc.\nSelling Box. 6 Sheets.\nBefore\nInk Powder. 2 Dozen.\nDimity. 28 Pounds.\nHope having Husbandry. By F. Hare Hill, Esquire. 3.3. D. Land: 1761. Copper Engravings.\nA Complete System of Husbandry. Compiled from his Original Papers.\nInstructions of: F: Folia. 2 Quire, etc. Printed for S. Birt in Avemary Lane, 1756. Copper Engravings.\nThe Complete Distiller. By Henry U. Copper Distiller. Octavo. London: 1759. Copper Engravings.\nThe British Herdsman. By Henry and Martha Bradley. 2 Volumes. Octavo. London: Copper Engravings.\nShortest Rules in Arithmetic. By H. Wilson, Land and Practical Surveyor, for J. and K. Knapton in Ludgate Street.\n[Page] 215.\n[Published] 1750.\nThe Koran, Commonly Called Alcoran of Mohammed; Translated, etc., by George Sale, etc., etc.",
+    "people": [
+      "F. Hare Hill",
+      "S. Birt",
+      "Hy. U. Copper Distiller",
+      "Hy. Bradley",
+      "Martha Bradley",
+      "H. Wilson",
+      "J. Knapton",
+      "K. Knapton",
+      "George Sale",
+      "Mahommed"
+    ],
+    "geography": [
+      "Avemary Lane",
+      "Lond",
+      "Ludgate Street"
+    ],
+    "economy": {
+      "goods": [
+        "Poetet undertrich",
+        "Fine Red & White Twisted ditto",
+        "Maglia",
+        "Combrich",
+        "Russia Drab",
+        "Blue Broad Cloth",
+        "Lining",
+        "Writing Paper",
+        "Selling Box",
+        "Ink Powder",
+        "Dimity",
+        "hope having Husbandry (book)",
+        "a Compleat System of his bandry (book)",
+        "Ints. of: F: Folia (publication)",
+        "The Compleat Distiller (book)",
+        "The British Herdsman (book)",
+        "Shortest Rules in Arithmetic (book)",
+        "The Koran (book)"
+      ],
+      "quantities_measurements": [
+        "6 (Poetet undertrich)",
+        "6 yds (Maglia)",
+        "40\u00bd Inches Wide (Maglia)",
+        "4 yds (Combrich)",
+        "29\u00bd Inches Wide (Combrich)",
+        "27\u00bd yds (Russia Drab)",
+        "29 Inches Wide (Russia Drab)",
+        "5\u00bd yds (Blue Broad Cloth)",
+        "10 Quire (Writing Paper)",
+        "6 Shite (Selling Box)",
+        "2 Dozen (Ink Powder)",
+        "28 Pounds (Dimity)",
+        "2 Quire (Ints. of: F: Folia)",
+        "2 Vol (The British Herdsman)"
+      ],
+      "dates": [
+        "1761",
+        "1756",
+        "1759",
+        "1750"
+      ],
+      "notes": [
+        "Copper Colls. (Copper Engravings/Illustrations)"
+      ]
+    },
+    "weather": null,
+    "punishment": null,
+    "slavery": null,
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": [
+      "The Koran, Commonly Call'd Alcoran of Mahommed"
+    ],
+    "chunk_id": 0,
+    "entry_id": "Diary_11874544.pdf_72"
+  }
+]

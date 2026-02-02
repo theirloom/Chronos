@@ -1,0 +1,80 @@
+[
+  {
+    "transcription_verbatim": "Thursday August 26th: 1784. & Negroes Employed\nto the Hay, returned to Dinner.\nG.M. too went to Bend, therefore Employed Joren Dressing\nabout ye. Dwelling house & affairs.\n\nFor 2 Boards Belonging Eygget Abba. 4 bits.\n\nFriday 27th: & Negroes Binding Transit Fare grose.\n\nMr. Simpson Came over & Dined with me, & Paid the 1/2 of his\nRice for French Peas 3 bits & Cabbage 3 bits = 1000 bits.\n\nRice for Indian hole 2 bits & Turnips 2 bits = 1004 bits.\n\nSaturday 28th: & gave the Negroes To-Day. X at Night in\n+ Gave: a Hatte from Mr. Walker, with the 2 Hooks & Pint him.\nHow Sent him 54th: Val: 1/2 of Herring & Yams on Woman 2 Valls:\n\nSent Mr. Simpsons Yams, a Calabash of Salt, Costo to 467.\nSimpson & he Sent me a little Guinea in to plant:\n\nWith Rice Hayward Sent me a bit of hope & 2 Salt her two\nlarge Musketts.\n\nSunday 29th: x For Provisions 2 bits. x For Cash Do:\nx Sally H. Do: x Mary Do: x and for Cash Do:\nx a very great Flood. Negroe to Wear Shoes, No. 3.\nMr. Wilson Sent me a fore 2d. of Cotton, & Sent him a Mess\nof Peas, and Some Herole.\nM.M. Rode to the Clay Ground and Mr. P. Negroe, & returned.\nP. 14 bits for Angelicas Negro.\nNegroe fat in Mr. Wilson Store, With Julines having Sazy.\nMr. Hagward, Negroe Weight 52, & Nelly's young (lite)\nPayments, July 7: 1706. 1707 & 1708. Security to\nPaul Wood & Hale. And to Deliver them bits: & Meat.\nCandle Coffee, Jany, &c. Doctor they will not go, & are\nquite refractory.\nDined at Mr. Wilsons, or Did also, Mr. John Somerville.\nMr. James Sharpe, in Mr. Anthony Hoffdeus, Mr. Lewis Robertson.\nAnd Mr. James Robertson.\nPd: a Note from Mr. Offie Hagward, Write to her before.",
+    "transcription_normalized": "Thursday August 26th: 1784. The enslaved people employed to the hay, returned to dinner.\nG.M. also went to Bend, therefore employed Joren dressing about the dwelling house and affairs.\n\nFor 2 boards belonging to Eygget Abba, 4 bits.\n\nFriday 27th: The enslaved people binding transit fare gross.\n\nMr. Simpson came over and dined with me, and paid half of his rice for French peas, 3 bits, and cabbage, 3 bits, totaling 1000 bits.\n\nRice for Indian hole, 2 bits, and turnips, 2 bits, totaling 1004 bits.\n\nSaturday 28th: And gave the enslaved people today. At night, also gave: a hat from Mr. Walker, with the 2 hooks and pint for him.\nHe sent him 54th: valuation: half of herring and yams on a woman, 2 values.\n\nSent Mr. Simpson's yams, a calabash of salt, costing 467.\nSimpson and he sent me a little guinea to plant.\n\nWith rice, Hayward sent me a bit of hope and 2 salt, her two large muskets.\n\nSunday 29th: For provisions, 2 bits. For cash, ditto. For Sally H., ditto. For Mary, ditto. And for cash, ditto.\nA very great flood. An enslaved person to wear shoes, No. 3.\nMr. Wilson sent me for two pence worth of cotton, and I sent him a mess of peas, and some Herole.\nM.M. rode to the Clay Ground and Mr. P.'s enslaved person, and returned.\nPaid 14 bits for Angelica's enslaved person.\nAn enslaved person sat in Mr. Wilson's store, with Julines having Sazy.\nMr. Hagward, an enslaved person weighing 52, and Nelly's young (light).\nPayments, July 7: 1706, 1707, and 1708. Security to Paul Wood and Hale. And to deliver them bits, and meat, candle, coffee, January, etcetera. Doctor, they will not go, and are quite refractory.\nDined at Mr. Wilson's, as did also, Mr. John Somerville, Mr. James Sharpe, in Mr. Anthony Hoffdeus, Mr. Lewis Robertson, and Mr. James Robertson.\nPaid a note from Mr. Offie Hagward, written to her before.",
+    "people": {
+      "enslaved_people": [
+        "Joren",
+        "Eygget Abba",
+        "Angelicas Negro",
+        "Julines",
+        "Nelly",
+        "Paul Wood",
+        "Hale"
+      ],
+      "white_overseers_owners": [
+        "G.M.",
+        "Mr. Simpson",
+        "Mr. Walker",
+        "Hayward",
+        "Mr. Wilson",
+        "M.M.",
+        "Mr. P.",
+        "Mr. John Somerville",
+        "Mr. James Sharpe",
+        "Mr. Anthony Hoffdeus",
+        "Mr. Lewis Robertson",
+        "Mr. James Robertson",
+        "Mr. Offie Hagward",
+        "Mr. Hagward"
+      ],
+      "family": null,
+      "other_individuals": [
+        "Sally H.",
+        "Mary"
+      ]
+    },
+    "geography": [
+      "Bend",
+      "Dwelling house",
+      "Clay Ground",
+      "Mr. Wilson Store"
+    ],
+    "economy": [
+      "For 2 Boards Belonging Eygget Abba. 4 bits.",
+      "Paid the 1/2 of his Rice for French Peas 3 bits & Cabbage 3 bits = 1000 bits.",
+      "Rice for Indian hole 2 bits & Turnips 2 bits = 1004 bits.",
+      "Sent him 54th: Val: 1/2 of Herring & Yams on Woman 2 Valls:",
+      "a Calabash of Salt, Costo to 467.",
+      "For Provisions 2 bits.",
+      "For Cash Do:",
+      "Sally H. Do:",
+      "Mary Do:",
+      "for Cash Do:",
+      "Mr. Wilson Sent me a fore 2d. of Cotton",
+      "Pd. 14 bits for Angelicas Negro.",
+      "Payments, July 7: 1706. 1707 & 1708. Security to Paul Wood & Hale. And to Deliver them bits: & Meat. Candle Coffee, Jany, &c.",
+      "Pd: a Note from Mr. Offie Hagward"
+    ],
+    "weather": [
+      "a very great Flood."
+    ],
+    "punishment": null,
+    "slavery": [
+      "Negroes Employed to the Hay",
+      "Employed Joren Dressing about ye. Dwelling house & affairs.",
+      "Negroes Binding Transit Fare grose.",
+      "gave the Negroes To-Day. X at Night in + Gave: a Hatte from Mr. Walker, with the 2 Hooks & Pint him.",
+      "Negroe to Wear Shoes, No. 3.",
+      "Pd. 14 bits for Angelicas Negro.",
+      "Negroe fat in Mr. Wilson Store, With Julines having Sazy.",
+      "Mr. Hagward, Negroe Weight 52, & Nelly's young (lite)",
+      "Security to Paul Wood & Hale. And to Deliver them bits: & Meat. Candle Coffee, Jany, &c. Doctor they will not go, & are quite refractory."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_12045829.pdf_46"
+  }
+]

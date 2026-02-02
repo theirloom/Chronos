@@ -1,0 +1,77 @@
+[
+  {
+    "transcription_verbatim": "p. 234\nImage ID: 12047043\nJott. June 10th. Hale & Juniel.\nSeptember. \u2013 Joan Stanton & (attle.\nMichael Stites Hale.\n2 Joan Holt & D. Ditto.\nHack & Mits\nCopper fuel &c.\nWine & Sugar & Quention.\nQuater Pint &c.\nJoan For Holter.\nHerves & Fables.\n2 Chair, 2 Fables.\na Cupboard.\na Cofer mill\na Candlestick.\na Striped Cottle Fable, a White Cottle Marguito & Pat & A Fable\nOld hoe knife. Willson Holts, & Willson.\nNancy Hill delivered to mr Kerich, & fed all Stetime.\nHilly, ase &c, & fed, her schrend & 20. Fith 2.10\nMary Worth &c. In? Holter, in hospefully feed in the Copertons, She\n544 days, Negroes &c. between July 25th 1793 & Aug 25th 1794. Ditto Ditto\n=251.0.0 Afden For Men Watt, & alttien\n234\n\n+ Gave Dawney. for Saddle & Bridle, Medicines & hatchet.\nIn my. Clothes, Cattle, &c. from Master & Mistress &\n\nNegroen thien Stille & hos, Drafts, &c.\n\n235",
+    "transcription_normalized": "Jottings, June 10th: Hale and Juniel. September: Joan Stanton and cattle. Michael Stites Hale. Two Joan Holt and Ditto. Hack and Mits. Copper fuel, et cetera. Wine and Sugar and Quention. Quarter Pint, et cetera. Joan For Holter. Herves and Tables. Two Chairs, Two Tables. A Cupboard. A Coffee mill. A Candlestick. A Striped Cottle Table, a White Cottle Marguito and Pat and A Table. Old hoe knife. Willson Holts, and Willson. Nancy Hill delivered to Mr. Kerich, and fed all sometime. Hilly, [unclear] et cetera, and fed, her [unclear] and 20. With 2.10. Mary Worth, et cetera. In? Holter, in hospitably fed in the [unclear], She. 544 days, Negroes, et cetera, between July 25th 1793 and August 25th 1794. Ditto Ditto. 251.0.0 [unclear] for Men Watt, and [unclear]. Gave Dawney for Saddle and Bridle, Medicines and hatchet. In my Clothes, Cattle, et cetera, from Master and Mistress, et cetera. Negroes, [unclear] Stille and [unclear], Drafts, et cetera.",
+    "people": {
+      "enslaved_people": [
+        "Nancy Hill",
+        "Hilly",
+        "Mary Worth",
+        "Dawney",
+        "Stille"
+      ],
+      "white_overseers_owners": [
+        "Mr. Kerich",
+        "Master",
+        "Mistress"
+      ],
+      "family": null,
+      "other_individuals": [
+        "Hale",
+        "Juniel",
+        "Joan Stanton",
+        "Michael Stites Hale",
+        "Joan Holt",
+        "Hack",
+        "Mits",
+        "Joan For Holter",
+        "Herves",
+        "Willson Holts",
+        "Willson",
+        "Men Watt"
+      ]
+    },
+    "geography": null,
+    "economy": [
+      "Cattle",
+      "Copper fuel",
+      "Wine",
+      "Sugar",
+      "Quention (item/ingredient)",
+      "Quarter Pint",
+      "2 Chair",
+      "2 Fables (Tables)",
+      "a Cupboard",
+      "a Cofer mill (Coffee mill)",
+      "a Candlestick",
+      "a Striped Cottle Fable (Table)",
+      "a White Cottle Marguito",
+      "Pat (item)",
+      "A Fable (Table)",
+      "Old hoe knife",
+      "2.10 (monetary value)",
+      "251.0.0 (monetary value)",
+      "Saddle",
+      "Bridle",
+      "Medicines",
+      "hatchet",
+      "Clothes",
+      "Drafts (financial)"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Nancy Hill delivered to mr Kerich (transfer of an enslaved person)",
+      "fed all Stetime (provisioning of enslaved people)",
+      "Hilly, ase &c, & fed, her schrend & 20 (provisioning of enslaved people)",
+      "Mary Worth &c. In? Holter, in hospefully feed in the Copertons (provisioning/care of an enslaved person)",
+      "544 days, Negroes &c. between July 25th 1793 & Aug 25th 1794 (accounting for enslaved labor/presence)",
+      "Negroen thien Stille & hos, Drafts, &c. (mention of enslaved people, possibly related to labor or transfer)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11875008.pdf_78"
+  }
+]

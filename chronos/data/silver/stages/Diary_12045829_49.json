@@ -1,0 +1,99 @@
+[
+  {
+    "transcription_verbatim": "Monday 13th: September 1784. Continued. X For Jarod a bit.\nQu. for Chocolate 6. bits \u2014 5A bits in all Sold.\nPot for Cabbage 4 bits & Water Melons, 1 bit = 1060 bits.\nIt was said by Mr. A. W. Langston, that at Jown all the telligenter\nwas Property, by Mr. Foode, up at George Frame\nhe was gone for Virginia.\nTuesday 14th: X Mignon J: & in New garden.\nMr. ThS. Parker returned my Hooker Xm-n: for Mignon for food.\nConghup down to Waywood\nMr. W.M. imedia that a P. of Food X only one had to sell Smith George.\nMr. Wilson Bucktheits with me, about half past 5 in the\nMorning We Set out for Sommers Lodge, got there about\n\u00bd past 9, the Hood, very bad, Jim & I went there\nthe Evening, then Went home, when got about 2 past 5.\na Blustering Disagreable Day: but Mr. Drummond, wrote\nis very respectfully Situated.\nWat Jim, Mr. Downey, Mr. Jn: Sommers, Mr. Wilson, myself, &c.\nHome, Jindsey & Smith.",
+    "transcription_normalized": "Monday 13th: September 1784. Continued. Paid for Jarod a bit.\nPaid for Chocolate 6 bits \u2014 5A bits in all Sold.\nPaid for Cabbage 4 bits & Water Melons, 1 bit = 1060 bits.\nIt was said by Mr. A. W. Langston, that at Town all the intelligence\nwas Property, by Mr. Foode, up at George Frame\nhe was gone for Virginia.\nTuesday 14th: Mignon [worked] in New Garden.\nMr. Thomas Parker returned my hooker [unclear abbreviation] for Mignon for food.\n[Someone] went down to Waywood.\nMr. W.M. informed that a parcel of food [which] only one had to sell Smith George.\nMr. Wilson [unclear] with me, about half past 5 in the\nMorning. We set out for Sommers Lodge, got there about\nhalf past 9. The road was very bad. Jim and I went there\nin the Evening, then went home, when we got back about half past 5.\nA blustering, disagreeable day: but Mr. Drummond wrote\n[that it] is very respectfully situated.\n[?] Jim, Mr. Downey, Mr. John Sommers, Mr. Wilson, myself, &c.\nHome, Jindsey and Smith.",
+    "people": [
+      {
+        "name": "Jarod",
+        "status": "enslaved person"
+      },
+      {
+        "name": "Mr. A. W. Langston",
+        "status": "white individual"
+      },
+      {
+        "name": "Mr. Foode",
+        "status": "white individual"
+      },
+      {
+        "name": "Mignon",
+        "status": "enslaved person"
+      },
+      {
+        "name": "Mr. ThS. Parker",
+        "status": "white individual"
+      },
+      {
+        "name": "Smith George",
+        "status": "white individual"
+      },
+      {
+        "name": "Mr. Wilson",
+        "status": "white individual"
+      },
+      {
+        "name": "Jim",
+        "status": "enslaved person"
+      },
+      {
+        "name": "Mr. Drummond",
+        "status": "white individual"
+      },
+      {
+        "name": "Mr. Downey",
+        "status": "white individual"
+      },
+      {
+        "name": "Mr. Jn: Sommers",
+        "status": "white individual"
+      },
+      {
+        "name": "Jindsey",
+        "status": "unclear status"
+      },
+      {
+        "name": "Smith",
+        "status": "unclear status"
+      },
+      {
+        "name": "Thistlewood",
+        "status": "diarist"
+      }
+    ],
+    "geography": [
+      "Virginia",
+      "Jown (Town)",
+      "George Frame",
+      "New Garden",
+      "Waywood",
+      "Sommers Lodge",
+      "Home"
+    ],
+    "economy": [
+      "Payment for Jarod (a bit)",
+      "Purchase of Chocolate (6 bits)",
+      "Sale of 5A bits in total",
+      "Purchase of Cabbage (4 bits)",
+      "Purchase of Water Melons (1 bit)",
+      "Total value mentioned (1060 bits)",
+      "Transaction involving Mignon's labor/service for food",
+      "Sale of a parcel of food to Smith George"
+    ],
+    "weather": [
+      "A blustering, disagreeable day"
+    ],
+    "punishment": null,
+    "slavery": [
+      "Payment related to enslaved person Jarod",
+      "Statement: 'at Town all the intelligence was Property' (referring to enslaved people as property)",
+      "Mignon working in New Garden",
+      "Mignon's labor/service exchanged for food",
+      "Jim accompanying Thistlewood (common for enslaved attendants)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_12045829.pdf_49"
+  }
+]

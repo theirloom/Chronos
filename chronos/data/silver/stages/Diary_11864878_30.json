@@ -1,0 +1,70 @@
+[
+  {
+    "transcription_verbatim": "Monday 15: May 1769. x Whit for Monday. Cumberland Ret. &c.\nCadiz, John, Tommy and Sally, weeding in ye. garden\nThere laid up, doing some. Dompel at Muslewhite yet.\n\nThis Morning Sent John by Jimmy on Machie\nsafe to School\nagain: gave him a bill.\n\n* a good deal not well, Pain in my Home, &c. Morning Still continues\nyellowish, last Night in facoolentary, &c.......\n\nThen Went to Hogel, at Egypt, Did Tobay.\n+ Small Thisted With Patrick Lusheba &c.\n\nTuesday 16th. x Cumberland and John, James &c: Water out of ye: old\nConce, &c. Hather or Forty for Vine Labour, in in ye: old Conce.\nWest not hoeing in ye: garden &c. x Wm. m: Song at my house.\n\nSent m: Sayward a bill of my round Cheese by Jimmy.\nB.\nH.d. a Chicken filled for Dinner. x For Gaved, a bill. For John, 2 bills.\n\nFor 32 eggs a bill. For Indian Role, 2 bills, and Lime Yenza a bill. 312 bill\n+3=315 bill\n# for filowing Shot a bald Wheat Seal, and a Swine in ye: Marsh back of Pond.\n\nEd. Night Egypt, Lucy Come over to acquaint m. Hatherly had got\n91",
+    "transcription_normalized": "Monday, May 15, 1769. Whit Monday. Cumberland returned, etc.\nCadiz, John, Tommy, and Sally weeding in the garden.\nThere laid up, doing some work at Muslewhite yet.\n\nThis morning sent John by Jimmy on Machie safely to school again; gave him a bill.\n\nA good deal not well, pain in my head, etc. Morning still continues yellowish, last night in a feverish state, etc.\n\nThen went to Hogel, at Egypt, did tobacco work.\nSmall task with Patrick Lusheba, etc.\n\nTuesday, 16th. Cumberland and John, James, etc., watered out of the old Contee, etc. Hather or Forty for vine labor, in the old Contee.\nWest not hoeing in the garden, etc. William M. Song at my house.\n\nSent Mr. Sayward a bill of my round cheese by Jimmy.\nHad a chicken killed for dinner. For Gaved, a bill. For John, 2 bills.\n\nFor 32 eggs, a bill. For Indian Roll, 2 bills, and Lime Yenza, a bill. 312 bills + 3 = 315 bills.\nFor following, shot a bald wheat seal, and a swine in the marsh back of the pond.\n\nEvening. Night. Egypt. Lucy came over to acquaint Mr. Hatherly had got...",
+    "people": {
+      "enslaved": [
+        "Cumberland",
+        "Cadiz",
+        "John",
+        "Tommy",
+        "Sally",
+        "Jimmy",
+        "James",
+        "Hather",
+        "Forty",
+        "West",
+        "Gaved",
+        "Lucy"
+      ],
+      "white_overseers_owners": [
+        "Patrick Lusheba",
+        "Wm. m: Song",
+        "Mr. Sayward",
+        "Mr. Hatherly"
+      ],
+      "family": null
+    },
+    "geography": [
+      "garden",
+      "Muslewhite",
+      "Hogel",
+      "Egypt",
+      "old Conce",
+      "my house",
+      "Marsh back of Pond"
+    ],
+    "economy": [
+      "bill",
+      "round Cheese",
+      "chicken",
+      "32 eggs",
+      "Indian Role",
+      "Lime Yenza",
+      "Tobay",
+      "hunting",
+      "312 bill +3=315 bill"
+    ],
+    "weather": [
+      "Morning Still continues yellowish"
+    ],
+    "punishment": null,
+    "slavery": [
+      "Cadiz, John, Tommy and Sally, weeding in ye. garden",
+      "Sent John by Jimmy on Machie safe to School",
+      "Cumberland and John, James &c: Water out of ye: old Conce",
+      "Hather or Forty for Vine Labour",
+      "West not hoeing in ye: garden",
+      "Sent m: Sayward a bill of my round Cheese by Jimmy",
+      "For Gaved, a bill. For John, 2 bills.",
+      "Lucy Come over to acquaint m. Hatherly"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": [
+      "Whit for Monday"
+    ],
+    "chunk_id": 0,
+    "entry_id": "Diary_11864878.pdf_30"
+  }
+]

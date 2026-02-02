@@ -1,0 +1,151 @@
+[
+  {
+    "transcription_verbatim": "In the Morning I rode to Savanna la Mar, and\nput my Clothes\nin each Thing, bag: Went with Billy Lock, m:r Jogles, m:r Hume,\nto Drink Porter at In:r Tho: Tomlinson's, got home before\n8 o'Clock. Goto: I rode down with the nightt & ambador, with\ntho: backwards, Which Surprized many People.\n\n+ Cost: Willion hon bruted to day for the good fear of the\nJailor, he Swore the Peace against I. Watt in gool, by\nm:r Brodie. m:r Tho: Tomlinson Baild him.\n\n(Tuesday 26: X Strong Dist:r Surrey & Habe Di:a\nNegroes Dunging and Digging over the Vine Jr: in ye: New garden.\n\nFood Sworn of Hues, N:o 57.\n\n+ John not fully, gave him a Dose of Salts.\n\nAbout 2 y:M: Martilla took Both a Fitts, Such as She has\nhad Before, Which held near 3 hours, Before She Could Speak.\n\nJoseph koning took ye Hocks, N:o 25, & 26, full, but little honey.\n\n+ At Night Cum Whibi:\n\n+ Expired, and began to use, New Cash of Sugar from Egypt.\n\n144\n\nWednesday 27th: July 1774. X Stage D: at Salisbury and Chabot:\nMatilda better, gave her a Dose of Salts.\n\nX Migrow finished in New Garden by Breakfast time, Then Went to\nClearing away Logwood as before.\n\n+ To Mr White, Veggale Come to Grind Their Axes, &c, but I turned them\nBack, Without Setting them. He W: not buy me a New Grindstone.\n\nX a Use Hung me under my left Eye, & I think one Much.\nMr Walker Sent me a fine Snook, by Sarah.\n\nFor Wood, a bitte & a Bottle of Rum, 2 bitte.\n\n+ Recd: for Asparagus 5 bitte, Jadin half & Bchroe 3 D: = 924\n\nRecd: for Eggs, a bitte = 926 bitte. X 925 ought to be\n\nyour Coffer, a New Still, X he tried Drugs a The Lambs.\n\nTerrible Lightning this afternoon, John Threw Down the Lightning\nRod at y: Post and of gl: Guttering, but no N: visible Mark on it.\n\nIn y: Evening took up 1 Hater of Bees, 91: 16 & 24.\n\nTook a Swarm of Bees 91: 50.\n\nX Mr. hore and hayesunt Sailed.\n145",
+    "transcription_normalized": "In the morning I rode to Savanna-la-Mar, and put my clothes in each thing, bag. Went with Billy Lock, Mr. Joggles, Mr. Hume, to drink porter at Innkeeper Thomas Tomlinson's, got home before 8 o'clock. Later: I rode down with the night and ambassador, with Thomas backwards, which surprised many people.\n\nCost: William [surname unclear, possibly Honbruted] today for the good conduct of the Jailor, he swore the peace against I. Watt in gaol, by Mr. Brodie. Mr. Thomas Tomlinson bailed him.\n\n(Tuesday 26: Cross: Strong Distemper, Surrey, and Habe Diarrhea. Negroes dunging and digging over the Vine Junior in the New Garden.\n\nFood Swarm of Hives, Number 57.\n\nJohn not fully recovered, gave him a dose of salts.\n\nAbout 2 in the morning, Matilda took a fit, such as she has had before, which held near 3 hours, before she could speak.\n\nJoseph [surname unclear, possibly Koning] took the hives, Numbers 25 and 26, full, but little honey.\n\nAt night, cum Whibby.\n\nExpired, and began to use, new cask of sugar from Egypt.\n\nWednesday 27th: July 1774. Cross: Stage Driver at Salisbury and Chabot. Matilda better, gave her a dose of salts.\n\nCross: Migro finished in New Garden by breakfast time, then went to clearing away logwood as before.\n\nTo Mr. White, vagrants came to grind their axes, etc., but I turned them back, without setting them. He would not buy me a new grindstone.\n\nCross: A wasp stung me under my left eye, and I think one much.\nMr. Walker sent me a fine snook, by Sarah.\n\nFor wood, a bitt and a bottle of rum, 2 bitts.\n\nReceived for asparagus 5 bitts, Jadin half [a bitt] and Bchroe 3 drams. [Accounting reference] 924.\n\nReceived for eggs, a bitt. [Accounting reference] 926 bitts. Cross: 925 ought to be.\n\nYour coffer, a new still. Cross: He tried drugs on the lambs.\n\nTerrible lightning this afternoon. John threw down the lightning rod at the post and of glass guttering, but no visible mark on it.\n\nIn the evening took up 1 hogshead of bees, [hives] 91, 16, and 24.\n\nTook a swarm of bees [hive] 91: 50.\n\nCross: Mr. Hore and Mr. Hayes sailed.",
+    "people": {
+      "enslaved": [
+        "Matilda",
+        "John",
+        "Joseph",
+        "Migro",
+        "Sarah",
+        "Jadin",
+        "Bchroe",
+        "Whibby"
+      ],
+      "white_overseers_owners": [
+        "Thomas Thistlewood",
+        "Billy Lock",
+        "Mr. Joggles",
+        "Mr. Hume",
+        "Innkeeper Thomas Tomlinson",
+        "William [Honbruted]",
+        "I. Watt",
+        "Mr. Brodie",
+        "Mr. Thomas Tomlinson",
+        "Mr. White",
+        "Mr. Walker",
+        "Mr. Hore",
+        "Mr. Hayes"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Savanna-la-Mar",
+      "Jail",
+      "Vine Junior in the New Garden",
+      "Salisbury",
+      "Chabot",
+      "New Garden",
+      "Egypt"
+    ],
+    "economy": {
+      "transactions": [
+        "Drinking porter",
+        "Bailing I. Watt",
+        "Not buying a new grindstone from Mr. White",
+        "Payment for wood (1 bitt and 1 bottle of rum, totaling 2 bitts)",
+        "Received 5 bitts for asparagus (Jadin half, Bchroe 3 drams)",
+        "Received 1 bitt for eggs"
+      ],
+      "goods_and_prices": [
+        "Porter",
+        "Sugar (from Egypt)",
+        "Grindstone",
+        "Wood",
+        "Rum (1 bottle)",
+        "Asparagus (5 bitts)",
+        "Eggs (1 bitt)",
+        "Coffer",
+        "New Still",
+        "Drugs (for lambs)"
+      ],
+      "currency": [
+        "Bitt",
+        "Dram"
+      ],
+      "debts_wagers": null
+    },
+    "weather": [
+      "Terrible lightning this afternoon"
+    ],
+    "punishment": null,
+    "slavery": [
+      "Enslaved people (Negroes) dunging and digging in the New Garden",
+      "Illness of enslaved people (Matilda, John)",
+      "Enslaved person (Joseph) collecting honey from hives",
+      "Enslaved person (Migro) clearing logwood",
+      "Enslaved person (Sarah) delivering fish",
+      "Enslaved people (Jadin, Bchroe) selling produce (asparagus)",
+      "Vagrants (Veggale) from another estate seeking to grind axes (turned away)",
+      "Enslaved person (John) handling a lightning rod"
+    ],
+    "sex_and_sexuality": [
+      "Sexual intercourse with Whibby (Cum Whibi)"
+    ],
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11872823.pdf_49"
+  },
+  {
+    "transcription_verbatim": null,
+    "transcription_normalized": null,
+    "people": [],
+    "geography": [],
+    "economy": [],
+    "weather": [],
+    "punishment": [],
+    "slavery": [],
+    "sex_and_sexuality": [],
+    "family_matters": [],
+    "religion": [],
+    "chunk_id": 1,
+    "entry_id": "Diary_11872823.pdf_49"
+  },
+  {
+    "transcription_verbatim": null,
+    "transcription_normalized": null,
+    "people": [],
+    "geography": [],
+    "economy": [],
+    "weather": [],
+    "punishment": [],
+    "slavery": [],
+    "sex_and_sexuality": [],
+    "family_matters": [],
+    "religion": [],
+    "chunk_id": 2,
+    "entry_id": "Diary_11872823.pdf_49"
+  },
+  {
+    "transcription_verbatim": null,
+    "transcription_normalized": null,
+    "people": [],
+    "geography": [],
+    "economy": [],
+    "weather": [],
+    "punishment": [],
+    "slavery": [],
+    "sex_and_sexuality": [],
+    "family_matters": [],
+    "religion": [],
+    "chunk_id": 3,
+    "entry_id": "Diary_11872823.pdf_49"
+  },
+  {
+    "transcription_verbatim": null,
+    "transcription_normalized": null,
+    "people": [],
+    "geography": [],
+    "economy": [],
+    "weather": [],
+    "punishment": [],
+    "slavery": [],
+    "sex_and_sexuality": [],
+    "family_matters": [],
+    "religion": [],
+    "chunk_id": 4,
+    "entry_id": "Diary_11872823.pdf_49"
+  }
+]

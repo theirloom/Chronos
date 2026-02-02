@@ -1,0 +1,39 @@
+[
+  {
+    "transcription_verbatim": "Wednesday 25th October 1796.\nhe Sent me Dont & go to the Will & Complained D. Hall who is\nill & hand.\n* Did not of the warm bath last Night, but took a\nLarge Specific Pill, which purged & griped me all Night.\nNever had a worse Night, between my Memory\n& gave abban Dollar for laying Shaber.\n\nThursday 26th X Higson about Stobolsk house.\nDr. Hill here in the forenoon.\n\n* Had the warm bath yesterday Evening, then took\n3 of the Pills Dr. Hill sent and a dram from pul\nout of the Vial, in Ginger Tea. Tested as well as\nCould be expected, much better than the Night before.\nbut intolerable Anxiety.\n\n+ Lincoln that 3 Fool.\n\nFriday 27th X Higson.\n\n+ Lincoln that 7 Fool. Sent Mrs. Gurney 3 And Fool all off.\n182",
+    "transcription_normalized": "Wednesday 25th October 1796.\nHe sent me [unclear, possibly 'down' or 'don't'] and go to the [unclear, possibly 'Will' or 'will'] and complained [to] Dr. Hall who is ill and [unclear, possibly 'at hand'].\nDid not [make use] of the warm bath last night, but took a large specific pill, which purged and griped me all night.\nNever had a worse night, between my memory [unclear connection] and gave a [unclear, possibly 'half a' or 'an'] dollar for laying Shaber.\n\nThursday 26th [Met] Higson about Stobolsk house.\nDr. Hill here in the forenoon.\n\nHad the warm bath yesterday evening, then took 3 of the pills Dr. Hill sent and a dram from [unclear, possibly 'powder' or 'pull'] out of the vial, in ginger tea. Rested as well as could be expected, much better than the night before, but [still had] intolerable anxiety.\n\n[Met] Lincoln that [had] 3 [unclear, possibly 'fowl', 'foals', or 'enslaved people' (derogatory)].\n\nFriday 27th [Met] Higson.\n\n[Met] Lincoln that [had] 7 [unclear, possibly 'fowl', 'foals', or 'enslaved people' (derogatory)]. Sent Mrs. Gurney 3 [unclear, possibly 'and' or 'another'] [unclear, possibly 'fowl', 'foals', or 'enslaved people' (derogatory)] all off.",
+    "people": {
+      "enslaved_people": [
+        "Shaber"
+      ],
+      "white_overseers_owners": [
+        "Dr. Hall",
+        "Dr. Hill",
+        "Higson",
+        "Mrs. Gurney",
+        "Lincoln"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Stobolsk house"
+    ],
+    "economy": [
+      "Payment of an unclear amount ('abban Dollar') for 'laying Shaber'.",
+      "Transactions involving 'Fool' (3 and 7 counts with Lincoln, 3 sent to Mrs. Gurney), possibly referring to animals (fowl, foals) or goods, or potentially enslaved people."
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Implied sexual exploitation: 'laying Shaber' (if Shaber is an enslaved woman).",
+      "Possible management/transfer of enslaved people: 'Lincoln that 3 Fool', 'Lincoln that 7 Fool', 'Sent Mrs. Gurney 3 And Fool all off' (if 'Fool' refers to enslaved individuals, possibly children or a derogatory term)."
+    ],
+    "sex_and_sexuality": [
+      "Sexual encounter: 'laying Shaber'."
+    ],
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_12045832.pdf_61"
+  }
+]

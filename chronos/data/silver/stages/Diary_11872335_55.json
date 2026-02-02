@@ -1,0 +1,87 @@
+[
+  {
+    "transcription_verbatim": "Wednesday, September 1: 1773. X Lincoln D: find about the\nlong Labor. X Negroes at yesterday.\nto Wm. Gode to the Cattle\nStat up an advertisement, at Mr. H. Nicholl's.\nRecd. for Walter Mellon a bitte & asparagus 3 bitte = 759 bitte\nThursday 2: X Lincoln D: X Negroes D:\nAbout 8. le. M. John Morris & Williams Esq. & and Mr. James,\nCome to See Mr. Jays Locker & Son Which I Shewed them.\nand I shed 1200 for them\nFor Sund, a bitte & York, 2 bitte & Mr. Pidds big from harbor fate.\nX Recd. for cucumbers a bitte Musk Melons a bitte, and Water Melons\n3 bitte = 764 bitte.\nAll day very ill and at Night had the Rheumatism\nterribly in my right Shoulder.\n\n161\nFriday 3: X Lincoln D: X Negroes D: for a Glue Shaving Box 10 bitte\n\nSaturday Allet 4 1773. X (nieln D: : Fortland, a bill.\nNegroes Manting Menguins on y: New bank Cost of the Home\nDillar, carrying Menguins, &c. had also Some Fragmitts\nDorts got and fetched out.\n\nX This Morning im Abba im Study, Hon: Mach: good: 2 bills.\nhad Dirt thrown in y: Com in y: New garden, to See if it will\nPrevent the Caterpillian destroying it all.\n\nX This Morning first took Mordonts Droys, begon with & at\nNight &\nMy gums are now So Spungy and Tender,\nthat She wont Sufford make them bleed even Washing my Tongue\nagainst them does. have almost a Continued head ach even\nmy Bones, Rheumatism frequently, has lately a Violent pain, &\nTotal Deafness in my right Ear, But y: Pain is now abated,\nand the roaring in Some M: Measure returned, but not So Perfect\nas Before. Besides, I much Suspect Stings, or Twitchings, in my\nhead. Much troubled with Giddiness: a frequent itching, with a\nSort of Itch, from about y: band Discoloration &c. This for money good.\na Seizinging Weakness, and Giddiness, &c. &c. Nothing would Serve &c.\n\n* Begon to Shear, a y: 3: Nine Shear, 11:2.",
+    "transcription_normalized": "Wednesday, September 1, 1773. Examined Lincoln D. and found out about the long labor. Examined Negroes yesterday. Went to William Gode for the cattle. Set up an advertisement at Mr. H. Nicholl's. Received for Walter Mellon: asparagus, 3 bits. (Running total: 759 bits).\nThursday 2. Examined Lincoln D. Examined Negroes D. About 8 in the morning, John Morris, Williams Esq., and Mr. James came to see Mr. Jay's Locker & Son, which I showed them. And I showed 1200 for them. For Sundries: a bit; for York, 2 bits; and Mr. Pidd's 'big' from Harbor Gate. Received for cucumbers: a bit; musk melons: a bit; and water melons: 3 bits. (Running total: 764 bits). All day very ill and at night had the rheumatism terribly in my right shoulder.\n\nFriday 3. Examined Lincoln D. Examined Negroes D. For a glue shaving box: 10 bits.\n\nSaturday 4, 1773. Examined Lincoln D. Portland, a bill. Negroes planting guinea grass on the new bank. Cost of the home dray, carrying guinea grass, etc. Had also some fragments of dirt got and fetched out.\n\nThis morning, in Abba, in study, Hon. Mach. good: 2 bills. Had dirt thrown in the corn in the new garden to see if it will prevent the caterpillar destroying it all.\n\nThis morning first took Mordant's drops, began with it at night. My gums are now so spongy and tender that she won't suffer them to bleed. Even washing my tongue against them does. I have almost a continued headache, even my bones. Rheumatism frequently. Has lately had a violent pain and total deafness in my right ear, but the pain is now abated, and the roaring in some measure returned, but not so perfect as before. Besides, I much suspect stings or twitchings in my head. Much troubled with giddiness; a frequent itching, with a sort of itch, from about the band, discoloration, etc. This for money good. A seizing weakness and giddiness, etc. Nothing would serve, etc.\n\nBegan to shear, at the 3rd nine shear, 11:2.",
+    "people": [
+      {
+        "name": "Lincoln D",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Wm. Gode",
+        "role": "white associate"
+      },
+      {
+        "name": "Mr. H. Nicholl",
+        "role": "white associate"
+      },
+      {
+        "name": "Walter Mellon",
+        "role": "white associate"
+      },
+      {
+        "name": "John Morris",
+        "role": "white associate"
+      },
+      {
+        "name": "Williams Esq.",
+        "role": "white associate"
+      },
+      {
+        "name": "Mr. James",
+        "role": "white associate"
+      },
+      {
+        "name": "Mr. Jay",
+        "role": "white associate"
+      },
+      {
+        "name": "York",
+        "role": "enslaved person"
+      },
+      {
+        "name": "Mr. Pidd",
+        "role": "white associate"
+      },
+      {
+        "name": "Mordont",
+        "role": "medical professional"
+      }
+    ],
+    "geography": [
+      "New bank",
+      "New garden",
+      "Harbor Gate",
+      "Portland"
+    ],
+    "economy": [
+      "Received for Walter Mellon: asparagus, 3 bits (running total: 759 bits)",
+      "Transaction for Sundries: a bit",
+      "Transaction for York: 2 bits",
+      "Transaction for Mr. Pidd's 'big' from Harbor Gate",
+      "Received for cucumbers: a bit",
+      "Received for musk melons: a bit",
+      "Received for water melons: 3 bits (running total: 764 bits)",
+      "Purchase of a Glue Shaving Box: 10 bits",
+      "Cost of the Home Dray, carrying guinea grass",
+      "Hon. Mach. good: 2 bills",
+      "Shearing activity: 3rd nine shear, 11:2"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Examination of Lincoln D (an enslaved person/gang)",
+      "Mention of 'long Labor' (work performed by enslaved people)",
+      "Examination of 'Negroes' yesterday",
+      "Examination of 'Negroes D' (an enslaved person/gang)",
+      "Transaction involving 'York' (an enslaved person)",
+      "Negroes planting guinea grass on the new bank",
+      "Cost associated with the home dray, carrying guinea grass (implying enslaved labor)"
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11872335.pdf_55"
+  }
+]

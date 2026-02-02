@@ -1,0 +1,76 @@
+[
+  {
+    "transcription_verbatim": "Monday 19: July 1769. Continued. + at Mr. John Williams Store\nhad on Iron Foll to 40 th D.H: 22 bill. 3 Augon 12.0\n3 Cochelle 12. 8. a Smoothing Stone 6 d: a hammer 6 d:\n\nTo Mr. John Tomlinson for a Trying Stone 12 bill.\n\nPaid John Green for making a Coat & Breeches, for little John\n20 bill. The J. knows nothing of what we took to-day.\n\nA.M. Mr. Josah Elston of 3 Mile Gwer, died, all Posilaman.\n\nSunday 25: about 12 Cattle in the Field & One lost throing.\nWent Fraiche this Morning, But the mill about.\n\nMr. Chambers Junr. O: Mr. London O: Mr. Godtube Hill to ftigte\nDovie & Coffee here, But up the Hue Hill House, Junr.\n\nThey Went home to Parolise at Night. Dovie Wor Such yesterday.\n\nTo John White of the Parolise, Junr. have he married at home\na Homfgate Woman Since last year, \u00a51500 fortant.\n\nMy Regard at Mr. Dan: of Cumberland & John D:\n\n25",
+    "transcription_normalized": "Monday, July 19, 1769. Continued. Plus, at Mr. John Williams' Store, had on iron foil (or 'fall') to 40 pounds, 22 shillings. Three augers, twelve shillings. Three cochels, twelve shillings, eight pence. A smoothing stone, six pence. A hammer, six pence.\n\nTo Mr. John Tomlinson for a trying stone, twelve shillings.\n\nPaid John Green for making a coat and breeches for little John, twenty shillings. The enslaved J. knows nothing of what we took today.\n\nIn the morning, Mr. Josiah Elston of Three Mile Ground died, all his possessions, I am in (or 'presumably').\n\nSunday 25th: About twelve cattle in the field, and one lost through throwing (calving difficulty or injury). Went fresh (or 'to fetch') this morning, but the mill was operating.\n\nMr. Chambers Junior, O. Mr. London, O. Mr. Godtube Hill to fetch Dovie and Coffee here, but up the Hue Hill House, Junior.\n\nThey went home to Parolise at night. Dovie was sick yesterday.\n\nTo John White of Parolise, Junior. He married at home a Homfgate woman since last year, fifteen hundred pounds fortune.\n\nMy regards to Mr. Dan of Cumberland and John D.",
+    "people": [
+      "Mr. John Williams (store owner/merchant)",
+      "Mr. John Tomlinson (merchant/supplier)",
+      "John Green (tailor)",
+      "little John (recipient of clothes, possibly a child or young enslaved person)",
+      "J. (enslaved person)",
+      "Mr. Josah Elston (deceased landowner/planter)",
+      "Mr. Chambers Junr. (planter/associate)",
+      "Mr. London (planter/associate)",
+      "Mr. Godtube Hill (planter/associate)",
+      "Dovie (enslaved person)",
+      "Coffee (enslaved person)",
+      "John White (planter/associate)",
+      "Homfgate Woman (wife of John White)",
+      "Mr. Dan (associate from Cumberland)",
+      "John D. (associate)"
+    ],
+    "geography": [
+      "Mr. John Williams Store",
+      "3 Mile Gwer (Three Mile Ground)",
+      "the Field (unspecified)",
+      "Hue Hill House",
+      "Parolise",
+      "Homfgate (place of origin)",
+      "Cumberland"
+    ],
+    "economy": {
+      "transactions": [
+        "Purchase of Iron Foll, augers, cochels, smoothing stone, hammer at Mr. John Williams Store",
+        "Purchase of a Trying Stone from Mr. John Tomlinson",
+        "Payment to John Green for making a Coat & Breeches",
+        "Mention of John White's wife's fortune of \u00a51500"
+      ],
+      "goods_services": [
+        "Iron Foll",
+        "Augon (augers)",
+        "Cochelle",
+        "Smoothing Stone",
+        "hammer",
+        "Trying Stone",
+        "making a Coat & Breeches"
+      ],
+      "prices": [
+        "40 th D.H: 22 bill (for Iron Foll)",
+        "12.0 (for 3 Augon)",
+        "12. 8. (for 3 Cochelle)",
+        "6 d (for a Smoothing Stone)",
+        "6 d (for a hammer)",
+        "12 bill (for a Trying Stone)",
+        "20 bill (for making a Coat & Breeches)",
+        "\u00a51500 (fortune)"
+      ],
+      "debts": null,
+      "wagers": null,
+      "other_economic_notes": [
+        "Mr. Josah Elston died, implying potential estate matters (Thistlewood's involvement suggested by 'all Posilaman' / 'all his possessions, I am in')"
+      ]
+    },
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "\"The J. knows nothing of what we took to-day.\" (Implies J. is an enslaved person, possibly involved in labor or theft, and Thistlewood is keeping information from him).",
+      "\"Mr. Godtube Hill to ftigte Dovie & Coffee here\" (Dovie and Coffee are likely enslaved people, being moved or controlled).",
+      "\"Dovie Wor Such yesterday.\" (Dovie, likely an enslaved person, was sick)."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11864865.pdf_8"
+  }
+]

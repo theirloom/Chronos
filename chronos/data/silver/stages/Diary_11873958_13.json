@@ -1,0 +1,70 @@
+[
+  {
+    "transcription_verbatim": "Wednesdy 26: February 1765: Gave Philiboh my Sea\nChest Which I had of Mr: Com: Sedgewick.\nAbout 9. M. Com & Philib: in Honach, in my Hall\nat Night for diz:\nSent a Whole load of Stotch grass to Mr: Gooke, by Jesso\nhe Hired all day, had him Whipped.\nhad Wood had home for yr: New Cookroom from over\nCabretto Bridge. Rid amongrove.\nEmployed Carrying Trash into yr: Male Pen.\nMr. M. had 3 hands digging holes, by yr: French and\nin Order to Set up a Shed for yr: Comeo, Which\nCome from Salt River, and is now Said to beat Capt:\nAm forced to have Port-Royal wery day a visiting Benj:\nto Look often yr: Cattle & mules, they run about So,\nAnd to Send a hand wery Night to Watch With Plato\n& help him keep yr: Wood Cattle from amongst yr:\nyoung Cones.\n# Shot a Red headed Coot by yr: Sykes Bridge.\n\n38\nGone, but Could not find him.",
+    "transcription_normalized": "Wednesday, 26 February 1765: Gave Philiboh my sea chest, which I had from Mr. Commander Sedgewick.\nAbout 9 M. Commander and Philiboh were in Honach, in my hall at night for discomfort.\nSent a whole load of Scotch grass to Mr. Gooke, by Jesso. He was hired all day; had him whipped.\nHad wood brought home for the new cookroom from over Cabretto Bridge. Rode among the grove.\nEmployed carrying trash into the Male Pen.\nMr. M. had three hands digging holes, by the French [area], in order to set up a shed for the canoe, which came from Salt River, and is now said to belong to Captain Am.\nI am forced to have [someone go to] Port-Royal every day, visiting Benj, to look often at the cattle and mules, they run about so.\nAnd to send a hand every night to watch with Plato and help him keep the wood cattle from amongst the young canes.\nShot a red-headed coot by the Sykes Bridge.\n\n[The coot was] gone, but could not find him.",
+    "people": [
+      {
+        "name": "Philiboh",
+        "type": "enslaved"
+      },
+      {
+        "name": "Mr. Commander Sedgewick",
+        "type": "white_overseer/owner"
+      },
+      {
+        "name": "Jesso",
+        "type": "enslaved"
+      },
+      {
+        "name": "Mr. Gooke",
+        "type": "white_overseer/owner"
+      },
+      {
+        "name": "Mr. M.",
+        "type": "white_overseer/owner"
+      },
+      {
+        "name": "Captain Am",
+        "type": "white_overseer/owner"
+      },
+      {
+        "name": "Benj",
+        "type": "enslaved"
+      },
+      {
+        "name": "Plato",
+        "type": "enslaved"
+      }
+    ],
+    "geography": [
+      "Honach",
+      "Cabretto Bridge",
+      "French",
+      "Salt River",
+      "Port-Royal",
+      "Male Pen",
+      "Sykes Bridge"
+    ],
+    "economy": [
+      "Gave Philiboh my Sea Chest",
+      "Jesso he Hired all day"
+    ],
+    "weather": null,
+    "punishment": [
+      "had him Whipped"
+    ],
+    "slavery": [
+      "Gave Philiboh my Sea Chest",
+      "Com & Philib: in Honach, in my Hall at Night for diz:",
+      "Sent a Whole load of Stotch grass to Mr: Gooke, by Jesso he Hired all day, had him Whipped.",
+      "Mr. M. had 3 hands digging holes",
+      "Am forced to have Port-Royal wery day a visiting Benj:",
+      "Send a hand wery Night to Watch With Plato & help him keep yr: Wood Cattle from amongst yr: young Cones."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11873958.pdf_13"
+  }
+]

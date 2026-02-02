@@ -1,0 +1,67 @@
+[
+  {
+    "transcription_verbatim": "the Breadnut Tree Come Price, that if I Shott any of his Negroes,\nhe would have one bird wait for to be Shott, and would as Soon\nShoot me himself, or he would a Mad Dog, &c\nSaml. Matthews Witnefs.\n\n+ Shott a Pea Dove and a ground Dove in yl. Pasture. J. M. Shott a\nPea Dove. J. M. med. put Hops & Corn almost to the top, Water.\nIn yl. afternoon recd: a Letter from mr. Sorrill, in regard to Jacob Allen,\nSent Post Royal to yl. City for Some goods. Samuel Matthews Bought\nof Bright Whatley. Bill of Sorrells for Saml. Matthews.\n6 Handkerchiefs.\n6 O: Stockings.\nPound of Thread.\nDoz. of Shoes.\nSalt.\n5\u00be yds. Irish Holland 3/9.\nPiece of Check 43 \u00be yds. 2/6. . . . = 5:9:4\u00bd t.d.\nPiece of Ceynbridge 133 \u00be yds. at 12. . . = 6:13:9 19:8:5\u00bd\nIn yl. Morning put att: at Night Stayed yl. Mill. have made this week 92 Jotts\nof Sugar. I saw yl. Copper Could done by Midnight.\n45",
+    "transcription_normalized": "The Breadnut Tree. Price said that if I shot any of his negroes, he would have one bird wait to be shot, and would as soon shoot me himself, or he would [be like] a mad dog, etc.\nSamuel Matthews witnessed.\n\nShot a pea dove and a ground dove in the pasture. J. M. shot a pea dove. J. M. mixed [ingredients and] put hops and corn almost to the top, [then added] water.\nIn the afternoon received a letter from Mr. Sorrill, in regard to Jacob Allen. Sent Post Royal to the City for some goods. Samuel Matthews bought from Bright Whatley. Bill of Sorrells for Samuel Matthews.\n6 Handkerchiefs.\n6 pairs of stockings.\nA pound of thread.\nA dozen of shoes.\nSalt.\n5\u00be yards Irish Holland at 3 shillings 9 pence [per yard].\nA piece of check fabric 43 \u00be yards at 2 shillings 6 pence [per yard]. Total = 5 pounds, 9 shillings, 4\u00bd pence.\nA piece of cambric fabric 133 \u00be yards at 12 pence [per yard]. Total = 6 pounds, 13 shillings, 9 pence. Grand total: 19 pounds, 8 shillings, 5\u00bd pence.\nIn the morning attended at the mill; at night stayed at the mill. Have made this week 92 jots of sugar. I saw that the copper could be done by midnight.",
+    "people": [
+      {
+        "name": "Price",
+        "role": "White owner/overseer, threatening Thistlewood"
+      },
+      {
+        "name": "Saml. Matthews",
+        "role": "Witness, buyer"
+      },
+      {
+        "name": "J. M.",
+        "role": "Individual, likely Thistlewood or another white person, engaged in hunting and mixing"
+      },
+      {
+        "name": "mr. Sorrill",
+        "role": "Correspondent, possibly merchant"
+      },
+      {
+        "name": "Jacob Allen",
+        "role": "Subject of a letter"
+      },
+      {
+        "name": "Bright Whatley",
+        "role": "Seller"
+      },
+      {
+        "name": "Negroes",
+        "role": "Enslaved people, belonging to Price"
+      }
+    ],
+    "geography": [
+      "Breadnut Tree",
+      "Pasture",
+      "the City",
+      "the Mill"
+    ],
+    "economy": [
+      "Purchase of 6 Handkerchiefs",
+      "Purchase of 6 pairs of stockings",
+      "Purchase of a pound of thread",
+      "Purchase of a dozen of shoes",
+      "Purchase of Salt",
+      "Purchase of 5\u00be yards Irish Holland at 3 shillings 9 pence",
+      "Purchase of a piece of check fabric (43 \u00be yards) at 2 shillings 6 pence, totaling \u00a35 9s 4\u00bdd",
+      "Purchase of a piece of cambric fabric (133 \u00be yards) at 12 pence, totaling \u00a36 13s 9d",
+      "Grand total of purchases: \u00a319 8s 5\u00bdd",
+      "Samuel Matthews bought from Bright Whatley",
+      "Bill of Sorrells for Samuel Matthews",
+      "Production of 92 jots of sugar this week"
+    ],
+    "weather": null,
+    "punishment": null,
+    "slavery": [
+      "Mention of 'his Negroes' by Price, indicating ownership of enslaved people.",
+      "Threat from Price regarding shooting his enslaved people."
+    ],
+    "sex_and_sexuality": null,
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11871650.pdf_16"
+  }
+]

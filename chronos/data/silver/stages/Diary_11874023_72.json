@@ -1,0 +1,91 @@
+[
+  {
+    "transcription_verbatim": "Tuesday 20: November 1777: Employed at Nothing as before.\nhaving breakfast, going out, &c: Sung Din had Little Lusher and his going\nDowning House, night: Right hand Ale over (Scotts Hodge), in gs: Calabo\u017fh\nThere Mule 9 min as yesterday.\n\nHad a Letter from Mr: Cox, Mr: Soather, Sent on business, also 30 Eggs,\nSome green Strawberries, from Scotts Garden.\n\n(Sent at Night) (Can Shib:\nMajor Langdon and Little Langme, &c: Spent some making Mortar.\nHad nothing done, &c: Little Hodge, &c:\n\nHad some onions, Honey, and Conid\nThe Same kind of my Implements. gs: Morning, and the Girl did\nmuch.\nMajor Lusher, Little &c: on yesterday.\nHad: a great deal of Small Matter, mrs: Cox Sent me Pr: Before.\n\nMr: (Moorve Song, gave Little Thing, Straw or hay, with him.\nFurniss and they wont die.\nSent Capt: Lucy to Dorathy, to live in.\n\nRobert keeps in his house, a White Woman that in his house at Night.\nDry.\n\nWednesday 21: Had a Letter from mrs: Scott: Say\ngs: Morning, Not a going Jack flying over gs: great Find: Sent\n\nThursday 22: a Letter from mr: Sam: Say:\n+ In ye: Morning Hot a good\na gong Duck flying over ys: great\nCond: Sent\nto mr: Cope D: Watsoe also 2 Turky Cocke and 3 Cucumber.\n2 Emptying & planting. Mule men as beffore. + Little Gusher and gong di:\nmr: Hyndman Negroes as\nat Night Cochib:\nD.M. Mr. Mr. most time hanging ye: Copper, Want to be assasinated.\nLeft a Letter for Doctor Colgrove, with mr: Son; Letter inclosed, as I\nWas obliged to be out and he had promised to Come, which he did and\nsat some Hours together in my absence.\nDid to Leachester, Colchister, & got home mr: Forwood, & there\nThe Emptying. Sworn in good room of Little, & him returned, and Did see\ning, Mr. Edwd: Smith. Edwd: Smith, Roberts Lowman. Sayl: Flower.\nJenkinson, Ingbert, Bultham, Headwood of my Cloth.\ngot Forber the Mr. as Little also Did there mr: Conkin for Surveyors.\none mr: Mr: Cartin: requested the Surveyor now we mean to Divide.\nto settle the Arbitration bond be-i\n+ In ye: Night mr: Cope Come to Egypt, had Number\n218",
+    "transcription_normalized": "Tuesday 20: November 1777: Employed at nothing as before, having breakfast, going out, etc. Sung Din had Little Lusher and his going to Downing House at night. Right hand Ale over (Scotts Hodge), in the grounds: Calabash. There was a mule for 9 minutes as yesterday.\n\nHad a letter from Mr. Cox, Mr. Soather, sent on business, also 30 eggs, some green strawberries, from Scott's Garden.\n\n(Sent at Night) (Can Shib: [unclear abbreviation])\nMajor Langdon and Little Langme, etc., spent some time making mortar.\nHad nothing done, etc. Little Hodge, etc.\n\nHad some onions, honey, and [unclear, possibly 'corned' or a specific item].\nThe same kind of my implements. In the morning, and the girl did much.\nMajor Lusher, Little [unclear, possibly 'Lusher' again or another person], etc., on yesterday.\nHad a great deal of small matter. Mrs. Cox sent me [unclear, possibly 'prior' or an abbreviation for a person/item] before.\n\nMr. Moorve Song gave Little Thing straw or hay with him.\nFurniss and they won't die.\nSent Captain Lucy to Dorothy, to live in.\n\nRobert keeps a white woman in his house, who was in his house at night.\nDry.\n\nWednesday 21: Had a letter from Mrs. Scott, saying:\nIn the morning, not a going. Jack flying over the great find. Sent.\n\nThursday 22: A letter from Mr. Sam, saying:\nIn the morning, hot. A good [unclear, possibly 'going duck' or a specific type of duck] flying over the great [unclear, possibly 'condition' or 'pond']. Sent\nto Mr. Cope D. Watsoe, also 2 turkey cocks and 3 cucumbers.\nTwo emptying and planting. Mule men as before. Little Gusher and [unclear abbreviation].\nMr. Hyndman's Negroes as at night [unclear abbreviation].\nD.M. Mr. Mr. [unclear, possibly 'most time hanging the copper'] want to be assassinated.\nLeft a letter for Doctor Colgrove, with Mr. Son; letter enclosed, as I was obliged to be out and he had promised to come, which he did and sat some hours together in my absence.\nDid to Leicester, Colchester, and got home Mr. Forwood, and there the emptying. Sworn in good room of Little, and he returned, and did see Mr. Edward Smith. Edward Smith, Roberts Lowman. Sayl. Flower. Jenkinson, Ingbert, Bultham, Headwood of my cloth.\nGot Forber the Mr. as Little also did there Mr. Conkin for surveyors. One Mr. Mr. Cartin requested the surveyor, now we mean to divide.\nTo settle the arbitration bond between.\nIn the night, Mr. Cope came to Egypt, had number 218.",
+    "people": {
+      "enslaved": [
+        "Sung Din",
+        "Little Lusher",
+        "Scotts Hodge",
+        "Little Hodge",
+        "Little Thing",
+        "Dorathy",
+        "Mr. Hyndman's Negroes",
+        "Mule men",
+        "Little Gusher"
+      ],
+      "white_overseers_owners": [
+        "Mr. Cox",
+        "Mr. Soather",
+        "Major Langdon",
+        "Little Langme",
+        "Major Lusher",
+        "Mrs. Cox",
+        "Mr. Moorve Song",
+        "Furniss",
+        "Captain Lucy",
+        "Robert",
+        "Mrs. Scott",
+        "Mr. Sam",
+        "Mr. Cope",
+        "D. Watsoe",
+        "Doctor Colgrove",
+        "Mr. Son",
+        "Mr. Forwood",
+        "Mr. Edward Smith",
+        "Roberts Lowman",
+        "Sayl. Flower",
+        "Jenkinson",
+        "Ingbert",
+        "Bultham",
+        "Headwood",
+        "Forber",
+        "Mr. Conkin",
+        "Mr. Cartin"
+      ],
+      "family": null
+    },
+    "geography": [
+      "Downing House",
+      "Scotts Garden",
+      "Egypt",
+      "Leicester",
+      "Colchester"
+    ],
+    "economy": [
+      "30 Eggs",
+      "green Strawberries",
+      "onions",
+      "honey",
+      "making Mortar",
+      "2 Turkey Cocks",
+      "3 Cucumbers",
+      "Emptying & planting",
+      "Surveyors",
+      "Divide (land)",
+      "Arbitration bond"
+    ],
+    "weather": [
+      "Dry",
+      "Hot"
+    ],
+    "punishment": null,
+    "slavery": [
+      "Sung Din had Little Lusher and his going Downing House",
+      "Mule 9 min as yesterday",
+      "Spent some making Mortar",
+      "the Girl did much",
+      "gave Little Thing, Straw or hay, with him",
+      "Sent Capt: Lucy to Dorathy, to live in",
+      "Mule men as beffore",
+      "mr: Hyndman Negroes"
+    ],
+    "sex_and_sexuality": [
+      "Robert keeps in his house, a White Woman that in his house at Night"
+    ],
+    "family_matters": null,
+    "religion": null,
+    "chunk_id": 0,
+    "entry_id": "Diary_11874023.pdf_72"
+  }
+]
