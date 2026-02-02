@@ -49,7 +49,8 @@ rmarkdown::render("Research_Monograph.Rmd")
 
 - `Research_Monograph.Rmd`: The primary R Markdown source for the monograph.
 - `render_pdf.R`: Utility script for rendering the monograph with correct settings.
-- `thistlewood_MASTER_DATASET_FINAL.csv`: The core dataset containing analyzed diary entries.
+- `Thistlewood_Tidy_Master_Dataset.csv`: The definitive, tidy dataframe containing all entries and metadata.
+- `thistlewood_MASTER_DATASET_FINAL.csv`: Unified dataset used for internal analyses.
 - `transcriptions/`: Directory containing verbatim transcriptions of the manuscripts.
 - `legacy/`: Archive of intermediate scripts and trial analysis versions.
 
