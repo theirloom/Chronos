@@ -36,19 +36,26 @@ To reproduce the analysis and render the monograph, you will need:
 To generate the final PDF report, run the following command in R:
 
 ```r
+# Render the primary monograph
 source("render_pdf.R")
+
+# Render creative thematic visualizations
+source("render_creative.R")
 ```
 
-Or render the R Markdown file directly:
+Or render the R Markdown files directly:
 
 ```r
 rmarkdown::render("Research_Monograph.Rmd")
+rmarkdown::render("Thematic_Analyses.Rmd")
 ```
 
 ## Repository Structure
 
 - `Research_Monograph.Rmd`: The primary R Markdown source for the monograph.
-- `render_pdf.R`: Utility script for rendering the monograph with correct settings.
+- `Thematic_Analyses.Rmd`: Advanced visualizations (Timeline, Sankey, Chord diagrams).
+- `render_pdf.R`: Utility script for rendering the monograph PDF.
+- `render_creative.R`: Utility script for rendering the thematic HTML report.
 - `Thistlewood_Tidy_Master_Dataset.csv`: The definitive, tidy dataframe containing all entries and metadata.
 - `thistlewood_MASTER_DATASET_FINAL.csv`: Unified dataset used for internal analyses.
 - `transcriptions/`: Directory containing verbatim transcriptions of the manuscripts.
