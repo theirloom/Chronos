@@ -667,7 +667,11 @@ if (!require("pacman")) install.packages("pacman")
 pacman::p_load(dplyr, purrr, tidyr, stringr, httr, jsonlite, readr)
 
 # --- GLOBAL CONFIGURATION ---
-Sys.setenv(GEMINI_API_KEY = "AIzaSyDoZ2ZzAl7IM6xKn_xG4NQDMjH4MEG4pRc") # <-- IMPORTANT: SET YOUR KEY HERE
+gemini_key <- Sys.getenv("GEMINI_API_KEY")
+if (gemini_key == "") {
+  stop("GEMINI_API_KEY not found. Please set it in your .Renviron or environment variables.")
+}
+Sys.setenv(GEMINI_API_KEY = gemini_key)
 API_DELAY_SECONDS <- 2
 
 # -----------------------------------------------------------------------------
