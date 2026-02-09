@@ -798,6 +798,13 @@ The "Wealth" Thistlewood grew was not merely currency—it was human beings. His
 28. Yale DHLab - Methods - Digital Humanities Lab, accessed February 2, 2026, [Link](https://dhlab.yale.edu/methods.html)
 29. The Advantages of Data-Driven Decision-Making - HBS Online, accessed February 2, 2026, [Link](https://online.hbs.edu/blog/post/data-driven-decision-making)
 30. Evaluating Digital Humanities Projects | Teaching United States History, accessed February 2, 2026, [Link](http://www.teachingushistory.co/2016/03/evaluating-digital-humanities-projects.html)
+
+# Key Visualizations
+
+![Theme Frequency Over Time (1748-1786)](figures/theme_frequency.png)
+
+![Sexual Exploitation Analysis](figures/sexuality_over_time.png)
+
 31. Shift Design, Redesigning Historypin for Open-Source Digital ..., accessed February 2, 2026, [Link](https://www.neh.gov/sites/default/files/inline-files/Shift-Design-Redesigning-Historypin-Level-I.pdf)
 32. Projects We Love – ECDA - Early Caribbean Digital Archive, accessed February 2, 2026, [Link](https://ecda.northeastern.edu/home/about/resources/)
 33. Project History - DAACS - Digital Archaeological Archive of Comparative Slavery, accessed February 2, 2026, [Link](https://www.daacs.org/aboutdaacs/project-history/)
